@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 11:37",
+ "updated": "2026-11-29 10:13",
  "stage": 2,
  "band": [
   300,
@@ -8,7 +8,7 @@
  "keywords": [
   {
    "keyword": "아파트장기수선충당금",
-   "volume": 1110,
+   "volume": 1090,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -20,7 +20,7 @@
   },
   {
    "keyword": "장기수선계획",
-   "volume": 400,
+   "volume": 390,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -32,7 +32,7 @@
   },
   {
    "keyword": "관리비고지서",
-   "volume": 730,
+   "volume": 720,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -56,7 +56,7 @@
   },
   {
    "keyword": "아파트관리비고지서",
-   "volume": 190,
+   "volume": 180,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -80,7 +80,7 @@
   },
   {
    "keyword": "장기수선충당금",
-   "volume": 12300,
+   "volume": 12090,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -116,7 +116,7 @@
   },
   {
    "keyword": "관리사무소",
-   "volume": 3070,
+   "volume": 3030,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -511,6 +511,18 @@
    "used": false
   },
   {
+   "keyword": "용산더프라임관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "용산더프라임",
+   "entity_id": "A14070302",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
    "keyword": "용산센트럴파크관리비",
    "volume": 10,
    "comp": "낮음",
@@ -804,6 +816,18 @@
    "comp": "낮음",
    "entity": "산천리버힐제2",
    "entity_id": "A14076401",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
+   "keyword": "용산원효루미니관리비",
+   "volume": 20,
+   "comp": "낮음",
+   "entity": "용산원효루미니",
+   "entity_id": "A10023798",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -1387,6 +1411,18 @@
    "used": false
   },
   {
+   "keyword": "성동삼성쉐르빌관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "성동삼성쉐르빌",
+   "entity_id": "A13370801",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
    "keyword": "성수한진타운관리비",
    "volume": 10,
    "comp": "낮음",
@@ -1656,6 +1692,18 @@
    "comp": "낮음",
    "entity": "자양현대3차",
    "entity_id": "A14319204",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
+   "keyword": "광진코지웰관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "광진코지웰",
+   "entity_id": "A10021996",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -1951,6 +1999,18 @@
    "used": false
   },
   {
+   "keyword": "청량리역한양수자인그라시엘관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "청량리역 한양수자인 그라시엘",
+   "entity_id": "A10023188",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
    "keyword": "동대문더퍼스트데시앙관리비",
    "volume": 10,
    "comp": "낮음",
@@ -2196,18 +2256,6 @@
    "comp": "낮음",
    "entity": "이문중앙하이츠빌",
    "entity_id": "A13082502",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "장안현대홈타운관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "장안현대홈타운",
-   "entity_id": "A13010006",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -2783,7 +2831,7 @@
    "volume": 10,
    "comp": "낮음",
    "entity": "동부",
-   "entity_id": "A13186401",
+   "entity_id": "A40104006",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -2844,6 +2892,18 @@
    "comp": "낮음",
    "entity": "신내5단지대림두산",
    "entity_id": "A13184610",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
+   "keyword": "신내6단지관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "신내6단지",
+   "entity_id": "A13176901",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -2940,18 +3000,6 @@
    "comp": "낮음",
    "entity": "면목현대",
    "entity_id": "A13184208",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "신내10단지관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "신내10단지",
-   "entity_id": "A13187306",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -3187,18 +3235,6 @@
    "used": false
   },
   {
-   "keyword": "SK북한산시티관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "SK북한산시티",
-   "entity_id": "A14272304",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
    "keyword": "미아경남아너스빌관리비",
    "volume": 10,
    "comp": "낮음",
@@ -3384,18 +3420,6 @@
    "comp": "낮음",
    "entity": "창동대우그린",
    "entity_id": "A13272201",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "창동주공4단지관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "창동주공4단지",
-   "entity_id": "A13204104",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -4507,6 +4531,18 @@
    "used": false
   },
   {
+   "keyword": "상계주공3단지관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "상계주공3단지",
+   "entity_id": "A13971502",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
    "keyword": "상계한신2차관리비",
    "volume": 10,
    "comp": "낮음",
@@ -4524,6 +4560,18 @@
    "comp": "낮음",
    "entity": "상계주공4단지",
    "entity_id": "A13920706",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
+   "keyword": "상계주공6단지관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "상계주공6단지",
+   "entity_id": "A13920707",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -4656,18 +4704,6 @@
    "comp": "낮음",
    "entity": "상계수락파크빌",
    "entity_id": "A13983810",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "상계주공9단지관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "상계주공9단지",
-   "entity_id": "A13921005",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -5340,18 +5376,6 @@
    "comp": "낮음",
    "entity": "DMC에코자이",
    "entity_id": "A10025130",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "E편한세상신촌관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "e편한세상신촌",
-   "entity_id": "A10026370",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -6115,6 +6139,18 @@
    "used": false
   },
   {
+   "keyword": "삼성래미안공덕2차관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "삼성래미안공덕2차",
+   "entity_id": "A12102008",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
    "keyword": "삼성래미안공덕4차관리비",
    "volume": 10,
    "comp": "낮음",
@@ -6264,6 +6300,18 @@
    "comp": "낮음",
    "entity": "상암월드컵8단지",
    "entity_id": "A12127008",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
+   "keyword": "서교동효성해링턴타워관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "서교동 효성해링턴타워",
+   "entity_id": "A10024891",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -6439,18 +6487,6 @@
    "used": false
   },
   {
-   "keyword": "난방비줄이는방법",
-   "volume": 40,
-   "comp": "중간",
-   "entity": "주제 글(우리 단지 데이터로 예시)",
-   "entity_id": "topic",
-   "base_score": 17.0,
-   "growth": 1.1,
-   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
-   "score": 18.7,
-   "used": false
-  },
-  {
    "keyword": "집합건물장기수선계획",
    "volume": 10,
    "comp": "중간",
@@ -6473,18 +6509,6 @@
    "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
    "score": 18.7,
    "used": true
-  },
-  {
-   "keyword": "장기수선계획검토",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "주제 글(우리 단지 데이터로 예시)",
-   "entity_id": "topic",
-   "base_score": 17.0,
-   "growth": 1.1,
-   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
-   "score": 18.7,
-   "used": false
   },
   {
    "keyword": "관리비고지서대행",
@@ -6512,7 +6536,7 @@
   },
   {
    "keyword": "아파트관리비",
-   "volume": 2840,
+   "volume": 2790,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6524,7 +6548,7 @@
   },
   {
    "keyword": "관리비",
-   "volume": 1360,
+   "volume": 1320,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6536,7 +6560,7 @@
   },
   {
    "keyword": "아파트관리사무소",
-   "volume": 1120,
+   "volume": 1100,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6571,18 +6595,6 @@
    "used": false
   },
   {
-   "keyword": "용산더프라임관리비",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "용산더프라임",
-   "entity_id": "A14070302",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
    "keyword": "용산베르디움프렌즈관리비",
    "volume": 10,
    "comp": "중간",
@@ -6595,35 +6607,11 @@
    "used": false
   },
   {
-   "keyword": "용산원효루미니관리비",
-   "volume": 20,
-   "comp": "중간",
-   "entity": "용산원효루미니",
-   "entity_id": "A10023798",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "성동삼성쉐르빌관리비",
+   "keyword": "장안현대홈타운관리비",
    "volume": 10,
    "comp": "중간",
-   "entity": "성동삼성쉐르빌",
-   "entity_id": "A13370801",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "광진코지웰관리비",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "광진코지웰",
-   "entity_id": "A10021996",
+   "entity": "장안현대홈타운",
+   "entity_id": "A13010006",
    "base_score": 17.0,
    "growth": 1.0,
    "why": "",
@@ -6643,11 +6631,11 @@
    "used": false
   },
   {
-   "keyword": "신내6단지관리비",
+   "keyword": "신내10단지관리비",
    "volume": 10,
    "comp": "중간",
-   "entity": "신내6단지",
-   "entity_id": "A13176901",
+   "entity": "신내10단지",
+   "entity_id": "A13187306",
    "base_score": 17.0,
    "growth": 1.0,
    "why": "",
@@ -6667,11 +6655,23 @@
    "used": false
   },
   {
-   "keyword": "상계주공6단지관리비",
+   "keyword": "창동주공4단지관리비",
    "volume": 10,
    "comp": "중간",
-   "entity": "상계주공6단지",
-   "entity_id": "A13920707",
+   "entity": "창동주공4단지",
+   "entity_id": "A13204104",
+   "base_score": 17.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 17.0,
+   "used": false
+  },
+  {
+   "keyword": "상계주공9단지관리비",
+   "volume": 10,
+   "comp": "중간",
+   "entity": "상계주공9단지",
+   "entity_id": "A13921005",
    "base_score": 17.0,
    "growth": 1.0,
    "why": "",
@@ -6691,6 +6691,18 @@
    "used": false
   },
   {
+   "keyword": "E편한세상신촌관리비",
+   "volume": 10,
+   "comp": "중간",
+   "entity": "e편한세상신촌",
+   "entity_id": "A10026370",
+   "base_score": 17.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 17.0,
+   "used": false
+  },
+  {
    "keyword": "마포더클래시관리비",
    "volume": 10,
    "comp": "중간",
@@ -6703,19 +6715,31 @@
    "used": false
   },
   {
-   "keyword": "서교동효성해링턴타워관리비",
+   "keyword": "장기수선계획프로그램",
    "volume": 10,
-   "comp": "중간",
-   "entity": "서교동 효성해링턴타워",
-   "entity_id": "A10024891",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
+   "comp": "높음",
+   "entity": "주제 글(우리 단지 데이터로 예시)",
+   "entity_id": "topic",
+   "base_score": 14.0,
+   "growth": 1.1,
+   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
+   "score": 15.4,
    "used": false
   },
   {
-   "keyword": "장기수선계획프로그램",
+   "keyword": "난방비줄이는방법",
+   "volume": 30,
+   "comp": "높음",
+   "entity": "주제 글(우리 단지 데이터로 예시)",
+   "entity_id": "topic",
+   "base_score": 14.0,
+   "growth": 1.1,
+   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
+   "score": 15.4,
+   "used": false
+  },
+  {
+   "keyword": "장기수선계획검토",
    "volume": 10,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
@@ -6775,35 +6799,11 @@
    "used": false
   },
   {
-   "keyword": "청량리역한양수자인그라시엘관리비",
-   "volume": 10,
-   "comp": "높음",
-   "entity": "청량리역 한양수자인 그라시엘",
-   "entity_id": "A10023188",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
    "keyword": "상계한신1차관리비",
    "volume": 10,
    "comp": "높음",
    "entity": "상계한신1차",
    "entity_id": "A13981304",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
-   "keyword": "상계주공3단지관리비",
-   "volume": 10,
-   "comp": "높음",
-   "entity": "상계주공3단지",
-   "entity_id": "A13971502",
    "base_score": 14.0,
    "growth": 1.0,
    "why": "",
@@ -6823,20 +6823,8 @@
    "used": false
   },
   {
-   "keyword": "삼성래미안공덕2차관리비",
-   "volume": 10,
-   "comp": "높음",
-   "entity": "삼성래미안공덕2차",
-   "entity_id": "A12102008",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
    "keyword": "한남더힐관리비",
-   "volume": 180,
+   "volume": 160,
    "comp": "높음",
    "entity": "한남더힐",
    "entity_id": "A14077902",
@@ -6912,18 +6900,6 @@
    "comp": "낮음",
    "entity": "성동구",
    "entity_id": "region:11200",
-   "base_score": 20.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 6.0,
-   "used": true
-  },
-  {
-   "keyword": "트리마제관리비",
-   "volume": 65,
-   "comp": "낮음",
-   "entity": "트리마제",
-   "entity_id": "A10026988",
    "base_score": 20.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -7032,6 +7008,18 @@
    "comp": "낮음",
    "entity": "강북구",
    "entity_id": "region:11305",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
+  },
+  {
+   "keyword": "SK북한산시티관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "SK북한산시티",
+   "entity_id": "A14272304",
    "base_score": 20.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -7207,23 +7195,23 @@
    "used": true
   },
   {
-   "keyword": "마포래미안푸르지오관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "마포래미안푸르지오",
-   "entity_id": "A12175203",
-   "base_score": 20.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 6.0,
-   "used": true
-  },
-  {
    "keyword": "나인원한남관리비",
-   "volume": 120,
+   "volume": 110,
    "comp": "중간",
    "entity": "나인원 한남",
    "entity_id": "A10025192",
+   "base_score": 17.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 5.1,
+   "used": true
+  },
+  {
+   "keyword": "트리마제관리비",
+   "volume": 65,
+   "comp": "중간",
+   "entity": "트리마제",
+   "entity_id": "A10026988",
    "base_score": 17.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -7236,6 +7224,18 @@
    "comp": "중간",
    "entity": "래미안크레시티",
    "entity_id": "A13071302",
+   "base_score": 17.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 5.1,
+   "used": true
+  },
+  {
+   "keyword": "이문아이파크자이관리비",
+   "volume": 20,
+   "comp": "중간",
+   "entity": "이문아이파크자이",
+   "entity_id": "A10020344",
    "base_score": 17.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -7256,7 +7256,7 @@
   },
   {
    "keyword": "아파트관리비확인",
-   "volume": 50,
+   "volume": 40,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -7291,8 +7291,8 @@
    "used": false
   },
   {
-   "keyword": "아파트관리비관리",
-   "volume": 10,
+   "keyword": "아파트관리비명세서",
+   "volume": 35,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -7448,7 +7448,7 @@
   },
   {
    "keyword": "관리비프로그램",
-   "volume": 50,
+   "volume": 40,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7460,6 +7460,18 @@
   },
   {
    "keyword": "아파트관리비혜택",
+   "volume": 15,
+   "comp": "중간",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 4.2,
+   "growth": 1.0,
+   "why": "",
+   "score": 4.2,
+   "used": false
+  },
+  {
+   "keyword": "아파트관리비프로그램",
    "volume": 15,
    "comp": "중간",
    "entity": "",
@@ -7483,20 +7495,8 @@
    "used": false
   },
   {
-   "keyword": "관리비부과프로그램",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
    "keyword": "건물관리비",
-   "volume": 60,
+   "volume": 50,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7519,8 +7519,8 @@
    "used": false
   },
   {
-   "keyword": "아파트관리비명세서",
-   "volume": 40,
+   "keyword": "아파트관리비관리",
+   "volume": 10,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7531,11 +7531,11 @@
    "used": false
   },
   {
-   "keyword": "이문아이파크자이관리비",
-   "volume": 15,
+   "keyword": "마포래미안푸르지오관리비",
+   "volume": 10,
    "comp": "높음",
-   "entity": "이문아이파크자이",
-   "entity_id": "A10020344",
+   "entity": "마포래미안푸르지오",
+   "entity_id": "A12175203",
    "base_score": 14.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -7579,18 +7579,6 @@
    "used": false
   },
   {
-   "keyword": "아파트관리비프로그램",
-   "volume": 15,
-   "comp": "높음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 3.5,
-   "growth": 1.0,
-   "why": "",
-   "score": 3.5,
-   "used": false
-  },
-  {
    "keyword": "건물관리비프로그램",
    "volume": 10,
    "comp": "높음",
@@ -7616,6 +7604,18 @@
   },
   {
    "keyword": "관리비계산프로그램",
+   "volume": 10,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "관리비부과프로그램",
    "volume": 10,
    "comp": "높음",
    "entity": "",
