@@ -1,72 +1,5 @@
 [
  {
-  "name": "dr-drone-ua-flight-zone-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "compare",
-   "title": "드론비행장(UA)은 전국 몇 곳인가요?",
-   "answer": "UA 48곳 중 무인비행장치 전용구역은 30곳",
-   "compare": {
-    "head": [
-     "구분",
-     "전체 UA",
-     "전용구역"
-    ],
-    "rows": [
-     [
-      "곳 수",
-      "48곳",
-      "30곳"
-     ],
-     [
-      "상한 100FT AGL(약 30m)",
-      "14곳",
-      "14곳"
-     ],
-     [
-      "상한 500FT AGL(약 152m)",
-      "28곳",
-      "11곳"
-     ]
-    ]
-   },
-   "source": "항공정보포털 초경량비행장치 비행공역 목록",
-   "date": "2026-11-08"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 24768,
-  "at": "2026-11-22 22:43"
- },
- {
-  "name": "dr-drone-free-zone-regulation-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "steps",
-   "title": "드론 규제 완화 구역은 어떻게 늘어났나요?",
-   "answer": "33곳에서 67곳으로 약 2배",
-   "steps": [
-    "2020년 5월 1일 드론 활용법 시행",
-    "2021년 첫 지정: 15개 지자체 33곳",
-    "2022년 9월 2차 공모, 기업 70여 개 실증",
-    "2025년 7월 지정 직전 47곳",
-    "2025년 7월 확대: 32개 지자체 67곳"
-   ],
-   "source": "국토교통부 정책브리핑 발표(2021·2022·2025년)",
-   "date": "2026-11-09"
-  },
-  "size": [
-   760,
-   567
-  ],
-  "bytes": 30798,
-  "at": "2026-11-22 22:43"
- },
- {
   "name": "dr-drone-show-hangang-2026-card",
   "ok": true,
   "card": {
@@ -5608,5 +5541,54 @@
   "bytes": 53470,
   "url": "https://law.go.kr/LSW/lsLinkProc.do?chrClsCd=010202&datClsCd=010102&gubun=admRul&joNo=030800002&lsId=35811&lsNm=%ED%95%AD%EA%B3%B5%EC%95%88%EC%A0%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99&mode=10",
   "at": "2026-11-29 08:54"
+ },
+ {
+  "name": "cy-ilgwang-the-s-bunyangga-2026-11-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "일광 THE S 분양가는 얼마인가요?",
+   "answer": "84㎡ 최고가 9억 7,000만 원, 3.3㎡당 평균 2,970만 원으로 부산 민영 15곳 중 3위예요",
+   "points": [
+    {
+     "label": "84㎡ 최고 분양가",
+     "value": "9억 7,000만 원"
+    },
+    {
+     "label": "일광읍 84㎡ 거래 141건 중앙값",
+     "value": "5억 600만 원"
+    },
+    {
+     "label": "기장군 84㎡ 거래 494건 중앙값",
+     "value": "3억 2,200만 원"
+    },
+    {
+     "label": "84㎡ 특별공급 비중",
+     "value": "54%"
+    }
+   ],
+   "source": "청약홈 입주자모집공고·국토교통부 실거래가",
+   "date": "2026-11-29"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 32012,
+  "at": "2026-11-29 09:53"
+ },
+ {
+  "name": "cy-2026000588-price-1129",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   265
+  ],
+  "bytes": 9394,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588",
+  "at": "2026-11-29 09:53"
  }
 ]
