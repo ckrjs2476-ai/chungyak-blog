@@ -1,13 +1,1 @@
-[
- {"name": "js-gyeyang-gu-jeonse-1129-card",
-  "card": {"blog": "jeonse", "layout": "compare",
-   "title": "계양구 아파트 전세는 얼마이고 단지별로는 어떻게 갈립니까?",
-   "answer": "84㎡ 전세 중앙값 2억 9,000만 원, 전세가율 80.4%로 119곳 중 23위입니다",
-   "compare": {"head": ["구분", "84㎡ 전세", "전세가율"],
-     "rows": [["계양구 전체", "2억 9,000만 원", "80.4%"],
-              ["작전동 한신(1991년)", "2억 3,500만 원", "87.4%"],
-              ["힐스테이트자이계양(2024년)", "4억 1,000만 원", "49.4%"]]},
-   "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-11-27"}},
- {"name": "js-28245-dong-1129", "chart": {"type": "jeonse_dong", "lawd": "28245", "highlight": "작전동"}},
- {"name": "js-28245-rt-form", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "인천"], "wait": 2}, {"pick": ["#srhSggCd", "계양"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
-]
+[]

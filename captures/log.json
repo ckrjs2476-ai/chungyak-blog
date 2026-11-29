@@ -1,69 +1,5 @@
 [
  {
-  "name": "cy-yangju-apartment-pyeong-price-2025-10-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "양주 분양 아파트, 1순위는 얼마나 찼나요?",
-   "answer": "민영 4곳 모두 1순위 평균 1대 1 아래, 1순위 마감 타입은 대방 디에트르 84A 하나예요",
-   "points": [
-    {
-     "label": "로제비앙 엘가 (3.3㎡당 1,553만 원)",
-     "value": "0.02대 1"
-    },
-    {
-     "label": "더 플래티넘 센트럴포레 (1,805만 원)",
-     "value": "0.08대 1"
-    },
-    {
-     "label": "회천중앙역 파라곤 (1,494만 원)",
-     "value": "0.17대 1"
-    },
-    {
-     "label": "대방 디에트르 (1,662만 원)",
-     "value": "0.85대 1"
-    }
-   ],
-   "source": "청약홈 공고·1순위 결과",
-   "date": "2026-11-23"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 30568,
-  "at": "2026-11-23 09:53"
- },
- {
-  "name": "cy-2026000049-price-1123",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   238
-  ],
-  "bytes": 9084,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000049&pblancNo=2026000049",
-  "at": "2026-11-23 09:53"
- },
- {
-  "name": "gw-11230-cheonggye-hanshin-chart",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "11230",
-   "code": "A13003005"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 16558,
-  "at": "2026-11-23 11:28"
- },
- {
   "name": "gw-dongdaemun-gu-apartment-management-fee-ranking-2026-08-card",
   "ok": true,
   "card": {
@@ -5647,5 +5583,75 @@
   "bytes": 15194,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592",
   "at": "2026-11-29 18:39"
+ },
+ {
+  "name": "js-28245-dong-1129",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "28245",
+   "highlight": "작전동"
+  },
+  "size": [
+   760,
+   396
+  ],
+  "bytes": 14232,
+  "at": "2026-11-29 19:47"
+ },
+ {
+  "name": "js-gyeyang-gu-jeonse-1129-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "계양구 아파트 전세는 얼마이고 단지별로는 어떻게 갈립니까?",
+   "answer": "84㎡ 전세 중앙값 2억 9,000만 원, 전세가율 80.4%로 119곳 중 23위입니다",
+   "compare": {
+    "head": [
+     "구분",
+     "84㎡ 전세",
+     "전세가율"
+    ],
+    "rows": [
+     [
+      "계양구 전체",
+      "2억 9,000만 원",
+      "80.4%"
+     ],
+     [
+      "작전동 한신(1991년)",
+      "2억 3,500만 원",
+      "87.4%"
+     ],
+     [
+      "힐스테이트자이계양(2024년)",
+      "4억 1,000만 원",
+      "49.4%"
+     ]
+    ]
+   },
+   "source": "국토교통부 아파트 전월세·매매 실거래가",
+   "date": "2026-11-27"
+  },
+  "size": [
+   760,
+   500
+  ],
+  "bytes": 34138,
+  "at": "2026-11-29 19:47"
+ },
+ {
+  "name": "js-28245-rt-form",
+  "ok": true,
+  "status": 200,
+  "title": "국토교통부 실거래가공개시스템 자료제공",
+  "size": [
+   760,
+   387
+  ],
+  "bytes": 7346,
+  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
+  "at": "2026-11-29 19:48"
  }
 ]
