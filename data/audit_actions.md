@@ -387,3 +387,31 @@
 - 공모주 마더스제약(2026-11-11-01136597-ipo.md) 본문이 "11월 10일 첫 증권신고서 기준"만 밝힘. 11월 25일 기재정정 신고서도 공모가 11,000원·수수료 값은 같음. 기준 문구를 정정 신고서로 바꿀지 결정.
 - 관리비 동작구 글(11590) 수도료 중앙값 209원은 52곳 전체로 내면 195원으로 범위가 다를 수 있음 → 데이터 범위 확인 필요(본문은 'K-apt 8월 부과분'으로만 표기).
 - 대표 키워드가 실제 검색어 목록에 없는 공개 글: 청약 46·관리비 33·공모주 12편(keyword·slug·제목 변경은 색인이 끊겨 하지 않음).
+
+## 주간 독립 검토 2026-11-29 (전문: data/review_weekly_2026-11-29.md)
+- posts/published/2026-11-29-2026000588-notice.md: 계약금·중도금 비율, 중도금 대출 조건, 전매제한·재당첨 제한, 층별 가격
+- posts/published/2026-11-28-2026000612-notice.md: 전매제한·거주의무, 해당지역(용인) 우선 조건, 이전기관 특공 대상자 기준, 계약금 조건
+- posts/published/2026-10-27-bucheon-2025-10-2026-09-region.md: 현재 접수 중·예정 부천 분양·잔여세대 목록과 날짜, 남은 674세대 선착순 여부, 각 단지 위치·입주 시기·신청 자격 / "부천 민영 5곳 평균" 값이 단지마다 다름, 84㎡ "여섯 타입"(22행)↔"다섯 타입"(82행) 불일치
+- posts/published/2026-11-26-2026000563-competition.md: 11월분 당첨 가점(발표 전), 계약금 조건, 조합원 자격상실분 공급 의미
+- posts/published/2026-10-29-remainder-1102-remainder.md: 11월 2일 접수분 결과(신청 건수·경쟁률·미달 여부), 무순위 신청 자격·거주 요건, 숭의역·우미 린·과천 계약일과 자격
+- blogs/jeonse/posts/published/2026-11-27-11260-region.md: 묵동 단지별 보증금(문수해오름 1곳뿐), 59㎡ 등 다른 평형
+- blogs/jeonse/posts/published/2026-11-22-30110-topic.md: 단지별 보증금(신흥SKVIEW 1곳뿐), 다른 평형, 깡통전세 위험 확인 절차(근저당·보증보험 가입 한도)
+- blogs/jeonse/posts/published/2026-11-08-52111-region.md: 단지 표의 전세 보증금 금액, 102.1%·167.7% 착시 숫자가 제목·소제목 앞에 옴, 계산일 11월 3일
+- blogs/jeonse/posts/published/2026-10-22-11740-region.md: 강일동 단지명·단지별 보증금·평형별 값·최근 추세(판정: 도움이 안 됨), 데이터 10월 27일
+- blogs/jeonse/posts/published/2026-11-15-27290-region.md: 단지별 보증금, 첫 문단이 달서구가 아닌 상인동 중심
+- blogs/gongmoju/posts/published/2026-11-23-wk1123-weekly.md: 희망 공모가 범위, 확정 공모가·수요예측 경쟁률, 상장일, 최소 청약 증거금·배정 방식, 회사 사업 내용 / 첫 문단에 아델 공모가·청약일 없음
+- blogs/gongmoju/posts/published/2026-11-25-01182790-ipo.md: 희망 공모가 범위, 수요예측 날짜, 상장일, 최소 청약 수량·증거금, 일반 청약자 배정 물량, 회사 사업 내용
+- blogs/gongmoju/posts/published/2026-11-25-innovo-topic.md: 희망 공모가 범위, 수요예측 일정, 상장일, 증거금·배정, 회사 사업 내용(판정: 도움이 안 됨, 본문 중심이 블로그 순위 변동)
+- blogs/gongmoju/posts/published/2026-11-02-01860700-ipo.md: 회사 사업 내용, 희망 공모가 범위, 수요예측 일정·결과, 상장일, 증거금
+- blogs/gongmoju/posts/published/2026-10-19-wk1019-weekly.md: 수요예측·일반 청약 경쟁률, 상장일·상장 뒤 주가, 회사 사업 내용
+- blogs/gwanribi/posts/published/2026-11-28-11170-region.md: 평형별 예상 금액, 겨울 난방비, 기준 날짜 혼재(10/24 자료·11/28 집계)
+- blogs/gwanribi/posts/published/2026-11-28-A14272304-complex.md: 평형별 예상 금액, 겨울철 금액·월별 추이, 개별난방 가스비 안내
+- blogs/gwanribi/posts/published/2026-10-17-11590-region.md: 평형별 예상 금액, 겨울철 금액, 52곳·49곳 분모 혼재
+- blogs/gwanribi/posts/published/2026-10-22-A13824006-complex.md: 84㎡ 한 달 금액(계산기 문단이 금액을 안 줌), 평형별 금액, 겨울 난방비, 월별 추이
+- blogs/gwanribi/posts/published/2026-10-28-A44347026-complex.md: 평형별 예상 금액, 겨울철(지역난방) 금액, 월별 추이
+- blogs/drone/posts/published/2026-11-22-drone-controller-frequency-2026.md: 조종기 종류(모드1/2, 전용·범용)·기체 호환·가격대·페어링 방법(판정: 도움이 안 됨), 표의 '원문 표 확인 필요' 칸, 문의처 번호 031-644-7534↔7533 불일치
+- blogs/drone/posts/published/2026-11-27-drone-maintenance-repair-law-2026.md: 수리처·비용·기간·자가 점검 항목, 정비 자격·교육, 사업 등록 요건, 대개조 범위(판정: 도움이 안 됨)
+- blogs/drone/posts/published/2026-11-18-drone-tech-advanced-list-2026.md: 각 기술이 무엇이고 어떻게 작동하는지, 국내외 기술 수준 비교, 확인서 처리·유효기간(판정: 도움이 안 됨)
+- blogs/drone/posts/published/2026-11-27-drone-police-drone-law-2026.md: 실제 운용 사례·보유 대수·교통단속 방식, 조종요원 자격·채용 경로, 경찰 무인비행장치 운용규칙 본문
+- blogs/drone/posts/published/2026-11-26-drone-fishing-rules-2026.md: 미끼 투하가 낙하물 투하인지 결론, 관할 지방항공청 연락처, 낚시관리법 금지구역·해수욕장 제한, 장비·방식
+- 대량 생산 느낌: 5개 블로그 모두 지적(공통 제목 꼴·"제가 ~ 직접 열어" 캡처 단락·질문형 소제목·FAQ·출처 줄 마무리). 공모주는 "293.5억→258억, 28곳→20곳" 문장이 3편에 반복, 드론·관리비는 FAQ 키워드 끼워 넣기 지적.
