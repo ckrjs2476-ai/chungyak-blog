@@ -1,33 +1,5 @@
 [
  {
-  "name": "dr-drone-army-drone-soldier-2026-mma",
-  "ok": true,
-  "status": 200,
-  "title": "드론운용및정비병 - 모집안내 - 전문특기병 - 육군 - 안내 및 지원절차 - 모집안내서비스 - 군지원 안내 - 병무청",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 32986,
-  "url": "https://www.mma.go.kr/contents.do?mc=mma0002278",
-  "at": "2026-11-23 19:59"
- },
- {
-  "name": "gw-41593-bongdam-geudaega-3-chart",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "41593",
-   "code": "A44589721"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 16612,
-  "at": "2026-11-23 21:18"
- },
- {
   "name": "gw-bongdam-geudaega-3-management-fee-2026-09-card",
   "ok": true,
   "card": {
@@ -5818,5 +5790,60 @@
   ],
   "bytes": 31164,
   "at": "2026-11-29 22:46"
+ },
+ {
+  "name": "gm-ipo-week-2026-11-30-card",
+  "ok": true,
+  "card": {
+   "blog": "gongmoju",
+   "layout": "compare",
+   "title": "엔키화이트햇 수요예측 결과와 12월 첫 2주 청약 증권사는?",
+   "answer": "11월 29일 DART 자료엔 확정 신고서가 없어 공모가는 신고서 기준 13,000원, 청약은 신영증권이에요",
+   "compare": {
+    "head": [
+     "청약일·회사",
+     "대표 주관사·수수료율"
+    ],
+    "rows": [
+     [
+      "12월 1~2일 엔키화이트햇",
+      "신영증권 5.15%"
+     ],
+     [
+      "12월 8~9일 마더스제약",
+      "케이비증권·NH투자증권 2.06%"
+     ],
+     [
+      "12월 9~10일 인터엑스",
+      "한국투자증권 4.12%"
+     ],
+     [
+      "12월 11~14일 데스틴파워",
+      "한국투자증권 5.15%"
+     ]
+    ]
+   },
+   "source": "DART 증권신고서(엔키화이트햇 등 6곳)",
+   "date": "2026-11-29"
+  },
+  "size": [
+   760,
+   547
+  ],
+  "bytes": 40416,
+  "at": "2026-11-30 07:54"
+ },
+ {
+  "name": "ipo-week-2026-11-30-dart-mothers",
+  "ok": true,
+  "status": 200,
+  "title": "마더스제약/증권신고서(지분증권)/2026.11.25",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 35050,
+  "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000378",
+  "at": "2026-11-30 07:54"
  }
 ]
