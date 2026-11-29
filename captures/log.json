@@ -1,37 +1,5 @@
 [
  {
-  "name": "dr-drone-fire-drone-emergency-2026-lawmaking",
-  "ok": false,
-  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"주요내용\").first\n",
-  "url": "https://community.lawmaking.go.kr/gcom/ogLmPp/88852?opnOpYn=Y"
- },
- {
-  "name": "dr-drone-fire-drone-emergency-2026-easylaw2",
-  "ok": true,
-  "status": 200,
-  "title": "무인비행장치(드론) > 드론 비행하기 > 드론 비행승인 > 특별비행승인 신청 < 책자형 생활법령 : 모바일 생활법령",
-  "size": [
-   760,
-   484
-  ],
-  "bytes": 37618,
-  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=3&cciNo=1&cnpClsNo=2",
-  "at": "2026-11-23 08:56"
- },
- {
-  "name": "dr-drone-fire-drone-emergency-2026-lawmaking2",
-  "ok": true,
-  "status": 200,
-  "title": "국민참여입법센터",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 6630,
-  "url": "https://community.lawmaking.go.kr/gcom/ogLmPp/88852?opnOpYn=Y",
-  "at": "2026-11-23 08:56"
- },
- {
   "name": "cy-yangju-apartment-pyeong-price-2025-10-2026-08-card",
   "ok": true,
   "card": {
@@ -5615,5 +5583,69 @@
   "bytes": 42772,
   "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=1&cnpClsNo=1",
   "at": "2026-11-29 14:27"
+ },
+ {
+  "name": "cy-2026000592-chart-gyeongbuk",
+  "ok": true,
+  "chart": {
+   "type": "cheongyak_region",
+   "region": "경북",
+   "no": "2026000592"
+  },
+  "size": [
+   760,
+   320
+  ],
+  "bytes": 13750,
+  "at": "2026-11-29 18:39"
+ },
+ {
+  "name": "cy-gyeongbuk-dochung-prugio-firstion-bunyangga-2026-11-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "경북도청 푸르지오 퍼스티온 분양가는 얼마인가요?",
+   "answer": "84㎡ 최고가 4억 3,610만~4억 4,960만 원, 3.3㎡당 1,316만 원으로 경북 민영 6곳 중 가장 낮아요",
+   "points": [
+    {
+     "label": "84C 최고 분양가",
+     "value": "4억 4,960만 원"
+    },
+    {
+     "label": "3.3㎡당 평균",
+     "value": "1,316만 원"
+    },
+    {
+     "label": "경북 민영 5곳 평균",
+     "value": "1,728만 원"
+    },
+    {
+     "label": "특별공급 비중",
+     "value": "65%"
+    }
+   ],
+   "source": "청약홈 입주자모집공고",
+   "date": "2026-11-29"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 30912,
+  "at": "2026-11-29 18:39"
+ },
+ {
+  "name": "cy-2026000592-special-1129",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   289
+  ],
+  "bytes": 15194,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592",
+  "at": "2026-11-29 18:39"
  }
 ]
