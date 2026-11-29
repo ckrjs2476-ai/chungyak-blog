@@ -1,41 +1,5 @@
 [
  {
-  "name": "dr-drone-show-hangang-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 쇼 한강, 2026년에는 몇 번 열렸나요?",
-   "answer": "8번 열렸고 그중 6번이 뚝섬한강공원",
-   "points": [
-    {
-     "label": "2026년 공연",
-     "value": "8번(상반기 5번·하반기 3번)"
-    },
-    {
-     "label": "뚝섬한강공원",
-     "value": "6번(75%)"
-    },
-    {
-     "label": "최대 드론 대수",
-     "value": "2,000대"
-    },
-    {
-     "label": "상반기 관람객",
-     "value": "12만 5천여 명"
-    }
-   ],
-   "source": "서울시 보도자료·내 손안에 서울",
-   "date": "2026-11-09"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 28922,
-  "at": "2026-11-22 22:43"
- },
- {
   "name": "gm-ipo-week-2026-11-23-card",
   "ok": true,
   "card": {
@@ -5590,5 +5554,47 @@
   "bytes": 9394,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588",
   "at": "2026-11-29 09:53"
+ },
+ {
+  "name": "gw-jongno-gu-apartment-management-fee-items-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "종로구 아파트 관리비는 세대당 한 달 얼마인가요?",
+   "answer": "세대당 가운데 값 28만 9,378원, 공용 칸 가운데 경비비가 단지마다 가장 크게 벌어졌어요",
+   "compare": {
+    "head": [
+     "항목(㎡당)",
+     "종로구 중앙값",
+     "12곳 범위"
+    ],
+    "rows": [
+     [
+      "인건비",
+      "434원",
+      "378~595원"
+     ],
+     [
+      "경비비",
+      "330원",
+      "108~708원"
+     ],
+     [
+      "청소비",
+      "212원",
+      "112~408원"
+     ]
+    ]
+   },
+   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
+   "date": "2026-10-25"
+  },
+  "size": [
+   760,
+   460
+  ],
+  "bytes": 30224,
+  "at": "2026-11-29 11:28"
  }
 ]
