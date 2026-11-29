@@ -1,54 +1,5 @@
 [
  {
-  "name": "gw-dongdaemun-gu-apartment-management-fee-ranking-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "동대문구 아파트 관리비 1위와 56위는 얼마나 벌어졌나요?",
-   "answer": "1위 청계한신휴플러스 ㎡당 5,285원, 56위는 1,641원으로 3.22배였어요",
-   "points": [
-    {
-     "label": "1위 청계한신휴플러스 ㎡당 합계",
-     "value": "5,285원"
-    },
-    {
-     "label": "56위 휘경리오포레2단지 아파트 ㎡당 합계",
-     "value": "1,641원"
-    },
-    {
-     "label": "동대문구 ㎡당 합계 중앙값 (56곳)",
-     "value": "2,528원"
-    },
-    {
-     "label": "청계한신휴플러스 전기료 ㎡당",
-     "value": "3,128원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-22"
-  },
-  "size": [
-   760,
-   490
-  ],
-  "bytes": 35462,
-  "at": "2026-11-23 11:28"
- },
- {
-  "name": "gw-calc-dongdaemun-84-1123",
-  "ok": true,
-  "status": null,
-  "title": "blogs/gwanribi/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 16926,
-  "url": "blogs/gwanribi/pages/calculator.md",
-  "at": "2026-11-23 11:28"
- },
- {
   "name": "js-28-incheon-sido-chart",
   "ok": true,
   "chart": {
@@ -5653,5 +5604,56 @@
   "bytes": 7346,
   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
   "at": "2026-11-29 19:48"
+ },
+ {
+  "name": "gw-11440-seongsan-siyeong-chart",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "11440",
+   "code": "A12185004"
+  },
+  "size": [
+   760,
+   420
+  ],
+  "bytes": 16416,
+  "at": "2026-11-29 21:18"
+ },
+ {
+  "name": "gw-seongsan-siyeong-management-fee-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "성산시영 관리비는 세대당 한 달 얼마인가요?",
+   "answer": "세대 평균 20만 7,875원, 공용관리비 ㎡당 1,693원은 마포구 65곳 중 5위예요",
+   "points": [
+    {
+     "label": "경비비 ㎡당(마포구 중앙값 348원)",
+     "value": "679원"
+    },
+    {
+     "label": "㎡당 합계(53곳 중 15위)",
+     "value": "3,323원"
+    },
+    {
+     "label": "마포구 세대당 가운데 값",
+     "value": "28만 9,295원"
+    },
+    {
+     "label": "장기수선충당금 ㎡당(53곳 중 37위)",
+     "value": "232원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
+   "date": "2026-10-18"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 33242,
+  "at": "2026-11-29 21:18"
  }
 ]
