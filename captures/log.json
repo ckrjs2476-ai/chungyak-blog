@@ -1,42 +1,5 @@
 [
  {
-  "name": "dr-drone-fire-drone-emergency-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "steps",
-   "title": "소방드론 긴급비행 특례, 어떻게 바뀌어 왔나요?",
-   "answer": "2018년 4개 분야가 늘었고, 입법예고안대로면 11개가 9개로 줄어요",
-   "steps": [
-    "2017년 7월 18일 공익목적 긴급비행 특례 국회 통과",
-    "2018년 11월 22일 소방·산림에 4개 분야 추가",
-    "2026년 9월 30일 입법예고, 산림 2개 제외안",
-    "2026년 10월 15일 기준 공공목적 11개 특별비행승인 면제"
-   ],
-   "source": "국토교통부·법제처 생활법령정보",
-   "date": "2026-11-23"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 37234,
-  "at": "2026-11-23 08:53"
- },
- {
-  "name": "dr-drone-fire-drone-emergency-2026-easylaw",
-  "ok": true,
-  "status": 200,
-  "title": "생활법령 포털 | 찾기쉬운 생활법령",
-  "size": [
-   760,
-   484
-  ],
-  "bytes": 29608,
-  "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1814&ccfNo=3&cciNo=1&cnpClsNo=2",
-  "at": "2026-11-23 08:54"
- },
- {
   "name": "dr-drone-fire-drone-emergency-2026-lawmaking",
   "ok": false,
   "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"주요내용\").first\n",
@@ -5614,5 +5577,43 @@
   ],
   "bytes": 35500,
   "at": "2026-11-29 12:42"
+ },
+ {
+  "name": "dr-drone-diy-build-registration-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "직접 만든 드론도 신고해야 하나요?",
+   "answer": "배터리까지 넣은 최대이륙중량이 2kg을 넘거나 돈을 받고 쓰면 신고해요",
+   "steps": [
+    "배터리 포함 최대이륙중량이 2kg을 넘는지 보기",
+    "신고 제외 5가지에 개인 취미 제작은 없음",
+    "제작증명서 등·제원 성능표·15×10cm 측면사진 준비",
+    "권리가 생긴 날부터 30일 안에 신고, 7일 안에 수리 통지",
+    "신고번호 표시, 안 하면 100만 원 이하 과태료"
+   ],
+   "source": "법제처 생활법령정보·항공안전법 제122조",
+   "date": "2026-11-29"
+  },
+  "size": [
+   760,
+   567
+  ],
+  "bytes": 39160,
+  "at": "2026-11-29 14:27"
+ },
+ {
+  "name": "dr-drone-diy-build-registration-2026-easylaw",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치(드론) > 드론 비행 전 준비절차 > 드론 장치신고 및 사업등록 등 > 드론 장치신고 < 책자형 생활법령 : 모바일 생활법령",
+  "size": [
+   760,
+   520
+  ],
+  "bytes": 42772,
+  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=1&cnpClsNo=1",
+  "at": "2026-11-29 14:27"
  }
 ]
