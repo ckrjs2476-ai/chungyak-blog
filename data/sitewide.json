@@ -2,12 +2,12 @@
  "date": "2026-11-29",
  "blogs": {
   "cheongyak": {
-   "posts": 92,
+   "posts": 93,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "competition": 3,
-    "notice": 4,
+    "notice": 5,
+    "competition": 2,
     "remainder": 1
    },
    "format_concentrated": false,
@@ -17,15 +17,14 @@
    "to_fix": 0
   },
   "jeonse": {
-   "posts": 73,
+   "posts": 74,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "ranking": 1,
-    "region": 5,
+    "region": 6,
     "topic": 2
    },
-   "format_concentrated": false,
+   "format_concentrated": true,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
@@ -47,12 +46,12 @@
    "to_fix": 0
   },
   "gwanribi": {
-   "posts": 79,
+   "posts": 80,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "complex": 4,
-    "region": 4
+    "region": 4,
+    "complex": 4
    },
    "format_concentrated": false,
    "stale": {},
@@ -62,14 +61,7 @@
   },
   "drone": {
    "posts": 57,
-   "skeleton_pairs": [
-    [
-     "2026-11-28-drone-racing-fpv-goggle-rules-2026.md",
-     "2026-11-29-drone-indoor-flight-approval-2026.md",
-     0.81,
-     0.0
-    ]
-   ],
+   "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
     "rule": 3,
@@ -81,7 +73,7 @@
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 1
+   "to_fix": 0
   }
  }
 }
