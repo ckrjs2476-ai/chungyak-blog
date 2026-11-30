@@ -47,6 +47,44 @@
  "special_share_pct": 0,
  "price_84_min": 64350,
  "price_84_max": 65800,
+ "competition": {
+  "types": [
+   {
+    "ty": "84.8856A",
+    "supply": 2,
+    "closed_at": "None순위 None",
+    "rate": 1.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.9213C",
+    "supply": 1,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 1
+   },
+   {
+    "ty": "84.9465B",
+    "supply": 3,
+    "closed_at": "None순위 None",
+    "rate": 1.0,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 5,
+  "rank1_req": 0,
+  "supply_total": 6,
+  "final_shortfall_total": 1,
+  "closed_types": 2,
+  "rank1_closed_types": 0,
+  "type_count": 3,
+  "rank1_avg_rate": 0.0,
+  "best": {
+   "ty": "84.8856A",
+   "rate": 1.0,
+   "stage": "None순위 None"
+  }
+ },
  "market": {
   "region": "대구광역시 달서구",
   "lawd": "27290",

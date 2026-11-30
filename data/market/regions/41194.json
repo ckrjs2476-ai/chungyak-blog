@@ -2,50 +2,44 @@
  "lawd": "41194",
  "name": "경기도 부천시 소사구",
  "months": 12,
- "updated": "2026-11-30",
- "trade_count": 2099,
- "cancel_count": 90,
- "n84": 694,
- "median84": 59800,
- "p25_84": 53500,
- "p75_84": 72000,
- "median84_pyeong_excl": 2332,
- "new_n84": 85,
- "new_median84": 78400,
+ "updated": "2026-12-01",
+ "trade_count": 2052,
+ "cancel_count": 83,
+ "n84": 669,
+ "median84": 59700,
+ "p25_84": 53200,
+ "p75_84": 71900,
+ "median84_pyeong_excl": 2326,
+ "new_n84": 82,
+ "new_median84": 78500,
  "new_build_years": 5,
  "umd84": {
-  "괴안동": {
-   "n": 62,
-   "median": 45300
-  },
   "범박동": {
-   "n": 170,
-   "median": 57650
-  },
-  "옥길동": {
-   "n": 140,
-   "median": 67500
+   "n": 168,
+   "median": 56750
   },
   "소사본동": {
-   "n": 184,
+   "n": 178,
    "median": 55500
   },
   "송내동": {
-   "n": 129,
-   "median": 60000
+   "n": 121,
+   "median": 59990
+  },
+  "옥길동": {
+   "n": 134,
+   "median": 67500
   },
   "심곡본동": {
    "n": 9,
    "median": 35300
+  },
+  "괴안동": {
+   "n": 59,
+   "median": 43500
   }
  },
  "monthly": [
-  {
-   "month": "2025-12",
-   "count": 176,
-   "n84": 69,
-   "median84": 60000
-  },
   {
    "month": "2026-01",
    "count": 228,
@@ -99,68 +93,74 @@
    "count": 167,
    "n84": 60,
    "median84": 58650
+  },
+  {
+   "month": "2026-11",
+   "count": 129,
+   "n84": 44,
+   "median84": 58500
   }
  ],
  "top_apts": [
   {
    "name": "범박동 일루미스테이트",
-   "count": 225,
-   "median84": 78000,
+   "count": 220,
+   "median84": 78400,
    "built": 2024
   },
   {
    "name": "소사본동 주공",
-   "count": 84,
+   "count": 80,
    "median84": null,
    "built": 1995
   },
   {
    "name": "옥길동 옥길센트리뷰",
-   "count": 82,
-   "median84": 67500,
+   "count": 74,
+   "median84": 67800,
    "built": 2017
   },
   {
    "name": "괴안동 이편한세상온수역",
-   "count": 73,
-   "median84": 95000,
+   "count": 66,
+   "median84": 97000,
    "built": 2020
   },
   {
+   "name": "소사본동 부천소사역푸르지오",
+   "count": 61,
+   "median84": 77500,
+   "built": 2012
+  },
+  {
+   "name": "범박동 부천범박힐스테이트1단지",
+   "count": 58,
+   "median84": 52500,
+   "built": 2004
+  },
+  {
+   "name": "옥길동 옥길호반베르디움",
+   "count": 57,
+   "median84": 78600,
+   "built": 2017
+  },
+  {
    "name": "옥길동 옥길데시앙",
-   "count": 67,
+   "count": 56,
    "median84": null,
    "built": 2016
   },
   {
-   "name": "소사본동 부천소사역푸르지오",
-   "count": 62,
-   "median84": 77250,
-   "built": 2012
-  },
-  {
-   "name": "옥길동 옥길호반베르디움",
-   "count": 61,
-   "median84": 78500,
-   "built": 2017
+   "name": "옥길동 옥길브리즈힐",
+   "count": 55,
+   "median84": 66500,
+   "built": 2016
   },
   {
    "name": "소사본동 소사에스케이뷰",
-   "count": 57,
-   "median84": 56500,
-   "built": 2004
-  },
-  {
-   "name": "범박동 부천범박힐스테이트1단지",
-   "count": 56,
-   "median84": 52000,
-   "built": 2004
-  },
-  {
-   "name": "송내동 래미안어반비스타",
    "count": 54,
-   "median84": 85000,
-   "built": 2021
+   "median84": 56900,
+   "built": 2004
   }
  ]
 }

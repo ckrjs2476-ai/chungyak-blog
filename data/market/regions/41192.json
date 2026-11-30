@@ -2,37 +2,37 @@
  "lawd": "41192",
  "name": "경기도 부천시 원미구",
  "months": 12,
- "updated": "2026-11-30",
- "trade_count": 4067,
- "cancel_count": 158,
- "n84": 1220,
- "median84": 67900,
- "p25_84": 58500,
- "p75_84": 76700,
- "median84_pyeong_excl": 2645,
- "new_n84": 75,
- "new_median84": 116000,
+ "updated": "2026-12-01",
+ "trade_count": 3979,
+ "cancel_count": 141,
+ "n84": 1155,
+ "median84": 68000,
+ "p25_84": 59000,
+ "p75_84": 77000,
+ "median84_pyeong_excl": 2657,
+ "new_n84": 71,
+ "new_median84": 117000,
  "new_build_years": 5,
  "umd84": {
-  "중동": {
-   "n": 549,
-   "median": 68000
-  },
   "상동": {
-   "n": 464,
-   "median": 70000
-  },
-  "원미동": {
-   "n": 21,
-   "median": 49000
-  },
-  "약대동": {
-   "n": 85,
-   "median": 70000
+   "n": 428,
+   "median": 70625
   },
   "역곡동": {
-   "n": 83,
-   "median": 57000
+   "n": 82,
+   "median": 56500
+  },
+  "중동": {
+   "n": 520,
+   "median": 68550
+  },
+  "약대동": {
+   "n": 88,
+   "median": 70250
+  },
+  "원미동": {
+   "n": 20,
+   "median": 49000
   },
   "춘의동": {
    "n": 8,
@@ -43,17 +43,11 @@
    "median": 42900
   },
   "심곡동": {
-   "n": 6,
-   "median": 43650
+   "n": 5,
+   "median": 41000
   }
  },
  "monthly": [
-  {
-   "month": "2025-12",
-   "count": 319,
-   "n84": 118,
-   "median84": 64700
-  },
   {
    "month": "2026-01",
    "count": 390,
@@ -107,18 +101,24 @@
    "count": 397,
    "n84": 122,
    "median84": 72200
+  },
+  {
+   "month": "2026-11",
+   "count": 231,
+   "n84": 53,
+   "median84": 70000
   }
  ],
  "top_apts": [
   {
    "name": "중동 금강마을(주공)",
-   "count": 158,
-   "median84": 66900,
+   "count": 154,
+   "median84": 67500,
    "built": 1994
   },
   {
    "name": "중동 팰리스카운티",
-   "count": 149,
+   "count": 140,
    "median84": 71000,
    "built": 2009
   },
@@ -129,46 +129,46 @@
    "built": 1993
   },
   {
-   "name": "중동 은하마을(주공1)",
-   "count": 85,
-   "median84": null,
-   "built": 1995
-  },
-  {
    "name": "중동 한라마을(주공2)",
-   "count": 81,
+   "count": 80,
    "median84": null,
    "built": 1995
   },
   {
    "name": "상동 반달마을(극동신라)",
-   "count": 79,
-   "median84": 55500,
+   "count": 80,
+   "median84": 55900,
    "built": 1994
   },
   {
-   "name": "상동 한아름마을(현대,라이프)",
+   "name": "중동 한라마을(주공3)",
    "count": 76,
-   "median84": 52500,
-   "built": 1993
+   "median84": null,
+   "built": 1996
   },
   {
-   "name": "상동 한아름마을(삼환,동아,동성)",
-   "count": 75,
-   "median84": 53000,
-   "built": 1994
+   "name": "중동 은하마을(주공1)",
+   "count": 76,
+   "median84": null,
+   "built": 1995
+  },
+  {
+   "name": "약대동 부천아이파크",
+   "count": 74,
+   "median84": 67000,
+   "built": 2017
   },
   {
    "name": "중동 힐스테이트중동",
-   "count": 75,
+   "count": 72,
    "median84": 117000,
    "built": 2022
   },
   {
-   "name": "중동 한라마을(주공3)",
-   "count": 73,
-   "median84": null,
-   "built": 1996
+   "name": "상동 한아름마을(현대,라이프)",
+   "count": 72,
+   "median84": 52300,
+   "built": 1993
   }
  ]
 }

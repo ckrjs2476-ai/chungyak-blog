@@ -56,6 +56,46 @@
  "special_share_pct": 0,
  "price_84_min": 50090,
  "price_84_max": 50090,
+ "competition": {
+  "types": [
+   {
+    "ty": "59.996B",
+    "supply": 24,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 11
+   },
+   {
+    "ty": "75.723A",
+    "supply": 41,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 33
+   },
+   {
+    "ty": "84.9568A",
+    "supply": 254,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 220
+   },
+   {
+    "ty": "112.8127",
+    "supply": 76,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 71
+   }
+  ],
+  "req_total": 60,
+  "rank1_req": 0,
+  "supply_total": 395,
+  "final_shortfall_total": 335,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 4,
+  "rank1_avg_rate": 0.0
+ },
  "market": {
   "region": "충청북도 청주시 서원구",
   "lawd": "43112",

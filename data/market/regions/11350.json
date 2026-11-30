@@ -2,46 +2,40 @@
  "lawd": "11350",
  "name": "서울특별시 노원구",
  "months": 12,
- "updated": "2026-11-30",
- "trade_count": 6829,
- "cancel_count": 158,
- "n84": 1351,
+ "updated": "2026-12-01",
+ "trade_count": 6574,
+ "cancel_count": 152,
+ "n84": 1286,
  "median84": 83000,
  "p25_84": 68000,
- "p75_84": 97000,
- "median84_pyeong_excl": 3232,
+ "p75_84": 97500,
+ "median84_pyeong_excl": 3251,
  "new_n84": 64,
- "new_median84": 114500,
+ "new_median84": 114850,
  "new_build_years": 5,
  "umd84": {
   "상계동": {
-   "n": 383,
-   "median": 68300
-  },
-  "공릉동": {
-   "n": 264,
-   "median": 79000
-  },
-  "하계동": {
-   "n": 156,
-   "median": 89500
-  },
-  "월계동": {
-   "n": 233,
-   "median": 93000
+   "n": 371,
+   "median": 68500
   },
   "중계동": {
-   "n": 315,
-   "median": 86000
+   "n": 296,
+   "median": 86300
+  },
+  "공릉동": {
+   "n": 255,
+   "median": 79500
+  },
+  "하계동": {
+   "n": 146,
+   "median": 89650
+  },
+  "월계동": {
+   "n": 218,
+   "median": 94100
   }
  },
  "monthly": [
-  {
-   "month": "2025-12",
-   "count": 504,
-   "n84": 118,
-   "median84": 82500
-  },
   {
    "month": "2026-01",
    "count": 524,
@@ -95,68 +89,74 @@
    "count": 411,
    "n84": 97,
    "median84": 84500
+  },
+  {
+   "month": "2026-11",
+   "count": 249,
+   "n84": 53,
+   "median84": 84500
   }
  ],
  "top_apts": [
   {
    "name": "상계동 상계주공9(고층)",
-   "count": 163,
+   "count": 165,
    "median84": null,
    "built": 1988
   },
   {
    "name": "상계동 상계주공6(고층)",
-   "count": 161,
+   "count": 157,
+   "median84": null,
+   "built": 1988
+  },
+  {
+   "name": "상계동 상계주공7(고층)",
+   "count": 155,
    "median84": null,
    "built": 1988
   },
   {
    "name": "중계동 중계그린1단지",
-   "count": 154,
+   "count": 152,
    "median84": null,
    "built": 1990
   },
   {
-   "name": "상계동 상계주공7(고층)",
-   "count": 152,
-   "median84": null,
-   "built": 1988
-  },
-  {
    "name": "중계동 중계무지개",
-   "count": 133,
+   "count": 135,
    "median84": null,
    "built": 1991
   },
   {
    "name": "상계동 보람아파트",
-   "count": 132,
+   "count": 133,
    "median84": null,
    "built": 1988
   },
   {
    "name": "상계동 상계주공14(고층)",
-   "count": 131,
+   "count": 130,
    "median84": null,
    "built": 1989
   },
   {
+   "name": "상계동 상계주공16(고층)",
+   "count": 127,
+   "median84": null,
+   "built": 1988
+  },
+  {
    "name": "공릉동 태강아파트(아이파크)",
-   "count": 129,
+   "count": 117,
    "median84": null,
    "built": 1999
   },
   {
-   "name": "상계동 상계주공16(고층)",
-   "count": 123,
+   "name": "월계동 동신",
+   "count": 116,
    "median84": null,
-   "built": 1988
-  },
-  {
-   "name": "상계동 상계주공1(고층)",
-   "count": 122,
-   "median84": null,
-   "built": 1988
+   "built": 1983
   }
  ]
 }

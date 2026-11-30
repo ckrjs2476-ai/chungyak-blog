@@ -38,6 +38,37 @@
  "special_share_pct": 0,
  "price_84_min": 55320,
  "price_84_max": 55810,
+ "competition": {
+  "types": [
+   {
+    "ty": "84.9264B",
+    "supply": 3,
+    "closed_at": "None순위 None",
+    "rate": 799.33,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.9676A",
+    "supply": 1,
+    "closed_at": "None순위 None",
+    "rate": 952.0,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 3350,
+  "rank1_req": 0,
+  "supply_total": 4,
+  "final_shortfall_total": 0,
+  "closed_types": 2,
+  "rank1_closed_types": 0,
+  "type_count": 2,
+  "rank1_avg_rate": 0.0,
+  "best": {
+   "ty": "84.9676A",
+   "rate": 952.0,
+   "stage": "None순위 None"
+  }
+ },
  "market": {
   "region": "경기도 화성시 동탄구",
   "lawd": "41597",
