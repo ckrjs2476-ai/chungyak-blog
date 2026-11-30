@@ -1,17 +1,17 @@
 {
  "lawd": "47111",
  "name": "경상북도 포항시 남구",
- "updated": "2026-11-16",
+ "updated": "2026-11-30",
  "months": 12,
- "jeonse_count": 1440,
- "wolse_count": 1374,
- "wolse_share_pct": 48.8,
- "renew_share_pct": 50.5,
- "jeonse_n84": 799,
+ "jeonse_count": 1499,
+ "wolse_count": 1454,
+ "wolse_share_pct": 49.2,
+ "renew_share_pct": 50.8,
+ "jeonse_n84": 831,
  "jeonse_median84": 15031,
- "sale_n84": 571,
- "sale_median84": 29900,
- "ratio84": 50.3,
+ "sale_n84": 588,
+ "sale_median84": 29850,
+ "ratio84": 50.4,
  "jeonse_recent3_median84": 15031,
  "jeonse_prev3_median84": 15031,
  "jeonse_change_pct": 0.0,
@@ -20,11 +20,11 @@
  "apts_ratio_70_plus": 31,
  "umd": {
   "대잠동": {
-   "jeonse_n": 90,
-   "jeonse_median84": 27000,
-   "sale_n": 135,
+   "jeonse_n": 94,
+   "jeonse_median84": 27500,
+   "sale_n": 143,
    "sale_median84": 38000,
-   "ratio": 71.1
+   "ratio": 72.4
   },
   "상도동": {
    "jeonse_n": 13,
@@ -50,16 +50,16 @@
   "연일읍 오천리": {
    "jeonse_n": 6,
    "jeonse_median84": 17000,
-   "sale_n": 18,
+   "sale_n": 19,
    "sale_median84": 19500,
    "ratio": 87.2
   },
   "연일읍 유강리": {
    "jeonse_n": 20,
    "jeonse_median84": 15300,
-   "sale_n": 45,
-   "sale_median84": 17400,
-   "ratio": 87.9
+   "sale_n": 49,
+   "sale_median84": 17500,
+   "ratio": 87.4
   },
   "오천읍 구정리": {
    "jeonse_n": 5,
@@ -69,11 +69,11 @@
    "ratio": 89.3
   },
   "오천읍 문덕리": {
-   "jeonse_n": 10,
-   "jeonse_median84": 16500,
+   "jeonse_n": 11,
+   "jeonse_median84": 17000,
    "sale_n": 34,
    "sale_median84": 20000,
-   "ratio": 82.5
+   "ratio": 85.0
   },
   "오천읍 용산리": {
    "jeonse_n": 19,
@@ -83,11 +83,11 @@
    "ratio": 65.0
   },
   "오천읍 원리": {
-   "jeonse_n": 480,
+   "jeonse_n": 499,
    "jeonse_median84": 12475,
-   "sale_n": 46,
-   "sale_median84": 31200,
-   "ratio": 40.0
+   "sale_n": 47,
+   "sale_median84": 30950,
+   "ratio": 40.3
   },
   "이동": {
    "jeonse_n": 11,
@@ -97,11 +97,11 @@
    "ratio": 79.1
   },
   "지곡동": {
-   "jeonse_n": 75,
+   "jeonse_n": 82,
    "jeonse_median84": 28000,
-   "sale_n": 87,
-   "sale_median84": 37200,
-   "ratio": 75.3
+   "sale_n": 90,
+   "sale_median84": 37100,
+   "ratio": 75.5
   },
   "효자동": {
    "jeonse_n": 34,
@@ -128,9 +128,9 @@
    "built": 1999,
    "jeonse_n": 12,
    "jeonse_median84": 16500,
-   "sale_n": 9,
-   "sale_median84": 16300,
-   "ratio": 101.2
+   "sale_n": 10,
+   "sale_median84": 16400,
+   "ratio": 100.6
   },
   {
    "umd": "연일읍 유강리",
@@ -138,9 +138,19 @@
    "built": 2007,
    "jeonse_n": 3,
    "jeonse_median84": 22000,
-   "sale_n": 8,
-   "sale_median84": 22250,
-   "ratio": 98.9
+   "sale_n": 9,
+   "sale_median84": 22300,
+   "ratio": 98.7
+  },
+  {
+   "umd": "연일읍 유강리",
+   "apt": "대림한숲타운3차",
+   "built": 1999,
+   "jeonse_n": 2,
+   "jeonse_median84": 16000,
+   "sale_n": 4,
+   "sale_median84": 16450,
+   "ratio": 97.3
   },
   {
    "umd": "연일읍 유강리",
@@ -183,16 +193,6 @@
    "ratio": 92.0
   },
   {
-   "umd": "연일읍 유강리",
-   "apt": "대림한숲타운3차",
-   "built": 1999,
-   "jeonse_n": 2,
-   "jeonse_median84": 16000,
-   "sale_n": 3,
-   "sale_median84": 17500,
-   "ratio": 91.4
-  },
-  {
    "umd": "이동",
    "apt": "이동경성골드",
    "built": 2005,
@@ -203,14 +203,14 @@
    "ratio": 91.4
   },
   {
-   "umd": "연일읍 유강리",
-   "apt": "유강경성홈타운",
-   "built": 2008,
-   "jeonse_n": 3,
-   "jeonse_median84": 15300,
-   "sale_n": 2,
-   "sale_median84": 17100,
-   "ratio": 89.5
+   "umd": "대잠동",
+   "apt": "대잠트리니엔",
+   "built": 2006,
+   "jeonse_n": 2,
+   "jeonse_median84": 23000,
+   "sale_n": 4,
+   "sale_median84": 25500,
+   "ratio": 90.2
   }
  ],
  "low_ratio_apts": [
@@ -218,11 +218,11 @@
    "umd": "지곡동",
    "apt": "삼성그린빌라",
    "built": 1999,
-   "jeonse_n": 17,
-   "jeonse_median84": 27000,
-   "sale_n": 17,
-   "sale_median84": 45000,
-   "ratio": 60.0
+   "jeonse_n": 18,
+   "jeonse_median84": 27500,
+   "sale_n": 18,
+   "sale_median84": 45500,
+   "ratio": 60.4
   },
   {
    "umd": "송도동",
@@ -248,11 +248,11 @@
    "umd": "지곡동",
    "apt": "LG그린빌라",
    "built": 2001,
-   "jeonse_n": 9,
-   "jeonse_median84": 31000,
+   "jeonse_n": 10,
+   "jeonse_median84": 30500,
    "sale_n": 21,
    "sale_median84": 44500,
-   "ratio": 69.7
+   "ratio": 68.5
   },
   {
    "umd": "연일읍 생지리",
@@ -280,7 +280,7 @@
   },
   {
    "month": "2026-02",
-   "jeonse_count": 159,
+   "jeonse_count": 160,
    "n84": 101,
    "jeonse_median84": 15031
   },
@@ -298,8 +298,8 @@
   },
   {
    "month": "2026-05",
-   "jeonse_count": 120,
-   "n84": 60,
+   "jeonse_count": 122,
+   "n84": 62,
    "jeonse_median84": 15031
   },
   {
@@ -310,47 +310,47 @@
   },
   {
    "month": "2026-07",
-   "jeonse_count": 89,
+   "jeonse_count": 90,
    "n84": 48,
    "jeonse_median84": 15031
   },
   {
    "month": "2026-08",
-   "jeonse_count": 89,
-   "n84": 49,
+   "jeonse_count": 90,
+   "n84": 50,
    "jeonse_median84": 15031
   },
   {
    "month": "2026-09",
-   "jeonse_count": 80,
-   "n84": 40,
+   "jeonse_count": 83,
+   "n84": 41,
    "jeonse_median84": 16000
   },
   {
    "month": "2026-10",
-   "jeonse_count": 121,
-   "n84": 76,
-   "jeonse_median84": 16515
+   "jeonse_count": 125,
+   "n84": 77,
+   "jeonse_median84": 18000
   },
   {
    "month": "2026-11",
-   "jeonse_count": 36,
-   "n84": 21,
+   "jeonse_count": 83,
+   "n84": 48,
    "jeonse_median84": 15031
   }
  ],
  "rank": 106,
  "rank_of": 119,
  "avg_ratio84_all": 69.5,
- "ratio_vs_avg_pp": -19.2,
+ "ratio_vs_avg_pp": -19.1,
  "umd_ratio_high": {
   "name": "연일읍 유강리",
-  "ratio": 87.9
+  "ratio": 87.4
  },
  "umd_ratio_low": {
   "name": "오천읍 원리",
-  "ratio": 40.0
+  "ratio": 40.3
  },
- "umd_spread_pp": 47.9,
- "gap84": 14869
+ "umd_spread_pp": 47.1,
+ "gap84": 14819
 }
