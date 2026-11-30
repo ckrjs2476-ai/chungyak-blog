@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 10:13",
+ "updated": "2026-11-30 10:53",
  "stage": 2,
  "band": [
   300,
@@ -8,7 +8,7 @@
  "keywords": [
   {
    "keyword": "아파트장기수선충당금",
-   "volume": 1090,
+   "volume": 1080,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -32,7 +32,7 @@
   },
   {
    "keyword": "관리비고지서",
-   "volume": 720,
+   "volume": 700,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -44,7 +44,7 @@
   },
   {
    "keyword": "장기수선충당금계산",
-   "volume": 160,
+   "volume": 170,
    "comp": "낮음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -56,7 +56,7 @@
   },
   {
    "keyword": "아파트관리비고지서",
-   "volume": 180,
+   "volume": 190,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -80,7 +80,7 @@
   },
   {
    "keyword": "장기수선충당금",
-   "volume": 12090,
+   "volume": 11880,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -116,7 +116,7 @@
   },
   {
    "keyword": "관리사무소",
-   "volume": 3030,
+   "volume": 2960,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -144,30 +144,6 @@
    "comp": "낮음",
    "entity": "명륜아남1차",
    "entity_id": "A11052201",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "종로구관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "종로구",
-   "entity_id": "region:11110",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "종로구아파트관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "종로구",
-   "entity_id": "region:11110",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -5863,18 +5839,6 @@
    "used": false
   },
   {
-   "keyword": "성산시영관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "성산시영",
-   "entity_id": "A12185004",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
    "keyword": "공덕SK리더스뷰1단지관리비",
    "volume": 10,
    "comp": "낮음",
@@ -6536,7 +6500,7 @@
   },
   {
    "keyword": "아파트관리비",
-   "volume": 2790,
+   "volume": 2760,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6548,7 +6512,7 @@
   },
   {
    "keyword": "관리비",
-   "volume": 1320,
+   "volume": 1300,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6560,7 +6524,7 @@
   },
   {
    "keyword": "아파트관리사무소",
-   "volume": 1100,
+   "volume": 1060,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6823,15 +6787,27 @@
    "used": false
   },
   {
-   "keyword": "한남더힐관리비",
-   "volume": 160,
-   "comp": "높음",
-   "entity": "한남더힐",
-   "entity_id": "A14077902",
-   "base_score": 42.0,
+   "keyword": "종로구관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "종로구",
+   "entity_id": "region:11110",
+   "base_score": 20.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 12.6,
+   "score": 6.0,
+   "used": false
+  },
+  {
+   "keyword": "종로구아파트관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "종로구",
+   "entity_id": "region:11110",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
    "used": true
   },
   {
@@ -7195,6 +7171,18 @@
    "used": true
   },
   {
+   "keyword": "성산시영관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "성산시영",
+   "entity_id": "A12185004",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
+  },
+  {
    "keyword": "나인원한남관리비",
    "volume": 110,
    "comp": "중간",
@@ -7232,7 +7220,7 @@
   },
   {
    "keyword": "이문아이파크자이관리비",
-   "volume": 20,
+   "volume": 15,
    "comp": "중간",
    "entity": "이문아이파크자이",
    "entity_id": "A10020344",
@@ -7244,7 +7232,7 @@
   },
   {
    "keyword": "메세나폴리스관리비",
-   "volume": 90,
+   "volume": 100,
    "comp": "중간",
    "entity": "메세나폴리스",
    "entity_id": "A12174601",
@@ -7292,7 +7280,7 @@
   },
   {
    "keyword": "아파트관리비명세서",
-   "volume": 35,
+   "volume": 40,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -7436,7 +7424,7 @@
   },
   {
    "keyword": "관리비확인",
-   "volume": 80,
+   "volume": 70,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7531,6 +7519,18 @@
    "used": false
   },
   {
+   "keyword": "한남더힐관리비",
+   "volume": 140,
+   "comp": "높음",
+   "entity": "한남더힐",
+   "entity_id": "A14077902",
+   "base_score": 14.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 4.2,
+   "used": true
+  },
+  {
    "keyword": "마포래미안푸르지오관리비",
    "volume": 10,
    "comp": "높음",
@@ -7556,7 +7556,7 @@
   },
   {
    "keyword": "관리비내역",
-   "volume": 40,
+   "volume": 30,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
