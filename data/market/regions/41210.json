@@ -2,18 +2,113 @@
  "lawd": "41210",
  "name": "경기도 광명시",
  "months": 12,
- "updated": "2026-11-29",
- "trade_count": 0,
- "cancel_count": 0,
- "n84": 0,
- "median84": null,
- "p25_84": null,
- "p75_84": null,
- "median84_pyeong_excl": null,
- "new_n84": 0,
- "new_median84": null,
+ "updated": "2026-11-30",
+ "trade_count": 269,
+ "cancel_count": 3,
+ "n84": 76,
+ "median84": 98150,
+ "p25_84": 81775,
+ "p75_84": 141375,
+ "median84_pyeong_excl": 3822,
+ "new_n84": 5,
+ "new_median84": 138000,
  "new_build_years": 5,
- "umd84": {},
- "monthly": [],
- "top_apts": []
+ "umd84": {
+  "광명동": {
+   "n": 15,
+   "median": 91000
+  },
+  "소하동": {
+   "n": 22,
+   "median": 79700
+  },
+  "철산동": {
+   "n": 22,
+   "median": 108350
+  },
+  "일직동": {
+   "n": 13,
+   "median": 150000
+  },
+  "하안동": {
+   "n": 4,
+   "median": 122000
+  }
+ },
+ "monthly": [
+  {
+   "month": "2026-10",
+   "count": 167,
+   "n84": 42,
+   "median84": 98150
+  },
+  {
+   "month": "2026-11",
+   "count": 102,
+   "n84": 34,
+   "median84": 97000
+  }
+ ],
+ "top_apts": [
+  {
+   "name": "철산동 도덕파크타운2단지",
+   "count": 14,
+   "median84": null,
+   "built": 2001
+  },
+  {
+   "name": "하안동 주공1",
+   "count": 14,
+   "median84": null,
+   "built": 1989
+  },
+  {
+   "name": "광명동 광명푸르지오센트베르",
+   "count": 11,
+   "median84": 134000,
+   "built": 2022
+  },
+  {
+   "name": "철산동 광복현대",
+   "count": 10,
+   "median84": 82200,
+   "built": 1998
+  },
+  {
+   "name": "광명동 광명한진타운",
+   "count": 9,
+   "median84": 100000,
+   "built": 1997
+  },
+  {
+   "name": "광명동 광명아크포레자이위브",
+   "count": 8,
+   "median84": null,
+   "built": 2021
+  },
+  {
+   "name": "철산동 철산한신",
+   "count": 8,
+   "median84": null,
+   "built": 1992
+  },
+  {
+   "name": "철산동 철산푸르지오하늘채",
+   "count": 8,
+   "median84": 143500,
+   "built": 2010
+  },
+  {
+   "name": "일직동 광명역파크자이",
+   "count": 7,
+   "median84": 148250,
+   "built": 2017
+  },
+  {
+   "name": "일직동 유-플래닛태영데시앙",
+   "count": 7,
+   "median84": 157000,
+   "built": 2019
+  }
+ ]
 }
