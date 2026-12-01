@@ -258,6 +258,8 @@ def new_post_errors(meta: dict, body: str, blog: str) -> list[str]:
         _sp = _u.spec_from_file_location("intent", Path(__file__).resolve().parent / "intent.py")
         _m = _u.module_from_spec(_sp); _sp.loader.exec_module(_m)
         errs += _m.intent_errors(meta, body, blog)
+        if str(meta.get("_file", ""))[:10] >= "2026-12-02":
+            errs += _m.title_form_errors(meta, blog, ROOT)
     return errs
 
 

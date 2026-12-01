@@ -49,3 +49,35 @@ def intent_errors(meta: dict, body: str, blog: str) -> list[str]:
         if not re.search(r"세대|한 달|월", p1) or not MONEY.search(p1):
             errs.append(f"{tag} '{kw}' 검색자는 한 달에 얼마 내는지 찾습니다. 첫 문단에 세대당 한 달 관리비(만 원)를 쓰세요. ㎡당 값은 그다음입니다.")
     return errs
+
+
+def title_form(title: str) -> str:
+    """제목 꼴(2026-12-02: 4개 블로그 최근 글 제목이 전부 '키워드, ~' 한 꼴이라 돌려쓰게 함)."""
+    t = title or ""
+    if "?" in t:
+        return "질문형"
+    if " vs " in t or " VS " in t:
+        return "비교형"
+    if re.search(r"\d+\s*가지", t):
+        return "목록형"
+    if ":" in t or "|" in t:
+        return "콜론형"
+    if ", " in t[:32]:
+        return "쉼표형"
+    return "문장형"
+
+
+def title_form_errors(meta: dict, blog: str, root) -> list[str]:
+    import json
+    from pathlib import Path as _P
+    pub = _P(root) / ("data/published.json" if blog == "cheongyak" else f"blogs/{blog}/data/published.json")
+    try:
+        posts = json.loads(pub.read_text("utf-8")).get("posts", [])
+    except Exception:  # noqa: BLE001
+        return []
+    prev = [title_form(p.get("title", "")) for p in sorted(posts, key=lambda x: str(x.get("published_at", "")))[-3:]]
+    me = title_form(meta.get("title", ""))
+    if len(prev) == 3 and all(f == me for f in prev):
+        return [f"[제목 꼴] 직전 3편이 모두 '{me}' 제목이에요. 같은 꼴이 계속되면 대량 생산처럼 보입니다. "
+                "질문형('키워드는? 답')·콜론형('키워드: 핵심')·문장형('키워드는 ~예요')·목록형('키워드 N가지')·비교형('A vs B') 중 다른 꼴로, 대표 키워드는 앞 25자 안에 그대로."]
+    return []
