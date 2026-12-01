@@ -173,3 +173,9 @@
   - 방법 메모: 검사 결과가 늦게 뜨면 첫 '색인 생성 요청' 클릭이 무시됨 → 40초 안에 대화상자가 없으면 한 번 더 클릭. 할당량 초과 창은 role=dialog가 아닐 때가 있어 화면으로 확인.
   - 남은 미요청: 공모주 12·전세 28·청약 43·드론 13·관리비 37 = 133
   - 다음 실행 11-28 13:48: 관리비(mapo-raemian-prugio-management-fee-2026 먼저) → 공모주 → 전세 → 청약 → 드론
+
+- 12-01 저녁(20:05~20:25) 5건 요청, 6번째(공모주 ipo-week-2026-11-30)에서 할당량 초과(같은 날 18:10 써먹AI 2건 포함 계정 합계 7건). 11-28~11-30은 사용량 한도·사용자 중단으로 못 함.
+  - 관리비 2: mapo-raemian-prugio-management-fee-2026, seongsan-siyeong-management-fee-2026-08
+  - 드론 3: drone-diy-build-registration-2026, drone-indoor-flight-approval-2026, drone-japan-drone-job-2026
+  - 남은 미요청(대략): 공모주 13·전세 33·청약 49·드론 16(+guide 페이지)·관리비 40
+  - 다음 실행 12-02 20:25: 공모주(ipo-week-2026-11-30 먼저, 비공개 topic 글 제외) → 전세 → 청약 → 드론 → 관리비
