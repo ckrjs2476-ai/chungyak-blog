@@ -629,7 +629,9 @@ def _post_list_md() -> str:
     """공개 글을 라벨(분류)별로 묶은 목록(최신순). 검색엔진이 /search/label 페이지를 robots.txt 때문에 못 읽어서,
     고정 페이지 하나에 모든 글 링크를 모아 둔다(2026-11-28)."""
     posts = [p for p in json.loads(PUBLISHED.read_text("utf-8")).get("posts", [])
-             if p.get("url") and p.get("status", "LIVE") == "LIVE"] if PUBLISHED.exists() else []
+             if p.get("url") and p.get("status", "LIVE") == "LIVE"
+             and str(p.get("published_at", "")) <= datetime.now(KST).isoformat()] if PUBLISHED.exists() else []
+    # 예약 발행 전 글 주소는 Blogger가 다른 곳으로 돌려보내서, 구글이 먼저 보면 '리디렉션 오류'로 남는다(2026-12-01)
     groups: dict[str, list] = {}
     for p in sorted(posts, key=lambda x: str(x.get("published_at", "")), reverse=True):
         groups.setdefault((p.get("labels") or ["기타"])[0], []).append(p)
