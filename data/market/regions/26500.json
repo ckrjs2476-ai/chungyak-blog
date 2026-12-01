@@ -2,46 +2,40 @@
  "lawd": "26500",
  "name": "부산광역시 수영구",
  "months": 12,
- "updated": "2026-11-30",
- "trade_count": 1741,
- "cancel_count": 120,
- "n84": 750,
- "median84": 70850,
- "p25_84": 50700,
- "p75_84": 95625,
- "median84_pyeong_excl": 2757,
- "new_n84": 147,
+ "updated": "2026-12-01",
+ "trade_count": 1561,
+ "cancel_count": 100,
+ "n84": 677,
+ "median84": 71000,
+ "p25_84": 50650,
+ "p75_84": 96750,
+ "median84_pyeong_excl": 2763,
+ "new_n84": 139,
  "new_median84": 120000,
  "new_build_years": 5,
  "umd84": {
+  "민락동": {
+   "n": 223,
+   "median": 87500
+  },
   "광안동": {
-   "n": 159,
+   "n": 149,
    "median": 58700
   },
   "남천동": {
-   "n": 179,
-   "median": 94500
+   "n": 164,
+   "median": 94250
   },
   "망미동": {
-   "n": 120,
-   "median": 45750
-  },
-  "민락동": {
-   "n": 250,
-   "median": 85900
+   "n": 103,
+   "median": 48000
   },
   "수영동": {
-   "n": 42,
+   "n": 38,
    "median": 58000
   }
  },
  "monthly": [
-  {
-   "month": "2025-12",
-   "count": 188,
-   "n84": 79,
-   "median84": 69000
-  },
   {
    "month": "2026-01",
    "count": 189,
@@ -104,34 +98,34 @@
   },
   {
    "month": "2026-11",
-   "count": 65,
-   "n84": 35,
-   "median84": 69200
+   "count": 73,
+   "n84": 41,
+   "median84": 70000
   }
  ],
  "top_apts": [
   {
    "name": "남천동 삼익비치",
-   "count": 201,
-   "median84": 117000,
+   "count": 180,
+   "median84": 116200,
    "built": 1979
   },
   {
-   "name": "망미동 수영SKVIEW1단지",
-   "count": 83,
-   "median84": 66500,
-   "built": 2019
-  },
-  {
    "name": "민락동 테넌바움294",
-   "count": 75,
-   "median84": 113000,
+   "count": 74,
+   "median84": 112000,
    "built": 2023
   },
   {
+   "name": "망미동 수영SKVIEW1단지",
+   "count": 69,
+   "median84": 67000,
+   "built": 2019
+  },
+  {
    "name": "남천동 더샵남천프레스티지",
-   "count": 64,
-   "median84": 124150,
+   "count": 58,
+   "median84": 124500,
    "built": 2022
   },
   {
@@ -142,33 +136,33 @@
   },
   {
    "name": "민락동 센텀비치푸르지오",
-   "count": 47,
-   "median84": 56250,
+   "count": 42,
+   "median84": 56750,
    "built": 2003
   },
   {
-   "name": "민락동 부산더샵센텀포레",
-   "count": 43,
-   "median84": 91250,
-   "built": 2014
-  },
-  {
-   "name": "민락동 센텀비스타동원",
-   "count": 42,
-   "median84": 87800,
-   "built": 2017
-  },
-  {
    "name": "남천동 뉴비치",
-   "count": 41,
-   "median84": 90650,
+   "count": 38,
+   "median84": 91150,
    "built": 1986
   },
   {
+   "name": "민락동 센텀비스타동원",
+   "count": 36,
+   "median84": 88500,
+   "built": 2017
+  },
+  {
    "name": "남천동 남천자이",
-   "count": 40,
-   "median84": 148000,
+   "count": 34,
+   "median84": 149500,
    "built": 2023
+  },
+  {
+   "name": "민락동 부산더샵센텀포레",
+   "count": 34,
+   "median84": 91500,
+   "built": 2014
   }
  ]
 }

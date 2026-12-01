@@ -2,14 +2,14 @@
  "lawd": "41210",
  "name": "경기도 광명시",
  "months": 12,
- "updated": "2026-11-30",
- "trade_count": 269,
+ "updated": "2026-12-01",
+ "trade_count": 276,
  "cancel_count": 3,
- "n84": 76,
- "median84": 98150,
- "p25_84": 81775,
- "p75_84": 141375,
- "median84_pyeong_excl": 3822,
+ "n84": 79,
+ "median84": 97300,
+ "p25_84": 80800,
+ "p75_84": 139500,
+ "median84_pyeong_excl": 3792,
  "new_n84": 5,
  "new_median84": 138000,
  "new_build_years": 5,
@@ -19,8 +19,8 @@
    "median": 91000
   },
   "소하동": {
-   "n": 22,
-   "median": 79700
+   "n": 24,
+   "median": 79450
   },
   "철산동": {
    "n": 22,
@@ -31,8 +31,8 @@
    "median": 150000
   },
   "하안동": {
-   "n": 4,
-   "median": 122000
+   "n": 5,
+   "median": 125000
   }
  },
  "monthly": [
@@ -44,15 +44,15 @@
   },
   {
    "month": "2026-11",
-   "count": 102,
-   "n84": 34,
-   "median84": 97000
+   "count": 109,
+   "n84": 37,
+   "median84": 95000
   }
  ],
  "top_apts": [
   {
    "name": "철산동 도덕파크타운2단지",
-   "count": 14,
+   "count": 16,
    "median84": null,
    "built": 2001
   },
@@ -87,6 +87,12 @@
    "built": 2021
   },
   {
+   "name": "하안동 이편한세상센트레빌",
+   "count": 8,
+   "median84": 127700,
+   "built": 2010
+  },
+  {
    "name": "철산동 철산한신",
    "count": 8,
    "median84": null,
@@ -103,12 +109,6 @@
    "count": 7,
    "median84": 148250,
    "built": 2017
-  },
-  {
-   "name": "일직동 유-플래닛태영데시앙",
-   "count": 7,
-   "median84": 157000,
-   "built": 2019
   }
  ]
 }

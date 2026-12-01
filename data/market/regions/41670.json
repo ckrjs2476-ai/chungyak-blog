@@ -2,45 +2,45 @@
  "lawd": "41670",
  "name": "경기도 여주시",
  "months": 12,
- "updated": "2026-11-30",
- "trade_count": 738,
- "cancel_count": 49,
- "n84": 278,
- "median84": 29150,
+ "updated": "2026-12-01",
+ "trade_count": 681,
+ "cancel_count": 46,
+ "n84": 253,
+ "median84": 28500,
  "p25_84": 20500,
- "p75_84": 44850,
- "median84_pyeong_excl": 1140,
- "new_n84": 83,
- "new_median84": 46000,
+ "p75_84": 44350,
+ "median84_pyeong_excl": 1109,
+ "new_n84": 74,
+ "new_median84": 46250,
  "new_build_years": 5,
  "umd84": {
   "교동": {
-   "n": 128,
-   "median": 43700
-  },
-  "연양동": {
-   "n": 21,
-   "median": 19000
+   "n": 114,
+   "median": 43500
   },
   "현암동": {
-   "n": 64,
-   "median": 29400
+   "n": 60,
+   "median": 29150
+  },
+  "연양동": {
+   "n": 19,
+   "median": 19000
   },
   "천송동": {
-   "n": 17,
-   "median": 45500
+   "n": 15,
+   "median": 45000
   },
   "멱곡동": {
-   "n": 8,
-   "median": 18550
+   "n": 7,
+   "median": 18200
   },
   "오학동": {
-   "n": 6,
-   "median": 26150
+   "n": 5,
+   "median": 26000
   },
   "홍문동": {
-   "n": 12,
-   "median": 18000
+   "n": 11,
+   "median": 20000
   },
   "월송동": {
    "n": 16,
@@ -52,12 +52,6 @@
   }
  },
  "monthly": [
-  {
-   "month": "2025-12",
-   "count": 63,
-   "n84": 27,
-   "median84": 34800
-  },
   {
    "month": "2026-01",
    "count": 64,
@@ -120,53 +114,47 @@
   },
   {
    "month": "2026-11",
-   "count": 41,
-   "n84": 13,
-   "median84": 41600
+   "count": 47,
+   "n84": 15,
+   "median84": 40000
   }
  ],
  "top_apts": [
   {
    "name": "점봉동 부영사랑으로",
-   "count": 58,
+   "count": 55,
    "median84": null,
    "built": 2000
   },
   {
    "name": "현암동 벽산",
-   "count": 44,
+   "count": 42,
    "median84": null,
    "built": 1997
   },
   {
    "name": "교동 여주역금호어울림베르티스",
-   "count": 40,
-   "median84": 45000,
+   "count": 37,
+   "median84": 44900,
    "built": 2022
   },
   {
    "name": "가남읍 신해리 현진에버빌-1",
-   "count": 37,
+   "count": 34,
    "median84": 17500,
    "built": 2000
   },
   {
    "name": "오학동 여주오드카운티",
-   "count": 35,
-   "median84": 26150,
+   "count": 32,
+   "median84": 26000,
    "built": 2014
   },
   {
    "name": "현암동 여주아이파크",
-   "count": 31,
-   "median84": 37000,
-   "built": 2020
-  },
-  {
-   "name": "교동 호반리젠시빌",
    "count": 28,
-   "median84": 21700,
-   "built": 2003
+   "median84": 36900,
+   "built": 2020
   },
   {
    "name": "홍문동 홍문현대",
@@ -175,16 +163,22 @@
    "built": 1996
   },
   {
+   "name": "교동 호반리젠시빌",
+   "count": 25,
+   "median84": 22000,
+   "built": 2003
+  },
+  {
    "name": "홍문동 동원",
-   "count": 26,
+   "count": 23,
    "median84": null,
    "built": 2001
   },
   {
-   "name": "교동 예일세띠앙",
-   "count": 26,
-   "median84": 29500,
-   "built": 2006
+   "name": "오학동 현진에버빌",
+   "count": 22,
+   "median84": null,
+   "built": 1998
   }
  ]
 }
