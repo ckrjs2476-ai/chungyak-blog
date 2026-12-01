@@ -1,88 +1,5 @@
 [
  {
-  "name": "cy-trivn-centum-2-bunyangga-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "트리븐센텀 2단지 84A 분양가는 실거래보다 얼마나 높나요?",
-   "answer": "84A 최고가 7억 7,200만 원은 해운대구 신축 중앙값보다 6%, 반여동 중앙값보다 81% 높아요",
-   "points": [
-    {
-     "label": "84A 최고가",
-     "value": "7억 7,200만 원"
-    },
-    {
-     "label": "해운대구 준공 5년 이내 대비",
-     "value": "6% 높음"
-    },
-    {
-     "label": "해운대구 전체 84㎡ 대비",
-     "value": "26% 높음"
-    },
-    {
-     "label": "반여동 84㎡ 대비",
-     "value": "81% 높음"
-    }
-   ],
-   "source": "국토교통부 실거래가(10월 11일 집계)·청약홈 공고",
-   "date": "2026-10-11"
-  },
-  "size": [
-   760,
-   520
-  ],
-  "bytes": 34164,
-  "at": "2026-11-23 23:42"
- },
- {
-  "name": "cy-busan-apartment-pyeong-price-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "10월 부산 민영 4곳 분양가는 얼마였나요?",
-   "answer": "3.3㎡당 1,786만~2,632만 원으로, 부산 민영 15곳 중 5위에서 12위 사이예요",
-   "compare": {
-    "head": [
-     "단지",
-     "1순위",
-     "3.3㎡당 평균"
-    ],
-    "rows": [
-     [
-      "연제갤러리자이",
-      "10월 20일",
-      "2,632만 원"
-     ],
-     [
-      "트리븐센텀 1단지",
-      "10월 27일",
-      "2,354만 원"
-     ],
-     [
-      "트리븐센텀 2단지",
-      "10월 27일",
-      "2,343만 원"
-     ],
-     [
-      "연산 센텀 월드메르디앙",
-      "10월 27일",
-      "1,786만 원"
-     ]
-    ]
-   },
-   "source": "청약홈 입주자모집공고",
-   "date": "2026-11-01"
-  },
-  "size": [
-   760,
-   507
-  ],
-  "bytes": 31794,
-  "at": "2026-11-23 23:42"
- },
- {
   "name": "js-low-jeonse-ratio-regions-complex-gap-2026-10-card",
   "ok": true,
   "card": {
@@ -5811,5 +5728,54 @@
   "bytes": 14914,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000570&pblancNo=2026000570",
   "at": "2026-12-01 18:49"
+ },
+ {
+  "name": "cy-uiwang-bunyang-2025-11-2026-10-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "의왕 분양 1년, 세 곳은 얼마였고 몇 대 1이었나요?",
+   "answer": "3.3㎡당 2,678만~3,273만 원, 1순위는 모두 마감됐고 무순위 59A 4세대엔 120대 1",
+   "points": [
+    {
+     "label": "의왕역 SK VIEW 3.3㎡당",
+     "value": "3,273만 원"
+    },
+    {
+     "label": "의왕역 한신더휴 1순위 평균",
+     "value": "6.53대 1"
+    },
+    {
+     "label": "SK VIEW 59A 무순위",
+     "value": "120대 1"
+    },
+    {
+     "label": "의왕 신축 84㎡ 중앙값",
+     "value": "9억 3,400만 원"
+    }
+   ],
+   "source": "청약홈 공고·경쟁률, 국토교통부 실거래가",
+   "date": "2026-12-01"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 32338,
+  "at": "2026-12-01 18:53"
+ },
+ {
+  "name": "cy-2026000301-price-1201",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   321
+  ],
+  "bytes": 10986,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000301&pblancNo=2026000301",
+  "at": "2026-12-01 18:53"
  }
 ]
