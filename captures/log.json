@@ -1,31 +1,5 @@
 [
  {
-  "name": "ipo-01182790-dart",
-  "ok": true,
-  "status": 200,
-  "title": "범한메카텍/증권신고서(지분증권)/2026.11.24",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 32510,
-  "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000540",
-  "at": "2026-11-25 08:41"
- },
- {
-  "name": "dr-safetycost-law-probe-2026-11-25",
-  "ok": true,
-  "status": 200,
-  "title": "건설업 산업안전보건관리비 계상 및 사용기준 > 행정규칙 | 국가법령정보센터",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 41164,
-  "url": "https://www.law.go.kr/행정규칙/건설업산업안전보건관리비계상및사용기준",
-  "at": "2026-11-25 08:51"
- },
- {
   "name": "dr-safetycost-moel-probe-2026-11-25",
   "ok": true,
   "status": 200,
@@ -5730,5 +5704,42 @@
   ],
   "bytes": 30258,
   "at": "2026-12-01 22:46"
+ },
+ {
+  "name": "dr-drone-delivery-business-steps-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "드론택배 사업은 어떤 순서로 준비하나요?",
+   "answer": "등록 → 보험 → 특별비행승인 → 투하 금지 확인, 25kg이 서류를 가르는 선이에요",
+   "steps": [
+    "사용사업 등록: 수수료 1만 원, 25kg 초과면 자본금 3천만 원",
+    "보험: 기체별 대인 1억5천만 원 이상",
+    "야간·비가시권 특별비행승인: 30일(특별한 사정 90일)",
+    "낙하물 투하 금지(시행규칙 제310조) 확인"
+   ],
+   "source": "항공사업법 제48조·드론 원스톱 민원 안내",
+   "date": "2026-12-02"
+  },
+  "size": [
+   760,
+   531
+  ],
+  "bytes": 36412,
+  "at": "2026-12-02 08:57"
+ },
+ {
+  "name": "dr-drone-delivery-business-steps-2026-easylaw",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치(드론) > 드론 비행 전 준비절차 > 드론 장치신고 및 사업등록 등 > 드론 사업등록 < 책자형 생활법령 : 모바일 생활법령",
+  "size": [
+   760,
+   520
+  ],
+  "bytes": 33546,
+  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=1&cnpClsNo=2",
+  "at": "2026-12-02 08:57"
  }
 ]
