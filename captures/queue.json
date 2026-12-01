@@ -1,1 +1,13 @@
-[]
+[
+ {"name": "js-dobong-gu-jeonse-1201-card",
+  "card": {"blog": "jeonse", "layout": "points",
+   "title": "도봉구 아파트 전세는 얼마이고 단지별 전세가율은 어떻게 나뉩니까?",
+   "answer": "84㎡ 전세 중앙값 4억 2,000만 원, 전세가율 67.7%로 119곳 중 61위입니다",
+   "points": [{"label": "도봉구 전세가율 70% 이상 단지", "value": "71곳 중 21곳"},
+              {"label": "의정부시 전세가율 70% 이상 단지", "value": "130곳 중 94곳"},
+              {"label": "쌍문동 전세가율", "value": "72.4%"},
+              {"label": "창동 전세가율", "value": "57.4%"}],
+   "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-12-01"}},
+ {"name": "js-11320-dong-1201", "chart": {"type": "jeonse_dong", "lawd": "11320", "highlight": "쌍문동"}},
+ {"name": "js-11320-rt-form-1201", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "서울"], "wait": 2}, {"pick": ["#srhSggCd", "도봉"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
+]
