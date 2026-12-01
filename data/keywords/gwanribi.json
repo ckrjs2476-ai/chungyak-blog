@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 18:43",
+ "updated": "2026-12-01 18:21",
  "stage": 2,
  "band": [
   300,
@@ -8,7 +8,7 @@
  "keywords": [
   {
    "keyword": "아파트장기수선충당금",
-   "volume": 1080,
+   "volume": 1090,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -20,7 +20,7 @@
   },
   {
    "keyword": "장기수선계획",
-   "volume": 390,
+   "volume": 380,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -32,7 +32,7 @@
   },
   {
    "keyword": "관리비고지서",
-   "volume": 700,
+   "volume": 730,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -68,7 +68,7 @@
   },
   {
    "keyword": "아파트난방비",
-   "volume": 160,
+   "volume": 180,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -80,7 +80,7 @@
   },
   {
    "keyword": "장기수선충당금",
-   "volume": 11880,
+   "volume": 12180,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -104,7 +104,7 @@
   },
   {
    "keyword": "관리비항목",
-   "volume": 50,
+   "volume": 60,
    "comp": "낮음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -116,7 +116,7 @@
   },
   {
    "keyword": "관리사무소",
-   "volume": 2960,
+   "volume": 3010,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2588,7 +2588,7 @@
   },
   {
    "keyword": "회기역하트리움관리비",
-   "volume": 10,
+   "volume": 15,
    "comp": "낮음",
    "entity": "회기역 하트리움",
    "entity_id": "A10023368",
@@ -6500,7 +6500,7 @@
   },
   {
    "keyword": "아파트관리비",
-   "volume": 2760,
+   "volume": 2870,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6512,7 +6512,7 @@
   },
   {
    "keyword": "관리비",
-   "volume": 1300,
+   "volume": 1340,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6524,7 +6524,7 @@
   },
   {
    "keyword": "아파트관리사무소",
-   "volume": 1060,
+   "volume": 1080,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6548,7 +6548,7 @@
   },
   {
    "keyword": "래미안첼리투스관리비",
-   "volume": 15,
+   "volume": 20,
    "comp": "중간",
    "entity": "래미안첼리투스",
    "entity_id": "A10027908",
@@ -6787,6 +6787,18 @@
    "used": false
   },
   {
+   "keyword": "한남더힐관리비",
+   "volume": 150,
+   "comp": "높음",
+   "entity": "한남더힐",
+   "entity_id": "A14077902",
+   "base_score": 42.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 12.6,
+   "used": true
+  },
+  {
    "keyword": "종로구관리비",
    "volume": 10,
    "comp": "낮음",
@@ -6815,7 +6827,7 @@
    "volume": 10,
    "comp": "낮음",
    "entity": "중구",
-   "entity_id": "region:11140",
+   "entity_id": "region:26110",
    "base_score": 20.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -6827,7 +6839,7 @@
    "volume": 10,
    "comp": "낮음",
    "entity": "중구",
-   "entity_id": "region:11140",
+   "entity_id": "region:26110",
    "base_score": 20.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -7220,7 +7232,7 @@
   },
   {
    "keyword": "이문아이파크자이관리비",
-   "volume": 15,
+   "volume": 20,
    "comp": "중간",
    "entity": "이문아이파크자이",
    "entity_id": "A10020344",
@@ -7436,7 +7448,7 @@
   },
   {
    "keyword": "관리비프로그램",
-   "volume": 40,
+   "volume": 50,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7484,7 +7496,7 @@
   },
   {
    "keyword": "건물관리비",
-   "volume": 50,
+   "volume": 70,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7517,18 +7529,6 @@
    "why": "",
    "score": 4.2,
    "used": false
-  },
-  {
-   "keyword": "한남더힐관리비",
-   "volume": 140,
-   "comp": "높음",
-   "entity": "한남더힐",
-   "entity_id": "A14077902",
-   "base_score": 14.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 4.2,
-   "used": true
   },
   {
    "keyword": "마포래미안푸르지오관리비",
@@ -7664,7 +7664,7 @@
   },
   {
    "keyword": "관리비명세서",
-   "volume": 90,
+   "volume": 100,
    "comp": "높음",
    "entity": "",
    "entity_id": "",

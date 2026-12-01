@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 18:43",
+ "updated": "2026-12-01 18:21",
  "stage": 2,
  "band": [
   300,
@@ -8,7 +8,7 @@
  "keywords": [
   {
    "keyword": "강동구아파트전세",
-   "volume": 640,
+   "volume": 650,
    "comp": "중간",
    "entity": "강동구",
    "entity_id": "11740",
@@ -56,7 +56,7 @@
   },
   {
    "keyword": "도봉구아파트전세",
-   "volume": 240,
+   "volume": 260,
    "comp": "중간",
    "entity": "도봉구",
    "entity_id": "11320",
@@ -103,8 +103,20 @@
    "used": false
   },
   {
+   "keyword": "고척동아파트전세",
+   "volume": 160,
+   "comp": "중간",
+   "entity": "고척동",
+   "entity_id": "11530:고척동",
+   "base_score": 51.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 51.0,
+   "used": false
+  },
+  {
    "keyword": "금천구아파트전세",
-   "volume": 250,
+   "volume": 240,
    "comp": "중간",
    "entity": "금천구",
    "entity_id": "11545",
@@ -116,7 +128,7 @@
   },
   {
    "keyword": "관악구아파트전세",
-   "volume": 270,
+   "volume": 290,
    "comp": "중간",
    "entity": "관악구",
    "entity_id": "11620",
@@ -140,7 +152,7 @@
   },
   {
    "keyword": "대치동아파트전세",
-   "volume": 240,
+   "volume": 250,
    "comp": "중간",
    "entity": "대치동",
    "entity_id": "11680:대치동",
@@ -152,7 +164,7 @@
   },
   {
    "keyword": "가락동아파트전세",
-   "volume": 190,
+   "volume": 200,
    "comp": "중간",
    "entity": "가락동",
    "entity_id": "11710:가락동",
@@ -200,7 +212,7 @@
   },
   {
    "keyword": "광명시아파트전세",
-   "volume": 190,
+   "volume": 210,
    "comp": "중간",
    "entity": "광명시",
    "entity_id": "41210",
@@ -212,7 +224,7 @@
   },
   {
    "keyword": "광진구아파트전세",
-   "volume": 270,
+   "volume": 280,
    "comp": "높음",
    "entity": "광진구",
    "entity_id": "11215",
@@ -236,22 +248,10 @@
   },
   {
    "keyword": "장안동아파트전세",
-   "volume": 280,
+   "volume": 270,
    "comp": "높음",
    "entity": "장안동",
    "entity_id": "41220:장안동",
-   "base_score": 42.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 42.0,
-   "used": false
-  },
-  {
-   "keyword": "면목동아파트전세",
-   "volume": 150,
-   "comp": "높음",
-   "entity": "면목동",
-   "entity_id": "11260:면목동",
    "base_score": 42.0,
    "growth": 1.0,
    "why": "",
@@ -272,7 +272,7 @@
   },
   {
    "keyword": "서대문구아파트전세",
-   "volume": 220,
+   "volume": 230,
    "comp": "높음",
    "entity": "서대문구",
    "entity_id": "11410",
@@ -343,11 +343,35 @@
    "used": false
   },
   {
+   "keyword": "권선동아파트전세",
+   "volume": 150,
+   "comp": "높음",
+   "entity": "권선동",
+   "entity_id": "41113:권선동",
+   "base_score": 42.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 42.0,
+   "used": false
+  },
+  {
    "keyword": "중랑구아파트전세",
-   "volume": 370,
+   "volume": 360,
    "comp": "중간",
    "entity": "중랑구",
    "entity_id": "11260",
+   "base_score": 85.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 25.5,
+   "used": true
+  },
+  {
+   "keyword": "성북구아파트전세",
+   "volume": 310,
+   "comp": "중간",
+   "entity": "성북구",
+   "entity_id": "11290",
    "base_score": 85.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -368,7 +392,7 @@
   },
   {
    "keyword": "은평구아파트전세",
-   "volume": 550,
+   "volume": 560,
    "comp": "중간",
    "entity": "은평구",
    "entity_id": "11380",
@@ -380,7 +404,7 @@
   },
   {
    "keyword": "염창동아파트전세",
-   "volume": 310,
+   "volume": 320,
    "comp": "중간",
    "entity": "염창동",
    "entity_id": "11500:염창동",
@@ -392,7 +416,7 @@
   },
   {
    "keyword": "송파구아파트전세",
-   "volume": 330,
+   "volume": 340,
    "comp": "중간",
    "entity": "송파구",
    "entity_id": "11710",
@@ -404,7 +428,7 @@
   },
   {
    "keyword": "부산진구아파트전세",
-   "volume": 340,
+   "volume": 350,
    "comp": "중간",
    "entity": "부산진구",
    "entity_id": "26230",
@@ -881,6 +905,18 @@
    "why": "",
    "score": 21.2,
    "used": false
+  },
+  {
+   "keyword": "자양동아파트전세",
+   "volume": 300,
+   "comp": "높음",
+   "entity": "자양동",
+   "entity_id": "11215:자양동",
+   "base_score": 70.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 21.0,
+   "used": true
   },
   {
    "keyword": "강서구아파트전세",
@@ -1448,7 +1484,7 @@
   },
   {
    "keyword": "수유동아파트전세",
-   "volume": 25,
+   "volume": 35,
    "comp": "낮음",
    "entity": "수유동",
    "entity_id": "11305:수유동",
@@ -1592,7 +1628,7 @@
   },
   {
    "keyword": "연남동아파트전세",
-   "volume": 25,
+   "volume": 35,
    "comp": "낮음",
    "entity": "연남동",
    "entity_id": "11440:연남동",
@@ -2696,7 +2732,7 @@
   },
   {
    "keyword": "우만동아파트전세",
-   "volume": 65,
+   "volume": 55,
    "comp": "낮음",
    "entity": "우만동",
    "entity_id": "41115:우만동",
@@ -2864,7 +2900,7 @@
   },
   {
    "keyword": "고산동아파트전세",
-   "volume": 35,
+   "volume": 45,
    "comp": "낮음",
    "entity": "고산동",
    "entity_id": "41610:고산동",
@@ -2900,7 +2936,7 @@
   },
   {
    "keyword": "의정부동아파트전세",
-   "volume": 15,
+   "volume": 10,
    "comp": "낮음",
    "entity": "의정부동",
    "entity_id": "41150:의정부동",
@@ -3044,7 +3080,7 @@
   },
   {
    "keyword": "오정구아파트전세",
-   "volume": 10,
+   "volume": 15,
    "comp": "낮음",
    "entity": "오정구",
    "entity_id": "41196",
@@ -3224,7 +3260,7 @@
   },
   {
    "keyword": "인천아파트전세",
-   "volume": 1270,
+   "volume": 1290,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3308,7 +3344,7 @@
   },
   {
    "keyword": "장위동아파트전세",
-   "volume": 100,
+   "volume": 110,
    "comp": "중간",
    "entity": "장위동",
    "entity_id": "11290:장위동",
@@ -3332,7 +3368,7 @@
   },
   {
    "keyword": "방학동아파트전세",
-   "volume": 100,
+   "volume": 110,
    "comp": "중간",
    "entity": "방학동",
    "entity_id": "11320:방학동",
@@ -3440,7 +3476,7 @@
   },
   {
    "keyword": "등촌동아파트전세",
-   "volume": 90,
+   "volume": 80,
    "comp": "중간",
    "entity": "등촌동",
    "entity_id": "11500:등촌동",
@@ -3476,22 +3512,10 @@
   },
   {
    "keyword": "개봉동아파트전세",
-   "volume": 130,
+   "volume": 140,
    "comp": "중간",
    "entity": "개봉동",
    "entity_id": "11530:개봉동",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "고척동아파트전세",
-   "volume": 140,
-   "comp": "중간",
-   "entity": "고척동",
-   "entity_id": "11530:고척동",
    "base_score": 17.0,
    "growth": 1.0,
    "why": "",
@@ -3572,7 +3596,7 @@
   },
   {
    "keyword": "사당동아파트전세",
-   "volume": 130,
+   "volume": 140,
    "comp": "중간",
    "entity": "사당동",
    "entity_id": "11590:사당동",
@@ -3680,7 +3704,7 @@
   },
   {
    "keyword": "거여동아파트전세",
-   "volume": 90,
+   "volume": 80,
    "comp": "중간",
    "entity": "거여동",
    "entity_id": "11710:거여동",
@@ -3800,7 +3824,7 @@
   },
   {
    "keyword": "운서동아파트전세",
-   "volume": 75,
+   "volume": 65,
    "comp": "중간",
    "entity": "운서동",
    "entity_id": "28155:운서동",
@@ -3836,7 +3860,7 @@
   },
   {
    "keyword": "구월동아파트전세",
-   "volume": 130,
+   "volume": 120,
    "comp": "중간",
    "entity": "구월동",
    "entity_id": "28200:구월동",
@@ -3884,7 +3908,7 @@
   },
   {
    "keyword": "삼산동아파트전세",
-   "volume": 105,
+   "volume": 110,
    "comp": "중간",
    "entity": "삼산동",
    "entity_id": "28237:삼산동",
@@ -3956,7 +3980,7 @@
   },
   {
    "keyword": "장안구아파트전세",
-   "volume": 35,
+   "volume": 30,
    "comp": "중간",
    "entity": "장안구",
    "entity_id": "41111",
@@ -3992,7 +4016,7 @@
   },
   {
    "keyword": "당수동아파트전세",
-   "volume": 35,
+   "volume": 45,
    "comp": "중간",
    "entity": "당수동",
    "entity_id": "41113:당수동",
@@ -4040,7 +4064,7 @@
   },
   {
    "keyword": "중원구아파트전세",
-   "volume": 25,
+   "volume": 15,
    "comp": "중간",
    "entity": "중원구",
    "entity_id": "41133",
@@ -4148,7 +4172,7 @@
   },
   {
    "keyword": "호계동아파트전세",
-   "volume": 55,
+   "volume": 45,
    "comp": "중간",
    "entity": "호계동",
    "entity_id": "41173:호계동",
@@ -4184,7 +4208,7 @@
   },
   {
    "keyword": "옥길동아파트전세",
-   "volume": 40,
+   "volume": 50,
    "comp": "중간",
    "entity": "옥길동",
    "entity_id": "41194:옥길동",
@@ -4196,7 +4220,7 @@
   },
   {
    "keyword": "원종동아파트전세",
-   "volume": 100,
+   "volume": 110,
    "comp": "중간",
    "entity": "원종동",
    "entity_id": "41196:원종동",
@@ -4220,7 +4244,7 @@
   },
   {
    "keyword": "평택시아파트전세",
-   "volume": 70,
+   "volume": 65,
    "comp": "중간",
    "entity": "평택시",
    "entity_id": "41220",
@@ -4315,18 +4339,6 @@
    "used": true
   },
   {
-   "keyword": "성북구아파트전세",
-   "volume": 290,
-   "comp": "중간",
-   "entity": "성북구",
-   "entity_id": "11290",
-   "base_score": 51.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 15.3,
-   "used": true
-  },
-  {
    "keyword": "동작구아파트전세",
    "volume": 200,
    "comp": "중간",
@@ -4352,7 +4364,7 @@
   },
   {
    "keyword": "부평구아파트전세",
-   "volume": 160,
+   "volume": 150,
    "comp": "중간",
    "entity": "부평구",
    "entity_id": "28237",
@@ -4484,7 +4496,7 @@
   },
   {
    "keyword": "옥수동아파트전세",
-   "volume": 105,
+   "volume": 95,
    "comp": "높음",
    "entity": "옥수동",
    "entity_id": "11200:옥수동",
@@ -4496,7 +4508,7 @@
   },
   {
    "keyword": "행당동아파트전세",
-   "volume": 75,
+   "volume": 65,
    "comp": "높음",
    "entity": "행당동",
    "entity_id": "11200:행당동",
@@ -4556,7 +4568,7 @@
   },
   {
    "keyword": "전농동아파트전세",
-   "volume": 45,
+   "volume": 35,
    "comp": "높음",
    "entity": "전농동",
    "entity_id": "11230:전농동",
@@ -4592,7 +4604,7 @@
   },
   {
    "keyword": "망우동아파트전세",
-   "volume": 45,
+   "volume": 55,
    "comp": "높음",
    "entity": "망우동",
    "entity_id": "11260:망우동",
@@ -4608,6 +4620,18 @@
    "comp": "높음",
    "entity": "휘경동",
    "entity_id": "11230:휘경동",
+   "base_score": 14.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 14.0,
+   "used": false
+  },
+  {
+   "keyword": "면목동아파트전세",
+   "volume": 140,
+   "comp": "높음",
+   "entity": "면목동",
+   "entity_id": "11260:면목동",
    "base_score": 14.0,
    "growth": 1.0,
    "why": "",
@@ -4652,7 +4676,7 @@
   },
   {
    "keyword": "석관동아파트전세",
-   "volume": 15,
+   "volume": 25,
    "comp": "높음",
    "entity": "석관동",
    "entity_id": "11290:석관동",
@@ -4676,7 +4700,7 @@
   },
   {
    "keyword": "종암동아파트전세",
-   "volume": 140,
+   "volume": 135,
    "comp": "높음",
    "entity": "종암동",
    "entity_id": "11290:종암동",
@@ -4748,7 +4772,7 @@
   },
   {
    "keyword": "상계동아파트전세",
-   "volume": 100,
+   "volume": 90,
    "comp": "높음",
    "entity": "상계동",
    "entity_id": "11350:상계동",
@@ -4772,7 +4796,7 @@
   },
   {
    "keyword": "수색동아파트전세",
-   "volume": 20,
+   "volume": 30,
    "comp": "높음",
    "entity": "수색동",
    "entity_id": "11380:수색동",
@@ -4820,7 +4844,7 @@
   },
   {
    "keyword": "진관동아파트전세",
-   "volume": 45,
+   "volume": 55,
    "comp": "높음",
    "entity": "진관동",
    "entity_id": "11380:진관동",
@@ -4856,7 +4880,7 @@
   },
   {
    "keyword": "연희동아파트전세",
-   "volume": 125,
+   "volume": 115,
    "comp": "높음",
    "entity": "연희동",
    "entity_id": "28275:연희동",
@@ -4880,7 +4904,7 @@
   },
   {
    "keyword": "홍제동아파트전세",
-   "volume": 110,
+   "volume": 120,
    "comp": "높음",
    "entity": "홍제동",
    "entity_id": "51150:홍제동",
@@ -4892,7 +4916,7 @@
   },
   {
    "keyword": "공덕동아파트전세",
-   "volume": 35,
+   "volume": 45,
    "comp": "높음",
    "entity": "공덕동",
    "entity_id": "11440:공덕동",
@@ -4964,7 +4988,7 @@
   },
   {
    "keyword": "아현동아파트전세",
-   "volume": 15,
+   "volume": 25,
    "comp": "높음",
    "entity": "아현동",
    "entity_id": "11440:아현동",
@@ -4988,7 +5012,7 @@
   },
   {
    "keyword": "내발산동아파트전세",
-   "volume": 15,
+   "volume": 25,
    "comp": "높음",
    "entity": "내발산동",
    "entity_id": "11500:내발산동",
@@ -5024,7 +5048,7 @@
   },
   {
    "keyword": "오류동아파트전세",
-   "volume": 115,
+   "volume": 120,
    "comp": "높음",
    "entity": "오류동",
    "entity_id": "28290:오류동",
@@ -5072,7 +5096,7 @@
   },
   {
    "keyword": "대림동아파트전세",
-   "volume": 25,
+   "volume": 35,
    "comp": "높음",
    "entity": "대림동",
    "entity_id": "11560:대림동",
@@ -5336,7 +5360,7 @@
   },
   {
    "keyword": "범일동아파트전세",
-   "volume": 45,
+   "volume": 35,
    "comp": "높음",
    "entity": "범일동",
    "entity_id": "26170:범일동",
@@ -5756,7 +5780,7 @@
   },
   {
    "keyword": "효성동아파트전세",
-   "volume": 100,
+   "volume": 110,
    "comp": "높음",
    "entity": "효성동",
    "entity_id": "28245:효성동",
@@ -5768,7 +5792,7 @@
   },
   {
    "keyword": "가정동아파트전세",
-   "volume": 40,
+   "volume": 50,
    "comp": "높음",
    "entity": "가정동",
    "entity_id": "28275:가정동",
@@ -5852,7 +5876,7 @@
   },
   {
    "keyword": "불로동아파트전세",
-   "volume": 65,
+   "volume": 75,
    "comp": "높음",
    "entity": "불로동",
    "entity_id": "28290:불로동",
@@ -5876,7 +5900,7 @@
   },
   {
    "keyword": "율전동아파트전세",
-   "volume": 75,
+   "volume": 65,
    "comp": "높음",
    "entity": "율전동",
    "entity_id": "41111:율전동",
@@ -5935,18 +5959,6 @@
    "used": false
   },
   {
-   "keyword": "권선동아파트전세",
-   "volume": 145,
-   "comp": "높음",
-   "entity": "권선동",
-   "entity_id": "41113:권선동",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
    "keyword": "서둔동아파트전세",
    "volume": 10,
    "comp": "높음",
@@ -5996,7 +6008,7 @@
   },
   {
    "keyword": "호매실동아파트전세",
-   "volume": 55,
+   "volume": 65,
    "comp": "높음",
    "entity": "호매실동",
    "entity_id": "41113:호매실동",
@@ -6044,7 +6056,7 @@
   },
   {
    "keyword": "영통동아파트전세",
-   "volume": 40,
+   "volume": 50,
    "comp": "높음",
    "entity": "영통동",
    "entity_id": "41117:영통동",
@@ -6116,7 +6128,7 @@
   },
   {
    "keyword": "금광동아파트전세",
-   "volume": 75,
+   "volume": 65,
    "comp": "높음",
    "entity": "금광동",
    "entity_id": "41133:금광동",
@@ -6308,7 +6320,7 @@
   },
   {
    "keyword": "신곡동아파트전세",
-   "volume": 105,
+   "volume": 120,
    "comp": "높음",
    "entity": "신곡동",
    "entity_id": "41150:신곡동",
@@ -6368,7 +6380,7 @@
   },
   {
    "keyword": "평촌동아파트전세",
-   "volume": 15,
+   "volume": 10,
    "comp": "높음",
    "entity": "평촌동",
    "entity_id": "41173:평촌동",
@@ -6500,7 +6512,7 @@
   },
   {
    "keyword": "철산동아파트전세",
-   "volume": 60,
+   "volume": 70,
    "comp": "높음",
    "entity": "철산동",
    "entity_id": "41210:철산동",
@@ -6512,7 +6524,7 @@
   },
   {
    "keyword": "하안동아파트전세",
-   "volume": 45,
+   "volume": 50,
    "comp": "높음",
    "entity": "하안동",
    "entity_id": "41210:하안동",
@@ -6560,7 +6572,7 @@
   },
   {
    "keyword": "용이동아파트전세",
-   "volume": 45,
+   "volume": 55,
    "comp": "높음",
    "entity": "용이동",
    "entity_id": "41220:용이동",
@@ -6581,18 +6593,6 @@
    "why": "",
    "score": 14.0,
    "used": false
-  },
-  {
-   "keyword": "자양동아파트전세",
-   "volume": 290,
-   "comp": "높음",
-   "entity": "자양동",
-   "entity_id": "11215:자양동",
-   "base_score": 42.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 12.6,
-   "used": true
   },
   {
    "keyword": "묵동아파트전세",
@@ -6619,20 +6619,8 @@
    "used": true
   },
   {
-   "keyword": "연수구아파트전세",
-   "volume": 150,
-   "comp": "높음",
-   "entity": "연수구",
-   "entity_id": "28185",
-   "base_score": 42.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 12.6,
-   "used": true
-  },
-  {
    "keyword": "전세시세",
-   "volume": 170,
+   "volume": 180,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6644,7 +6632,7 @@
   },
   {
    "keyword": "아파트전세",
-   "volume": 7040,
+   "volume": 7120,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6656,7 +6644,7 @@
   },
   {
    "keyword": "구산동아파트전세",
-   "volume": 55,
+   "volume": 65,
    "comp": "낮음",
    "entity": "구산동",
    "entity_id": "28237:구산동",
@@ -6752,7 +6740,7 @@
   },
   {
    "keyword": "당산동아파트전세",
-   "volume": 90,
+   "volume": 100,
    "comp": "중간",
    "entity": "당산동",
    "entity_id": "11560:당산동",
@@ -6955,6 +6943,18 @@
    "used": true
   },
   {
+   "keyword": "연수구아파트전세",
+   "volume": 140,
+   "comp": "높음",
+   "entity": "연수구",
+   "entity_id": "28185",
+   "base_score": 14.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 4.2,
+   "used": true
+  },
+  {
    "keyword": "가좌동아파트전세",
    "volume": 15,
    "comp": "높음",
@@ -6980,7 +6980,7 @@
   },
   {
    "keyword": "검단구아파트전세",
-   "volume": 55,
+   "volume": 45,
    "comp": "높음",
    "entity": "검단구",
    "entity_id": "28290",
@@ -7028,7 +7028,7 @@
   },
   {
    "keyword": "수도권아파트전세",
-   "volume": 10,
+   "volume": 15,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
