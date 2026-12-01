@@ -1,83 +1,5 @@
 [
  {
-  "name": "gm-mbd-ipo-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "points",
-   "title": "엠비디 공모주 자금은 어디에 쓰이나요?",
-   "answer": "192억 원 가운데 운영자금이 34.8%, 타법인증권 취득자금이 31.0%예요",
-   "points": [
-    {
-     "label": "공모 규모",
-     "value": "192억 원(27곳 중 24위)"
-    },
-    {
-     "label": "27곳 중앙값 대비",
-     "value": "34.9% 작음"
-    },
-    {
-     "label": "운영자금",
-     "value": "34.8%"
-    },
-    {
-     "label": "타법인증권 취득자금",
-     "value": "31.0%"
-    }
-   ],
-   "source": "DART 증권신고서",
-   "date": "2026-10-31"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 29196,
-  "at": "2026-11-23 23:42"
- },
- {
-  "name": "gm-kmf-ipo-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "compare",
-   "title": "케이엠에프 공모주 수수료율은 같은 규모 회사와 어떻게 다른가요?",
-   "answer": "같은 300억 원인 인터엑스 4.12%보다 낮은 3.09%이고, 27곳 중앙값은 4.36%예요",
-   "compare": {
-    "head": [
-     "구분",
-     "케이엠에프",
-     "인터엑스"
-    ],
-    "rows": [
-     [
-      "공모 규모",
-      "300억 원",
-      "300억 원"
-     ],
-     [
-      "27곳 중 규모 순위",
-      "12위",
-      "12위"
-     ],
-     [
-      "인수수수료율",
-      "3.09%",
-      "4.12%"
-     ]
-    ]
-   },
-   "source": "DART 증권신고서",
-   "date": "2026-10-31"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 30484,
-  "at": "2026-11-23 23:42"
- },
- {
   "name": "gm-innovo-therapeutics-ipo-2026-12-card",
   "ok": true,
   "card": {
@@ -5722,5 +5644,54 @@
   "bytes": 7336,
   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
   "at": "2026-12-01 19:47"
+ },
+ {
+  "name": "dr-drone-underwater-drone-law-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "잠수드론도 법에서 드론인가요?",
+   "answer": "드론법의 드론은 '비행체'라, 물속만 다니는 기체는 정의 밖이에요",
+   "points": [
+    {
+     "label": "드론법 무인동력비행장치",
+     "value": "자체중량 150kg 이하 비행체"
+    },
+    {
+     "label": "드론법 무인비행선",
+     "value": "180kg 이하·길이 20m 이하"
+    },
+    {
+     "label": "선박안전법·해양환경관리법 선박",
+     "value": "수상 또는 수중에서 항해용"
+    },
+    {
+     "label": "항만시설 위 무단 비행",
+     "value": "300만 원 이하 과태료"
+    }
+   ],
+   "source": "법제처 생활법령정보·국가법령정보센터·해양수산부",
+   "date": "2026-12-01"
+  },
+  "size": [
+   760,
+   521
+  ],
+  "bytes": 40130,
+  "at": "2026-12-01 20:27"
+ },
+ {
+  "name": "dr-drone-underwater-drone-law-2026-easylaw",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치(드론) > 드론 이해하기 > 드론 알아보기 > “드론”이란? < 책자형 생활법령 : 모바일 생활법령",
+  "size": [
+   760,
+   520
+  ],
+  "bytes": 40180,
+  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=1&cciNo=1&cnpClsNo=1",
+  "at": "2026-12-01 20:27"
  }
 ]
