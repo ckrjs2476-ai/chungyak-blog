@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 18:21",
+ "updated": "2026-12-02 02:27",
  "stage": 2,
  "band": [
   300,
@@ -4903,18 +4903,6 @@
    "used": false
   },
   {
-   "keyword": "중계그린관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "중계그린",
-   "entity_id": "A13986306",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
    "keyword": "중계금호관리비",
    "volume": 10,
    "comp": "낮음",
@@ -6796,6 +6784,18 @@
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
    "score": 12.6,
+   "used": true
+  },
+  {
+   "keyword": "중계그린관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "중계그린",
+   "entity_id": "A13986306",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
    "used": true
   },
   {

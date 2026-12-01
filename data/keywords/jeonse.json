@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 18:21",
+ "updated": "2026-12-02 02:27",
  "stage": 2,
  "band": [
   300,
@@ -48,18 +48,6 @@
    "comp": "중간",
    "entity": "신내동",
    "entity_id": "11260:신내동",
-   "base_score": 51.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 51.0,
-   "used": false
-  },
-  {
-   "keyword": "도봉구아파트전세",
-   "volume": 260,
-   "comp": "중간",
-   "entity": "도봉구",
-   "entity_id": "11320",
    "base_score": 51.0,
    "growth": 1.0,
    "why": "",
@@ -895,6 +883,30 @@
    "used": false
   },
   {
+   "keyword": "도봉구전세가율",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "도봉구",
+   "entity_id": "11320",
+   "base_score": 20.0,
+   "growth": 1.1,
+   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
+   "score": 22.0,
+   "used": false
+  },
+  {
+   "keyword": "도봉구전세시세",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "도봉구",
+   "entity_id": "11320",
+   "base_score": 20.0,
+   "growth": 1.1,
+   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
+   "score": 22.0,
+   "used": false
+  },
+  {
    "keyword": "전세가율",
    "volume": 1010,
    "comp": "중간",
@@ -1488,30 +1500,6 @@
    "comp": "낮음",
    "entity": "수유동",
    "entity_id": "11305:수유동",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "도봉구전세가율",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "도봉구",
-   "entity_id": "11320",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "도봉구전세시세",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "도봉구",
-   "entity_id": "11320",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -4325,6 +4313,18 @@
    "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
    "score": 15.4,
    "used": false
+  },
+  {
+   "keyword": "도봉구아파트전세",
+   "volume": 260,
+   "comp": "중간",
+   "entity": "도봉구",
+   "entity_id": "11320",
+   "base_score": 51.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 15.3,
+   "used": true
   },
   {
    "keyword": "성동구아파트전세",
