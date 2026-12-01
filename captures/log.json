@@ -1,83 +1,5 @@
 [
  {
-  "name": "gm-innovo-therapeutics-ipo-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "points",
-   "title": "이노보테라퓨틱스 공모주는 얼마나 크고 어디에 쓰나요?",
-   "answer": "440억 원으로 27곳 중 7위이고, 자금 1순위 칸 '기타'가 76.5%예요",
-   "points": [
-    {
-     "label": "공모 규모",
-     "value": "440억 원(27곳 중 7위)"
-    },
-    {
-     "label": "27곳 중앙값 대비",
-     "value": "49.2% 큼"
-    },
-    {
-     "label": "자금 1순위 '기타'",
-     "value": "76.5%"
-    },
-    {
-     "label": "청약일",
-     "value": "12월 7일~8일"
-    }
-   ],
-   "source": "DART 증권신고서",
-   "date": "2026-11-01"
-  },
-  "size": [
-   760,
-   490
-  ],
-  "bytes": 29834,
-  "at": "2026-11-23 23:42"
- },
- {
-  "name": "gw-imun-ipark-xi-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "이문아이파크자이 관리비는 어느 줄이 높았나요?",
-   "answer": "청소비가 ㎡당 324원으로 동대문구 중앙값 183원보다 77.0% 높았어요",
-   "compare": {
-    "head": [
-     "㎡당",
-     "이문아이파크자이",
-     "동대문구 중앙값"
-    ],
-    "rows": [
-     [
-      "인건비",
-      "474원",
-      "430원"
-     ],
-     [
-      "청소비",
-      "324원",
-      "183원"
-     ],
-     [
-      "경비비",
-      "305원",
-      "340원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-22"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 27510,
-  "at": "2026-11-23 23:42"
- },
- {
   "name": "gw-apartment-security-fee-uijeongbu-2026-08-card",
   "ok": true,
   "card": {
@@ -5693,5 +5615,58 @@
   "bytes": 40180,
   "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=1&cciNo=1&cnpClsNo=1",
   "at": "2026-12-01 20:27"
+ },
+ {
+  "name": "gw-11350-junggye-green-chart",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "11350",
+   "code": "A13986306"
+  },
+  "size": [
+   760,
+   420
+  ],
+  "bytes": 15608,
+  "at": "2026-12-01 21:19"
+ },
+ {
+  "name": "gw-junggye-green-management-fee-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "중계그린 관리비는 세대당 한 달 얼마인가요?",
+   "answer": "세대 평균 15만 5,453원, ㎡당 2,279원으로 노원구 105곳 중 84위예요",
+   "compare": {
+    "head": [
+     "중계동 대단지",
+     "세대 평균 · ㎡당 합계"
+    ],
+    "rows": [
+     [
+      "중계그린(3,481세대)",
+      "15만 5,453원 · 2,279원"
+     ],
+     [
+      "중계무지개(2,433세대)",
+      "16만 8,346원 · 2,453원"
+     ],
+     [
+      "중계주공5단지(2,328세대)",
+      "20만 6,481원 · 2,753원"
+     ]
+    ]
+   },
+   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
+   "date": "2026-10-19"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 33228,
+  "at": "2026-12-01 21:19"
  }
 ]
