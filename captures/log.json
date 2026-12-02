@@ -1,33 +1,5 @@
 [
  {
-  "name": "gw-calc-gwangjin-84-1125",
-  "ok": true,
-  "status": null,
-  "title": "blogs/gwanribi/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 16942,
-  "url": "blogs/gwanribi/pages/calculator.md",
-  "at": "2026-11-25 11:28"
- },
- {
-  "name": "js-26230-dong",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "26230",
-   "highlight": "전포동"
-  },
-  "size": [
-   760,
-   492
-  ],
-  "bytes": 16524,
-  "at": "2026-11-25 12:43"
- },
- {
   "name": "js-busanjin-gu-jeonse-dong-2026-11-card",
   "ok": true,
   "card": {
@@ -5760,5 +5732,65 @@
   "ok": false,
   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=\", waiting until \"networkidle\"\n",
   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt="
+ },
+ {
+  "name": "js-gwangmyeong-si-jeonse-1202b-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "광명시 아파트 전세는 얼마이고 동마다 전세가율은 어떻게 다릅니까?",
+   "answer": "84㎡ 전세 중앙값 5억 7,000만 원, 전세가율 65.5%로 117곳 중 72위입니다",
+   "compare": {
+    "head": [
+     "구분",
+     "84㎡ 전세 중앙값",
+     "전세가율"
+    ],
+    "rows": [
+     [
+      "광명시 전체",
+      "5억 7,000만 원",
+      "65.5%"
+     ],
+     [
+      "광명동",
+      "5억 4,600만 원",
+      "68.0%"
+     ],
+     [
+      "철산동",
+      "4억 6,100만 원",
+      "47.2%"
+     ],
+     [
+      "일직동",
+      "6억 4,000만 원",
+      "46.7%"
+     ]
+    ]
+   },
+   "source": "국토교통부 아파트 전월세·매매 실거래가",
+   "date": "2026-11-24"
+  },
+  "size": [
+   760,
+   547
+  ],
+  "bytes": 34826,
+  "at": "2026-12-02 12:58"
+ },
+ {
+  "name": "js-41210-rt-form-1202b",
+  "ok": true,
+  "status": 200,
+  "title": "국토교통부 실거래가공개시스템 자료제공",
+  "size": [
+   760,
+   387
+  ],
+  "bytes": 7294,
+  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
+  "at": "2026-12-02 12:58"
  }
 ]
