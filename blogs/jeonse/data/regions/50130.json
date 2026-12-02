@@ -1,90 +1,70 @@
 {
  "lawd": "50130",
  "name": "제주특별자치도 서귀포시",
- "updated": "2026-11-18",
+ "updated": "2026-12-02",
  "months": 12,
- "jeonse_count": 381,
- "wolse_count": 1037,
+ "jeonse_count": 362,
+ "wolse_count": 982,
  "wolse_share_pct": 73.1,
- "renew_share_pct": 25.2,
- "jeonse_n84": 176,
- "jeonse_median84": 28000,
- "sale_n84": 234,
- "sale_median84": 41000,
- "ratio84": 68.3,
- "jeonse_recent3_median84": 31000,
- "jeonse_prev3_median84": 25000,
- "jeonse_change_pct": 24.0,
- "apts_with_both": 12,
- "apts_ratio_80_plus": 2,
- "apts_ratio_70_plus": 10,
+ "renew_share_pct": 26.2,
+ "jeonse_n84": 167,
+ "jeonse_median84": 26000,
+ "sale_n84": 218,
+ "sale_median84": 40975,
+ "ratio84": 63.5,
+ "jeonse_recent3_median84": 25000,
+ "jeonse_prev3_median84": 28000,
+ "jeonse_change_pct": -10.7,
+ "apts_with_both": 10,
+ "apts_ratio_80_plus": 1,
+ "apts_ratio_70_plus": 7,
  "umd": {
   "강정동": {
-   "jeonse_n": 42,
+   "jeonse_n": 36,
    "jeonse_median84": 35000,
-   "sale_n": 64,
+   "sale_n": 61,
    "sale_median84": 50000,
    "ratio": 70.0
   },
   "동홍동": {
-   "jeonse_n": 16,
-   "jeonse_median84": 28700,
-   "sale_n": 54,
-   "sale_median84": 30250,
-   "ratio": 94.9
+   "jeonse_n": 13,
+   "jeonse_median84": 29400,
+   "sale_n": 49,
+   "sale_median84": 29500,
+   "ratio": 99.7
   },
   "서호동": {
-   "jeonse_n": 77,
+   "jeonse_n": 78,
    "jeonse_median84": 23961,
-   "sale_n": 25,
-   "sale_median84": 44000,
-   "ratio": 54.5
+   "sale_n": 27,
+   "sale_median84": 43700,
+   "ratio": 54.8
   },
-  "서홍동": {
+  "안덕면 화순리": {
    "jeonse_n": 3,
-   "jeonse_median84": 24000,
-   "sale_n": 28,
-   "sale_median84": 34900,
-   "ratio": 68.8
+   "jeonse_median84": 20000,
+   "sale_n": 3,
+   "sale_median84": 23000,
+   "ratio": 87.0
   },
   "중문동": {
-   "jeonse_n": 27,
+   "jeonse_n": 26,
    "jeonse_median84": 31000,
-   "sale_n": 33,
-   "sale_median84": 43800,
-   "ratio": 70.8
+   "sale_n": 26,
+   "sale_median84": 43900,
+   "ratio": 70.6
   }
  },
  "top_ratio_apts": [
-  {
-   "umd": "동홍동",
-   "apt": "삼아",
-   "built": 1991,
-   "jeonse_n": 2,
-   "jeonse_median84": 17500,
-   "sale_n": 5,
-   "sale_median84": 21200,
-   "ratio": 82.5
-  },
   {
    "umd": "중문동",
    "apt": "중문남해오네뜨오션힐",
    "built": 2016,
    "jeonse_n": 6,
    "jeonse_median84": 25000,
-   "sale_n": 13,
-   "sale_median84": 31200,
-   "ratio": 80.1
-  },
-  {
-   "umd": "서홍동",
-   "apt": "서홍캐슬휘닉스아파트",
-   "built": 2015,
-   "jeonse_n": 2,
-   "jeonse_median84": 24000,
-   "sale_n": 2,
-   "sale_median84": 30750,
-   "ratio": 78.0
+   "sale_n": 9,
+   "sale_median84": 30800,
+   "ratio": 81.2
   },
   {
    "umd": "서호동",
@@ -92,9 +72,9 @@
    "built": 2013,
    "jeonse_n": 10,
    "jeonse_median84": 29500,
-   "sale_n": 8,
-   "sale_median84": 38250,
-   "ratio": 77.1
+   "sale_n": 9,
+   "sale_median84": 38500,
+   "ratio": 76.6
   },
   {
    "umd": "강정동",
@@ -102,71 +82,59 @@
    "built": 2017,
    "jeonse_n": 8,
    "jeonse_median84": 35000,
-   "sale_n": 14,
-   "sale_median84": 46000,
-   "ratio": 76.1
-  },
-  {
-   "umd": "중문동",
-   "apt": "e편한세상중문",
-   "built": 2021,
-   "jeonse_n": 15,
-   "jeonse_median84": 34000,
-   "sale_n": 14,
-   "sale_median84": 45950,
-   "ratio": 74.0
-  },
-  {
-   "umd": "동홍동",
-   "apt": "대림이편한세상",
-   "built": 2001,
-   "jeonse_n": 3,
-   "jeonse_median84": 25000,
-   "sale_n": 4,
-   "sale_median84": 34000,
-   "ratio": 73.5
-  },
-  {
-   "umd": "강정동",
-   "apt": "제주강정유승한내들퍼스트오션",
-   "built": 2017,
-   "jeonse_n": 13,
-   "jeonse_median84": 38000,
-   "sale_n": 21,
-   "sale_median84": 51800,
-   "ratio": 73.4
+   "sale_n": 12,
+   "sale_median84": 46250,
+   "ratio": 75.7
   },
   {
    "umd": "동홍동",
    "apt": "동홍동센트레빌",
    "built": 2021,
-   "jeonse_n": 8,
-   "jeonse_median84": 34300,
-   "sale_n": 11,
-   "sale_median84": 47500,
-   "ratio": 72.2
+   "jeonse_n": 7,
+   "jeonse_median84": 35500,
+   "sale_n": 9,
+   "sale_median84": 47000,
+   "ratio": 75.5
+  },
+  {
+   "umd": "동홍동",
+   "apt": "세기1(가나동)",
+   "built": 1990,
+   "jeonse_n": 2,
+   "jeonse_median84": 11550,
+   "sale_n": 3,
+   "sale_median84": 15700,
+   "ratio": 73.6
+  },
+  {
+   "umd": "중문동",
+   "apt": "e편한세상중문",
+   "built": 2021,
+   "jeonse_n": 14,
+   "jeonse_median84": 33500,
+   "sale_n": 12,
+   "sale_median84": 45800,
+   "ratio": 73.1
   },
   {
    "umd": "강정동",
    "apt": "서귀포강정지구3블럭중흥에스-클래스",
    "built": 2016,
-   "jeonse_n": 15,
+   "jeonse_n": 13,
    "jeonse_median84": 36000,
-   "sale_n": 29,
-   "sale_median84": 51000,
-   "ratio": 70.6
-  }
- ],
- "low_ratio_apts": [
+   "sale_n": 30,
+   "sale_median84": 50250,
+   "ratio": 71.6
+  },
   {
-   "umd": "서호동",
-   "apt": "HausD블루오션",
-   "built": 2015,
-   "jeonse_n": 24,
-   "jeonse_median84": 29000,
-   "sale_n": 17,
-   "sale_median84": 45000,
-   "ratio": 64.4
+   "umd": "강정동",
+   "apt": "제주강정유승한내들퍼스트오션",
+   "built": 2017,
+   "jeonse_n": 9,
+   "jeonse_median84": 36000,
+   "sale_n": 19,
+   "sale_median84": 51800,
+   "ratio": 69.5
   },
   {
    "umd": "중문동",
@@ -174,48 +142,23 @@
    "built": 2023,
    "jeonse_n": 2,
    "jeonse_median84": 36500,
-   "sale_n": 4,
-   "sale_median84": 53900,
-   "ratio": 67.7
+   "sale_n": 3,
+   "sale_median84": 53000,
+   "ratio": 68.9
   },
   {
-   "umd": "강정동",
-   "apt": "서귀포강정지구3블럭중흥에스-클래스",
-   "built": 2016,
-   "jeonse_n": 15,
-   "jeonse_median84": 36000,
-   "sale_n": 29,
-   "sale_median84": 51000,
-   "ratio": 70.6
-  },
-  {
-   "umd": "동홍동",
-   "apt": "동홍동센트레빌",
-   "built": 2021,
-   "jeonse_n": 8,
-   "jeonse_median84": 34300,
-   "sale_n": 11,
-   "sale_median84": 47500,
-   "ratio": 72.2
-  },
-  {
-   "umd": "강정동",
-   "apt": "제주강정유승한내들퍼스트오션",
-   "built": 2017,
-   "jeonse_n": 13,
-   "jeonse_median84": 38000,
-   "sale_n": 21,
-   "sale_median84": 51800,
-   "ratio": 73.4
+   "umd": "서호동",
+   "apt": "HausD블루오션",
+   "built": 2015,
+   "jeonse_n": 22,
+   "jeonse_median84": 29000,
+   "sale_n": 18,
+   "sale_median84": 44650,
+   "ratio": 64.9
   }
  ],
+ "low_ratio_apts": [],
  "monthly": [
-  {
-   "month": "2025-12",
-   "jeonse_count": 44,
-   "n84": 17,
-   "jeonse_median84": 33000
-  },
   {
    "month": "2026-01",
    "jeonse_count": 52,
@@ -272,29 +215,29 @@
   },
   {
    "month": "2026-10",
-   "jeonse_count": 24,
-   "n84": 9,
+   "jeonse_count": 29,
+   "n84": 10,
    "jeonse_median84": 23961
   },
   {
    "month": "2026-11",
-   "jeonse_count": 10,
-   "n84": 5,
-   "jeonse_median84": 36000
+   "jeonse_count": 30,
+   "n84": 12,
+   "jeonse_median84": 23961
   }
  ],
- "rank": 57,
+ "rank": 80,
  "rank_of": 117,
- "avg_ratio84_all": 69.2,
- "ratio_vs_avg_pp": -0.9,
+ "avg_ratio84_all": 69.1,
+ "ratio_vs_avg_pp": -5.6,
  "umd_ratio_high": {
   "name": "동홍동",
-  "ratio": 94.9
+  "ratio": 99.7
  },
  "umd_ratio_low": {
   "name": "서호동",
-  "ratio": 54.5
+  "ratio": 54.8
  },
- "umd_spread_pp": 40.4,
- "gap84": 13000
+ "umd_spread_pp": 44.9,
+ "gap84": 14975
 }

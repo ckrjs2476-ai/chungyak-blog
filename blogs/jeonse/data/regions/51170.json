@@ -1,33 +1,33 @@
 {
  "lawd": "51170",
  "name": "강원특별자치도 동해시",
- "updated": "2026-11-18",
+ "updated": "2026-12-02",
  "months": 12,
- "jeonse_count": 1409,
- "wolse_count": 1189,
- "wolse_share_pct": 45.8,
- "renew_share_pct": 67.4,
- "jeonse_n84": 197,
- "jeonse_median84": 21490,
- "sale_n84": 247,
- "sale_median84": 27500,
- "ratio84": 78.1,
- "jeonse_recent3_median84": 19800,
+ "jeonse_count": 1067,
+ "wolse_count": 1197,
+ "wolse_share_pct": 52.9,
+ "renew_share_pct": 65.8,
+ "jeonse_n84": 113,
+ "jeonse_median84": 14770,
+ "sale_n84": 235,
+ "sale_median84": 27700,
+ "ratio84": 53.3,
+ "jeonse_recent3_median84": 14770,
  "jeonse_prev3_median84": 14661,
- "jeonse_change_pct": 35.1,
+ "jeonse_change_pct": 0.7,
  "apts_with_both": 10,
- "apts_ratio_80_plus": 2,
+ "apts_ratio_80_plus": 1,
  "apts_ratio_70_plus": 7,
  "umd": {
   "부곡동": {
    "jeonse_n": 5,
    "jeonse_median84": 14000,
-   "sale_n": 6,
-   "sale_median84": 14650,
-   "ratio": 95.6
+   "sale_n": 7,
+   "sale_median84": 14500,
+   "ratio": 96.6
   },
   "북평동": {
-   "jeonse_n": 8,
+   "jeonse_n": 19,
    "jeonse_median84": 14770,
    "sale_n": 19,
    "sale_median84": 37300,
@@ -35,31 +35,31 @@
   },
   "이도동": {
    "jeonse_n": 5,
-   "jeonse_median84": 22000,
-   "sale_n": 39,
+   "jeonse_median84": 24000,
+   "sale_n": 38,
    "sale_median84": 29000,
-   "ratio": 75.9
+   "ratio": 82.8
   },
   "천곡동": {
-   "jeonse_n": 108,
-   "jeonse_median84": 21973,
-   "sale_n": 66,
-   "sale_median84": 16650,
-   "ratio": 132.0
+   "jeonse_n": 17,
+   "jeonse_median84": 13000,
+   "sale_n": 62,
+   "sale_median84": 16325,
+   "ratio": 79.6
   },
   "평릉동": {
-   "jeonse_n": 47,
+   "jeonse_n": 44,
    "jeonse_median84": 14661,
-   "sale_n": 25,
-   "sale_median84": 29500,
-   "ratio": 49.7
+   "sale_n": 24,
+   "sale_median84": 29750,
+   "ratio": 49.3
   },
   "효가동": {
-   "jeonse_n": 21,
+   "jeonse_n": 20,
    "jeonse_median84": 19800,
-   "sale_n": 35,
-   "sale_median84": 26900,
-   "ratio": 73.6
+   "sale_n": 34,
+   "sale_median84": 37500,
+   "ratio": 52.8
   }
  },
  "top_ratio_apts": [
@@ -74,14 +74,34 @@
    "ratio": 94.6
   },
   {
-   "umd": "천곡동",
-   "apt": "한양2차",
-   "built": 1991,
+   "umd": "평릉동",
+   "apt": "코아루디오션",
+   "built": 2014,
+   "jeonse_n": 5,
+   "jeonse_median84": 27000,
+   "sale_n": 14,
+   "sale_median84": 33850,
+   "ratio": 79.8
+  },
+  {
+   "umd": "평릉동",
+   "apt": "엘리시아",
+   "built": 2010,
    "jeonse_n": 2,
-   "jeonse_median84": 12625,
-   "sale_n": 10,
-   "sale_median84": 15350,
-   "ratio": 82.2
+   "jeonse_median84": 23000,
+   "sale_n": 4,
+   "sale_median84": 29250,
+   "ratio": 78.6
+  },
+  {
+   "umd": "이도동",
+   "apt": "동해이도코아루더스카이",
+   "built": 2019,
+   "jeonse_n": 3,
+   "jeonse_median84": 22000,
+   "sale_n": 28,
+   "sale_median84": 29000,
+   "ratio": 75.9
   },
   {
    "umd": "이도동",
@@ -94,24 +114,14 @@
    "ratio": 75.0
   },
   {
-   "umd": "이도동",
-   "apt": "동해이도코아루더스카이",
-   "built": 2019,
-   "jeonse_n": 2,
-   "jeonse_median84": 21500,
-   "sale_n": 30,
-   "sale_median84": 29000,
-   "ratio": 74.1
-  },
-  {
-   "umd": "평릉동",
-   "apt": "코아루디오션",
-   "built": 2014,
-   "jeonse_n": 6,
-   "jeonse_median84": 25000,
-   "sale_n": 14,
-   "sale_median84": 33850,
-   "ratio": 73.9
+   "umd": "천곡동",
+   "apt": "현대1차",
+   "built": 1992,
+   "jeonse_n": 3,
+   "jeonse_median84": 10800,
+   "sale_n": 15,
+   "sale_median84": 15050,
+   "ratio": 71.8
   },
   {
    "umd": "천곡동",
@@ -124,54 +134,38 @@
    "ratio": 70.5
   },
   {
-   "umd": "천곡동",
-   "apt": "쌍용",
-   "built": 2000,
-   "jeonse_n": 2,
-   "jeonse_median84": 18250,
-   "sale_n": 4,
-   "sale_median84": 26000,
-   "ratio": 70.2
-  },
-  {
    "umd": "효가동",
    "apt": "동아더프라임1단지",
    "built": 2013,
    "jeonse_n": 2,
    "jeonse_median84": 16500,
-   "sale_n": 15,
-   "sale_median84": 23600,
-   "ratio": 69.9
+   "sale_n": 13,
+   "sale_median84": 23700,
+   "ratio": 69.6
   },
   {
    "umd": "천곡동",
-   "apt": "현대1차",
-   "built": 1992,
+   "apt": "쌍용",
+   "built": 2000,
    "jeonse_n": 3,
-   "jeonse_median84": 10800,
-   "sale_n": 16,
-   "sale_median84": 15475,
-   "ratio": 69.8
+   "jeonse_median84": 18000,
+   "sale_n": 4,
+   "sale_median84": 26000,
+   "ratio": 69.2
   },
   {
    "umd": "효가동",
    "apt": "동해자이",
    "built": 2024,
-   "jeonse_n": 6,
+   "jeonse_n": 5,
    "jeonse_median84": 28350,
-   "sale_n": 16,
-   "sale_median84": 51100,
-   "ratio": 55.5
+   "sale_n": 17,
+   "sale_median84": 51200,
+   "ratio": 55.4
   }
  ],
  "low_ratio_apts": [],
  "monthly": [
-  {
-   "month": "2025-12",
-   "jeonse_count": 417,
-   "n84": 99,
-   "jeonse_median84": 21973
-  },
   {
    "month": "2026-01",
    "jeonse_count": 100,
@@ -222,35 +216,41 @@
   },
   {
    "month": "2026-09",
-   "jeonse_count": 98,
+   "jeonse_count": 99,
    "n84": 6,
    "jeonse_median84": 19800
   },
   {
    "month": "2026-10",
-   "jeonse_count": 83,
-   "n84": 2,
-   "jeonse_median84": 34000
+   "jeonse_count": 86,
+   "n84": 3,
+   "jeonse_median84": 28000
   },
   {
    "month": "2026-11",
-   "jeonse_count": 62,
-   "n84": 11,
+   "jeonse_count": 130,
+   "n84": 24,
    "jeonse_median84": 14770
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 3,
+   "n84": 1,
+   "jeonse_median84": 18000
   }
  ],
- "rank": 26,
+ "rank": 101,
  "rank_of": 117,
- "avg_ratio84_all": 69.2,
- "ratio_vs_avg_pp": 8.9,
+ "avg_ratio84_all": 69.1,
+ "ratio_vs_avg_pp": -15.8,
  "umd_ratio_high": {
   "name": "천곡동",
-  "ratio": 132.0
+  "ratio": 79.6
  },
  "umd_ratio_low": {
-  "name": "평릉동",
-  "ratio": 49.7
+  "name": "북평동",
+  "ratio": 39.6
  },
- "umd_spread_pp": 82.3,
- "gap84": 6010
+ "umd_spread_pp": 40.0,
+ "gap84": 12930
 }
