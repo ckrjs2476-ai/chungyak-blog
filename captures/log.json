@@ -1,65 +1,5 @@
 [
  {
-  "name": "gm-innovo-therapeutics-rank-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "compare",
-   "title": "이노보테라퓨틱스 공모가 20,000원, 규모 순위는 어떻게 움직였나요?",
-   "answer": "440억 원 그대로인데 7위에서 4위, 지금은 20곳 중 5위예요",
-   "compare": {
-    "head": [
-     "기준",
-     "순위",
-     "비교 대상"
-    ],
-    "rows": [
-     [
-      "11월 1일 글",
-      "7위",
-      "27곳"
-     ],
-     [
-      "11월 9일 기록",
-      "7위",
-      "같은 440억 원"
-     ],
-     [
-      "11월 19일 기록",
-      "4위",
-      "같은 440억 원"
-     ],
-     [
-      "11월 25일 집계",
-      "5위",
-      "20곳"
-     ]
-    ]
-   },
-   "source": "DART 증권신고서, 이 블로그 매일 기록",
-   "date": "2026-11-25"
-  },
-  "size": [
-   760,
-   517
-  ],
-  "bytes": 30422,
-  "at": "2026-11-25 17:51"
- },
- {
-  "name": "ipo-01783687-dart-1109",
-  "ok": true,
-  "status": 200,
-  "title": "이노보테라퓨틱스/증권신고서(지분증권)/2026.11.09",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 37216,
-  "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000160",
-  "at": "2026-11-25 17:51"
- },
- {
   "name": "cy-bucheon-daejang-housetory-decent-competition-2026-11-card",
   "ok": true,
   "card": {
@@ -5792,5 +5732,54 @@
   "bytes": 14982,
   "url": "https://www.data.go.kr/data/15149969/fileData.do",
   "at": "2026-12-02 14:26"
+ },
+ {
+  "name": "cy-november-apartment-supply-result-2026-11-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "11월 분양 아파트는 몇 곳이었고 얼마였나요?",
+   "answer": "36곳 18,277세대, 3.3㎡당 1위는 경희궁 에피트 7,663만 원이었어요",
+   "points": [
+    {
+     "label": "11월 공고",
+     "value": "36곳 · 18,277세대"
+    },
+    {
+     "label": "3.3㎡당 1위",
+     "value": "경희궁 에피트 7,663만 원"
+    },
+    {
+     "label": "서울 3곳 평균",
+     "value": "5,638만 원"
+    },
+    {
+     "label": "신혼부부 특공",
+     "value": "2,006세대"
+    }
+   ],
+   "source": "청약홈 입주자모집공고",
+   "date": "2026-12-02"
+  },
+  "size": [
+   760,
+   485
+  ],
+  "bytes": 29672,
+  "at": "2026-12-02 18:39"
+ },
+ {
+  "name": "cy-2026000510-special",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   289
+  ],
+  "bytes": 14204,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000510&pblancNo=2026000510",
+  "at": "2026-12-02 18:39"
  }
 ]
