@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 02:27",
+ "updated": "2026-12-03 01:03",
  "stage": 2,
  "band": [
   300,
@@ -20,7 +20,7 @@
   },
   {
    "keyword": "장기수선계획",
-   "volume": 380,
+   "volume": 410,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -32,7 +32,7 @@
   },
   {
    "keyword": "관리비고지서",
-   "volume": 730,
+   "volume": 750,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -56,7 +56,7 @@
   },
   {
    "keyword": "아파트관리비고지서",
-   "volume": 190,
+   "volume": 210,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -80,7 +80,7 @@
   },
   {
    "keyword": "장기수선충당금",
-   "volume": 12180,
+   "volume": 12370,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -104,7 +104,7 @@
   },
   {
    "keyword": "관리비항목",
-   "volume": 60,
+   "volume": 50,
    "comp": "낮음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -116,7 +116,7 @@
   },
   {
    "keyword": "관리사무소",
-   "volume": 3010,
+   "volume": 3060,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -1332,18 +1332,6 @@
    "comp": "낮음",
    "entity": "신금호파크자이",
    "entity_id": "A10027602",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "신동아관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "신동아",
-   "entity_id": "A44271806",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -3763,18 +3751,6 @@
    "used": false
   },
   {
-   "keyword": "방학신동아1단지관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "방학신동아1단지",
-   "entity_id": "A13202312",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
    "keyword": "방학한화성원관리비",
    "volume": 10,
    "comp": "낮음",
@@ -5371,18 +5347,6 @@
    "used": false
   },
   {
-   "keyword": "DMC래미안E편한세상관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "DMC래미안e편한세상",
-   "entity_id": "A12013003",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
    "keyword": "북가좌삼호관리비",
    "volume": 10,
    "comp": "낮음",
@@ -6428,7 +6392,7 @@
   },
   {
    "keyword": "장기수선충당금인상",
-   "volume": 50,
+   "volume": 60,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6488,7 +6452,7 @@
   },
   {
    "keyword": "아파트관리비",
-   "volume": 2870,
+   "volume": 2940,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6500,7 +6464,7 @@
   },
   {
    "keyword": "관리비",
-   "volume": 1340,
+   "volume": 1350,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6512,7 +6476,7 @@
   },
   {
    "keyword": "아파트관리사무소",
-   "volume": 1080,
+   "volume": 1100,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6787,18 +6751,6 @@
    "used": true
   },
   {
-   "keyword": "중계그린관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "중계그린",
-   "entity_id": "A13986306",
-   "base_score": 20.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 6.0,
-   "used": true
-  },
-  {
    "keyword": "종로구관리비",
    "volume": 10,
    "comp": "낮음",
@@ -6905,6 +6857,18 @@
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
    "score": 6.0,
    "used": true
+  },
+  {
+   "keyword": "신동아관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "신동아",
+   "entity_id": "A44271806",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": false
   },
   {
    "keyword": "광진구관리비",
@@ -7051,6 +7015,18 @@
    "used": false
   },
   {
+   "keyword": "방학신동아1단지관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "방학신동아1단지",
+   "entity_id": "A13202312",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
+  },
+  {
    "keyword": "노원구관리비",
    "volume": 10,
    "comp": "낮음",
@@ -7092,6 +7068,18 @@
    "comp": "낮음",
    "entity": "월계시영고층",
    "entity_id": "A13984005",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
+  },
+  {
+   "keyword": "중계그린관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "중계그린",
+   "entity_id": "A13986306",
    "base_score": 20.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -7159,6 +7147,18 @@
    "used": true
   },
   {
+   "keyword": "DMC래미안E편한세상관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "DMC래미안e편한세상",
+   "entity_id": "A12013003",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
+  },
+  {
    "keyword": "마포구관리비",
    "volume": 10,
    "comp": "낮음",
@@ -7196,7 +7196,7 @@
   },
   {
    "keyword": "나인원한남관리비",
-   "volume": 110,
+   "volume": 120,
    "comp": "중간",
    "entity": "나인원 한남",
    "entity_id": "A10025192",
@@ -7208,7 +7208,7 @@
   },
   {
    "keyword": "트리마제관리비",
-   "volume": 65,
+   "volume": 75,
    "comp": "중간",
    "entity": "트리마제",
    "entity_id": "A10026988",
@@ -7232,7 +7232,7 @@
   },
   {
    "keyword": "이문아이파크자이관리비",
-   "volume": 20,
+   "volume": 15,
    "comp": "중간",
    "entity": "이문아이파크자이",
    "entity_id": "A10020344",
@@ -7508,7 +7508,7 @@
   },
   {
    "keyword": "관리비부과대행",
-   "volume": 60,
+   "volume": 70,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7556,7 +7556,7 @@
   },
   {
    "keyword": "관리비내역",
-   "volume": 30,
+   "volume": 40,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7664,7 +7664,7 @@
   },
   {
    "keyword": "관리비명세서",
-   "volume": 100,
+   "volume": 90,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
