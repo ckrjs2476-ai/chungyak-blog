@@ -1,13 +1,1 @@
-[
- {"name": "js-daeyeon-dong-jeonse-1202-card",
-  "card": {"blog": "jeonse", "layout": "points",
-   "title": "대연동 아파트 전세는 84㎡ 기준 얼마입니까?",
-   "answer": "보증금 4억 5,000만 원, 전세가율 60.6%로 남구 여섯 동 중 가장 낮습니다",
-   "points": [{"label": "대연동 84㎡ 전세", "value": "4억 5,000만 원"},
-              {"label": "대연동 전세가율", "value": "60.6%"},
-              {"label": "문현동 전세가율", "value": "73.9%"},
-              {"label": "남구 최근 석 달 보증금 변화", "value": "+18.2%"}],
-   "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-11-27"}},
- {"name": "js-26290-dong-1202", "chart": {"type": "jeonse_dong", "lawd": "26290", "highlight": "대연동"}},
- {"name": "js-26290-rt-form-1202", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "부산"], "wait": 2}, {"pick": ["#srhSggCd", "남구"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
-]
+[]
