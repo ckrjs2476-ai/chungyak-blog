@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-safetycost-tax-probe-2026-11-25",
-  "ok": true,
-  "status": 200,
-  "title": "조세특례제한법 시행규칙 > 법령 > 본문 | 국가법령정보센터",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 53996,
-  "url": "https://www.law.go.kr/법령/조세특례제한법시행규칙/제12조",
-  "at": "2026-11-25 08:53"
- },
- {
-  "name": "dr-safetycost-ctadec-probe-2026-11-25",
-  "ok": true,
-  "status": 200,
-  "title": "건설기술 진흥법 시행령 > 법령 > 본문 | 국가법령정보센터",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 32374,
-  "url": "https://www.law.go.kr/법령/건설기술진흥법시행령",
-  "at": "2026-11-25 08:53"
- },
- {
   "name": "dr-drone-safety-cost-construction-2026-card",
   "ok": true,
   "card": {
@@ -5775,5 +5749,56 @@
   "bytes": 19354,
   "url": "pages/calculator.md",
   "at": "2026-12-02 09:52"
+ },
+ {
+  "name": "gw-11410-dmc-raemian-e-pyeonhan-chart",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "11410",
+   "code": "A12013003"
+  },
+  "size": [
+   760,
+   420
+  ],
+  "bytes": 16178,
+  "at": "2026-12-02 11:29"
+ },
+ {
+  "name": "gw-dmc-raemian-e-pyeonhan-sesang-management-fee-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "DMC래미안e편한세상 관리비는 한 달 얼마였나요?",
+   "answer": "2026년 8월 세대 평균 30만 6,139원, 승강기유지비 ㎡당 93원이 서대문구 37곳 중 가장 높았어요",
+   "points": [
+    {
+     "label": "세대 평균",
+     "value": "30만 6,139원"
+    },
+    {
+     "label": "㎡당 합계",
+     "value": "2,781원 (35곳 중 14위)"
+    },
+    {
+     "label": "승강기유지비",
+     "value": "㎡당 93원 (중앙값 28원)"
+    },
+    {
+     "label": "공용관리비",
+     "value": "㎡당 1,034원 (중앙값 대비 -12.0%)"
+    }
+   ],
+   "source": "K-apt 2026년 8월 부과분",
+   "date": "2026-10-19"
+  },
+  "size": [
+   760,
+   516
+  ],
+  "bytes": 39904,
+  "at": "2026-12-02 11:29"
  }
 ]
