@@ -4,6 +4,7 @@
 
 블로그: https://drone-note.blogspot.com/ · 하루 3편(오전 08:41·오후 14:13·저녁 20:13, 간격 5시간 이상, 사용자 결정 11/25) · 말투는 해요체.
 목표: 애드센스 승인, 구글 검색 상위, AI 검색(구글 AI 개요·ChatGPT·Perplexity) 인용. 2026-12-31까지 홍보 없이 정보글만.
+최종 목표(사용자 2026-12-02): 드론 교육 관련 키워드 상위 노출(운영자가 교육 사업 준비 중). 역할 나누기 — 같은 운영자(차건, 서울·경기 드론학원 7년)의 '드론시작' 사이트(공개 전)가 자격증·학원·입문 교육의 대표 글을 맡고, 이 블로그는 규정·산업·직업·소식으로 '드론을 왜·어디서 쓰고 무엇을 지켜야 하는지'를 맡아 교육 수요의 앞단(비행승인·신고·직업·비용 규정)을 넓힌다. 드론시작의 대표 주제(자격증 4종, 1~4종 구분, 필기시험, 조작법, 용어, 연습장, 학원 고르기)는 이 블로그에서 같은 질문으로 쓰지 않는다(두 사이트가 서로 순위를 깎음). 드론시작이 공개되면 겹치는 글에서 그 대표 글로 링크한다.
 
 ## 0. 먼저 읽기
 rules/adsense_approval.md, rules/adsense_rejection_top.md, rules/writing_rules.md(말투 부분), rules/seo_guide.md(4·5·12·13장), rules/capture_guide.md(4·6·7장), blogs/drone/data/plan.md, blogs/drone/data/keywords.md, blogs/drone/data/published.json.
