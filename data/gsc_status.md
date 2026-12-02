@@ -179,3 +179,10 @@
   - 드론 3: drone-diy-build-registration-2026, drone-indoor-flight-approval-2026, drone-japan-drone-job-2026
   - 남은 미요청(대략): 공모주 13·전세 33·청약 49·드론 16(+guide 페이지)·관리비 40
   - 다음 실행 12-02 20:25: 공모주(ipo-week-2026-11-30 먼저, 비공개 topic 글 제외) → 전세 → 청약 → 드론 → 관리비
+
+- 12-02 저녁(20:25~20:45) 7건 요청, 8번째(청약 sejong-smartcity-l-sujain-bunyangga)에서 '오류 발생(나중에 다시 시도)' → 그날 중단(같은 날 써먹AI 14:23 2건 포함 계정 합계 9건)
+  - 공모주 3: ipo-week-2026-11-30, enki-whitehat-ipo-2026-12, kmf-ipo-2026-11
+  - 전세 3: busan-nam-gu-daeyeon-dong-jeonse-2026-12, gwangmyeong-si-jeonse-dong-ratio-2026-12, seoul-dobong-gu-jeonse-complex-ratio
+  - 청약 1: junghwa-raon-private-centro-score-2026
+  - 남은 미요청(대략): 공모주 17·전세 41·청약 59·드론 25·관리비 51
+  - 다음 실행 12-03 20:25: 청약(sejong-smartcity-l-sujain-bunyangga 먼저) → 드론 → 관리비 → 공모주 → 전세
