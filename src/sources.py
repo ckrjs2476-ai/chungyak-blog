@@ -22,6 +22,7 @@ OFFICIAL_HOSTS = {
     "kiast.or.kr",          # 항공안전기술원
     "droneportal.or.kr",    # 드론산업 정보포털(항공안전기술원)
     "kosis.kr",             # 국가통계포털
+    "kotsa.or.kr",          # 한국교통안전공단(드론 자격시험·교육기관 지정, 2026-12-02 교육 주제)
 }
 SOURCE_RE = re.compile(r"^출처\s*[:：]")
 LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")

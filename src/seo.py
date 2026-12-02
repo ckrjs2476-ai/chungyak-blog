@@ -326,10 +326,21 @@ def _drone_real_queries() -> set[str]:
     for it in items:
         if not isinstance(it, dict) or it.get("excluded"):
             continue
-        for k in [it.get("kw", "")] + list(it.get("google_suggest") or []):
+        for k in [it.get("kw", "")] + list(it.get("google_suggest") or []) + list(it.get("naver_suggest") or []):
             k = re.sub(r"[^가-힣A-Za-z0-9]", "", str(k))
             if len(k) >= 4 and k != "드론":
                 out.add(k)
+    # 공식 사이트 FAQ 질문(국토부·교통안전공단·드론원스톱 등, 2026-12-02): 민원으로 실제 들어온 질문. 출처가 공식 도메인인 것만.
+    try:
+        from sources import is_official
+        faq = json.loads((ROOT / "blogs" / "drone" / "data" / "faq_questions.json").read_text("utf-8"))
+        for it in faq:
+            if is_official(str(it.get("url", ""))):
+                k = re.sub(r"[^가-힣A-Za-z0-9]", "", str(it.get("q", "")))
+                if len(k) >= 6:
+                    out.add(k)
+    except Exception:  # noqa: BLE001
+        pass
     return out
 
 

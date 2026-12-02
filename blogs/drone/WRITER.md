@@ -3,8 +3,8 @@
 > **읽을 규칙 (2026-10-30, 토큰 절약 — 가장 먼저 지킨다)**: rules/ 폴더는 `rules/brief_common.md` 하나만 읽는다. 이 파일이나 예약 작업 지시문이 rules/○○.md(adsense_approval, adsense_rejection_top, writing_rules, seo_guide, ranking_growth, keyword_rules, keyword_ladder, precheck, unique_value, reviewer, blog_portfolio, capture_guide)를 가리켜도 열지 않고 brief_common.md의 같은 내용을 따른다. 예외: 검수 메시지가 가리키는 내용을 요약으로 이해할 수 없을 때 그 절만, 캡처 레시피는 capture_guide.md 3장 표의 이 블로그 줄만.
 
 블로그: https://drone-note.blogspot.com/ · 하루 3편(오전 08:41·오후 14:13·저녁 20:13, 간격 5시간 이상, 사용자 결정 11/25) · 말투는 해요체.
-목표: 애드센스 승인, 구글 검색 상위, AI 검색(구글 AI 개요·ChatGPT·Perplexity) 인용. 2026-12-31까지 홍보 없이 정보글만.
-최종 목표(사용자 2026-12-02): 드론 교육 관련 키워드 상위 노출(운영자가 교육 사업 준비 중). 역할 나누기 — 같은 운영자(차건, 서울·경기 드론학원 7년)의 '드론시작' 사이트(공개 전)가 자격증·학원·입문 교육의 대표 글을 맡고, 이 블로그는 규정·산업·직업·소식으로 '드론을 왜·어디서 쓰고 무엇을 지켜야 하는지'를 맡아 교육 수요의 앞단(비행승인·신고·직업·비용 규정)을 넓힌다. 드론시작의 대표 주제(자격증 4종, 1~4종 구분, 필기시험, 조작법, 용어, 연습장, 학원 고르기)는 이 블로그에서 같은 질문으로 쓰지 않는다(두 사이트가 서로 순위를 깎음). 드론시작이 공개되면 겹치는 글에서 그 대표 글로 링크한다.
+목표: 애드센스 승인, 구글 검색 상위, AI 검색(구글 AI 개요·ChatGPT·Perplexity) 인용. 홍보 없이 정보글만(교육 글도 수강 권유·학원 추천 금지, 검수가 막음).
+최종 목표(사용자 2026-12-02): 드론 교육 관련 키워드 상위 노출(운영자 차건, 서울·경기 드론학원 7년, 교육 사업 준비 중). 2026-12-02부터 자격증·교육 주제 금지 해제 — type: edu, 라벨 '드론 교육'. 하루 3편 중 1편 이상은 교육 질문으로 쓴다(교육 후보가 남아 있는 동안). 처음에는 경쟁 '높음' 대표어(드론자격증·드론학원 단독) 대신 구체적인 질문(비용·기간·나이·필기·실기·국비 조건·종별 차이·취업)부터. '드론시작' 사이트(공개 전)가 열리면 같은 질문은 한쪽만 쓰고 서로 링크한다.
 
 ## 0. 먼저 읽기
 rules/adsense_approval.md, rules/adsense_rejection_top.md, rules/writing_rules.md(말투 부분), rules/seo_guide.md(4·5·12·13장), rules/capture_guide.md(4·6·7장), blogs/drone/data/plan.md, blogs/drone/data/keywords.md, blogs/drone/data/published.json.
@@ -13,7 +13,7 @@ rules/adsense_approval.md, rules/adsense_rejection_top.md, rules/writing_rules.m
 - plan.md 후보 중 아직 안 쓴 것(published.json의 keyword와 비교) 위에서부터. 직전 글과 같은 type이면 다음 후보로.
 - 후보를 다 썼으면 keywords.md에서 '제외'가 아니고 네이버 월 20~400, 아직 안 쓴 키워드를 고른다. 이미 쓴 글과 같은 질문이면 안 된다(겹침 금지).
 - (2026-11-18) 약한 키워드부터: blogs/drone/data/keywords.json에서 excluded가 아니고 naver_month 20~400, comp '낮음' 먼저 → '중간', google_suggest가 있는 것(실제 검색어)을 우선한다. 같은 조건이면 검색량이 작은 것부터. naver_month가 비어 있으면(수집 실패) plan.md 순서를 따르고 보고에 적는다. 고른 키워드의 naver_month·comp를 커밋 메시지에 적는다.
-- 쓰지 않는 것(2026-12-31까지): 자격증 필기·실기·종류별 취득·비용·국비/국가 지원·학원 비교. 검수가 막는다.
+- 교육 글(edu) 질문 고르기(2026-12-02): keywords.json에서 edu=true 행의 kw·google_suggest·naver_suggest(네이버 자동완성)와 공식 FAQ(국토교통부·한국교통안전공단 kotsa.or.kr·드론원스톱 drone.onestop.go.kr의 자주 묻는 질문)에서 실제 질문을 고른다. 공식 FAQ에서 가져온 질문은 blogs/drone/data/faq_questions.json에 {"q": "질문 원문", "url": "FAQ 주소", "checked": "YYYY-MM-DD"}로 먼저 적는다(검수가 실제 질문으로 인정, 공식 도메인만). 지어낸 질문 금지. 첫 문단에 그 질문의 답을 숫자로(비용→원, 기간→일·시간, 나이→만 ○세, 종류→1~4종, 국비→지원 대상·자부담, 합격→점) — 검수가 막는다. 숫자는 공식 자료에서 확인한 것만(학원마다 다른 수강료는 '기관마다 다름'으로, 평균을 지어내지 않음).
 - 사용자의 다른 드론 블로그(다른 프로젝트)와 같은 키워드를 쓰더라도 내용·구성·표는 완전히 다르게 쓴다. 다른 사이트 글을 보고 쓰지 않는다.
 
 ## 2. 조사와 출처 노트 (필수)
@@ -24,11 +24,11 @@ rules/adsense_approval.md, rules/adsense_rejection_top.md, rules/writing_rules.m
 ## 3. 머리말
 ```
 ---
-type: rule            # basic | rule | job | news
+type: rule            # basic | rule | job | news | edu
 title: "드론 기체신고 대상, 250g 넘으면 …"   # 키워드 첫 단어를 앞 25자 안에, 60자 이하
 slug: "drone-registration-weight-2026"
 description: "50~160자, 검색 결과에 나올 요약"
-labels: [드론 규정]   # type에 맞는 라벨 1개(+필요하면 1개 더): 드론 기초·드론 규정·드론 직업·드론 소식
+labels: [드론 규정]   # type에 맞는 라벨 1개(+필요하면 1개 더): 드론 기초·드론 규정·드론 직업·드론 소식·드론 교육
 keyword: "드론 기체신고 대상"
 answer: "이 글의 한 줄 답(20~120자). 글 맨 위 상자로 나간다"
 opening: A            # A~D, 직전 글과 다르게

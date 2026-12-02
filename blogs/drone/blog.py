@@ -22,13 +22,13 @@ DONE = HERE / "posts" / "published"
 PUBLISHED = DATA / "published.json"
 
 REGION_LABELS: list[str] = []
-TYPE_LABELS = ["드론 기초", "드론 규정", "드론 직업", "드론 소식"]
+TYPE_LABELS = ["드론 기초", "드론 규정", "드론 직업", "드론 소식", "드론 교육"]
 ALLOWED_LABELS = set(TYPE_LABELS)
-TYPES = ("basic", "rule", "job", "news")
-TYPE_LABEL = {"basic": "드론 기초", "rule": "드론 규정", "job": "드론 직업", "news": "드론 소식"}
+TYPES = ("basic", "rule", "job", "news", "edu")
+TYPE_LABEL = {"basic": "드론 기초", "rule": "드론 규정", "job": "드론 직업", "news": "드론 소식", "edu": "드론 교육"}
 ANGLES = ("방법", "비교", "기준", "변화", "현장", "오해")
-# 2026-12-31까지 쓰지 않는 주제(사용자 결정): 자격증 취득 관련
-BANNED_TOPICS = re.compile(r"(필기|실기|자격증\s*(종류|비용|취득|시험|난이도)|국비|국가\s*지원|내일배움|교육비|응시료|합격률)")
+# 2026-12-02 사용자 결정: 자격증·교육 주제 금지 해제(교육 키워드 상위 노출이 최종 목표). 대신 홍보·권유는 계속 막는다.
+PROMO = re.compile(r"(수강\s*신청|지금\s*바로\s*신청|상담\s*문의|등록\s*하세요|할인\s*이벤트|추천\s*학원|최고의\s*학원)")
 OFFICIAL = ("molit.go.kr", "law.go.kr", "onestop.go.kr", "kotsa.or.kr", "kadis.or.kr", "work24.go.kr",
             "kosis.kr", "korea.kr", "gov.kr", "go.kr", "or.kr")
 MIN_CHARS = 1600
@@ -84,8 +84,8 @@ def check_text(meta: dict, body: str, recent: list[dict] | None = None) -> list[
         errs.append(f"type {typ}의 라벨 '{TYPE_LABEL[typ]}'이 없습니다.")
     if not 1 <= len(labels) <= 2:
         errs.append("라벨은 1~2개입니다.")
-    if BANNED_TOPICS.search(str(meta.get("title", "")) + " " + str(meta.get("keyword", ""))):
-        errs.append("자격증 취득 관련 주제(필기·실기·비용·국비 등)는 2026-12-31까지 쓰지 않습니다.")
+    if PROMO.search(str(meta.get("title", "")) + " " + body):
+        errs.append("교육 글도 정보글입니다. 수강 권유·학원 추천·상담 유도 문구는 쓰지 않습니다.")
     title, kw = str(meta.get("title", "")), str(meta.get("keyword", ""))
     if kw and kw.split()[0] not in title[:TITLE_WITHIN]:
         errs.append(f"제목 앞 {TITLE_WITHIN}자 안에 키워드 첫 단어('{kw.split()[0]}')가 없습니다.")
