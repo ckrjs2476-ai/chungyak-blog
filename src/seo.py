@@ -335,7 +335,7 @@ def _drone_real_queries() -> set[str]:
         import importlib.util as _u
         src = (ROOT / "tools" / "kw_drone.py").read_text("utf-8")
         seeds = re.search(r"SEEDS = \[(.*?)\]", src, re.S).group(1)
-        out -= {re.sub(r"[^가-힣A-Za-z0-9]", "", x) for x in re.findall(r'"([^"]+)"', seeds)}
+        out -= {k for k in (re.sub(r"[^가-힣A-Za-z0-9]", "", x) for x in re.findall(r'"([^"]+)"', seeds)) if len(k) <= 6}
     except Exception:  # noqa: BLE001
         pass
     # 공식 사이트 FAQ 질문(국토부·교통안전공단·드론원스톱 등, 2026-12-02): 민원으로 실제 들어온 질문. 출처가 공식 도메인인 것만.
