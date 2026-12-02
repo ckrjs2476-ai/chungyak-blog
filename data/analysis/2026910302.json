@@ -35,5 +35,36 @@
  ],
  "general_total": 2,
  "special_total": 0,
- "special_share_pct": 0
+ "special_share_pct": 0,
+ "competition": {
+  "types": [
+   {
+    "ty": "66.8113",
+    "supply": 1,
+    "closed_at": "None순위 None",
+    "rate": 121.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "68.9883",
+    "supply": 1,
+    "closed_at": "None순위 None",
+    "rate": 169.0,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 290,
+  "rank1_req": 0,
+  "supply_total": 2,
+  "final_shortfall_total": 0,
+  "closed_types": 2,
+  "rank1_closed_types": 0,
+  "type_count": 2,
+  "rank1_avg_rate": 0.0,
+  "best": {
+   "ty": "68.9883",
+   "rate": 169.0,
+   "stage": "None순위 None"
+  }
+ }
 }

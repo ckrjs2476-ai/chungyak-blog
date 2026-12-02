@@ -2,18 +2,22 @@
  "lawd": "52113",
  "name": "전북특별자치도 전주시 덕진구",
  "months": 12,
- "updated": "2026-12-01",
- "trade_count": 3527,
+ "updated": "2026-12-02",
+ "trade_count": 3536,
  "cancel_count": 164,
- "n84": 1325,
- "median84": 41700,
+ "n84": 1326,
+ "median84": 41650,
  "p25_84": 24500,
  "p75_84": 56000,
- "median84_pyeong_excl": 1622,
+ "median84_pyeong_excl": 1620,
  "new_n84": 73,
  "new_median84": 55000,
  "new_build_years": 5,
  "umd84": {
+  "인후동1가": {
+   "n": 131,
+   "median": 25400
+  },
   "만성동": {
    "n": 143,
    "median": 53800
@@ -29,10 +33,6 @@
   "호성동1가": {
    "n": 63,
    "median": 17800
-  },
-  "인후동1가": {
-   "n": 130,
-   "median": 25300
   },
   "우아동3가": {
    "n": 75,
@@ -140,15 +140,21 @@
   },
   {
    "month": "2026-11",
-   "count": 233,
-   "n84": 84,
+   "count": 239,
+   "n84": 85,
    "median84": 38000
+  },
+  {
+   "month": "2026-12",
+   "count": 3,
+   "n84": 0,
+   "median84": null
   }
  ],
  "top_apts": [
   {
    "name": "송천동2가 송천주공",
-   "count": 117,
+   "count": 118,
    "median84": 28150,
    "built": 1998
   },

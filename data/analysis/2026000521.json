@@ -71,6 +71,51 @@
   "노부모 부양": 30,
   "기관추천": 42
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "84.98A",
+    "supply": 106,
+    "closed_at": "1순위 해당지역",
+    "rate": 24.74,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.98B",
+    "supply": 167,
+    "closed_at": "1순위 해당지역",
+    "rate": 2.31,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "102.77",
+    "supply": 407,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 327
+   },
+   {
+    "ty": "118.74",
+    "supply": 191,
+    "closed_at": "1순위 해당지역",
+    "rate": 6.57,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 4723,
+  "rank1_req": 4723,
+  "supply_total": 871,
+  "final_shortfall_total": 327,
+  "closed_types": 3,
+  "rank1_closed_types": 3,
+  "type_count": 4,
+  "rank1_avg_rate": 5.42,
+  "best": {
+   "ty": "84.98A",
+   "rate": 24.74,
+   "stage": "1순위 해당지역"
+  }
+ },
  "region_price": {
   "scope": "천안시",
   "supply_kind": "민영",
@@ -119,12 +164,29 @@
   "peer_avg_rate": 0.8,
   "peer_max_rate": 3.22
  },
+ "region_competition": {
+  "scope": "천안시",
+  "peer_count": 8,
+  "peers": [
+   "백석시그니처자이 1단지",
+   "백석시그니처자이 2단지",
+   "업성 푸르지오 레이크시티 2단지",
+   "천안 아이파크 시티 1단지(2회차)",
+   "천안 아이파크 시티 3단지",
+   "두정역 푸르지오 그랑피크",
+   "천안 아이파크 시티 4단지",
+   "천안 아이파크 시티 2단지(2회차)"
+  ],
+  "peer_avg_rate": 0.8,
+  "rank": 1,
+  "of": 9
+ },
  "market": {
   "region": "충청남도 천안시 서북구",
   "lawd": "44133",
   "months": 12,
-  "updated": "2026-12-01",
-  "n84": 1575,
+  "updated": "2026-12-02",
+  "n84": 1579,
   "median84": 31000,
   "p25_84": 22000,
   "p75_84": 45000,

@@ -61,6 +61,44 @@
   "노부모 부양": 4,
   "기관추천": 11
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "59.8728",
+    "supply": 7,
+    "closed_at": "1순위 해당지역",
+    "rate": 15.86,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "71.9348",
+    "supply": 21,
+    "closed_at": "1순위 해당지역",
+    "rate": 3.48,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.9614",
+    "supply": 13,
+    "closed_at": "1순위 해당지역",
+    "rate": 4.15,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 579,
+  "rank1_req": 579,
+  "supply_total": 41,
+  "final_shortfall_total": 0,
+  "closed_types": 3,
+  "rank1_closed_types": 3,
+  "type_count": 3,
+  "rank1_avg_rate": 14.12,
+  "best": {
+   "ty": "59.8728",
+   "rate": 15.86,
+   "stage": "1순위 해당지역"
+  }
+ },
  "region_price": {
   "scope": "경기",
   "supply_kind": "민영",
@@ -87,6 +125,23 @@
   "peer_count": 37,
   "peer_avg_rate": 4.58,
   "peer_max_rate": 51.75
+ },
+ "region_competition": {
+  "scope": "경기",
+  "peer_count": 37,
+  "peers": [
+   "더샵 분당하이스트",
+   "평택 고덕 우미 린 프레스티지(Abc-36BL)",
+   "북오산자이 드포레",
+   "고덕국제신도시 수자인하우스디",
+   "양주 회천지구 A-8BL 로제비앙 엘가",
+   "이천 휴먼빌 클래스원",
+   "의왕역 SK VIEW",
+   "남양주 진접 서한이다음(S1BL)"
+  ],
+  "peer_avg_rate": 4.58,
+  "rank": 4,
+  "of": 38
  },
  "market": {
   "region": "경기도 고양시 덕양구",

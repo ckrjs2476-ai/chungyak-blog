@@ -111,6 +111,79 @@
   "노부모 부양": 1,
   "기관추천": 3
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "66.8577A",
+    "supply": 1,
+    "closed_at": "1순위 해당지역",
+    "rate": 3.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "66.8147B",
+    "supply": 1,
+    "closed_at": "1순위 해당지역",
+    "rate": 1.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.8557A",
+    "supply": 9,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 7
+   },
+   {
+    "ty": "84.8862B",
+    "supply": 1,
+    "closed_at": "1순위 해당지역",
+    "rate": 1.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.7406C",
+    "supply": 26,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 19
+   },
+   {
+    "ty": "84.9311D",
+    "supply": 10,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 7
+   },
+   {
+    "ty": "110.6731A",
+    "supply": 61,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 59
+   },
+   {
+    "ty": "110.8802B",
+    "supply": 11,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 10
+   }
+  ],
+  "req_total": 23,
+  "rank1_req": 23,
+  "supply_total": 120,
+  "final_shortfall_total": 102,
+  "closed_types": 3,
+  "rank1_closed_types": 3,
+  "type_count": 8,
+  "rank1_avg_rate": 0.19,
+  "best": {
+   "ty": "66.8577A",
+   "rate": 3.0,
+   "stage": "1순위 해당지역"
+  }
+ },
  "region_price": {
   "scope": "전남",
   "supply_kind": "민영",
@@ -131,5 +204,16 @@
   "peer_count": 2,
   "peer_avg_rate": 0.52,
   "peer_max_rate": 1.03
+ },
+ "region_competition": {
+  "scope": "전남",
+  "peer_count": 2,
+  "peers": [
+   "호반써밋 첨단3지구(A8BL)",
+   "진도 승원팰리체 더 테라스"
+  ],
+  "peer_avg_rate": 0.52,
+  "rank": 2,
+  "of": 3
  }
 }

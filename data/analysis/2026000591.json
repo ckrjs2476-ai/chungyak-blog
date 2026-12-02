@@ -100,6 +100,72 @@
   "다자녀": 4,
   "기관추천": 4
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "59.9906A",
+    "supply": 4,
+    "closed_at": "1순위 기타지역",
+    "rate": 3.5,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "59.2735B",
+    "supply": 9,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 1
+   },
+   {
+    "ty": "59.2599C",
+    "supply": 2,
+    "closed_at": "1순위 기타지역",
+    "rate": 1.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "59.1615D",
+    "supply": 1,
+    "closed_at": "1순위 기타지역",
+    "rate": 3.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.5869A",
+    "supply": 9,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 8
+   },
+   {
+    "ty": "84.6433B",
+    "supply": 9,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 6
+   },
+   {
+    "ty": "84.9848C",
+    "supply": 1,
+    "closed_at": "1순위 해당지역",
+    "rate": 1.0,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 27,
+  "rank1_req": 27,
+  "supply_total": 35,
+  "final_shortfall_total": 15,
+  "closed_types": 4,
+  "rank1_closed_types": 4,
+  "type_count": 7,
+  "rank1_avg_rate": 0.77,
+  "best": {
+   "ty": "59.9906A",
+   "rate": 3.5,
+   "stage": "1순위 기타지역"
+  }
+ },
  "region_price": {
   "scope": "부천시",
   "supply_kind": "민영",
@@ -143,11 +209,23 @@
   "peer_avg_rate": 1.39,
   "peer_max_rate": 1.92
  },
+ "region_competition": {
+  "scope": "부천시",
+  "peer_count": 3,
+  "peers": [
+   "중동역 다채로움 더원",
+   "상동역 롯데캐슬 시그니처",
+   "두산위브더제니스 부천"
+  ],
+  "peer_avg_rate": 1.39,
+  "rank": 3,
+  "of": 4
+ },
  "market": {
   "region": "경기도 부천시 소사구",
   "lawd": "41194",
   "months": 12,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "n84": 669,
   "median84": 59700,
   "p25_84": 53200,

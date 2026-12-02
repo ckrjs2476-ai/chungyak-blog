@@ -71,6 +71,46 @@
   "노부모 부양": 3,
   "기관추천": 7
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "59.9795A",
+    "supply": 38,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 30
+   },
+   {
+    "ty": "59.9795B",
+    "supply": 16,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 14
+   },
+   {
+    "ty": "74.9946",
+    "supply": 56,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 54
+   },
+   {
+    "ty": "84.9796B",
+    "supply": 20,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 12
+   }
+  ],
+  "req_total": 20,
+  "rank1_req": 20,
+  "supply_total": 130,
+  "final_shortfall_total": 110,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 4,
+  "rank1_avg_rate": 0.15
+ },
  "region_price": {
   "scope": "연제구",
   "supply_kind": "민영",
@@ -112,5 +152,16 @@
   "peer_count": 2,
   "peer_avg_rate": 0.91,
   "peer_max_rate": 1.63
+ },
+ "region_competition": {
+  "scope": "연제구",
+  "peer_count": 2,
+  "peers": [
+   "연제갤러리자이",
+   "연산 센텀 월드메르디앙"
+  ],
+  "peer_avg_rate": 0.91,
+  "rank": 3,
+  "of": 3
  }
 }

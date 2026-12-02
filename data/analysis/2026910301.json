@@ -38,26 +38,57 @@
  "special_share_pct": 0,
  "price_84_min": 63050,
  "price_84_max": 65460,
+ "competition": {
+  "types": [
+   {
+    "ty": "84.98A",
+    "supply": 2,
+    "closed_at": "None순위 None",
+    "rate": 3.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.99C",
+    "supply": 1,
+    "closed_at": "None순위 None",
+    "rate": 1.0,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 7,
+  "rank1_req": 0,
+  "supply_total": 3,
+  "final_shortfall_total": 0,
+  "closed_types": 2,
+  "rank1_closed_types": 0,
+  "type_count": 2,
+  "rank1_avg_rate": 0.0,
+  "best": {
+   "ty": "84.98A",
+   "rate": 3.0,
+   "stage": "None순위 None"
+  }
+ },
  "market": {
   "region": "경기도 이천시",
   "lawd": "41500",
   "months": 12,
-  "updated": "2026-12-01",
-  "n84": 704,
+  "updated": "2026-12-02",
+  "n84": 706,
   "median84": 31500,
   "p25_84": 21000,
   "p75_84": 37500,
-  "new_n84": 153,
+  "new_n84": 154,
   "new_median84": 42000,
   "new_build_years": 5,
   "umd": "안흥동",
-  "umd_n84": 70,
-  "umd_median84": 42100,
+  "umd_n84": 71,
+  "umd_median84": 42200,
   "diff_vs_median84": 33960,
   "diff_pct_vs_median84": 108,
   "diff_vs_new_median84": 23460,
   "diff_pct_vs_new_median84": 56,
-  "diff_vs_umd_median84": 23360,
+  "diff_vs_umd_median84": 23260,
   "diff_pct_vs_umd_median84": 55
  }
 }

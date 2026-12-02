@@ -61,6 +61,39 @@
   "노부모 부양": 9,
   "기관추천": 27
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "84.9076A",
+    "supply": 103,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 92
+   },
+   {
+    "ty": "84.9589B",
+    "supply": 28,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 27
+   },
+   {
+    "ty": "84.9022C",
+    "supply": 48,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 46
+   }
+  ],
+  "req_total": 14,
+  "rank1_req": 14,
+  "supply_total": 179,
+  "final_shortfall_total": 165,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 3,
+  "rank1_avg_rate": 0.08
+ },
  "region_price": {
   "scope": "전북",
   "supply_kind": "국민",
@@ -81,5 +114,17 @@
   "peer_count": 2,
   "peer_avg_rate": 1.48,
   "peer_max_rate": 2.91
+ },
+ "region_competition": {
+  "scope": "전북",
+  "peer_count": 3,
+  "peers": [
+   "군산 세경아파트 우선분양전환 후 잔여세대 ",
+   "익산 부송에코르 10년 공공임대주택",
+   "고창 데시앙 3블록(공공분양)"
+  ],
+  "peer_avg_rate": 1.03,
+  "rank": 3,
+  "of": 4
  }
 }
