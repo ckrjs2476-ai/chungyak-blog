@@ -1,0 +1,74 @@
+{
+ "corp_code": "02057525",
+ "corp_name": "비엔케이제4호기업인수목적",
+ "rcept_no": "20261202000422",
+ "rcept_dt": "20261202",
+ "report_nm": "증권신고서(지분증권)",
+ "corp_cls": "E",
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000422",
+ "subscription": "2027년 01월 11일 ~ 2027년 01월 12일",
+ "payment_date": "2027년 01월 14일",
+ "notice_date": "2027년 01월 11일",
+ "allot_date": "2027년 01월 14일",
+ "stock_kind": "보통주",
+ "shares": 7500000,
+ "face_value": 100,
+ "price": 2000,
+ "total": 15000000000,
+ "method": "일반공모",
+ "underwriters": [
+  {
+   "name": "BNK투자증권",
+   "shares": 7500000,
+   "amount": 15000000000,
+   "fee": 450000000,
+   "how": "총액인수"
+  }
+ ],
+ "fund_uses": [
+  {
+   "use": "공모예치자금",
+   "amount": 15000000000,
+   "share_pct": 100.0,
+   "amount_eok": 150.0
+  }
+ ],
+ "fund_total": 15000000000,
+ "sellers": [],
+ "sell_shares": null,
+ "company": {
+  "corp_name": "비엔케이제4호기업인수목적 주식회사",
+  "ceo_nm": "홍영만",
+  "induty_code": "66199",
+  "est_dt": "20261012",
+  "hm_url": "bnkspac.com/",
+  "adres": "서울특별시 영등포구 국제금융로2길 24 (여의도동, BNK금융타워)"
+ },
+ "raw_groups": [
+  "일반사항",
+  "증권의종류",
+  "인수인정보",
+  "자금의사용목적",
+  "매출인에관한사항",
+  "일반청약자환매청구권"
+ ],
+ "is_spac": true,
+ "price_confirmed": false,
+ "correction_requested": false,
+ "lead_underwriter": "BNK투자증권",
+ "underwriting_fee_pct": 3.0,
+ "total_eok": 150.0,
+ "fund_matches_total": true,
+ "fund_uses_unreliable": false,
+ "company_age_years": 0,
+ "top_fund_use": {
+  "use": "공모예치자금",
+  "amount": 15000000000,
+  "share_pct": 100.0,
+  "amount_eok": 150.0
+ },
+ "compare_median_total": 29500000000,
+ "compare_count": 19,
+ "median_fee_pct": 3.91,
+ "compare_median_total_eok": 295.0
+}
