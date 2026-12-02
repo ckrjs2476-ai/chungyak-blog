@@ -116,6 +116,21 @@
    "stage": "1순위 해당지역"
   }
  },
+ "score": {
+  "min": {
+   "score": 0,
+   "ty": "59.9445A",
+   "reside": "기타지역"
+  },
+  "type_min": {
+   "59.9445A": 0
+  },
+  "avg_min": 16.5,
+  "max": {
+   "score": 59,
+   "ty": "59.9445A"
+  }
+ },
  "region_price": {
   "scope": "부산",
   "supply_kind": "민영",
@@ -159,5 +174,18 @@
   "peer_avg_rate": 4.27,
   "rank": 5,
   "of": 13
+ },
+ "region_score": {
+  "scope": "부산",
+  "peer_count": 5,
+  "peers": [
+   "더샵 트리센트",
+   "두산위브더제니스 대연",
+   "연제갤러리자이",
+   "연산 센텀 월드메르디앙",
+   "더샵 트리센트(조합원 자격상실 세대분)"
+  ],
+  "peer_avg_min": 0.0,
+  "diff": 0.0
  }
 }

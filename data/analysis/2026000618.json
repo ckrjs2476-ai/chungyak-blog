@@ -1,0 +1,138 @@
+{
+ "no": "2026000618",
+ "name": "의왕역 한신더휴(조합원 취소분)",
+ "kind": "apt",
+ "region": "경기",
+ "notice_date": "2026-12-02",
+ "rank1_date": "2026-12-15",
+ "city": "의왕시",
+ "supply_kind": "민영",
+ "winner_date": "2026-12-23",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": true,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+ "households": 16,
+ "types": [
+  {
+   "ty": "49.9881",
+   "size": 49,
+   "price": 55700,
+   "area_m2": 70.2764,
+   "general": 1,
+   "special": 2,
+   "pyeong_price": 2620,
+   "special_share_pct": 67
+  },
+  {
+   "ty": "59.9942A",
+   "size": 59,
+   "price": 73500,
+   "area_m2": 84.0902,
+   "general": 2,
+   "special": 2,
+   "pyeong_price": 2889,
+   "special_share_pct": 50
+  },
+  {
+   "ty": "74.993",
+   "size": 74,
+   "price": 86200,
+   "area_m2": 104.2502,
+   "general": 2,
+   "special": 1,
+   "pyeong_price": 2733,
+   "special_share_pct": 33
+  },
+  {
+   "ty": "84.9956A",
+   "size": 84,
+   "price": 96200,
+   "area_m2": 118.1551,
+   "general": 5,
+   "special": 1,
+   "pyeong_price": 2692,
+   "special_share_pct": 17
+  }
+ ],
+ "general_total": 10,
+ "special_total": 6,
+ "special_share_pct": 38,
+ "pyeong_min": 2620,
+ "pyeong_max": 2889,
+ "pyeong_avg": 2735,
+ "price_84_min": 96200,
+ "price_84_max": 96200,
+ "special_kinds": {
+  "신혼부부": 1,
+  "생애최초": 1,
+  "신생아": 1,
+  "다자녀": 1,
+  "노부모 부양": 1,
+  "기관추천": 1
+ },
+ "region_price": {
+  "scope": "의왕시",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 2,
+  "peers": [
+   "의왕역 SK VIEW",
+   "의왕역 한신더휴"
+  ],
+  "peer_avg_pyeong": 2976,
+  "diff": -241,
+  "diff_pct": -8,
+  "rank": 2,
+  "of": 3
+ },
+ "region_price_wide": {
+  "scope": "경기",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 40,
+  "peers": [
+   "더샵 분당하이스트",
+   "평택 고덕 우미 린 프레스티지(Abc-36BL)",
+   "북오산자이 드포레",
+   "고덕국제신도시 수자인하우스디",
+   "양주 회천지구 A-8BL 로제비앙 엘가",
+   "이천 휴먼빌 클래스원",
+   "의왕역 SK VIEW",
+   "남양주 진접 서한이다음(S1BL)"
+  ],
+  "peer_avg_pyeong": 2526,
+  "diff": 209,
+  "diff_pct": 8,
+  "rank": 9,
+  "of": 41
+ },
+ "area_competition": {
+  "scope": "의왕시",
+  "peer_count": 2,
+  "peer_avg_rate": 6.5,
+  "peer_max_rate": 6.53
+ },
+ "market": {
+  "region": "경기도 의왕시",
+  "lawd": "41430",
+  "months": 12,
+  "updated": "2026-12-03",
+  "n84": 914,
+  "median84": 78000,
+  "p25_84": 57000,
+  "p75_84": 98500,
+  "new_n84": 43,
+  "new_median84": 93400,
+  "new_build_years": 5,
+  "umd": "삼동",
+  "umd_n84": 63,
+  "umd_median84": 64000,
+  "diff_vs_median84": 18200,
+  "diff_pct_vs_median84": 23,
+  "diff_vs_new_median84": 2800,
+  "diff_pct_vs_new_median84": 3,
+  "diff_vs_umd_median84": 32200,
+  "diff_pct_vs_umd_median84": 50
+ }
+}

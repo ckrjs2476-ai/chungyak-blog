@@ -150,6 +150,23 @@
    "stage": "1순위 해당지역"
   }
  },
+ "score": {
+  "min": {
+   "score": 0,
+   "ty": "59.986A",
+   "reside": "기타지역"
+  },
+  "type_min": {
+   "59.986A": 0,
+   "84.998A": 0,
+   "84.999C": 0
+  },
+  "avg_min": 19.3,
+  "max": {
+   "score": 74,
+   "ty": "84.998A"
+  }
+ },
  "region_price": {
   "scope": "울산",
   "supply_kind": "민영",
@@ -183,5 +200,15 @@
   "peer_avg_rate": 0.68,
   "rank": 1,
   "of": 4
+ },
+ "region_score": {
+  "scope": "울산",
+  "peer_count": 2,
+  "peers": [
+   "그랑라크 에일린의 뜰",
+   "문수로 비스타 더파크"
+  ],
+  "peer_avg_min": 0.0,
+  "diff": 0.0
  }
 }

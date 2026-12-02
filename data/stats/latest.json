@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "weekly_competition": [
   {
    "no": "2026000575",
@@ -53,7 +53,7 @@
     "rate": 24.74,
     "stage": "1순위 해당지역"
    },
-   "final_shortfall_total": 327,
+   "final_shortfall_total": 299,
    "rank1_closed_types": 3,
    "type_count": 4
   },
@@ -67,7 +67,7 @@
     "rate": 3.5,
     "stage": "1순위 기타지역"
    },
-   "final_shortfall_total": 15,
+   "final_shortfall_total": 2,
    "rank1_closed_types": 4,
    "type_count": 7
   },
@@ -77,7 +77,7 @@
    "region": "전북",
    "rank1_avg_rate": 0.24,
    "best": null,
-   "final_shortfall_total": 134,
+   "final_shortfall_total": 109,
    "rank1_closed_types": 0,
    "type_count": 3
   },
@@ -91,7 +91,7 @@
     "rate": 3.0,
     "stage": "1순위 해당지역"
    },
-   "final_shortfall_total": 102,
+   "final_shortfall_total": 99,
    "rank1_closed_types": 3,
    "type_count": 8
   },
@@ -100,8 +100,12 @@
    "name": "연산역 수자인 센트리오",
    "region": "부산",
    "rank1_avg_rate": 0.15,
-   "best": null,
-   "final_shortfall_total": 110,
+   "best": {
+    "ty": "84.9796B",
+    "rate": 1.92,
+    "stage": "2순위 해당지역"
+   },
+   "final_shortfall_total": 88,
    "rank1_closed_types": 0,
    "type_count": 4
   },
@@ -111,7 +115,7 @@
    "region": "전북",
    "rank1_avg_rate": 0.14,
    "best": null,
-   "final_shortfall_total": 434,
+   "final_shortfall_total": 427,
    "rank1_closed_types": 0,
    "type_count": 4
   },
@@ -121,7 +125,7 @@
    "region": "전북",
    "rank1_avg_rate": 0.08,
    "best": null,
-   "final_shortfall_total": 165,
+   "final_shortfall_total": 163,
    "rank1_closed_types": 0,
    "type_count": 3
   }
@@ -293,6 +297,21 @@
    ]
   },
   {
+   "no": "2026910308",
+   "name": "화성 향남 롯데캐슬 시그니처",
+   "region": "경기",
+   "households": 37,
+   "rcept_date": "2026-12-08",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
+   "types": [
+    {
+     "ty": "84.4447D",
+     "price": 53900,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
    "no": "2026910311",
    "name": "향남역 그로브 스위첸",
    "region": "경기",
@@ -303,6 +322,71 @@
     {
      "ty": "71.8178",
      "price": 44940,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026910312",
+   "name": "아크메르 동탄 95",
+   "region": "경기",
+   "households": 182,
+   "rcept_date": "2026-12-07",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
+   "types": [
+    {
+     "ty": "84.997C",
+     "price": 171210,
+     "pyeong_price": null
+    },
+    {
+     "ty": "84.9998F",
+     "price": 171530,
+     "pyeong_price": null
+    },
+    {
+     "ty": "184.9968B",
+     "price": 391150,
+     "pyeong_price": null
+    },
+    {
+     "ty": "188.9949A",
+     "price": 401320,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026910313",
+   "name": "아크메르 동탄 99",
+   "region": "경기",
+   "households": 371,
+   "rcept_date": "2026-12-07",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
+   "types": [
+    {
+     "ty": "84.9916A",
+     "price": 171420,
+     "pyeong_price": null
+    },
+    {
+     "ty": "99.9965A",
+     "price": 191440,
+     "pyeong_price": null
+    },
+    {
+     "ty": "148.9945E",
+     "price": 316460,
+     "pyeong_price": null
+    },
+    {
+     "ty": "158.9937D",
+     "price": 337600,
+     "pyeong_price": null
+    },
+    {
+     "ty": "162.9999C",
+     "price": 347450,
      "pyeong_price": null
     }
    ]
@@ -334,6 +418,21 @@
      "ty": "84.9676A",
      "price": 55320,
      "pyeong_price": 1637
+    }
+   ]
+  },
+  {
+   "no": "2026930049",
+   "name": "e편한세상 시흥장현 퍼스트베뉴",
+   "region": "경기",
+   "households": 1,
+   "rcept_date": "2026-12-07",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
+   "types": [
+    {
+     "ty": "84.9903C",
+     "price": 45700,
+     "pyeong_price": 1380
     }
    ]
   }
@@ -1038,9 +1137,33 @@
  },
  "this_month": {
   "month": "2026-12",
-  "units": [],
-  "special_totals": {},
-  "households_total": 0
+  "units": [
+   {
+    "no": "2026000618",
+    "name": "의왕역 한신더휴(조합원 취소분)",
+    "region": "경기",
+    "households": 16,
+    "pyeong_avg": 2735,
+    "price_84_min": 96200,
+    "special_kinds": {
+     "신혼부부": 1,
+     "생애최초": 1,
+     "신생아": 1,
+     "다자녀": 1,
+     "노부모 부양": 1,
+     "기관추천": 1
+    }
+   }
+  ],
+  "special_totals": {
+   "신혼부부": 1,
+   "생애최초": 1,
+   "신생아": 1,
+   "다자녀": 1,
+   "노부모 부양": 1,
+   "기관추천": 1
+  },
+  "households_total": 16
  },
  "last_month": {
   "month": "2026-11",
@@ -2046,6 +2169,62 @@
    "max": {
     "score": 63,
     "ty": "59.9777"
+   }
+  },
+  {
+   "no": "2026000558",
+   "name": "화정1지구 아르엘",
+   "region": "울산",
+   "min": {
+    "score": 0,
+    "ty": "59.986A",
+    "reside": "기타지역"
+   },
+   "max": {
+    "score": 74,
+    "ty": "84.998A"
+   }
+  },
+  {
+   "no": "2026000563",
+   "name": "더샵 트리센트(조합원 자격상실 세대분)",
+   "region": "부산",
+   "min": {
+    "score": 0,
+    "ty": "59.5981",
+    "reside": "기타지역"
+   },
+   "max": {
+    "score": 71,
+    "ty": "84.4817"
+   }
+  },
+  {
+   "no": "2026000566",
+   "name": "호반써밋 초량",
+   "region": "부산",
+   "min": {
+    "score": 0,
+    "ty": "59.9445A",
+    "reside": "기타지역"
+   },
+   "max": {
+    "score": 59,
+    "ty": "59.9445A"
+   }
+  },
+  {
+   "no": "2026000576",
+   "name": "아르뮤제자이",
+   "region": "경기",
+   "min": {
+    "score": 0,
+    "ty": "84.8861A",
+    "reside": "해당지역"
+   },
+   "max": {
+    "score": 56,
+    "ty": "84.8861A"
    }
   }
  ]

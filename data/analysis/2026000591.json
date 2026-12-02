@@ -112,9 +112,9 @@
    {
     "ty": "59.2735B",
     "supply": 9,
-    "closed_at": null,
-    "rate": null,
-    "final_shortfall": 1
+    "closed_at": "2순위 기타지역",
+    "rate": 1.0,
+    "final_shortfall": 0
    },
    {
     "ty": "59.2599C",
@@ -133,16 +133,16 @@
    {
     "ty": "84.5869A",
     "supply": 9,
-    "closed_at": null,
-    "rate": null,
-    "final_shortfall": 8
+    "closed_at": "2순위 기타지역",
+    "rate": 1.2,
+    "final_shortfall": 0
    },
    {
     "ty": "84.6433B",
     "supply": 9,
     "closed_at": null,
     "rate": null,
-    "final_shortfall": 6
+    "final_shortfall": 2
    },
    {
     "ty": "84.9848C",
@@ -152,11 +152,11 @@
     "final_shortfall": 0
    }
   ],
-  "req_total": 27,
+  "req_total": 49,
   "rank1_req": 27,
   "supply_total": 35,
-  "final_shortfall_total": 15,
-  "closed_types": 4,
+  "final_shortfall_total": 2,
+  "closed_types": 6,
   "rank1_closed_types": 4,
   "type_count": 7,
   "rank1_avg_rate": 0.77,
@@ -225,7 +225,7 @@
   "region": "경기도 부천시 소사구",
   "lawd": "41194",
   "months": 12,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "n84": 669,
   "median84": 59700,
   "p25_84": 53200,

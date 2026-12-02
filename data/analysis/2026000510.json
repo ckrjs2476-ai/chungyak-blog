@@ -78,38 +78,43 @@
     "supply": 38,
     "closed_at": null,
     "rate": null,
-    "final_shortfall": 30
+    "final_shortfall": 27
    },
    {
     "ty": "59.9795B",
     "supply": 16,
     "closed_at": null,
     "rate": null,
-    "final_shortfall": 14
+    "final_shortfall": 9
    },
    {
     "ty": "74.9946",
     "supply": 56,
     "closed_at": null,
     "rate": null,
-    "final_shortfall": 54
+    "final_shortfall": 52
    },
    {
     "ty": "84.9796B",
     "supply": 20,
-    "closed_at": null,
-    "rate": null,
-    "final_shortfall": 12
+    "closed_at": "2순위 해당지역",
+    "rate": 1.92,
+    "final_shortfall": 0
    }
   ],
-  "req_total": 20,
+  "req_total": 75,
   "rank1_req": 20,
   "supply_total": 130,
-  "final_shortfall_total": 110,
-  "closed_types": 0,
+  "final_shortfall_total": 88,
+  "closed_types": 1,
   "rank1_closed_types": 0,
   "type_count": 4,
-  "rank1_avg_rate": 0.15
+  "rank1_avg_rate": 0.15,
+  "best": {
+   "ty": "84.9796B",
+   "rate": 1.92,
+   "stage": "2순위 해당지역"
+  }
  },
  "region_price": {
   "scope": "연제구",
