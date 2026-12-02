@@ -1,18 +1,5 @@
 [
  {
-  "name": "js-11350-rt-form",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7330,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-11-25 19:50"
- },
- {
   "name": "dr-drone-military-drone-2026-card",
   "ok": true,
   "card": {
@@ -5819,5 +5806,41 @@
   "bytes": 7314,
   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
   "at": "2026-12-02 19:53"
+ },
+ {
+  "name": "dr-drone-instructor-requirements-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 교관이 되려면 무엇이 필요한가요?",
+   "answer": "만 18세 이상, 1종 증명, 1종 조종경력 100시간에 교관과정 이수·공단 등록",
+   "points": [
+    {
+     "label": "나이",
+     "value": "만 18세 이상"
+    },
+    {
+     "label": "지도조종자(교관)",
+     "value": "1종 증명 + 조종경력 100시간"
+    },
+    {
+     "label": "실기평가조종자",
+     "value": "조종경력 150시간 + 실기평가과정"
+    },
+    {
+     "label": "1종 과정 최소 교육시간",
+     "value": "60시간(학과·모의·실기 합계)"
+    }
+   ],
+   "source": "국토교통부 고시 제2025-185호 별표1·2",
+   "date": "2026년 12월 2일 기준"
+  },
+  "size": [
+   760,
+   552
+  ],
+  "bytes": 39424,
+  "at": "2026-12-02 20:24"
  }
 ]
