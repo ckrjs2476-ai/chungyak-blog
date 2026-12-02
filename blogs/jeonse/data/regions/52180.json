@@ -1,47 +1,57 @@
 {
  "lawd": "52180",
  "name": "전북특별자치도 정읍시",
- "updated": "2026-11-18",
+ "updated": "2026-12-02",
  "months": 12,
- "jeonse_count": 76,
- "wolse_count": 326,
- "wolse_share_pct": 81.1,
- "renew_share_pct": 14.5,
- "jeonse_n84": 21,
+ "jeonse_count": 65,
+ "wolse_count": 314,
+ "wolse_share_pct": 82.8,
+ "renew_share_pct": 16.9,
+ "jeonse_n84": 17,
  "jeonse_median84": 25000,
- "sale_n84": 193,
- "sale_median84": 26700,
- "ratio84": 93.6,
+ "sale_n84": 170,
+ "sale_median84": 27000,
+ "ratio84": 92.6,
  "jeonse_recent3_median84": 28000,
- "jeonse_prev3_median84": 20000,
- "jeonse_change_pct": 40.0,
- "apts_with_both": 4,
- "apts_ratio_80_plus": 0,
- "apts_ratio_70_plus": 1,
+ "jeonse_prev3_median84": null,
+ "jeonse_change_pct": null,
+ "apts_with_both": 3,
+ "apts_ratio_80_plus": 1,
+ "apts_ratio_70_plus": 2,
  "umd": {
   "농소동": {
    "jeonse_n": 5,
    "jeonse_median84": 30000,
-   "sale_n": 5,
-   "sale_median84": 15700,
-   "ratio": 191.1
+   "sale_n": 3,
+   "sale_median84": 17600,
+   "ratio": 170.5
   },
   "상동": {
-   "jeonse_n": 9,
-   "jeonse_median84": 15000,
-   "sale_n": 85,
+   "jeonse_n": 7,
+   "jeonse_median84": 22000,
+   "sale_n": 75,
    "sale_median84": 27800,
-   "ratio": 54.0
+   "ratio": 79.1
   },
   "시기동": {
-   "jeonse_n": 5,
-   "jeonse_median84": 25000,
-   "sale_n": 73,
+   "jeonse_n": 4,
+   "jeonse_median84": 23000,
+   "sale_n": 66,
    "sale_median84": 28000,
-   "ratio": 89.3
+   "ratio": 82.1
   }
  },
  "top_ratio_apts": [
+  {
+   "umd": "상동",
+   "apt": "현대",
+   "built": 1991,
+   "jeonse_n": 2,
+   "jeonse_median84": 12000,
+   "sale_n": 19,
+   "sale_median84": 15000,
+   "ratio": 80.0
+  },
   {
    "umd": "상동",
    "apt": "엘드수목토",
@@ -51,26 +61,6 @@
    "sale_n": 11,
    "sale_median84": 31900,
    "ratio": 78.4
-  },
-  {
-   "umd": "시기동",
-   "apt": "영무예다음",
-   "built": 2019,
-   "jeonse_n": 2,
-   "jeonse_median84": 27000,
-   "sale_n": 4,
-   "sale_median84": 39600,
-   "ratio": 68.2
-  },
-  {
-   "umd": "상동",
-   "apt": "현대",
-   "built": 1991,
-   "jeonse_n": 3,
-   "jeonse_median84": 10000,
-   "sale_n": 21,
-   "sale_median84": 15000,
-   "ratio": 66.7
   },
   {
    "umd": "시기동",
@@ -85,12 +75,6 @@
  ],
  "low_ratio_apts": [],
  "monthly": [
-  {
-   "month": "2025-12",
-   "jeonse_count": 14,
-   "n84": 4,
-   "jeonse_median84": 14250
-  },
   {
    "month": "2026-01",
    "jeonse_count": 17,
@@ -147,20 +131,20 @@
   },
   {
    "month": "2026-10",
-   "jeonse_count": 3,
+   "jeonse_count": 4,
    "n84": 1,
    "jeonse_median84": 28000
   },
   {
    "month": "2026-11",
-   "jeonse_count": 3,
+   "jeonse_count": 5,
    "n84": 0,
    "jeonse_median84": null
   }
  ],
- "rank": 10,
- "rank_of": 119,
- "avg_ratio84_all": 69.6,
- "ratio_vs_avg_pp": 24.0,
- "gap84": 1700
+ "rank": null,
+ "rank_of": 117,
+ "avg_ratio84_all": 69.2,
+ "ratio_vs_avg_pp": 23.4,
+ "gap84": 2000
 }

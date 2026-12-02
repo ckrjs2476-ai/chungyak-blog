@@ -1,89 +1,72 @@
 {
  "lawd": "51830",
  "name": "강원특별자치도 양양군",
- "updated": "2026-11-18",
+ "updated": "2026-12-02",
  "months": 12,
- "jeonse_count": 81,
- "wolse_count": 92,
- "wolse_share_pct": 53.2,
- "renew_share_pct": 4.9,
- "jeonse_n84": 27,
- "jeonse_median84": 22000,
- "sale_n84": 43,
- "sale_median84": 28000,
- "ratio84": 78.6,
- "jeonse_recent3_median84": null,
- "jeonse_prev3_median84": 21000,
- "jeonse_change_pct": null,
- "apts_with_both": 4,
- "apts_ratio_80_plus": 2,
- "apts_ratio_70_plus": 3,
+ "jeonse_count": 60,
+ "wolse_count": 84,
+ "wolse_share_pct": 58.3,
+ "renew_share_pct": 10.0,
+ "jeonse_n84": 14,
+ "jeonse_median84": 21500,
+ "sale_n84": 38,
+ "sale_median84": 27800,
+ "ratio84": 77.3,
+ "jeonse_recent3_median84": 25000,
+ "jeonse_prev3_median84": 20000,
+ "jeonse_change_pct": 25.0,
+ "apts_with_both": 3,
+ "apts_ratio_80_plus": 0,
+ "apts_ratio_70_plus": 2,
  "umd": {
-  "강현면 강선리": {
-   "jeonse_n": 3,
-   "jeonse_median84": 21000,
-   "sale_n": 3,
-   "sale_median84": 25800,
-   "ratio": 81.4
-  },
   "양양읍 구교리": {
-   "jeonse_n": 11,
+   "jeonse_n": 4,
    "jeonse_median84": 24000,
    "sale_n": 4,
    "sale_median84": 28000,
    "ratio": 85.7
   },
   "양양읍 내곡리": {
-   "jeonse_n": 4,
-   "jeonse_median84": 19500,
-   "sale_n": 23,
+   "jeonse_n": 3,
+   "jeonse_median84": 23000,
+   "sale_n": 19,
    "sale_median84": 29000,
-   "ratio": 67.2
+   "ratio": 79.3
   },
   "양양읍 연창리": {
-   "jeonse_n": 7,
-   "jeonse_median84": 21000,
-   "sale_n": 7,
-   "sale_median84": 28000,
-   "ratio": 75.0
+   "jeonse_n": 4,
+   "jeonse_median84": 20000,
+   "sale_n": 6,
+   "sale_median84": 27900,
+   "ratio": 71.7
   }
  },
  "top_ratio_apts": [
   {
-   "umd": "양양읍 내곡리",
-   "apt": "하이펠리스",
-   "built": 2007,
-   "jeonse_n": 2,
-   "jeonse_median84": 15250,
-   "sale_n": 6,
-   "sale_median84": 15000,
-   "ratio": 101.7
-  },
-  {
    "umd": "강현면 강선리",
    "apt": "양양우미린디오션",
    "built": 2019,
-   "jeonse_n": 3,
-   "jeonse_median84": 21000,
+   "jeonse_n": 2,
+   "jeonse_median84": 19250,
    "sale_n": 3,
    "sale_median84": 25800,
-   "ratio": 81.4
+   "ratio": 74.6
   },
   {
    "umd": "양양읍 연창리",
    "apt": "양우내안애",
    "built": 2018,
-   "jeonse_n": 7,
-   "jeonse_median84": 21000,
-   "sale_n": 7,
-   "sale_median84": 28000,
-   "ratio": 75.0
+   "jeonse_n": 4,
+   "jeonse_median84": 20000,
+   "sale_n": 6,
+   "sale_median84": 27900,
+   "ratio": 71.7
   },
   {
    "umd": "양양읍 구교리",
    "apt": "양양아테라",
    "built": 2025,
-   "jeonse_n": 10,
+   "jeonse_n": 4,
    "jeonse_median84": 24000,
    "sale_n": 2,
    "sale_median84": 39500,
@@ -92,12 +75,6 @@
  ],
  "low_ratio_apts": [],
  "monthly": [
-  {
-   "month": "2025-12",
-   "jeonse_count": 23,
-   "n84": 14,
-   "jeonse_median84": 22000
-  },
   {
    "month": "2026-01",
    "jeonse_count": 6,
@@ -157,11 +134,17 @@
    "jeonse_count": 5,
    "n84": 0,
    "jeonse_median84": null
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 2,
+   "n84": 1,
+   "jeonse_median84": 25000
   }
  ],
- "rank": 26,
- "rank_of": 119,
- "avg_ratio84_all": 69.6,
- "ratio_vs_avg_pp": 9.0,
- "gap84": 6000
+ "rank": null,
+ "rank_of": 117,
+ "avg_ratio84_all": 69.2,
+ "ratio_vs_avg_pp": 8.1,
+ "gap84": 6300
 }

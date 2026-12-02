@@ -1,17 +1,17 @@
 {
  "lawd": "52210",
  "name": "전북특별자치도 김제시",
- "updated": "2026-11-18",
+ "updated": "2026-12-02",
  "months": 12,
- "jeonse_count": 898,
- "wolse_count": 389,
- "wolse_share_pct": 30.2,
- "renew_share_pct": 41.5,
- "jeonse_n84": 311,
- "jeonse_median84": 22500,
- "sale_n84": 87,
- "sale_median84": 19300,
- "ratio84": 116.6,
+ "jeonse_count": 741,
+ "wolse_count": 345,
+ "wolse_share_pct": 31.8,
+ "renew_share_pct": 37.5,
+ "jeonse_n84": 168,
+ "jeonse_median84": 20600,
+ "sale_n84": 80,
+ "sale_median84": 19700,
+ "ratio84": 104.6,
  "jeonse_recent3_median84": 20600,
  "jeonse_prev3_median84": 20600,
  "jeonse_change_pct": 0.0,
@@ -19,40 +19,47 @@
  "apts_ratio_80_plus": 3,
  "apts_ratio_70_plus": 3,
  "umd": {
+  "검산동": {
+   "jeonse_n": 3,
+   "jeonse_median84": 23000,
+   "sale_n": 10,
+   "sale_median84": 29300,
+   "ratio": 78.5
+  },
   "금구면 금구리": {
-   "jeonse_n": 13,
-   "jeonse_median84": 25000,
+   "jeonse_n": 9,
+   "jeonse_median84": 26500,
    "sale_n": 3,
    "sale_median84": 7500,
-   "ratio": 333.3
+   "ratio": 353.3
   },
   "서암동": {
    "jeonse_n": 3,
    "jeonse_median84": 15000,
-   "sale_n": 14,
+   "sale_n": 12,
    "sale_median84": 17950,
    "ratio": 83.6
   },
   "신풍동": {
-   "jeonse_n": 7,
+   "jeonse_n": 5,
    "jeonse_median84": 17800,
-   "sale_n": 34,
-   "sale_median84": 15000,
-   "ratio": 118.7
+   "sale_n": 30,
+   "sale_median84": 15400,
+   "ratio": 115.6
   },
   "옥산동": {
-   "jeonse_n": 5,
+   "jeonse_n": 4,
    "jeonse_median84": 20000,
-   "sale_n": 10,
-   "sale_median84": 23900,
-   "ratio": 83.7
+   "sale_n": 11,
+   "sale_median84": 23800,
+   "ratio": 84.0
   },
   "요촌동": {
-   "jeonse_n": 145,
+   "jeonse_n": 13,
    "jeonse_median84": 23175,
-   "sale_n": 7,
-   "sale_median84": 5300,
-   "ratio": 437.3
+   "sale_n": 6,
+   "sale_median84": 6150,
+   "ratio": 376.8
   }
  },
  "top_ratio_apts": [
@@ -62,19 +69,9 @@
    "built": 2019,
    "jeonse_n": 3,
    "jeonse_median84": 20000,
-   "sale_n": 8,
+   "sale_n": 9,
    "sale_median84": 24000,
    "ratio": 83.3
-  },
-  {
-   "umd": "검산동",
-   "apt": "김제검산화산샬레2차아파트",
-   "built": 2016,
-   "jeonse_n": 2,
-   "jeonse_median84": 23500,
-   "sale_n": 5,
-   "sale_median84": 29000,
-   "ratio": 81.0
   },
   {
    "umd": "서암동",
@@ -82,19 +79,23 @@
    "built": 2009,
    "jeonse_n": 3,
    "jeonse_median84": 15000,
-   "sale_n": 9,
-   "sale_median84": 18600,
-   "ratio": 80.6
+   "sale_n": 8,
+   "sale_median84": 18550,
+   "ratio": 80.9
+  },
+  {
+   "umd": "검산동",
+   "apt": "김제검산화산샬레2차아파트",
+   "built": 2016,
+   "jeonse_n": 3,
+   "jeonse_median84": 23000,
+   "sale_n": 4,
+   "sale_median84": 28475,
+   "ratio": 80.8
   }
  ],
  "low_ratio_apts": [],
  "monthly": [
-  {
-   "month": "2025-12",
-   "jeonse_count": 216,
-   "n84": 147,
-   "jeonse_median84": 23175
-  },
   {
    "month": "2026-01",
    "jeonse_count": 72,
@@ -115,7 +116,7 @@
   },
   {
    "month": "2026-04",
-   "jeonse_count": 71,
+   "jeonse_count": 72,
    "n84": 8,
    "jeonse_median84": 21887
   },
@@ -151,20 +152,26 @@
   },
   {
    "month": "2026-10",
-   "jeonse_count": 133,
-   "n84": 83,
+   "jeonse_count": 129,
+   "n84": 79,
    "jeonse_median84": 20600
   },
   {
    "month": "2026-11",
-   "jeonse_count": 62,
-   "n84": 15,
+   "jeonse_count": 121,
+   "n84": 23,
    "jeonse_median84": 19700
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 3,
+   "n84": 0,
+   "jeonse_median84": null
   }
  ],
- "rank": 2,
- "rank_of": 119,
- "avg_ratio84_all": 69.6,
- "ratio_vs_avg_pp": 47.0,
- "gap84": -3200
+ "rank": 4,
+ "rank_of": 117,
+ "avg_ratio84_all": 69.2,
+ "ratio_vs_avg_pp": 35.4,
+ "gap84": -900
 }
