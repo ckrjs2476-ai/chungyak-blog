@@ -1,1 +1,3 @@
-[]
+[
+ {"name": "js-26290-rt-form-1202", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "부산"], "wait": 2}, {"pick": ["#srhSggCd", "남구"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
+]
