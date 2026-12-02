@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "name": "dr-drone-2class-license-2026-easylaw-m",
+  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
+  "width": 760,
+  "sleep": 4,
+  "crop": {"from": "완구용"},
+  "height": 460,
+  "pad": 220
+ },
+ {
+  "name": "dr-drone-2class-license-2026-easylaw-m2",
+  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
+  "width": 760,
+  "sleep": 4,
+  "full": false
+ },
+ {
+  "name": "dr-drone-2class-license-2026-qna",
+  "url": "https://www.easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=94&onhunqueSeq=6199",
+  "width": 760,
+  "sleep": 4,
+  "steps": [{"js": "document.querySelectorAll('button,a').forEach(b=>{if(b.textContent.trim()==='닫기')b.click()})"}],
+  "crop": {"from": "장치신고 이외에"},
+  "height": 600,
+  "pad": 40
+ }
+]
