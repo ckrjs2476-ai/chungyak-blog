@@ -1,103 +1,5 @@
 [
  {
-  "name": "gm-intellivix-ipo-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "points",
-   "title": "인텔리빅스 공모가와 공모 규모는?",
-   "answer": "공모가 7,600원, 총액 190억 원으로 30곳 중 27위",
-   "points": [
-    {
-     "label": "운영자금",
-     "value": "135.7억 원 (69.4%)"
-    },
-    {
-     "label": "시설자금",
-     "value": "50억 원 (25.5%)"
-    },
-    {
-     "label": "30곳 공모 총액 중앙값",
-     "value": "293.5억 원 (35.3% 작음)"
-    },
-    {
-     "label": "미래에셋증권 인수 수수료",
-     "value": "7.8억 원 (4.12%)"
-    }
-   ],
-   "source": "DART 인텔리빅스 발행조건확정 신고서",
-   "date": "2026-10-28"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 32408,
-  "at": "2026-11-25 22:49"
- },
- {
-  "name": "gm-ipo-week-2026-10-19-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "steps",
-   "title": "크리에이츠 공모가와 10월 19일 주 공모주 일정은?",
-   "answer": "크리에이츠 공모가 15,000원, 총액 210억 원은 26곳 중 21위예요",
-   "steps": [
-    "10월 20~21일 크리에이츠·티앤이코리아 청약",
-    "10월 21~22일 인텔리빅스 청약",
-    "10월 22~23일 래블업·영광·이에스티 청약",
-    "10월 23일 크리에이츠·티앤이코리아 납입",
-    "10월 26일 인텔리빅스 납입",
-    "10월 27일 래블업·영광·이에스티 납입"
-   ],
-   "source": "DART 증권신고서(크리에이츠 등 6곳)",
-   "date": "2026-10-18"
-  },
-  "size": [
-   760,
-   634
-  ],
-  "bytes": 39762,
-  "at": "2026-11-25 22:49"
- },
- {
-  "name": "gw-gangnam-gu-apartment-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "강남구 아파트 관리비는 ㎡당 얼마인가요?",
-   "answer": "91개 단지 ㎡당 중앙값 3,064원, 서울 16개 구 중 2위예요",
-   "points": [
-    {
-     "label": "㎡당 중앙값(임대 포함 91곳)",
-     "value": "3,064원"
-    },
-    {
-     "label": "세대 평균 중앙값",
-     "value": "37만 7,139원"
-    },
-    {
-     "label": "총액 1위 아카데미스위트(82곳 중)",
-     "value": "㎡당 7,200원"
-    },
-    {
-     "label": "공용관리비 최저(91곳 중)",
-     "value": "㎡당 703원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-21"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 31690,
-  "at": "2026-11-25 22:49"
- },
- {
   "name": "gw-songpa-gu-apartment-management-fee-2026-08-card",
   "ok": true,
   "card": {
@@ -5826,5 +5728,60 @@
   ],
   "bytes": 45538,
   "at": "2026-12-02 22:49"
+ },
+ {
+  "name": "dr-drone-2class-license-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 2종 자격증은 어떤 기체용인가요?",
+   "answer": "최대이륙중량 7kg 초과 25kg 이하 기체용, 만 14세부터 받아요",
+   "points": [
+    {
+     "label": "2종 무게 구간",
+     "value": "7kg 초과 25kg 이하"
+    },
+    {
+     "label": "나이 기준",
+     "value": "만 14세 이상"
+    },
+    {
+     "label": "조종 범위(2~4종)",
+     "value": "250g 초과 25kg 이하"
+    },
+    {
+     "label": "교육 최소(멀티콥터)",
+     "value": "모의 10시간·실기 10시간"
+    }
+   ],
+   "source": "국토교통부 고시 제2025-185호",
+   "date": "2026-12-03"
+  },
+  "size": [
+   760,
+   485
+  ],
+  "bytes": 34100,
+  "at": "2026-12-03 08:56"
+ },
+ {
+  "name": "dr-drone-2class-license-2026-easylaw",
+  "ok": false,
+  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"완구용\").first\n",
+  "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1"
+ },
+ {
+  "name": "dr-drone-2class-license-2026-easylaw-top",
+  "ok": true,
+  "status": 200,
+  "title": "생활법령 포털 | 찾기 쉬운 생활법령",
+  "size": [
+   760,
+   900
+  ],
+  "bytes": 41694,
+  "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
+  "at": "2026-12-03 08:57"
  }
 ]
