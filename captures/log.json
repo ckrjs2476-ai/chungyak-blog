@@ -1,139 +1,5 @@
 [
  {
-  "name": "dr-drone-safety-cost-construction-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 산업안전보건관리비로 살 수 있나요?",
-   "answer": "고시에 드론 이름은 없고, 스마트 안전장비로 인정될 때 총액의 20%까지예요",
-   "points": [
-    {
-     "label": "스마트 안전장비 한도",
-     "value": "총액의 10분의 2"
-    },
-    {
-     "label": "구입·임대비 반영",
-     "value": "2026년부터 전액"
-    },
-    {
-     "label": "위험성평가 결정 품목",
-     "value": "총액의 100분의 15"
-    },
-    {
-     "label": "적용 공사",
-     "value": "총공사금액 2천만 원 이상"
-    }
-   ],
-   "source": "고용노동부고시 제2025-11호 제3조·제7조",
-   "date": "2026-11-25"
-  },
-  "size": [
-   760,
-   516
-  ],
-  "bytes": 36490,
-  "at": "2026-11-25 08:57"
- },
- {
-  "name": "dr-drone-safety-cost-construction-2026-law",
-  "ok": true,
-  "status": 200,
-  "title": "건설업 산업안전보건관리비 계상 및 사용기준 > 행정규칙 | 국가법령정보센터",
-  "size": [
-   760,
-   159
-  ],
-  "bytes": 14418,
-  "url": "https://www.law.go.kr/행정규칙/건설업산업안전보건관리비계상및사용기준",
-  "at": "2026-11-25 08:57"
- },
- {
-  "name": "cy-gyeonghuigung-epit-bunyangga-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "경희궁 에피트 분양가, 서울 민영 단지 가운데 어디쯤인가요?",
-   "answer": "3.3㎡당 평균 7,663만 원, 서울 민영 11곳 중 1위",
-   "points": [
-    {
-     "label": "84A 최고 분양가",
-     "value": "25억 7,484만 원"
-    },
-    {
-     "label": "비교 10곳 3.3㎡당 평균",
-     "value": "5,530만 원"
-    },
-    {
-     "label": "10곳 평균과 차이",
-     "value": "39% 높음"
-    },
-    {
-     "label": "특별공급 비중",
-     "value": "54%"
-    }
-   ],
-   "source": "청약홈 입주자모집공고",
-   "date": "2026-11-13"
-  },
-  "size": [
-   760,
-   490
-  ],
-  "bytes": 28060,
-  "at": "2026-11-25 09:52"
- },
- {
-  "name": "cy-2026000505-price-1125",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   238
-  ],
-  "bytes": 9174,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
-  "at": "2026-11-25 09:52"
- },
- {
-  "name": "gw-gwangjin-gu-apartment-management-fee-security-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "광진구 아파트 관리비, 공용관리비에서 가장 큰 칸은?",
-   "answer": "경비비 ㎡당 중앙값 466원으로 인건비 450원보다 컸어요",
-   "points": [
-    {
-     "label": "광진구 ㎡당 합계 중앙값",
-     "value": "2,682원"
-    },
-    {
-     "label": "경비비 ㎡당 중앙값",
-     "value": "466원"
-    },
-    {
-     "label": "인건비 ㎡당 중앙값",
-     "value": "450원"
-    },
-    {
-     "label": "광장현대5단지 경비비",
-     "value": "㎡당 1,242원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-23"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 30012,
-  "at": "2026-11-25 11:27"
- },
- {
   "name": "gw-calc-gwangjin-84-1125",
   "ok": true,
   "status": null,
@@ -5800,5 +5666,99 @@
   ],
   "bytes": 39904,
   "at": "2026-12-02 11:29"
+ },
+ {
+  "name": "js-41210-dong-1202",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "41210",
+   "highlight": "철산동"
+  },
+  "size": [
+   760,
+   320
+  ],
+  "bytes": 11204,
+  "at": "2026-12-02 12:53"
+ },
+ {
+  "name": "js-gwangmyeong-si-jeonse-1202-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "광명시 아파트 전세는 얼마이고 동마다 전세가율은 어떻게 다릅니까?",
+   "answer": "84㎡ 전세 중앙값 5억 7,000만 원, 전세가율 65.5%로 119곳 중 74위입니다",
+   "compare": {
+    "head": [
+     "구분",
+     "84㎡ 전세 중앙값",
+     "전세가율"
+    ],
+    "rows": [
+     [
+      "광명시 전체",
+      "5억 7,000만 원",
+      "65.5%"
+     ],
+     [
+      "광명동",
+      "5억 4,600만 원",
+      "68.0%"
+     ],
+     [
+      "철산동",
+      "4억 6,100만 원",
+      "47.2%"
+     ],
+     [
+      "일직동",
+      "6억 4,000만 원",
+      "46.7%"
+     ]
+    ]
+   },
+   "source": "국토교통부 아파트 전월세·매매 실거래가",
+   "date": "2026-11-24"
+  },
+  "size": [
+   760,
+   547
+  ],
+  "bytes": 34876,
+  "at": "2026-12-02 12:53"
+ },
+ {
+  "name": "js-41210-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14436,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-02 12:53"
+ },
+ {
+  "name": "js-41210-calc-2",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14392,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-02 12:53"
+ },
+ {
+  "name": "js-41210-rt-form-1202",
+  "ok": false,
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=\", waiting until \"networkidle\"\n",
+  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt="
  }
 ]

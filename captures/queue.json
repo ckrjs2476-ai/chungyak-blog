@@ -1,7 +1,1 @@
-[
- {"name": "js-41210-dong-1202", "chart": {"type": "jeonse_dong", "lawd": "41210", "highlight": "철산동"}},
- {"name": "js-gwangmyeong-si-jeonse-1202-card", "card": {"blog": "jeonse", "layout": "compare", "title": "광명시 아파트 전세는 얼마이고 동마다 전세가율은 어떻게 다릅니까?", "answer": "84㎡ 전세 중앙값 5억 7,000만 원, 전세가율 65.5%로 119곳 중 74위입니다", "compare": {"head": ["구분", "84㎡ 전세 중앙값", "전세가율"], "rows": [["광명시 전체", "5억 7,000만 원", "65.5%"], ["광명동", "5억 4,600만 원", "68.0%"], ["철산동", "4억 6,100만 원", "47.2%"], ["일직동", "6억 4,000만 원", "46.7%"]]}, "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-11-24"}},
- {"name": "js-41210-calc-1", "page": "blogs/jeonse/pages/calculator.md", "width": 760, "steps": [{"fill": ["#sale", "97750"]}, {"fill": ["#dep", "46100"]}, {"pick": ["#reg", "광명"]}], "crop": {"from": "매매가(만 원)", "to": "전세가율은 이렇게"}, "pad": 16},
- {"name": "js-41210-calc-2", "page": "blogs/jeonse/pages/calculator.md", "width": 760, "steps": [{"fill": ["#sale", "80250"]}, {"fill": ["#dep", "54600"]}, {"pick": ["#reg", "광명"]}], "crop": {"from": "매매가(만 원)", "to": "전세가율은 이렇게"}, "pad": 16},
- {"name": "js-41210-rt-form-1202", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "경기"], "wait": 2}, {"pick": ["#srhSggCd", "광명"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
-]
+[]
