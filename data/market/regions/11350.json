@@ -2,37 +2,37 @@
  "lawd": "11350",
  "name": "서울특별시 노원구",
  "months": 12,
- "updated": "2026-12-03",
- "trade_count": 6607,
+ "updated": "2026-12-04",
+ "trade_count": 6653,
  "cancel_count": 152,
- "n84": 1289,
+ "n84": 1301,
  "median84": 83000,
  "p25_84": 68000,
- "p75_84": 97500,
- "median84_pyeong_excl": 3249,
- "new_n84": 64,
- "new_median84": 114850,
+ "p75_84": 97350,
+ "median84_pyeong_excl": 3250,
+ "new_n84": 65,
+ "new_median84": 115000,
  "new_build_years": 5,
  "umd84": {
   "공릉동": {
-   "n": 256,
-   "median": 79500
+   "n": 261,
+   "median": 80000
   },
   "상계동": {
-   "n": 372,
-   "median": 68650
+   "n": 376,
+   "median": 68500
   },
   "중계동": {
-   "n": 297,
+   "n": 298,
    "median": 86300
   },
   "하계동": {
-   "n": 146,
-   "median": 89650
+   "n": 147,
+   "median": 89800
   },
   "월계동": {
-   "n": 218,
-   "median": 94100
+   "n": 219,
+   "median": 93700
   }
  },
  "monthly": [
@@ -92,23 +92,35 @@
   },
   {
    "month": "2026-11",
-   "count": 282,
-   "n84": 56,
-   "median84": 82000
+   "count": 323,
+   "n84": 68,
+   "median84": 84250
+  },
+  {
+   "month": "2026-12",
+   "count": 5,
+   "n84": 0,
+   "median84": null
   }
  ],
  "top_apts": [
   {
    "name": "상계동 상계주공9(고층)",
-   "count": 165,
+   "count": 167,
    "median84": null,
    "built": 1988
   },
   {
    "name": "상계동 상계주공6(고층)",
-   "count": 158,
+   "count": 159,
    "median84": null,
    "built": 1988
+  },
+  {
+   "name": "중계동 중계그린1단지",
+   "count": 159,
+   "median84": null,
+   "built": 1990
   },
   {
    "name": "상계동 상계주공7(고층)",
@@ -117,14 +129,8 @@
    "built": 1988
   },
   {
-   "name": "중계동 중계그린1단지",
-   "count": 153,
-   "median84": null,
-   "built": 1990
-  },
-  {
    "name": "중계동 중계무지개",
-   "count": 135,
+   "count": 136,
    "median84": null,
    "built": 1991
   },
@@ -142,13 +148,13 @@
   },
   {
    "name": "상계동 상계주공16(고층)",
-   "count": 127,
+   "count": 128,
    "median84": null,
    "built": 1988
   },
   {
    "name": "공릉동 태강아파트(아이파크)",
-   "count": 119,
+   "count": 120,
    "median84": null,
    "built": 1999
   },

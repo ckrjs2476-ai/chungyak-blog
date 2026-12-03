@@ -1,0 +1,131 @@
+{
+ "no": "2026000619",
+ "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+ "kind": "apt",
+ "region": "경기",
+ "notice_date": "2026-12-03",
+ "rank1_date": "2026-12-14",
+ "city": "용인시",
+ "supply_kind": "민영",
+ "winner_date": "2026-12-21",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+ "households": 5,
+ "types": [
+  {
+   "ty": "59.9671A",
+   "size": 59,
+   "price": 43100,
+   "area_m2": 82.4639,
+   "general": 2,
+   "special": 0,
+   "pyeong_price": 1728,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "59.996B",
+   "size": 59,
+   "price": 41900,
+   "area_m2": 83.0805,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 1667,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "69.9865A",
+   "size": 69,
+   "price": 47000,
+   "area_m2": 95.6338,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 1625,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "84.9999A",
+   "size": 84,
+   "price": 56200,
+   "area_m2": 115.7877,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 1605,
+   "special_share_pct": 0
+  }
+ ],
+ "general_total": 5,
+ "special_total": 0,
+ "special_share_pct": 0,
+ "pyeong_min": 1605,
+ "pyeong_max": 1728,
+ "pyeong_avg": 1671,
+ "price_84_min": 56200,
+ "price_84_max": 56200,
+ "region_price": {
+  "scope": "용인시",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 3,
+  "peers": [
+   "용인반도체클러스터 동일하이빌 파크밸리(D1-1블록)",
+   "중앙하이츠 구성 플랫폼시티",
+   "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)"
+  ],
+  "peer_avg_pyeong": 2003,
+  "diff": -332,
+  "diff_pct": -17,
+  "rank": 3,
+  "of": 4
+ },
+ "region_price_wide": {
+  "scope": "경기",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 39,
+  "peers": [
+   "더샵 분당하이스트",
+   "북오산자이 드포레",
+   "고덕국제신도시 수자인하우스디",
+   "양주 회천지구 A-8BL 로제비앙 엘가",
+   "이천 휴먼빌 클래스원",
+   "의왕역 SK VIEW",
+   "남양주 진접 서한이다음(S1BL)",
+   "중동역 다채로움 더원"
+  ],
+  "peer_avg_pyeong": 2546,
+  "diff": -875,
+  "diff_pct": -34,
+  "rank": 33,
+  "of": 40
+ },
+ "area_competition": {
+  "scope": "용인시",
+  "peer_count": 2,
+  "peer_avg_rate": 3.85,
+  "peer_max_rate": 5.56
+ },
+ "market": {
+  "region": "경기도 용인시 처인구",
+  "lawd": "41461",
+  "months": 12,
+  "updated": "2026-12-04",
+  "n84": 894,
+  "median84": 42000,
+  "p25_84": 31500,
+  "p75_84": 52500,
+  "new_n84": 110,
+  "new_median84": 61500,
+  "new_build_years": 5,
+  "umd": "양지읍",
+  "umd_n84": 21,
+  "umd_median84": 48000,
+  "diff_vs_median84": 14200,
+  "diff_pct_vs_median84": 34,
+  "diff_vs_new_median84": -5300,
+  "diff_pct_vs_new_median84": -9,
+  "diff_vs_umd_median84": 8200,
+  "diff_pct_vs_umd_median84": 17
+ }
+}

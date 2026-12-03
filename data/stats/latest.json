@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "weekly_competition": [
   {
    "no": "2026000575",
@@ -14,20 +14,6 @@
    "final_shortfall_total": 0,
    "rank1_closed_types": 3,
    "type_count": 3
-  },
-  {
-   "no": "2026000505",
-   "name": "경희궁 에피트",
-   "region": "서울",
-   "rank1_avg_rate": 27.89,
-   "best": {
-    "ty": "39.9342",
-    "rate": 90.2,
-    "stage": "1순위 해당지역"
-   },
-   "final_shortfall_total": 0,
-   "rank1_closed_types": 4,
-   "type_count": 4
   },
   {
    "no": "2026000585",
@@ -56,6 +42,20 @@
    "final_shortfall_total": 299,
    "rank1_closed_types": 3,
    "type_count": 4
+  },
+  {
+   "no": "2026000589",
+   "name": "트리븐 가흥",
+   "region": "경북",
+   "rank1_avg_rate": 1.37,
+   "best": {
+    "ty": "84.9772A",
+    "rate": 2.07,
+    "stage": "1순위 해당지역"
+   },
+   "final_shortfall_total": 114,
+   "rank1_closed_types": 3,
+   "type_count": 5
   },
   {
    "no": "2026000591",
@@ -132,61 +132,6 @@
  ],
  "weekly_remainder": [
   {
-   "no": "2026910289",
-   "name": "이안 엑소디움 에이펙스",
-   "region": "대구",
-   "households": 6,
-   "rcept_date": "2026-11-30",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910289&pblancNo=2026910289",
-   "types": [
-    {
-     "ty": "84.8856A",
-     "price": 64970,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.9465B",
-     "price": 64350,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.9213C",
-     "price": 65800,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910294",
-   "name": "신분평 에피트 더웨이시티",
-   "region": "충북",
-   "households": 395,
-   "rcept_date": "2026-11-30",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910294&pblancNo=2026910294",
-   "types": [
-    {
-     "ty": "59.996B",
-     "price": 39290,
-     "pyeong_price": null
-    },
-    {
-     "ty": "75.723A",
-     "price": 46090,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.9568A",
-     "price": 50090,
-     "pyeong_price": null
-    },
-    {
-     "ty": "112.8127",
-     "price": 65890,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
    "no": "2026910301",
    "name": "이천 서희스타힐스 SKY (조합원 취소분)",
    "region": "경기",
@@ -222,76 +167,6 @@
     {
      "ty": "68.9883",
      "price": 57600,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910303",
-   "name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
-   "region": "경기",
-   "households": 4,
-   "rcept_date": "2026-11-30",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910303&pblancNo=2026910303",
-   "types": [
-    {
-     "ty": "84.9676A",
-     "price": 55320,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.9264B",
-     "price": 55810,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910304",
-   "name": "더샵 분당하이스트(2차)",
-   "region": "경기",
-   "households": 34,
-   "rcept_date": "2026-11-30",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910304&pblancNo=2026910304",
-   "types": [
-    {
-     "ty": "74A",
-     "price": 234200,
-     "pyeong_price": null
-    },
-    {
-     "ty": "74.44D",
-     "price": 230200,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84A",
-     "price": 298100,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84C",
-     "price": 273900,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.64G",
-     "price": 292000,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910305",
-   "name": "판교TH212(2차)",
-   "region": "경기",
-   "households": 1,
-   "rcept_date": "2026-11-30",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910305&pblancNo=2026910305",
-   "types": [
-    {
-     "ty": "128.8329C",
-     "price": 159300,
      "pyeong_price": null
     }
    ]
@@ -407,21 +282,6 @@
    ]
   },
   {
-   "no": "2026930048",
-   "name": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
-   "region": "경기",
-   "households": 1,
-   "rcept_date": "2026-11-30",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930048&pblancNo=2026930048",
-   "types": [
-    {
-     "ty": "84.9676A",
-     "price": 55320,
-     "pyeong_price": 1637
-    }
-   ]
-  },
-  {
    "no": "2026930049",
    "name": "e편한세상 시흥장현 퍼스트베뉴",
    "region": "경기",
@@ -438,68 +298,6 @@
   }
  ],
  "monthly_region_pyeong": {
-  "2025-12": {
-   "경기": {
-    "count": 11,
-    "avg_pyeong": 2650,
-    "max_pyeong": 6013,
-    "min_pyeong": 1596
-   },
-   "부산": {
-    "count": 2,
-    "avg_pyeong": 2896,
-    "max_pyeong": 3323,
-    "min_pyeong": 2468
-   },
-   "서울": {
-    "count": 1,
-    "avg_pyeong": 8397,
-    "max_pyeong": 8397,
-    "min_pyeong": 8397
-   },
-   "인천": {
-    "count": 6,
-    "avg_pyeong": 1854,
-    "max_pyeong": 2710,
-    "min_pyeong": 1379
-   },
-   "울산": {
-    "count": 4,
-    "avg_pyeong": 2300,
-    "max_pyeong": 2745,
-    "min_pyeong": 1391
-   },
-   "경북": {
-    "count": 1,
-    "avg_pyeong": 1351,
-    "max_pyeong": 1351,
-    "min_pyeong": 1351
-   },
-   "전북": {
-    "count": 1,
-    "avg_pyeong": 1724,
-    "max_pyeong": 1724,
-    "min_pyeong": 1724
-   },
-   "전남": {
-    "count": 1,
-    "avg_pyeong": 1133,
-    "max_pyeong": 1133,
-    "min_pyeong": 1133
-   },
-   "세종": {
-    "count": 1,
-    "avg_pyeong": 1663,
-    "max_pyeong": 1663,
-    "min_pyeong": 1663
-   },
-   "경남": {
-    "count": 1,
-    "avg_pyeong": 1601,
-    "max_pyeong": 1601,
-    "min_pyeong": 1601
-   }
-  },
   "2026-01": {
    "인천": {
     "count": 1,
@@ -1133,11 +931,35 @@
     "max_pyeong": 1303,
     "min_pyeong": 1303
    }
+  },
+  "2026-12": {
+   "서울": {
+    "count": 1,
+    "avg_pyeong": 5063,
+    "max_pyeong": 5063,
+    "min_pyeong": 5063
+   }
   }
  },
  "this_month": {
   "month": "2026-12",
   "units": [
+   {
+    "no": "2026000547",
+    "name": "서초 롯데캐슬 아트팰리스",
+    "region": "서울",
+    "households": 146,
+    "pyeong_avg": 5063,
+    "price_84_min": null,
+    "special_kinds": {
+     "신혼부부": 19,
+     "생애최초": 7,
+     "신생아": 13,
+     "다자녀": 1,
+     "노부모 부양": 1,
+     "기관추천": 13
+    }
+   },
    {
     "no": "2026000618",
     "name": "의왕역 한신더휴(조합원 취소분)",
@@ -1153,17 +975,26 @@
      "노부모 부양": 1,
      "기관추천": 1
     }
+   },
+   {
+    "no": "2026000619",
+    "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+    "region": "경기",
+    "households": 5,
+    "pyeong_avg": 1671,
+    "price_84_min": 56200,
+    "special_kinds": {}
    }
   ],
   "special_totals": {
-   "신혼부부": 1,
-   "생애최초": 1,
-   "신생아": 1,
-   "다자녀": 1,
-   "노부모 부양": 1,
-   "기관추천": 1
+   "신혼부부": 20,
+   "생애최초": 8,
+   "신생아": 14,
+   "다자녀": 2,
+   "노부모 부양": 2,
+   "기관추천": 14
   },
-  "households_total": 16
+  "households_total": 167
  },
  "last_month": {
   "month": "2026-11",
@@ -1850,20 +1681,6 @@
    }
   },
   {
-   "no": "2026000393",
-   "name": "시흥 은계 에피트(조합원 취소분)",
-   "region": "경기",
-   "min": {
-    "score": 0,
-    "ty": "52.185A",
-    "reside": "해당지역"
-   },
-   "max": {
-    "score": 54,
-    "ty": "59.612A"
-   }
-  },
-  {
    "no": "2026000431",
    "name": "오남역 서희스타힐스 여의재 3단지 (조합원 취소분)",
    "region": "경기",
@@ -2183,6 +2000,20 @@
    "max": {
     "score": 74,
     "ty": "84.998A"
+   }
+  },
+  {
+   "no": "2026000560",
+   "name": "해링턴 플레이스 문래",
+   "region": "서울",
+   "min": {
+    "score": 0,
+    "ty": "84.9409A",
+    "reside": "기타지역"
+   },
+   "max": {
+    "score": 69,
+    "ty": "84.9409A"
    }
   },
   {
