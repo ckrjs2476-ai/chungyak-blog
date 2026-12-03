@@ -1,41 +1,5 @@
 [
  {
-  "name": "dr-drone-onestop-civil-menu-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 원스톱 민원서비스는 며칠 걸리나요?",
-   "answer": "비행승인은 평일 3일, 특별비행 승인은 평일 30일이 걸려요",
-   "points": [
-    {
-     "label": "항공촬영",
-     "value": "평일 4일"
-    },
-    {
-     "label": "기체 신고",
-     "value": "평일 7일"
-    },
-    {
-     "label": "사업등록",
-     "value": "평일 14일"
-    },
-    {
-     "label": "신고 후 사업등록까지",
-     "value": "평일 21일"
-    }
-   ],
-   "source": "드론원스톱 첫 화면·국가법령정보센터 항공안전법 제122조",
-   "date": "2026-11-12"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 28000,
-  "at": "2026-11-25 22:49"
- },
- {
   "name": "dr-drone-show-business-law-2026-card",
   "ok": true,
   "card": {
@@ -5701,5 +5665,41 @@
   "ok": false,
   "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"장치신고 이외에\").first\n",
   "url": "https://www.easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=94&onhunqueSeq=6199"
+ },
+ {
+  "name": "dr-drone-2class-license-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 2종 자격증은 어떤 기체용인가요?",
+   "answer": "최대이륙중량 7kg 초과 25kg 이하 기체용, 만 14세부터 받아요",
+   "points": [
+    {
+     "label": "2종 무게 구간",
+     "value": "7kg 초과 25kg 이하"
+    },
+    {
+     "label": "나이 기준",
+     "value": "만 14세 이상"
+    },
+    {
+     "label": "조종 범위(2~4종)",
+     "value": "250g 초과 25kg 이하"
+    },
+    {
+     "label": "모의비행·실기 최소(멀티콥터)",
+     "value": "각 10시간"
+    }
+   ],
+   "source": "국토교통부 고시 제2025-185호",
+   "date": "2026-12-03"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 32402,
+  "at": "2026-12-03 09:04"
  }
 ]
