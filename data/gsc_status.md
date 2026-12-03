@@ -186,3 +186,9 @@
   - 청약 1: junghwa-raon-private-centro-score-2026
   - 남은 미요청(대략): 공모주 17·전세 41·청약 59·드론 25·관리비 51
   - 다음 실행 12-03 20:25: 청약(sejong-smartcity-l-sujain-bunyangga 먼저) → 드론 → 관리비 → 공모주 → 전세
+
+- 12-03 밤(22:36~22:55, 예약보다 늦게 실행) 6건 요청, 7번째(관리비 long-term-repair-reserve-use-hanam-2026)에서 할당량 초과(써먹AI 2건 포함 계정 합계 8건)
+  - 청약 3: sejong-smartcity-l-sujain-bunyangga, remainder-cheongyak-2026-12-07, the-sharp-cheonan-lakeone-competition
+  - 드론 3: drone-training-institution-site-2026, drone-2class-license-2026, drone-instructor-requirements-2026
+  - 남은 미요청(대략): 공모주 17·전세 43·청약 59·드론 25·관리비 54
+  - 다음 실행 12-04 20:25: 관리비(long-term-repair-reserve-use-hanam-2026 먼저) → 공모주 → 전세 → 청약 → 드론
