@@ -1,1 +1,11 @@
-[]
+[
+ {"name": "js-gwanak-gu-jeonse-1203-card",
+  "card": {"blog": "jeonse", "layout": "compare",
+   "title": "관악구 아파트 전세는 84㎡ 기준 얼마입니까?",
+   "answer": "5억 8,000만 원, 전세가율 60.4%이고 임대 신고의 56.3%가 월세입니다",
+   "compare": {"head": ["동", "84㎡ 전세", "전세가율"],
+     "rows": [["봉천동", "6억 원", "51.5%"], ["신림동", "4억 5,000만 원", "61.6%"], ["남현동", "6억 3,000만 원", "73.3%"]]},
+   "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-11-24"}},
+ {"name": "js-11620-dong-1203", "chart": {"type": "jeonse_dong", "lawd": "11620", "highlight": "봉천동"}},
+ {"name": "js-11620-rt-form-1203", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "서울"], "wait": 2}, {"pick": ["#srhSggCd", "관악구"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
+]
