@@ -378,7 +378,7 @@ def rerender(only: set[str] | None = None) -> int:
         p["labels"] = list(meta.get("labels") or [])
         block = related_block(no, exclude_id=p["blogger_id"], labels=p["labels"])
         p["related_html"] = block
-        html = (build_card(meta) + to_html(body) + result_block(meta) + method_link()
+        html = (build_card(meta) + to_html(body) + video_block(meta) + result_block(meta) + method_link()
                 + seo_extras(p.get("file", ""), str(p.get("published_at", ""))[:10], body, meta, p.get("url", "")) + block)
         p["result_sig"] = result_sig(meta)
         _ok(requests.patch(f"{API}/blogs/{blog}/posts/{p['blogger_id']}",
@@ -493,6 +493,23 @@ def faq_jsonld(body: str) -> str:
 
 # 글쓴이 표시(블로그별). 드론: 사용자 실제 이력(서울 드론자격증 교육원 7년 운영, 사용자 결정 11/26). 교육원 이름은 홍보 금지라 넣지 않는다.
 AUTHOR = {"drone": ("차건", "서울·경기 드론학원 7년 운영")}  # 드론시작 사이트와 같은 운영자 문장(2026-12-02 사용자 요청)
+# 같은 운영자의 유튜브 채널(2026-12-03 사용자 확인): 작성자 sameAs로 묶고, 글 머리말 video: <쇼츠 id>면 본문 끝에 넣는다
+CHANNEL = {"drone": "https://www.youtube.com/@korea_drone-d1k"}
+
+
+def video_block(meta: dict) -> str:
+    vid = str((meta or {}).get("video") or "").strip()
+    if not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+        return ""
+    cap = str(meta.get("video_title") or "").strip()
+    ch = CHANNEL.get(BLOG, "")
+    return ('<div class="post-video" style="margin:1.6em auto 0;max-width:315px;">'
+            '<div style="position:relative;padding-top:177.78%;border-radius:12px;overflow:hidden;background:#000;">'
+            f'<iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{html_lib.escape(cap or "짧은 영상")}" loading="lazy" '
+            'style="position:absolute;inset:0;width:100%;height:100%;border:0;" '
+            'allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>'
+            f'<p style="font-size:13px;color:#555555;text-align:center;margin:.6em 0 0;">60초 영상으로 보기{(": " + html_lib.escape(cap)) if cap else ""}'
+            + (f' · <a href="{ch}" style="color:#1a56db;">운영자 유튜브</a>' if ch else "") + "</p></div>")
 
 
 def byline_block(file: str, published: str) -> str:
@@ -525,7 +542,8 @@ def article_jsonld(meta: dict, file: str, published: str, url: str = "") -> str:
     edited = _git_date(DONE / file) if file else ""
     d = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": str(meta["title"])[:110],
          "inLanguage": "ko-KR", "author": {"@type": "Person", "name": AUTHOR.get(BLOG, ("데이터노트", ""))[0],
-                    **({"description": AUTHOR[BLOG][1]} if BLOG in AUTHOR else {}), **({"url": about} if about else {})}}
+                    **({"description": AUTHOR[BLOG][1]} if BLOG in AUTHOR else {}), **({"url": about} if about else {}),
+                    **({"sameAs": [CHANNEL[BLOG]]} if BLOG in CHANNEL else {})}}
     if meta.get("description"):
         d["description"] = str(meta["description"])
     if published:
@@ -751,7 +769,7 @@ def main() -> int:
             continue
         token = token or access_token()
         no = str(meta.get(UNIT_KEY) or "")
-        html = (build_card(meta) + to_html(body) + result_block(meta) + method_link()
+        html = (build_card(meta) + to_html(body) + video_block(meta) + result_block(meta) + method_link()
                 + seo_extras("", datetime.now(KST).date().isoformat(), body, meta) + related_block(no, labels=meta.get("labels")))
         post = post_to_blogger(token, meta, html, draft)
         record(meta, body, post, f.name)
