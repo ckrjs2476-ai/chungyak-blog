@@ -1,44 +1,39 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "blogs": {
   "cheongyak": {
-   "posts": 96,
+   "posts": 98,
    "skeleton_pairs": [
     [
-     "2026-10-14-2026000464-notice.md",
-     "2026-11-26-2026000563-competition.md",
+     "2026-10-10-2026000446-score.md",
+     "2026-12-03-2026000521-competition.md",
+     0.81,
+     0.0
+    ],
+    [
+     "2026-10-26-weekly-competition-1019-stats.md",
+     "2026-12-03-remainder-1207-remainder.md",
      0.81,
      0.0
     ]
    ],
    "overlap_pairs": [],
    "type_share": {
-    "remainder": 1,
-    "competition": 1,
     "notice": 4,
     "stats": 1,
-    "score": 1
+    "score": 1,
+    "competition": 1,
+    "remainder": 1
    },
    "format_concentrated": false,
-   "stale": {
-    "2026-11-27-remainder-1130-remainder.md": [
-     "지난 날짜를 앞으로의 일처럼 씀: '11월 30일 접수분은 12월 3일, 12월 1일 접수분은 12월 4일에'"
-    ]
-   },
+   "stale": {},
    "conflicts": [],
    "anomalies": {},
    "to_fix": 2
   },
   "jeonse": {
-   "posts": 77,
-   "skeleton_pairs": [
-    [
-     "2026-11-02-busan-ranking.md",
-     "2026-11-11-11380-region.md",
-     0.81,
-     0.0
-    ]
-   ],
+   "posts": 79,
+   "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
     "region": 5,
@@ -48,7 +43,7 @@
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 1
+   "to_fix": 0
   },
   "gongmoju": {
    "posts": 45,
@@ -66,48 +61,42 @@
    "to_fix": 0
   },
   "gwanribi": {
-   "posts": 83,
-   "skeleton_pairs": [
-    [
-     "2026-10-22-A15380403-complex.md",
-     "2026-11-04-A13983816-complex.md",
-     0.8,
-     0.0
-    ]
-   ],
+   "posts": 85,
+   "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "complex": 6,
-    "region": 2
+    "complex": 5,
+    "region": 2,
+    "topic": 1
    },
-   "format_concentrated": true,
+   "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 1
+   "to_fix": 0
   },
   "drone": {
-   "posts": 61,
+   "posts": 63,
    "skeleton_pairs": [
+    [
+     "2026-10-31-drone-news-aviation-safety-act-2026.md",
+     "2026-12-03-drone-training-institution-site-2026.md",
+     0.8,
+     0.0
+    ],
     [
      "2026-11-28-drone-japan-drone-job-2026.md",
      "2026-12-02-drone-online-education-4class-2026.md",
      0.82,
      0.0
-    ],
-    [
-     "2026-12-01-drone-underwater-drone-law-2026.md",
-     "2026-12-02-drone-delivery-business-steps-2026.md",
-     0.82,
-     0.0
     ]
    ],
    "overlap_pairs": [],
    "type_share": {
-    "job": 2,
     "rule": 3,
     "basic": 2,
-    "edu": 1
+    "job": 1,
+    "edu": 2
    },
    "format_concentrated": false,
    "stale": {},
