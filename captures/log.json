@@ -1,119 +1,5 @@
 [
  {
-  "name": "gw-songpa-gu-apartment-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "송파구 관리비 1위 롯데캐슬골드는 어느 칸이 컸나요?",
-   "answer": "공용관리비 ㎡당 2,569원, 81곳 중앙값 1,195원보다 115.0% 높아요",
-   "compare": {
-    "head": [
-     "㎡당",
-     "롯데캐슬골드",
-     "송파구 중앙값"
-    ],
-    "rows": [
-     [
-      "공용관리비",
-      "2,569원",
-      "1,195원"
-     ],
-     [
-      "전기료",
-      "3,106원",
-      "906원"
-     ],
-     [
-      "경비비",
-      "808원",
-      "358원"
-     ],
-     [
-      "인건비",
-      "790원",
-      "446원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-27"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 30320,
-  "at": "2026-11-25 22:49"
- },
- {
-  "name": "gw-gangdong-gu-apartment-management-fee-heating-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "강동구 아파트 관리비, 난방 방식 따라 개별사용료는 얼마나 다른가요?",
-   "answer": "개별난방 25곳 ㎡당 1,162원이 가장 낮지만 가스 요금이 빠진 값이에요",
-   "compare": {
-    "head": [
-     "난방 방식",
-     "단지 수",
-     "개별사용료 ㎡당 중앙값"
-    ],
-    "rows": [
-     [
-      "지역난방",
-      "31곳",
-      "1,504원"
-     ],
-     [
-      "중앙난방",
-      "6곳",
-      "1,316원"
-     ],
-     [
-      "개별난방",
-      "25곳",
-      "1,162원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-27"
-  },
-  "size": [
-   760,
-   470
-  ],
-  "bytes": 31046,
-  "at": "2026-11-25 22:49"
- },
- {
-  "name": "dr-drone-defense-hq-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "steps",
-   "title": "드론 사령부는 지금 어떻게 됐나요?",
-   "answer": "2026년 11월 1일 국방드론본부가 됐고, 작전 임무는 각 군으로 넘어갔어요",
-   "steps": [
-    "2023년 6월 27일 드론작전사령부령 제정·공포",
-    "2023년 9월 1일 포천에서 창설식",
-    "2026년 6월 26일 개편 발표(1,029일 뒤)",
-    "2026년 10월 20일 국방드론본부령 공포",
-    "2026년 11월 1일 본부령 시행"
-   ],
-   "source": "국가법령정보센터 국방드론본부령·국방부 보도자료",
-   "date": "2026-11-12"
-  },
-  "size": [
-   760,
-   567
-  ],
-  "bytes": 36662,
-  "at": "2026-11-25 22:49"
- },
- {
   "name": "dr-drone-onestop-civil-menu-2026-card",
   "ok": true,
   "card": {
@@ -5783,5 +5669,37 @@
   "bytes": 41694,
   "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
   "at": "2026-12-03 08:57"
+ },
+ {
+  "name": "dr-drone-2class-license-2026-easylaw-m",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치(드론) > 드론 비행 전 준비절차 > 드론 조종자 증명 > 드론 조종자 증명 시험 < 책자형 생활법령 : 모바일 생활법령",
+  "size": [
+   760,
+   460
+  ],
+  "bytes": 22078,
+  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
+  "at": "2026-12-03 09:00"
+ },
+ {
+  "name": "dr-drone-2class-license-2026-easylaw-m2",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치(드론) > 드론 비행 전 준비절차 > 드론 조종자 증명 > 드론 조종자 증명 시험 < 책자형 생활법령 : 모바일 생활법령",
+  "size": [
+   760,
+   900
+  ],
+  "bytes": 50030,
+  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
+  "at": "2026-12-03 09:00"
+ },
+ {
+  "name": "dr-drone-2class-license-2026-qna",
+  "ok": false,
+  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"장치신고 이외에\").first\n",
+  "url": "https://www.easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=94&onhunqueSeq=6199"
  }
 ]
