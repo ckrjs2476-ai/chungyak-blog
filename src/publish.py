@@ -211,6 +211,23 @@ def pick_publish_time(now: datetime | None = None, last: datetime | None = None)
     return t.replace(microsecond=0)
 
 
+def _fixed_time(meta: dict) -> datetime | None:
+    """머리말 publish_at(KST, 예: 2026-12-05T14:13)이 있고 10분 이상 미래면 그 시각으로 예약(2026-12-04 사용자 요청: 3일치 미리 예약)."""
+    raw = str((meta or {}).get("publish_at") or "").strip()
+    if not raw:
+        return None
+    try:
+        t = datetime.fromisoformat(raw)
+    except ValueError:
+        print(f"::warning::publish_at 형식 오류 {raw!r} → 자동 시각")
+        return None
+    t = (t if t.tzinfo else t.replace(tzinfo=KST)).astimezone(KST).replace(microsecond=0)
+    if t < datetime.now(KST) + timedelta(minutes=10):
+        print(f"::warning::publish_at {raw} 이 지났거나 너무 가까움 → 자동 시각")
+        return None
+    return t
+
+
 def is_out(p: dict, now: datetime | None = None) -> bool:
     """예약 글이 실제로 공개됐는가(published_at이 지났는가). 아직이면 링크하지 않는다."""
     try:
@@ -225,7 +242,7 @@ def is_out(p: dict, now: datetime | None = None) -> bool:
 def post_to_blogger(token: str, meta: dict, html: str, draft: bool) -> dict:
     blog = os.environ["BLOGGER_BLOG_ID"]
     h = {"Authorization": f"Bearer {token}"}
-    when = None if draft else pick_publish_time()
+    when = None if draft else _fixed_time(meta) or pick_publish_time()
     # 1) 영문 slug를 제목으로 먼저 만들어 주소(퍼머링크)를 영문으로 고정
     # 2) 그다음 제목을 한글로 바꾼다. (Blogger 동작에 기대는 방식이라 첫 테스트에서 주소를 꼭 확인)
     body = {"kind": "blogger#post", "title": meta["slug"].replace("-", " "),
