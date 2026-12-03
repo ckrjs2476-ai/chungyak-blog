@@ -2,20 +2,20 @@
  "lawd": "41196",
  "name": "경기도 부천시 오정구",
  "months": 12,
- "updated": "2026-12-01",
- "trade_count": 567,
+ "updated": "2026-12-03",
+ "trade_count": 571,
  "cancel_count": 18,
- "n84": 99,
- "median84": 61000,
+ "n84": 100,
+ "median84": 61500,
  "p25_84": 49000,
- "p75_84": 74000,
- "median84_pyeong_excl": 2377,
+ "p75_84": 74600,
+ "median84_pyeong_excl": 2394,
  "new_n84": 7,
  "new_median84": 50000,
  "new_build_years": 5,
  "umd84": {
   "여월동": {
-   "n": 39,
+   "n": 40,
    "median": 76000
   },
   "삼정동": {
@@ -98,23 +98,29 @@
   },
   {
    "month": "2026-11",
-   "count": 33,
-   "n84": 4,
-   "median84": 67000
+   "count": 36,
+   "n84": 5,
+   "median84": 68500
+  },
+  {
+   "month": "2026-12",
+   "count": 1,
+   "n84": 0,
+   "median84": null
   }
  ],
  "top_apts": [
+  {
+   "name": "여월동 여월휴먼시아3단지",
+   "count": 26,
+   "median84": 74400,
+   "built": 2007
+  },
   {
    "name": "오정동 오정휴먼시아1단지",
    "count": 26,
    "median84": 56700,
    "built": 2006
-  },
-  {
-   "name": "여월동 여월휴먼시아3단지",
-   "count": 25,
-   "median84": 74000,
-   "built": 2007
   },
   {
    "name": "오정동 오정휴먼시아3단지",
@@ -153,16 +159,16 @@
    "built": 2022
   },
   {
+   "name": "작동 부천동도센트리움까치울숲",
+   "count": 13,
+   "median84": null,
+   "built": 2021
+  },
+  {
    "name": "원종동 원종동금호어울림",
    "count": 13,
    "median84": 64500,
    "built": 2011
-  },
-  {
-   "name": "여월동 여월휴먼시아(4단지)",
-   "count": 13,
-   "median84": 80000,
-   "built": 2010
   }
  ]
 }

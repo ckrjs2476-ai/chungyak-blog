@@ -2,21 +2,21 @@
  "lawd": "41670",
  "name": "경기도 여주시",
  "months": 12,
- "updated": "2026-12-01",
- "trade_count": 681,
- "cancel_count": 46,
- "n84": 253,
+ "updated": "2026-12-03",
+ "trade_count": 684,
+ "cancel_count": 47,
+ "n84": 254,
  "median84": 28500,
  "p25_84": 20500,
- "p75_84": 44350,
+ "p75_84": 44175,
  "median84_pyeong_excl": 1109,
  "new_n84": 74,
  "new_median84": 46250,
  "new_build_years": 5,
  "umd84": {
   "교동": {
-   "n": 114,
-   "median": 43500
+   "n": 115,
+   "median": 43400
   },
   "현암동": {
    "n": 60,
@@ -114,9 +114,15 @@
   },
   {
    "month": "2026-11",
-   "count": 47,
-   "n84": 15,
-   "median84": 40000
+   "count": 48,
+   "n84": 16,
+   "median84": 37800
+  },
+  {
+   "month": "2026-12",
+   "count": 2,
+   "n84": 0,
+   "median84": null
   }
  ],
  "top_apts": [
@@ -163,22 +169,22 @@
    "built": 1996
   },
   {
+   "name": "홍문동 동원",
+   "count": 25,
+   "median84": null,
+   "built": 2001
+  },
+  {
    "name": "교동 호반리젠시빌",
    "count": 25,
    "median84": 22000,
    "built": 2003
   },
   {
-   "name": "홍문동 동원",
-   "count": 23,
-   "median84": null,
-   "built": 2001
-  },
-  {
-   "name": "오학동 현진에버빌",
+   "name": "교동 예일세띠앙",
    "count": 22,
-   "median84": null,
-   "built": 1998
+   "median84": 29500,
+   "built": 2006
   }
  ]
 }
