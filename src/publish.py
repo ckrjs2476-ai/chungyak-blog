@@ -512,6 +512,7 @@ def faq_jsonld(body: str) -> str:
 AUTHOR = {"drone": ("차건", "서울·경기 드론학원 7년 운영")}  # 드론시작 사이트와 같은 운영자 문장(2026-12-02 사용자 요청)
 # 같은 운영자의 유튜브 채널(2026-12-03 사용자 확인): 작성자 sameAs로 묶고, 글 머리말 video: <쇼츠 id>면 본문 끝에 넣는다
 CHANNEL = {"drone": "https://www.youtube.com/@korea_drone-d1k"}
+BRAND = {"drone": "드론시작"}
 
 
 def video_block(meta: dict) -> str:
@@ -561,6 +562,8 @@ def article_jsonld(meta: dict, file: str, published: str, url: str = "") -> str:
          "inLanguage": "ko-KR", "author": {"@type": "Person", "name": AUTHOR.get(BLOG, ("데이터노트", ""))[0],
                     **({"description": AUTHOR[BLOG][1]} if BLOG in AUTHOR else {}), **({"url": about} if about else {}),
                     **({"sameAs": [CHANNEL[BLOG]]} if BLOG in CHANNEL else {})}}
+    if BLOG in BRAND:  # 운영 주체 표기(2026-12-04 사용자: 드론 블로그의 주체는 드론시작)
+        d["publisher"] = {"@type": "Organization", "name": BRAND[BLOG]}
     if meta.get("description"):
         d["description"] = str(meta["description"])
     if published:

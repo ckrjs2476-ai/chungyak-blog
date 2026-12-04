@@ -25,7 +25,8 @@ COLORS = {
     "gongmoju": ("#5b2a86", "#f2ebf9"),
     "gwanribi": ("#235e6f", "#e7f3f6"),
 }
-BLOG_NAME = {"drone": "드론 정보노트", "cheongyak": "청약노트", "jeonse": "전세 온도계",
+BLOG_NAME = {"drone": "드론시작",  # 2026-12-04 사용자: 드론 블로그는 사업 브랜드 드론시작을 위한 것, 이미지 주체 표기는 드론시작
+              "cheongyak": "청약노트", "jeonse": "전세 온도계",
              "gongmoju": "공모주 뜯어보기", "gwanribi": "관리비 돋보기"}
 
 
