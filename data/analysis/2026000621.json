@@ -1,0 +1,138 @@
+{
+ "no": "2026000621",
+ "name": "의정부법조타운지구 S1블록 공공분양주택",
+ "kind": "apt",
+ "region": "경기",
+ "notice_date": "2026-12-04",
+ "rank1_date": "2026-12-15",
+ "city": "의정부시",
+ "supply_kind": "국민",
+ "winner_date": "2027-01-06",
+ "price_cap": true,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
+ "households": 354,
+ "types": [
+  {
+   "ty": "59A",
+   "size": 59,
+   "price": 44807,
+   "area_m2": 83.3736,
+   "general": 49,
+   "special": 144,
+   "pyeong_price": 1777,
+   "special_share_pct": 75
+  },
+  {
+   "ty": "59B",
+   "size": 59,
+   "price": 44770,
+   "area_m2": 83.3041,
+   "general": 20,
+   "special": 53,
+   "pyeong_price": 1777,
+   "special_share_pct": 73
+  },
+  {
+   "ty": "74A",
+   "size": 74,
+   "price": 54283,
+   "area_m2": 104.1301,
+   "general": 8,
+   "special": 30,
+   "pyeong_price": 1723,
+   "special_share_pct": 79
+  },
+  {
+   "ty": "84A",
+   "size": 84,
+   "price": 61581,
+   "area_m2": 118.13,
+   "general": 11,
+   "special": 39,
+   "pyeong_price": 1723,
+   "special_share_pct": 78
+  }
+ ],
+ "general_total": 88,
+ "special_total": 266,
+ "special_share_pct": 75,
+ "pyeong_min": 1723,
+ "pyeong_max": 1777,
+ "pyeong_avg": 1764,
+ "price_84_min": 61581,
+ "price_84_max": 61581,
+ "special_kinds": {
+  "신혼부부": 35,
+  "생애최초": 54,
+  "신생아": 70,
+  "다자녀": 35,
+  "노부모 부양": 11,
+  "기관추천": 54
+ },
+ "region_price": {
+  "scope": "의정부시",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 2,
+  "peers": [
+   "의정부우정 A2블록 공공분양주택(본청약)",
+   "의정부법조타운지구 S3블록 공공분양주택"
+  ],
+  "peer_avg_pyeong": 1702,
+  "diff": 62,
+  "diff_pct": 4,
+  "rank": 2,
+  "of": 3
+ },
+ "region_price_wide": {
+  "scope": "경기",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 23,
+  "peers": [
+   "고양창릉지구 S-3블록 이익공유형 분양주택(본청약)",
+   "고양창릉 S-4블록 공공분양주택(본청약)",
+   "의정부우정 A2블록 공공분양주택(본청약)",
+   "양주회천지구 A-26블록 공공분양주택",
+   "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+   "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+   "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+   "광교 자연앤 센트레빌(A17BL) 지분적립형 분양주택"
+  ],
+  "peer_avg_pyeong": 2005,
+  "diff": -241,
+  "diff_pct": -12,
+  "rank": 15,
+  "of": 24
+ },
+ "area_competition": {
+  "scope": "경기",
+  "peer_count": 6,
+  "peer_avg_rate": 82.05,
+  "peer_max_rate": 184.3
+ },
+ "market": {
+  "region": "경기도 의정부시",
+  "lawd": "41150",
+  "months": 12,
+  "updated": "2026-12-04",
+  "n84": 1692,
+  "median84": 40850,
+  "p25_84": 34500,
+  "p75_84": 51800,
+  "new_n84": 159,
+  "new_median84": 63000,
+  "new_build_years": 5,
+  "umd": "고산동",
+  "umd_n84": 23,
+  "umd_median84": 54000,
+  "diff_vs_median84": 20731,
+  "diff_pct_vs_median84": 51,
+  "diff_vs_new_median84": -1419,
+  "diff_pct_vs_new_median84": -2,
+  "diff_vs_umd_median84": 7581,
+  "diff_pct_vs_umd_median84": 14
+ }
+}

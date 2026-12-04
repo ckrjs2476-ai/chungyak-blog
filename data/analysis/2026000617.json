@@ -1,0 +1,130 @@
+{
+ "no": "2026000617",
+ "name": "의정부법조타운지구 S3블록 공공분양주택",
+ "kind": "apt",
+ "region": "경기",
+ "notice_date": "2026-12-04",
+ "rank1_date": "2026-12-15",
+ "city": "의정부시",
+ "supply_kind": "국민",
+ "winner_date": "2027-01-05",
+ "price_cap": true,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
+ "households": 544,
+ "types": [
+  {
+   "ty": "59A",
+   "size": 59,
+   "price": 44831,
+   "area_m2": 81.4736,
+   "general": 70,
+   "special": 199,
+   "pyeong_price": 1819,
+   "special_share_pct": 74
+  },
+  {
+   "ty": "59B",
+   "size": 59,
+   "price": 44794,
+   "area_m2": 81.4057,
+   "general": 38,
+   "special": 105,
+   "pyeong_price": 1819,
+   "special_share_pct": 73
+  },
+  {
+   "ty": "81A",
+   "size": 81,
+   "price": 59352,
+   "area_m2": 111.1992,
+   "general": 20,
+   "special": 66,
+   "pyeong_price": 1764,
+   "special_share_pct": 77
+  },
+  {
+   "ty": "81B",
+   "size": 81,
+   "price": 59374,
+   "area_m2": 111.2399,
+   "general": 11,
+   "special": 35,
+   "pyeong_price": 1764,
+   "special_share_pct": 76
+  }
+ ],
+ "general_total": 139,
+ "special_total": 405,
+ "special_share_pct": 74,
+ "pyeong_min": 1764,
+ "pyeong_max": 1819,
+ "pyeong_avg": 1806,
+ "special_kinds": {
+  "신혼부부": 54,
+  "생애최초": 81,
+  "신생아": 108,
+  "다자녀": 54,
+  "노부모 부양": 16,
+  "기관추천": 80
+ },
+ "region_price": {
+  "scope": "의정부시",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 2,
+  "peers": [
+   "의정부우정 A2블록 공공분양주택(본청약)",
+   "의정부법조타운지구 S1블록 공공분양주택"
+  ],
+  "peer_avg_pyeong": 1681,
+  "diff": 125,
+  "diff_pct": 7,
+  "rank": 1,
+  "of": 3
+ },
+ "region_price_wide": {
+  "scope": "경기",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 23,
+  "peers": [
+   "고양창릉지구 S-3블록 이익공유형 분양주택(본청약)",
+   "고양창릉 S-4블록 공공분양주택(본청약)",
+   "의정부우정 A2블록 공공분양주택(본청약)",
+   "양주회천지구 A-26블록 공공분양주택",
+   "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+   "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+   "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+   "광교 자연앤 센트레빌(A17BL) 지분적립형 분양주택"
+  ],
+  "peer_avg_pyeong": 2004,
+  "diff": -198,
+  "diff_pct": -10,
+  "rank": 12,
+  "of": 24
+ },
+ "area_competition": {
+  "scope": "경기",
+  "peer_count": 6,
+  "peer_avg_rate": 82.05,
+  "peer_max_rate": 184.3
+ },
+ "market": {
+  "region": "경기도 의정부시",
+  "lawd": "41150",
+  "months": 12,
+  "updated": "2026-12-04",
+  "n84": 1692,
+  "median84": 40850,
+  "p25_84": 34500,
+  "p75_84": 51800,
+  "new_n84": 159,
+  "new_median84": 63000,
+  "new_build_years": 5,
+  "umd": "고산동",
+  "umd_n84": 23,
+  "umd_median84": 54000
+ }
+}
