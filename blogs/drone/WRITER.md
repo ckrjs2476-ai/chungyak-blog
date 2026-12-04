@@ -1,5 +1,8 @@
 # 드론 정보노트 글쓰기 (BLOG_KEY=drone)
 
+> **미리 쓰기 건너뛰기(2026-12-04, 가장 먼저 확인)**: data/prewrite_skip.json의 skip.drone에 오늘 날짜(한국 시간)가 있으면, 정규 예약 작업으로 실행된 경우 글을 쓰지 않고 "미리 쓰기로 예약된 날이라 건너뜀"만 남기고 끝낸다. 단, 지시문에 '미리 쓰기 작업'이라고 적힌 실행은 이 줄을 무시하고 지시문대로 쓴다.
+
+
 > **읽을 규칙 (2026-10-30, 토큰 절약 — 가장 먼저 지킨다)**: rules/ 폴더는 `rules/brief_common.md` 하나만 읽는다. 이 파일이나 예약 작업 지시문이 rules/○○.md(adsense_approval, adsense_rejection_top, writing_rules, seo_guide, ranking_growth, keyword_rules, keyword_ladder, precheck, unique_value, reviewer, blog_portfolio, capture_guide)를 가리켜도 열지 않고 brief_common.md의 같은 내용을 따른다. 예외: 검수 메시지가 가리키는 내용을 요약으로 이해할 수 없을 때 그 절만, 캡처 레시피는 capture_guide.md 3장 표의 이 블로그 줄만.
 
 블로그: https://drone-note.blogspot.com/ · 하루 3편(오전 08:41·오후 14:13·저녁 20:13, 간격 5시간 이상, 사용자 결정 11/25) · 말투는 해요체.
