@@ -1,14 +1,1 @@
-[
-  {"name": "js-howon-dong-jeonse-1204-card",
-   "card": {"blog": "jeonse", "layout": "points",
-    "title": "호원동 아파트 전세는 84㎡ 기준 얼마입니까?",
-    "answer": "3억 원이고, 매매 4억 원 대비 전세가율은 75.0%입니다",
-    "points": [
-      {"label": "의정부시 전체 전세가율", "value": "73.7% (117곳 중 37위)"},
-      {"label": "신곡동 84㎡ 전세 / 전세가율", "value": "2억 6,250만 원 / 78.9%"},
-      {"label": "민락동 84㎡ 전세 / 전세가율", "value": "2억 9,125만 원 / 65.0%"},
-      {"label": "80% 이상 단지", "value": "130곳 중 24곳"}],
-    "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-11-24"}},
-  {"name": "js-41150-dong-1204", "chart": {"type": "jeonse_dong", "lawd": "41150", "highlight": "호원동"}},
-  {"name": "js-41150-rt-form-1204", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "경기"], "wait": 2}, {"pick": ["#srhSggCd", "의정부"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
-]
+[]
