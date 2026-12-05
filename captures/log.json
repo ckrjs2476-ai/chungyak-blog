@@ -1,204 +1,5 @@
 [
  {
-  "name": "dr-drone-battery-fire-charge-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 배터리 화재는 충전율 몇 %에서 났나요?",
-   "answer": "완충 배터리는 5개 중 4개가 열폭주·발화, 50%·30%는 발화 없었어요",
-   "points": [
-    {
-     "label": "완충",
-     "value": "5개 중 4개 열폭주·발화"
-    },
-    {
-     "label": "충전율 70%",
-     "value": "가스 배출, 원통형은 열폭주"
-    },
-    {
-     "label": "충전율 50%·30%",
-     "value": "열폭주·발화 없음"
-    },
-    {
-     "label": "다 쓴 셀 잔류전압",
-     "value": "3.94V 이상이면 열폭주"
-    }
-   ],
-   "source": "서울시 화재감정연구센터·소방청 국립소방연구원",
-   "date": "2026년 11월 발표"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 38778,
-  "at": "2026-11-27 14:25"
- },
- {
-  "name": "dr-drone-battery-fire-charge-2026-seoul",
-  "ok": true,
-  "status": 200,
-  "title": "리튬이온배터리 '충전율' 높을수록 화재 위험 커져…실험 결과 공개 | 서울시 - 내 손안에 서울",
-  "size": [
-   760,
-   900
-  ],
-  "bytes": 76814,
-  "url": "https://mediahub.seoul.go.kr/archives/2020073",
-  "at": "2026-11-27 14:25"
- },
- {
-  "name": "js-11260-dong",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "11260",
-   "highlight": "묵동"
-  },
-  "size": [
-   760,
-   332
-  ],
-  "bytes": 12540,
-  "at": "2026-11-27 19:48"
- },
- {
-  "name": "js-seoul-jungnang-gu-mukdong-jeonse-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "묵동 아파트 전세, 중랑구 동 가운데 어디쯤입니까?",
-   "answer": "84㎡ 중앙값 5억 5,000만 원, 동 전세가율 71.4%로 신내동 55.6%보다 높습니다",
-   "points": [
-    {
-     "label": "망우동",
-     "value": "75.8%"
-    },
-    {
-     "label": "묵동",
-     "value": "71.4% (5억 5,000만 원)"
-    },
-    {
-     "label": "면목동",
-     "value": "70.0% (5억 5,000만 원)"
-    },
-    {
-     "label": "신내동",
-     "value": "55.6% (4억 원)"
-    }
-   ],
-   "source": "국토교통부 실거래가",
-   "date": "2026-11-24"
-  },
-  "size": [
-   760,
-   552
-  ],
-  "bytes": 33566,
-  "at": "2026-11-27 19:48"
- },
- {
-  "name": "js-11260-calc-1",
-  "ok": true,
-  "status": null,
-  "title": "blogs/jeonse/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 15116,
-  "url": "blogs/jeonse/pages/calculator.md",
-  "at": "2026-11-27 19:48"
- },
- {
-  "name": "js-11260-calc-2",
-  "ok": true,
-  "status": null,
-  "title": "blogs/jeonse/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 15022,
-  "url": "blogs/jeonse/pages/calculator.md",
-  "at": "2026-11-27 19:48"
- },
- {
-  "name": "js-11260-rt-form",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7294,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-11-27 19:48"
- },
- {
-  "name": "dr-drone-maintenance-repair-law-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "compare",
-   "title": "드론 정비, 법에서는 어디에 걸리나요?",
-   "answer": "고쳐 주는 사업은 제26호 다목, 고친 뒤 인증은 25kg 초과 기체만",
-   "compare": {
-    "head": [
-     "오해",
-     "법 조문",
-     "실제 기준"
-    ],
-    "rows": [
-     [
-      "수리점은 항공기정비업",
-      "항공사업법 제2조 제17호",
-      "초경량비행장치 이름 없음"
-     ],
-     [
-      "정비는 사업 이름에 없다",
-      "항공사업법 제2조 제26호 다목",
-      "정비·수리·개조서비스"
-     ],
-     [
-      "고치면 바로 비행",
-      "안전성인증 수시인증",
-      "25kg 초과 기체의 대개조 뒤"
-     ],
-     [
-      "비행 전 점검은 권고",
-      "시행규칙 제310조 제5항",
-      "레저사업 조종자 의무"
-     ]
-    ]
-   },
-   "source": "국가법령정보센터, 항공안전기술원",
-   "date": "2026-11-27"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 40014,
-  "at": "2026-11-27 20:26"
- },
- {
-  "name": "dr-drone-maintenance-repair-law-2026-law",
-  "ok": true,
-  "status": 200,
-  "title": "국가법령정보센터 | 조문정보",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 52812,
-  "url": "https://law.go.kr/lsLinkCommonInfo.do?ancYnChk=&chrClsCd=010202&lsJoLnkSeq=1023755001",
-  "at": "2026-11-27 20:26"
- },
- {
   "name": "dr-drone-maintenance-repair-law-2026-law2",
   "ok": true,
   "status": 200,
@@ -5848,5 +5649,336 @@
   ],
   "bytes": 27432,
   "at": "2026-12-04 22:49"
+ },
+ {
+  "name": "cy-siheung-apartment-bunyang-2025-09-2026-09-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "시흥 분양 아파트 분양가는 얼마였나요?",
+   "answer": "민영 6곳 중 힐스테이트 시흥더클래스가 3.3㎡당 2,648만 원으로 가장 높았어요",
+   "points": [
+    {
+     "label": "힐스테이트 시흥더클래스",
+     "value": "3.3㎡당 2,648만 원"
+    },
+    {
+     "label": "거모지구",
+     "value": "1,756만~1,954만 원"
+    },
+    {
+     "label": "경기 민영 21곳 평균",
+     "value": "2,598만 원"
+    },
+    {
+     "label": "1순위 1대 1 넘긴 민영",
+     "value": "6곳 중 1곳(1.47대 1)"
+    }
+   ],
+   "source": "청약홈 입주자모집공고·경쟁률",
+   "date": "2026-11-01"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 32434,
+  "at": "2026-12-05 22:45"
+ },
+ {
+  "name": "cy-anyang-apartment-pyeong-price-2025-10-2026-04-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "안양 분양 아파트 청약 결과는 어땠나요?",
+   "answer": "6곳 모두 2순위 없이 1순위에서 전 타입을 채웠어요",
+   "compare": {
+    "head": [
+     "단지",
+     "3.3㎡당 평균",
+     "1순위 평균"
+    ],
+    "rows": [
+     [
+      "안양역 센트럴 아이파크 수자인",
+      "3,575만 원",
+      "10.29대 1"
+     ],
+     [
+      "에버포레 A2BL(공공분양)",
+      "2,399만 원",
+      "57.1대 1"
+     ],
+     [
+      "경기 민영 38곳 평균",
+      "2,548만 원",
+      "-"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·경쟁률",
+   "date": "2026-11-03"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 27818,
+  "at": "2026-12-05 22:45"
+ },
+ {
+  "name": "cy-yongin-apartment-pyeong-price-2025-12-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "용인 분양 아파트 1순위 결과는 어땠나요?",
+   "answer": "같은 1,600만 원대 처인구 단지도 0.12대 1부터 2.14대 1까지 갈렸어요",
+   "compare": {
+    "head": [
+     "단지",
+     "3.3㎡당",
+     "1순위 평균"
+    ],
+    "rows": [
+     [
+      "동일하이빌 파크밸리(D1-1)",
+      "1,644만 원",
+      "2.14대 1"
+     ],
+     [
+      "처인구 1,600만 원대 다른 두 곳",
+      "1,600만 원대",
+      "0.13대 1, 0.12대 1"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·경쟁률",
+   "date": "2026-11-03"
+  },
+  "size": [
+   760,
+   382
+  ],
+  "bytes": 26542,
+  "at": "2026-12-05 22:45"
+ },
+ {
+  "name": "js-gangwon-jeonse-change-ranking-2026-11-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "강원도 아파트 전세는 석 달 새 얼마나 바뀌었습니까?",
+   "answer": "동해시 84㎡ 전세 중앙값이 1억 4,661만 원에서 1억 9,800만 원으로 35.1% 올랐습니다",
+   "points": [
+    {
+     "label": "동해시",
+     "value": "35.1%"
+    },
+    {
+     "label": "강릉시",
+     "value": "20.1%"
+    },
+    {
+     "label": "삼척시",
+     "value": "17.4%"
+    },
+    {
+     "label": "원주시",
+     "value": "9.5%"
+    }
+   ],
+   "source": "국토교통부 실거래가 공개시스템",
+   "date": "2026-11-09"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 27520,
+  "at": "2026-12-05 22:45"
+ },
+ {
+  "name": "js-siheung-si-jeonse-complex-spread-2026-11-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "시흥시 아파트 전세는 동마다 얼마나 다릅니까?",
+   "answer": "84㎡ 전세 가운데값은 정왕동 2억 5,000만 원, 배곧동 3억 5,000만 원입니다",
+   "compare": {
+    "head": [
+     "구분",
+     "정왕동",
+     "배곧동"
+    ],
+    "rows": [
+     [
+      "84㎡ 전세 가운데값",
+      "2억 5,000만 원",
+      "3억 5,000만 원"
+     ],
+     [
+      "전세가율",
+      "76.0%",
+      "62.5%"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가 공개시스템",
+   "date": "2026-11-10"
+  },
+  "size": [
+   760,
+   413
+  ],
+  "bytes": 26252,
+  "at": "2026-12-05 22:45"
+ },
+ {
+  "name": "js-songpa-gu-jeonse-ratio-4weeks-2026-11-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "송파구 전세가율은 4주 새 얼마나 바뀌었습니까?",
+   "answer": "40.7%에서 39.5%로 1.2%p 내렸고 전세 가운데값은 그대로였습니다",
+   "compare": {
+    "head": [
+     "84㎡",
+     "10월 18일",
+     "11월 10일"
+    ],
+    "rows": [
+     [
+      "전세가율",
+      "40.7%",
+      "39.5%"
+     ],
+     [
+      "전세 가운데값",
+      "8억 5,000만 원",
+      "8억 5,000만 원"
+     ],
+     [
+      "매매 중앙값",
+      "20억 9,000만 원",
+      "21억 5,000만 원"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가 공개시스템",
+   "date": "2026-11-10"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 29720,
+  "at": "2026-12-05 22:45"
+ },
+ {
+  "name": "gw-common-management-fee-yeongtong-gu-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "영통구 공용관리비는 ㎡당 얼마인가요?",
+   "answer": "2026년 8월 영통구 중앙값은 ㎡당 1,092원, 1위 단지는 2,865원이에요",
+   "points": [
+    {
+     "label": "1위 광교휴먼시아20단지",
+     "value": "2,865원"
+    },
+    {
+     "label": "2위 광교호반베르디움",
+     "value": "2,479원"
+    },
+    {
+     "label": "영통구 중앙값",
+     "value": "1,092원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
+   "date": "2026-10-25"
+  },
+  "size": [
+   760,
+   339
+  ],
+  "bytes": 26504,
+  "at": "2026-12-05 22:45"
+ },
+ {
+  "name": "gw-apartment-heating-cost-gwonseon-gu-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "아파트 난방비는 관리비에서 얼마나 나오나요?",
+   "answer": "권선구 8월 지역난방 1위는 ㎡당 221원, 개별난방 38곳은 0원이었어요",
+   "compare": {
+    "head": [
+     "구분",
+     "지역난방",
+     "개별난방"
+    ],
+    "rows": [
+     [
+      "8월 난방비 칸",
+      "㎡당 221원(1위)",
+      "0원(38곳 모두)"
+     ],
+     [
+      "권선구 항목 중앙값",
+      "46원",
+      "-"
+     ]
+    ]
+   },
+   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
+   "date": "2026-10-26"
+  },
+  "size": [
+   760,
+   382
+  ],
+  "bytes": 26066,
+  "at": "2026-12-05 22:45"
+ },
+ {
+  "name": "gw-jangan-gu-apartment-management-fee-gap-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "장안구 아파트 관리비는 한 달에 얼마인가요?",
+   "answer": "2026년 8월 세대 평균 중앙값은 27만 375원이에요",
+   "points": [
+    {
+     "label": "㎡당 중앙값",
+     "value": "2,829원"
+    },
+    {
+     "label": "1위 꽃뫼노을마을신안",
+     "value": "㎡당 4,212원"
+    },
+    {
+     "label": "1위의 장기수선충당금",
+     "value": "㎡당 1,782원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
+   "date": "2026-10-28"
+  },
+  "size": [
+   760,
+   339
+  ],
+  "bytes": 26324,
+  "at": "2026-12-05 22:45"
  }
 ]
