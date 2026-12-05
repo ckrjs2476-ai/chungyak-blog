@@ -2,18 +2,22 @@
  "lawd": "28245",
  "name": "인천광역시 계양구",
  "months": 12,
- "updated": "2026-12-04",
- "trade_count": 2495,
+ "updated": "2026-12-05",
+ "trade_count": 2505,
  "cancel_count": 104,
- "n84": 536,
- "median84": 35950,
+ "n84": 539,
+ "median84": 35900,
  "p25_84": 30000,
  "p75_84": 42000,
- "median84_pyeong_excl": 1398,
+ "median84_pyeong_excl": 1397,
  "new_n84": 58,
  "new_median84": 64000,
  "new_build_years": 5,
  "umd84": {
+  "작전동": {
+   "n": 143,
+   "median": 33000
+  },
   "박촌동": {
    "n": 37,
    "median": 41250
@@ -21,10 +25,6 @@
   "귤현동": {
    "n": 38,
    "median": 46400
-  },
-  "작전동": {
-   "n": 140,
-   "median": 33000
   },
   "효성동": {
    "n": 125,
@@ -118,27 +118,27 @@
   },
   {
    "month": "2026-11",
-   "count": 167,
-   "n84": 36,
-   "median84": 38000
+   "count": 175,
+   "n84": 38,
+   "median84": 37500
   },
   {
    "month": "2026-12",
-   "count": 8,
-   "n84": 1,
-   "median84": 40000
+   "count": 10,
+   "n84": 2,
+   "median84": 33500
   }
  ],
  "top_apts": [
   {
    "name": "작전동 힐스테이트자이계양",
-   "count": 114,
+   "count": 115,
    "median84": 83000,
    "built": 2024
   },
   {
    "name": "병방동 학마을한진",
-   "count": 93,
+   "count": 94,
    "median84": null,
    "built": 1998
   },
@@ -156,7 +156,7 @@
   },
   {
    "name": "병방동 학마을서해",
-   "count": 66,
+   "count": 68,
    "median84": null,
    "built": 1997
   },

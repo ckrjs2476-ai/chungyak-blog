@@ -2,25 +2,29 @@
  "lawd": "31110",
  "name": "울산광역시 중구",
  "months": 12,
- "updated": "2026-12-04",
- "trade_count": 1851,
- "cancel_count": 97,
- "n84": 823,
+ "updated": "2026-12-05",
+ "trade_count": 1854,
+ "cancel_count": 98,
+ "n84": 825,
  "median84": 48070,
- "p25_84": 26300,
+ "p25_84": 26200,
  "p75_84": 57300,
- "median84_pyeong_excl": 1906,
+ "median84_pyeong_excl": 1903,
  "new_n84": 177,
  "new_median84": 67900,
  "new_build_years": 5,
  "umd84": {
+  "학성동": {
+   "n": 31,
+   "median": 29000
+  },
+  "성안동": {
+   "n": 75,
+   "median": 21700
+  },
   "복산동": {
    "n": 148,
    "median": 76450
-  },
-  "성안동": {
-   "n": 74,
-   "median": 21350
   },
   "반구동": {
    "n": 118,
@@ -61,10 +65,6 @@
   "다운동": {
    "n": 13,
    "median": 25150
-  },
-  "학성동": {
-   "n": 30,
-   "median": 29000
   }
  },
  "monthly": [
@@ -136,9 +136,9 @@
   },
   {
    "month": "2026-12",
-   "count": 6,
-   "n84": 3,
-   "median84": 26300
+   "count": 9,
+   "n84": 5,
+   "median84": 26000
   }
  ],
  "top_apts": [

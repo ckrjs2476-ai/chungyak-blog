@@ -2,18 +2,22 @@
  "lawd": "41210",
  "name": "경기도 광명시",
  "months": 12,
- "updated": "2026-12-04",
- "trade_count": 295,
+ "updated": "2026-12-05",
+ "trade_count": 303,
  "cancel_count": 4,
- "n84": 82,
- "median84": 96900,
- "p25_84": 80600,
+ "n84": 85,
+ "median84": 99000,
+ "p25_84": 81250,
  "p75_84": 142000,
- "median84_pyeong_excl": 3774,
+ "median84_pyeong_excl": 3853,
  "new_n84": 4,
  "new_median84": 145500,
  "new_build_years": 5,
  "umd84": {
+  "하안동": {
+   "n": 7,
+   "median": 126000
+  },
   "일직동": {
    "n": 14,
    "median": 149500
@@ -27,12 +31,8 @@
    "median": 79400
   },
   "철산동": {
-   "n": 24,
-   "median": 108350
-  },
-  "하안동": {
-   "n": 5,
-   "median": 125000
+   "n": 25,
+   "median": 108700
   }
  },
  "monthly": [
@@ -44,15 +44,15 @@
   },
   {
    "month": "2026-11",
-   "count": 127,
-   "n84": 40,
-   "median84": 95000
+   "count": 133,
+   "n84": 42,
+   "median84": 97000
   },
   {
    "month": "2026-12",
-   "count": 1,
-   "n84": 0,
-   "median84": null
+   "count": 3,
+   "n84": 1,
+   "median84": 136000
   }
  ],
  "top_apts": [
@@ -81,6 +81,12 @@
    "built": 1998
   },
   {
+   "name": "하안동 이편한세상센트레빌",
+   "count": 9,
+   "median84": 126850,
+   "built": 2010
+  },
+  {
    "name": "광명동 광명아크포레자이위브",
    "count": 9,
    "median84": null,
@@ -103,12 +109,6 @@
    "count": 8,
    "median84": 173500,
    "built": 2022
-  },
-  {
-   "name": "하안동 이편한세상센트레빌",
-   "count": 8,
-   "median84": 127700,
-   "built": 2010
   },
   {
    "name": "철산동 철산푸르지오하늘채",
