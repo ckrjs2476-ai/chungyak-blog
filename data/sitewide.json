@@ -3,20 +3,7 @@
  "blogs": {
   "cheongyak": {
    "posts": 99,
-   "skeleton_pairs": [
-    [
-     "2026-10-10-2026000446-score.md",
-     "2026-12-03-2026000521-competition.md",
-     0.81,
-     0.0
-    ],
-    [
-     "2026-10-26-weekly-competition-1019-stats.md",
-     "2026-12-03-remainder-1207-remainder.md",
-     0.81,
-     0.0
-    ]
-   ],
+   "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
     "notice": 3,
@@ -29,7 +16,7 @@
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 2
+   "to_fix": 0
   },
   "jeonse": {
    "posts": 80,
@@ -77,14 +64,7 @@
   },
   "drone": {
    "posts": 65,
-   "skeleton_pairs": [
-    [
-     "2026-10-31-drone-news-aviation-safety-act-2026.md",
-     "2026-12-03-drone-training-institution-site-2026.md",
-     0.8,
-     0.0
-    ]
-   ],
+   "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
     "basic": 2,
@@ -96,7 +76,7 @@
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 1
+   "to_fix": 0
   }
  }
 }
