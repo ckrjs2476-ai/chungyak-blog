@@ -1,88 +1,5 @@
 [
  {
-  "name": "dr-drone-show-korea-dsk-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "compare",
-   "title": "드론 쇼 코리아 2026, 1년 새 얼마나 커졌나요?",
-   "answer": "23개국 318개사가 참가해 2025년보다 8개국·12곳 늘었어요",
-   "compare": {
-    "head": [
-     "항목",
-     "DSK 2025",
-     "DSK 2026"
-    ],
-    "rows": [
-     [
-      "참가국",
-      "15개국",
-      "23개국"
-     ],
-     [
-      "참가 기업",
-      "306개사",
-      "318개사"
-     ],
-     [
-      "부스",
-      "1,130개",
-      "1,200개"
-     ],
-     [
-      "부스 1개당 면적",
-      "약 23.5㎡",
-      "약 22.1㎡"
-     ]
-    ]
-   },
-   "source": "부산광역시·우주항공청·산업통상자원부 보도자료",
-   "date": "2026-11-15"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 29180,
-  "at": "2026-11-27 23:42"
- },
- {
-  "name": "dr-drone-soccer-rules-worldcup-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 축구 규칙, 한 경기는 어떻게 치르나요?",
-   "answer": "팀당 5명이 3분씩 3세트, 골은 골잡이 1명만 넣어요",
-   "points": [
-    {
-     "label": "출전 인원",
-     "value": "팀당 5명"
-    },
-    {
-     "label": "경기 시간",
-     "value": "3분씩 3세트(9분)"
-    },
-    {
-     "label": "골대",
-     "value": "공중 3m 높이 원형"
-    },
-    {
-     "label": "드론볼",
-     "value": "지름 40cm·최고 시속 60km"
-    }
-   ],
-   "source": "KTV 국민리포트·전주시 웹진 전주다움",
-   "date": "2026-11-16"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 30146,
-  "at": "2026-11-27 23:42"
- },
- {
   "name": "gm-ipo-amended-filing-2026-11-card",
   "ok": true,
   "card": {
@@ -5964,5 +5881,47 @@
   "bytes": 13434,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
   "at": "2026-12-06 12:25"
+ },
+ {
+  "name": "dr-drone-1class-license-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 1종 자격증은 어떤 기체용인가요?",
+   "answer": "25kg 초과·자체중량 150kg 이하 기체용, 만 14세부터 받아요",
+   "points": [
+    {
+     "label": "1종 무게 구간",
+     "value": "25kg 초과, 자체중량 150kg 이하"
+    },
+    {
+     "label": "나이 기준",
+     "value": "만 14세 이상"
+    },
+    {
+     "label": "최소 교육과정",
+     "value": "학과·모의·실기 각 20시간, 60시간"
+    },
+    {
+     "label": "조종 범위",
+     "value": "1종부터 4종까지"
+    }
+   ],
+   "source": "국토교통부 고시 제2025-185호",
+   "date": "2026-12-06"
+  },
+  "size": [
+   760,
+   521
+  ],
+  "bytes": 35312,
+  "at": "2026-12-06 12:32"
+ },
+ {
+  "name": "dr-drone-1class-license-2026-easylaw-m",
+  "ok": false,
+  "error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1\nCall log:\n  - navigating to \"https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1\", waiting until \"networkidle\"\n",
+  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1"
  }
 ]
