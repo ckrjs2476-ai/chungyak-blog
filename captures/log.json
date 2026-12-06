@@ -1,56 +1,5 @@
 [
  {
-  "name": "gw-yongsan-gu-apartment-management-fee-ranking-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "용산구 아파트 관리비는 세대당 한 달 얼마였나요?",
-   "answer": "세대 평균 가운데 값은 30만 9,696원이었어요",
-   "points": [
-    {
-     "label": "합계 ㎡당 중앙값",
-     "value": "3,031원(72개 시군구 중 3위)"
-    },
-    {
-     "label": "1위 한남더힐",
-     "value": "㎡당 8,998원"
-    },
-    {
-     "label": "3위 래미안첼리투스",
-     "value": "㎡당 5,499원"
-    },
-    {
-     "label": "29위 도원삼성래미안",
-     "value": "㎡당 2,161원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-24"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 33142,
-  "at": "2026-11-28 11:28"
- },
- {
-  "name": "js-11560-dong-1128",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "11560",
-   "highlight": "당산동4가"
-  },
-  "size": [
-   760,
-   748
-  ],
-  "bytes": 25376,
-  "at": "2026-11-28 12:43"
- },
- {
   "name": "js-dangsan-dong-jeonse-1128-card",
   "ok": true,
   "card": {
@@ -5835,5 +5784,60 @@
   ],
   "bytes": 30406,
   "at": "2026-12-06 15:37"
+ },
+ {
+  "name": "cy-seocho-lotte-castle-art-palace-bunyangga-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "서초 롯데캐슬 아트팰리스 분양가는 서울에서 어디쯤인가요?",
+   "answer": "3.3㎡당 5,063만 원, 최근 6개월 서울 민영 12곳 중 8위예요",
+   "compare": {
+    "head": [
+     "구분",
+     "3.3㎡당",
+     "자리"
+    ],
+    "rows": [
+     [
+      "서초 롯데캐슬 아트팰리스",
+      "5,063만 원",
+      "12곳 중 8위"
+     ],
+     [
+      "서울 민영 11곳 평균",
+      "5,724만 원",
+      "이보다 12% 낮음"
+     ],
+     [
+      "경희궁 에피트",
+      "7,663만 원",
+      "12곳 중 1위"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고",
+   "date": "2026-12-06"
+  },
+  "size": [
+   760,
+   470
+  ],
+  "bytes": 30144,
+  "at": "2026-12-06 18:39"
+ },
+ {
+  "name": "cy-2026000547-price-1206",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   293
+  ],
+  "bytes": 10174,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+  "at": "2026-12-06 18:40"
  }
 ]
