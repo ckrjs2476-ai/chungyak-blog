@@ -1,18 +1,5 @@
 [
  {
-  "name": "dr-drone-maintenance-repair-law-2026-law2",
-  "ok": true,
-  "status": 200,
-  "title": "항공사업법 > 법령 > 본문 | 국가법령정보센터",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 39018,
-  "url": "https://www.law.go.kr/법령/항공사업법",
-  "at": "2026-11-27 20:27"
- },
- {
   "name": "gw-raemian-crecity-management-fee-2026-08-card",
   "ok": true,
   "card": {
@@ -5980,5 +5967,47 @@
   ],
   "bytes": 26324,
   "at": "2026-12-05 22:45"
+ },
+ {
+  "name": "gw-gwonseon-gu-apartment-management-fee-size-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "권선구 아파트 관리비는 단지 규모에 따라 얼마나 다른가요?",
+   "answer": "2026년 8월 세대당 중앙값 26만 9,788원, 공용관리비는 1,000세대 이상이 ㎡당 944원으로 가장 낮았어요",
+   "compare": {
+    "head": [
+     "구분",
+     "300~499세대",
+     "1,000세대 이상"
+    ],
+    "rows": [
+     [
+      "단지 수",
+      "36곳",
+      "24곳"
+     ],
+     [
+      "공용관리비 ㎡당 중앙값",
+      "1,091원",
+      "944원"
+     ],
+     [
+      "합계 ㎡당 중앙값",
+      "2,770원",
+      "2,438원"
+     ]
+    ]
+   },
+   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
+   "date": "2026-10-26"
+  },
+  "size": [
+   760,
+   500
+  ],
+  "bytes": 34570,
+  "at": "2026-12-06 12:25"
  }
 ]
