@@ -487,3 +487,8 @@
 - blogs/drone/posts/published/2026-12-02-drone-instructor-requirements-2026.md: 교관과정 비용·기간·신청처, 연봉·채용 현실
 - blogs/drone/posts/published/2026-12-04-drone-fixed-wing-unmanned-airplane-2026.md: 개념 설명, 멀티콥터 대비 장단점, 주요 용도, 대표 기종과 가격, 이착륙 공간
 - blogs/drone/posts/published/2026-11-12-drone-defense-hq-2026.md: 근무·지원 방법, 인원 규모
+
+## 2026-12-06 기존 글 가치 보강(value fix)에서 나온 제안 — 제안만, 실행 안 함
+- blogs/gongmoju/posts/published/2026-11-03-01077540-ipo.md: 데이터가 11월 27일 정정 신고서(청약 2027-01-21~22, 5,000원)로 바뀌어 본문은 고쳤으나 카드 이미지 gm-cis-chemical-ipo-2026-12-card.webp에는 옛 값(12월 10일, 5,400원)이 찍혀 있음 → 카드 다시 만들기 검토(alt만 "10월 19일 첫 신고서 기준 카드"로 바꿔 둠)
+- blogs/jeonse/posts/published/2026-10-19-low-ratio-topic.md: 검수 실패(고치기 전부터) — lawds 중 regions/43114.json(청원구)·48129.json(진해구)이 empty:true라 "lawds 3곳 이상 모두 데이터" 조건 미달 → 데이터 재수집 또는 lawds 조정 결정 필요
+- 공모주 3편(01025617·00299109·01860700)에 업종 코드 이름(31322 항공기용 부품 제조업, 20499 그 외 기타 분류 안된 화학제품 제조업, 58222 응용 소프트웨어 개발 및 공급업)을 붙였는데 이름은 데이터 파일이 아니라 한국표준산업분류에서 옮긴 것 → 분류표 대조 권장
