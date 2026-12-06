@@ -1,5 +1,1 @@
-[
- {"name": "js-jeonju-jungdong-jeonse-1206-card", "card": {"blog": "jeonse", "layout": "points", "title": "전주 중동 아파트 전세는 84㎡ 기준 얼마입니까?", "answer": "4억 3,500만 원으로 덕진구 13개 동 중 세 번째, 전세가율은 78.8%입니다", "points": [{"label": "송천동2가 84㎡ 전세 / 전세가율", "value": "4억 5,000만 원 / 75.1%"}, {"label": "만성동 84㎡ 전세 / 전세가율", "value": "4억 4,000만 원 / 81.6%"}, {"label": "덕진구 전체 전세가율", "value": "82.6% (117곳 중 21위)"}, {"label": "덕진구 최근 3개월 전세 변화", "value": "-7.9%"}], "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-12-02"}},
- {"name": "js-52113-dong-1206", "chart": {"type": "jeonse_dong", "lawd": "52113", "highlight": "중동"}},
- {"name": "js-52113-rt-form-1206", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "전북"], "wait": 2}, {"pick": ["#srhSggCd", "덕진"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
-]
+[]

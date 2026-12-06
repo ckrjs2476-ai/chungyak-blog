@@ -1,124 +1,5 @@
 [
  {
-  "name": "gm-mothers-pharm-ipo-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "points",
-   "title": "마더스제약 공모주 수수료율은 얼마인가요?",
-   "answer": "수수료율 2.06%는 23곳 중 두 번째로 낮아요",
-   "points": [
-    {
-     "label": "공모 규모",
-     "value": "264억 원 (24곳 중 13위)"
-    },
-    {
-     "label": "수수료율 중앙값",
-     "value": "4.59%"
-    },
-    {
-     "label": "케이비증권·NH투자증권 수수료",
-     "value": "각 2.7억 원"
-    },
-    {
-     "label": "신고서 기준 공모가",
-     "value": "11,000원"
-    }
-   ],
-   "source": "DART 마더스제약 증권신고서",
-   "date": "2026-11-10"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 28664,
-  "at": "2026-11-27 23:42"
- },
- {
-  "name": "gw-seocho-gu-apartment-management-fee-gap-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "서초구 장기수선충당금은 단지마다 얼마나 갈렸나요?",
-   "answer": "57곳 중 1위 롯데캐슬클래식 ㎡당 595원, 맨 아래 신반포4차는 10원이었어요",
-   "points": [
-    {
-     "label": "1위 롯데캐슬클래식",
-     "value": "595원 · 57곳 중 1위"
-    },
-    {
-     "label": "서초아크로비스타",
-     "value": "573원 · 57곳 중 2위"
-    },
-    {
-     "label": "서초구 57곳 중앙값",
-     "value": "212원"
-    },
-    {
-     "label": "신반포4차",
-     "value": "10원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-18"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 32696,
-  "at": "2026-11-27 23:42"
- },
- {
-  "name": "gw-hillstate-prugio-suwon-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "힐스테이트푸르지오수원 공용관리비는 팔달구에서 몇 위인가요?",
-   "answer": "㎡당 1,329원으로 30곳 중 4위, 이웃 신축 두 곳은 16위·15위였어요",
-   "compare": {
-    "head": [
-     "단지",
-     "공용관리비 ㎡당",
-     "30곳 중 순위"
-    ],
-    "rows": [
-     [
-      "힐스테이트푸르지오수원",
-      "1,329원",
-      "4위"
-     ],
-     [
-      "매교역푸르지오SK뷰",
-      "1,085원",
-      "16위"
-     ],
-     [
-      "수원센트럴아이파크자이",
-      "1,113원",
-      "15위"
-     ],
-     [
-      "팔달구 중앙값",
-      "1,099원",
-      "-"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-27"
-  },
-  "size": [
-   760,
-   517
-  ],
-  "bytes": 34716,
-  "at": "2026-11-27 23:42"
- },
- {
   "name": "gw-hillstate-songdam-management-fee-2026-08-card",
   "ok": true,
   "card": {
@@ -5878,5 +5759,69 @@
   "bytes": 41776,
   "url": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
   "at": "2026-12-06 12:35"
+ },
+ {
+  "name": "js-52113-dong-1206",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "52113",
+   "highlight": "중동"
+  },
+  "size": [
+   760,
+   460
+  ],
+  "bytes": 17830,
+  "at": "2026-12-06 12:44"
+ },
+ {
+  "name": "js-jeonju-jungdong-jeonse-1206-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "전주 중동 아파트 전세는 84㎡ 기준 얼마입니까?",
+   "answer": "4억 3,500만 원으로 덕진구 13개 동 중 세 번째, 전세가율은 78.8%입니다",
+   "points": [
+    {
+     "label": "송천동2가 84㎡ 전세 / 전세가율",
+     "value": "4억 5,000만 원 / 75.1%"
+    },
+    {
+     "label": "만성동 84㎡ 전세 / 전세가율",
+     "value": "4억 4,000만 원 / 81.6%"
+    },
+    {
+     "label": "덕진구 전체 전세가율",
+     "value": "82.6% (117곳 중 21위)"
+    },
+    {
+     "label": "덕진구 최근 3개월 전세 변화",
+     "value": "-7.9%"
+    }
+   ],
+   "source": "국토교통부 아파트 전월세·매매 실거래가",
+   "date": "2026-12-02"
+  },
+  "size": [
+   760,
+   485
+  ],
+  "bytes": 38992,
+  "at": "2026-12-06 12:44"
+ },
+ {
+  "name": "js-52113-rt-form-1206",
+  "ok": true,
+  "status": 200,
+  "title": "국토교통부 실거래가공개시스템 자료제공",
+  "size": [
+   760,
+   387
+  ],
+  "bytes": 7584,
+  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
+  "at": "2026-12-06 12:45"
  }
 ]
