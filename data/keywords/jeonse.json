@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 10:37",
+ "updated": "2026-12-06 17:46",
  "stage": 2,
  "band": [
   300,
@@ -3276,18 +3276,6 @@
    "comp": "중간",
    "entity": "상암동",
    "entity_id": "11440:상암동",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "중동아파트전세",
-   "volume": 45,
-   "comp": "중간",
-   "entity": "중동",
-   "entity_id": "52113:중동",
    "base_score": 17.0,
    "growth": 1.0,
    "why": "",
@@ -6725,6 +6713,18 @@
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
    "score": 6.0,
    "used": false
+  },
+  {
+   "keyword": "중동아파트전세",
+   "volume": 45,
+   "comp": "중간",
+   "entity": "중동",
+   "entity_id": "52113:중동",
+   "base_score": 17.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 5.1,
+   "used": true
   },
   {
    "keyword": "당산동아파트전세",
