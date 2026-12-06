@@ -448,3 +448,30 @@
 - 청약 2026-11-28-2026000612-notice.md: 검수 실패(반복 표현). 오늘 청약 몫 2편을 틀 반복에 써서 남김 → 다음 점검 첫 순서.
 - 전세 2026-11-11-11710-topic.md: 요약 그림(js-songpa-gu-jeonse-ratio-4weeks-2026-11-card)은 만들었지만 넣지 않음. 원래부터 '주제 글 lawds 데이터 없음'으로 검수 실패(전세 데이터 원인 실패 10편과 같은 원인). 데이터가 돌아오면 그 그림을 넣으면 됨.
 - 대표 키워드가 실제 검색어 목록에 없는 공개 글: 청약 52편, 관리비 33편, 공모주 2편, 전세·드론 0편(어제와 같음). 주소가 바뀌므로 keyword·slug·제목은 그대로 둠.
+
+## 주간 독립 검토 2026-12-06 (전문: data/review_weekly_2026-12-06.md)
+- posts/published/2026-10-25-2026000530-2026000532-notice.md: 계약금·중도금 비율, 발코니 확장비, 전매제한·거주의무, 청약 자격(지역·통장), 경쟁률 칸이 "11월 3일 접수"로 남아 결과 미반영
+- posts/published/2026-10-14-2026000464-notice.md: 계약금·중도금 조건, 전매, 확장비, 남은 84A 51세대의 무순위·선착순 등 지금 살 수 있는 방법
+- posts/published/2026-10-16-incheon-may-oct-region.md: 현재(12/6) 접수 중·예정 단지와 11~12월 공고, 16곳 전체 목록 한 표, 단지별 청약 일정·위치·세대수 / 10월 평균이 "18일 집계"와 "24일 집계"로 두 번 나옴
+- posts/published/2026-12-04-2026000591-competition.md: 특별공급 유형별 경쟁률, 남은 84B 2세대의 무순위 공급 일정
+- posts/published/2026-11-29-2026000588-notice.md: 계약금·중도금 비율, 발코니 확장비 금액, 전매제한, 청약 자격(부산 거주·통장 예치금), 59~74㎡ 중소형 유무
+- blogs/jeonse/posts/published/2026-11-20-11680-topic.md: 개포동 신축 대단지 보증금, 59㎡ 등 다른 평형, 최근 시세와의 차이, 계약 전 확인할 것(등기부·보증보험)
+- blogs/jeonse/posts/published/2026-11-29-11500-topic.md: 염창동 주요 단지 보증금(단지 이름은 송촌 1곳뿐), 다른 평형, 동 단위 최근 시세 흐름
+- blogs/jeonse/posts/published/2026-12-02-26290-region.md: 59㎡ 등 다른 평형, 표에 없는 단지(대연롯데캐슬 등)
+- blogs/jeonse/posts/published/2026-11-28-11560-region.md: 당산동 단지별 보증금(드림시드 1곳뿐), 다른 평형
+- blogs/jeonse/posts/published/2026-10-16-41597-region.md: 계산일 10월 14일로 7주 넘게 지난 숫자, 103개 단지 중 6곳만 표에, 59㎡ 등 다른 평형, 계약 전 확인할 것
+- blogs/gongmoju/posts/published/2026-11-21-01013612-ipo.md: 사업 내용, 희망 공모가 밴드, 수요예측 일정, 상장 예정일, 최소 청약 주수·증거금률, 균등/비례 배정 방식, 증권사별 청약 한도, 유통 가능 물량, 의무보유확약
+- blogs/gongmoju/posts/published/2026-11-03-01077540-ipo.md: 첫 문단에 청약일·공모가·증권사 없음, 사업 내용, 수요예측 결과·확정 공모가(데이터 11월 2일 기준), 상장일, 최소 청약 주수·증거금, 배정 방식
+- blogs/gongmoju/posts/published/2026-11-02-01860700-ipo.md: 사업 내용, 수요예측 결과·확정가(데이터 11월 1일 기준), 상장일, 최소 청약 주수·증거금, 균등 배정 방식
+- blogs/gongmoju/posts/published/2026-10-30-00299109-ipo.md: (도움이 안 됨) 확정 공모가, 수요예측·청약 경쟁률, 상장일, 의무보유확약, 사업 내용 / 첫 문단 "11월 4일 기재정정"↔출처 "10월 19일 첫 신고서" 불일치, 과거형·현재형 혼재
+- blogs/gongmoju/posts/published/2026-11-30-wk1130-weekly.md: (도움이 안 됨) 기관 경쟁률, 의무보유확약 비율, 청약 경쟁률, 상장일, 사업 내용 / "확정가 13,000원"과 "공고와 다를 수 있다" 앞뒤 불일치, 키워드와 내용(주간 일정 모음) 어긋남
+- blogs/gwanribi/posts/published/2026-11-29-A12185004-complex.md: 평형별 금액, 겨울 관리비(8월 값만, 중앙난방), 다른 달 비교, 비교 대상 수(65·53·9·5곳)가 바뀌는 이유
+- blogs/gwanribi/posts/published/2026-11-09-41150-topic.md: 경비비를 세대 금액으로 바꾼 예시, 확인했다는 경기 평균 숫자, 경비 인원·근무 방식
+- blogs/gwanribi/posts/published/2026-12-01-A13986306-complex.md: 평형별 금액, 겨울 난방비 반영 달, 다른 달 비교, 비교 대상 수(105·123·39곳)가 다른 이유
+- blogs/gwanribi/posts/published/2026-11-22-A10027830-complex.md: 평형별 금액, 9월 값만(중앙난방), 장기수선충당금 727원 시작 시점, 급탕비 마이너스 이유
+- blogs/gwanribi/posts/published/2026-10-24-A13822004-complex.md: 평형별 금액, 겨울 금액(8월만)
+- blogs/drone/posts/published/2026-11-15-drone-show-korea-dsk-2026.md: 관람료, 사전등록 방법, 일반인 입장 가능 여부, 운영 시간, 찾아가는 길, 2027년 일정이 첫 문단에 없음
+- blogs/drone/posts/published/2026-11-02-drone-spraying-business-2026.md: 항공방제기술자 자격 요건(별표 1의3), 신고서 제출 방법, 공단 등록 처리 기간, 방제 단가·수입
+- blogs/drone/posts/published/2026-12-02-drone-instructor-requirements-2026.md: 교관과정 비용·기간·신청처, 연봉·채용 현실
+- blogs/drone/posts/published/2026-12-04-drone-fixed-wing-unmanned-airplane-2026.md: 개념 설명, 멀티콥터 대비 장단점, 주요 용도, 대표 기종과 가격, 이착륙 공간
+- blogs/drone/posts/published/2026-11-12-drone-defense-hq-2026.md: 근무·지원 방법, 인원 규모
