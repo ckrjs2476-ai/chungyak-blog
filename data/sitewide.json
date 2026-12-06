@@ -1,8 +1,8 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "blogs": {
   "cheongyak": {
-   "posts": 99,
+   "posts": 100,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
@@ -19,14 +19,14 @@
    "to_fix": 0
   },
   "jeonse": {
-   "posts": 80,
+   "posts": 81,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "topic": 3,
-    "region": 5
+    "region": 6,
+    "topic": 2
    },
-   "format_concentrated": false,
+   "format_concentrated": true,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
@@ -48,12 +48,12 @@
    "to_fix": 0
   },
   "gwanribi": {
-   "posts": 86,
+   "posts": 87,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "region": 2,
     "complex": 4,
+    "region": 2,
     "topic": 2
    },
    "format_concentrated": false,
@@ -63,14 +63,14 @@
    "to_fix": 0
   },
   "drone": {
-   "posts": 65,
+   "posts": 66,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "basic": 2,
     "rule": 2,
     "job": 1,
-    "edu": 3
+    "edu": 4,
+    "basic": 1
    },
    "format_concentrated": false,
    "stale": {},
