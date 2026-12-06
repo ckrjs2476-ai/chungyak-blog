@@ -1,47 +1,5 @@
 [
  {
-  "name": "js-dangsan-dong-jeonse-1128-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "compare",
-   "title": "당산동 아파트 전세는 얼마입니까?",
-   "answer": "당산동4가 84㎡ 전세 중앙값은 7억 5,000만 원, 전세가율 46.9%입니다",
-   "compare": {
-    "head": [
-     "구분",
-     "당산동4가",
-     "지번 당산동"
-    ],
-    "rows": [
-     [
-      "84㎡ 전세 중앙값",
-      "7억 5,000만 원",
-      "7억 2,400만 원"
-     ],
-     [
-      "84㎡ 매매 중앙값",
-      "16억 원",
-      "7억 7,000만 원"
-     ],
-     [
-      "동 전세가율",
-      "46.9%",
-      "94.0%"
-     ]
-    ]
-   },
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-24"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 29068,
-  "at": "2026-11-28 12:43"
- },
- {
   "name": "dr-drone-racing-fpv-goggle-rules-2026-card",
   "ok": true,
   "card": {
@@ -5839,5 +5797,41 @@
   "bytes": 10174,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
   "at": "2026-12-06 18:40"
+ },
+ {
+  "name": "cy-uijeongbu-apartment-bunyangga-2026-03-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "의정부 아파트 분양가는 얼마였나요?",
+   "answer": "2026년 3~12월 공고 5곳, 3.3㎡당 1,598만~2,373만 원이에요",
+   "points": [
+    {
+     "label": "가장 높은 곳",
+     "value": "펠리스타워 양우내안애 2,373만 원"
+    },
+    {
+     "label": "가장 낮은 곳",
+     "value": "우정 A2블록 1,598만 원"
+    },
+    {
+     "label": "법조타운 S1 84A",
+     "value": "6억 1,581만 원"
+    },
+    {
+     "label": "신축 84㎡ 중앙값 대비",
+     "value": "2% 낮음"
+    }
+   ],
+   "source": "청약홈 입주자모집공고 · 국토교통부 실거래가",
+   "date": "2026-12-06"
+  },
+  "size": [
+   760,
+   485
+  ],
+  "bytes": 33064,
+  "at": "2026-12-06 18:44"
  }
 ]
