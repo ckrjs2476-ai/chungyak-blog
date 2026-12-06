@@ -260,6 +260,8 @@ def new_post_errors(meta: dict, body: str, blog: str) -> list[str]:
         errs += _m.intent_errors(meta, body, blog)
         if str(meta.get("_file", ""))[:10] >= "2026-12-02":
             errs += _m.title_form_errors(meta, blog, ROOT)
+        if str(meta.get("_file", ""))[:10] >= "2026-12-06":  # 같은 틀 반복(애드센스 '가치 없는 콘텐츠' 대응)
+            errs += _m.template_errors(meta, body, blog, ROOT)
     return errs
 
 

@@ -95,3 +95,67 @@ def title_form_errors(meta: dict, blog: str, root) -> list[str]:
         return [f"[제목 꼴] 직전 3편이 모두 '{me}' 제목이에요. 같은 꼴이 계속되면 대량 생산처럼 보입니다. "
                 "질문형('키워드는? 답')·콜론형('키워드: 핵심')·문장형('키워드는 ~예요')·목록형('키워드 N가지')·비교형('A vs B') 중 다른 꼴로, 대표 키워드는 앞 25자 안에 그대로."]
     return []
+
+
+# ── 같은 틀 반복 검사 (2026-12-06 사용자 지시: 애드센스 '가치 없는 콘텐츠' 해결. 주간 독립 검토에서
+#    청약·전세·공모주·관리비 모두 '제목 꼴·첫 문장·캡처 문장·마무리가 같은 틀'로 대량 생산 느낌이 지적됨)
+def _clean(t: str) -> str:
+    keep = []
+    for ln in t.splitlines():
+        s = ln.strip()
+        if s.startswith(("!", "출처", "<", "|---", "| ---")) or "자주 묻는 질문" in s:
+            continue
+        keep.append(ln)
+    t = "\n".join(keep)
+    t = re.sub(r"\]\([^)]*\)", "]", t)          # 링크 주소
+    t = re.sub(r"https?://\S+", " ", t)
+    return t
+
+
+def _norm_words(t: str) -> list[str]:
+    t = re.sub(r"[0-9][0-9,.]*", "N", _clean(t))
+    return re.findall(r"[가-힣]+|N", t)
+
+
+def _grams(t: str, n: int = 4) -> set[str]:
+    w = _norm_words(t)
+    return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
+def _first_sentence(body: str) -> str:
+    ps = _paras(body)
+    return re.split(r"(?<=[.!?요다])\s", ps[0])[0] if ps else ""
+
+
+def template_errors(meta: dict, body: str, blog: str, root, prev_n: int = 6) -> list[str]:
+    """직전 글들과 같은 문장 틀(이름·숫자만 바뀐 문장)이 많으면 막는다."""
+    from pathlib import Path as _P
+    d = _P(root) / ("posts/published" if blog == "cheongyak" else f"blogs/{blog}/posts/published")
+    files = sorted(d.glob("*.md"))[-prev_n:]
+    me = str(meta.get("slug") or "")
+    prev = []
+    for f in files:
+        t = f.read_text("utf-8")
+        if me and f"slug: \"{me}\"" in t or (me and f"slug: {me}" in t):
+            continue
+        prev.append(t.split("\n---", 2)[-1] if t.startswith("---") else t)
+    if len(prev) < 3:
+        return []
+    errs: list[str] = []
+    tag = "[같은 틀]"
+    fs = _grams(_first_sentence(body), 3)
+    same_first = sum(1 for p in prev if fs and len(fs & _grams(_first_sentence(p), 3)) / max(1, len(fs)) >= 0.45)
+    if same_first >= 2:
+        errs.append(f"{tag} 첫 문장이 직전 글 {same_first}편과 같은 틀이에요(이름·숫자만 바뀜). 질문에 답하는 건 같아도 문장 구성을 새로 쓰세요.")
+    mine = _grams(body, 5)
+    counts: dict[str, int] = {}
+    for p in prev:
+        for g in mine & _grams(p, 5):
+            counts[g] = counts.get(g, 0) + 1
+    unit = {"N", "억", "만", "원", "건", "월", "일", "위", "곳", "년", "원으로", "원입니다", "원이", "원과", "원인데", "원이라", "원이어서"}
+    shared = [g for g, c in counts.items() if c >= 2 and sum(w in unit for w in g.split()) < 2]
+    if len(shared) > 6:
+        ex = " / ".join(sorted(shared, key=len, reverse=True)[:4])
+        errs.append(f"{tag} 직전 글 2편 이상과 똑같은 문장 조각이 {len(shared)}개예요(기준 6개 이하). 예: {ex}. "
+                    "캡처 설명·마무리 인용문·소제목 꼴 같은 고정 문장을 이 글에 맞게 새로 쓰세요.")
+    return errs
