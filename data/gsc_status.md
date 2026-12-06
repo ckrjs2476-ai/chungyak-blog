@@ -192,3 +192,12 @@
   - 드론 3: drone-training-institution-site-2026, drone-2class-license-2026, drone-instructor-requirements-2026
   - 남은 미요청(대략): 공모주 17·전세 43·청약 59·드론 25·관리비 54
   - 다음 실행 12-04 20:25: 관리비(long-term-repair-reserve-use-hanam-2026 먼저) → 공모주 → 전세 → 청약 → 드론
+
+- 12-06 밤(20:25~) 7건 요청, 8번째(드론 drone-fixed-wing-unmanned-airplane-2026)에서 할당량 초과(써먹AI 2건 포함 계정 9건)
+  - 관리비 2: long-term-repair-reserve-use-hanam-2026, gwonseon-gu-apartment-management-fee
+  - 드론 2: drone-1class-license-2026, drone-3class-license-2026
+  - 전세 2: seoul-dongdaemun-jangan-dong-jeonse, jeonju-deokjin-gu-jungdong-jeonse-2026
+  - 청약 1: yongin-raon-private-parkone-bunyangga
+  - 남은 미요청(대략): 관리비 54·공모주 17·전세 44·청약 60·드론 26
+  - 다음 실행 12-07 20:25: 드론(drone-fixed-wing-unmanned-airplane-2026 먼저) → 공모주 → 청약 → 관리비 → 전세
+- 12-06 리디렉션 오류 유효성 검사 시작: 청약·전세·관리비·공모주(드론은 11월에 시작). 공모주 dabeeo 실시간 테스트는 '등록 가능'(11/27 크롤링 때의 일시 오류로 보임)
