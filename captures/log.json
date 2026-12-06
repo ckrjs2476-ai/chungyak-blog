@@ -1,69 +1,5 @@
 [
  {
-  "name": "cy-gwangmyeong-cheongyak-2025-09-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "광명 청약, 최근 1년 결과는 어땠나요?",
-   "answer": "철산역자이 37.96대 1, 힐스테이트 광명 11 36.66대 1, 시티프라디움은 1.68대 1이었어요",
-   "points": [
-    {
-     "label": "철산역자이 3.3㎡당",
-     "value": "4,332만 원"
-    },
-    {
-     "label": "힐스테이트 광명 11 3.3㎡당",
-     "value": "4,518만 원"
-    },
-    {
-     "label": "광명 시티프라디움 에듀하임 3.3㎡당",
-     "value": "3,606만 원"
-    },
-    {
-     "label": "시티프라디움 2순위 뒤 남은 세대",
-     "value": "75세대"
-    }
-   ],
-   "source": "청약홈 입주자모집공고·청약 경쟁률",
-   "date": "2026-11-28"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 32014,
-  "at": "2026-11-28 18:44"
- },
- {
-  "name": "cy-2026000453-price-1128",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   321
-  ],
-  "bytes": 10936,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000453&pblancNo=2026000453",
-  "at": "2026-11-28 18:44"
- },
- {
-  "name": "js-11500-dong-1128",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "11500",
-   "highlight": "염창동"
-  },
-  "size": [
-   760,
-   396
-  ],
-  "bytes": 14168,
-  "at": "2026-11-28 19:50"
- },
- {
   "name": "js-yeomchang-dong-jeonse-1128-card",
   "ok": true,
   "card": {
@@ -5817,5 +5753,83 @@
   "bytes": 15042,
   "url": "blogs/jeonse/pages/calculator.md",
   "at": "2026-12-06 19:50"
+ },
+ {
+  "name": "dr-drone-filming-license-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론으로 촬영하려면 자격증이 필요한가요?",
+   "answer": "자격은 무게로 정해지고, 돈을 받으면 신고·보험이 붙어요",
+   "compare": {
+    "head": [
+     "최대이륙중량",
+     "조종자 증명",
+     "취미 촬영 신고",
+     "돈 받는 촬영 신고"
+    ],
+    "rows": [
+     [
+      "250g 이하",
+      "필요 없음",
+      "필요 없음",
+      "필요"
+     ],
+     [
+      "250g 초과 2kg 이하",
+      "4종",
+      "필요 없음",
+      "필요"
+     ],
+     [
+      "2kg 초과 7kg 이하",
+      "3종",
+      "필요",
+      "필요"
+     ],
+     [
+      "7kg 초과 25kg 이하",
+      "2종",
+      "필요",
+      "필요"
+     ]
+    ]
+   },
+   "source": "찾기쉬운 생활법령정보",
+   "date": "2026-12-06"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 33138,
+  "at": "2026-12-06 20:25"
+ },
+ {
+  "name": "dr-drone-filming-license-2026-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "blogs/drone/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14730,
+  "url": "blogs/drone/pages/calculator.md",
+  "at": "2026-12-06 20:25"
+ },
+ {
+  "name": "dr-drone-filming-license-2026-calc-2",
+  "ok": true,
+  "status": null,
+  "title": "blogs/drone/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 16904,
+  "url": "blogs/drone/pages/calculator.md",
+  "at": "2026-12-06 20:25"
  }
 ]
