@@ -1,76 +1,5 @@
 [
  {
-  "name": "gm-ipo-amended-filing-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "steps",
-   "title": "공모주 정정신고서는 몇 곳이 어느 단계인가요?",
-   "answer": "11월 3일 데이터 25곳 중 기재정정 10곳, 발행조건확정 6곳",
-   "steps": [
-    "첫 신고서 8곳: 규모 1~4위 모두 이 단계",
-    "기재정정 10곳: 규모 21~25위 다섯 곳 중 네 곳",
-    "첨부정정 1곳: 20위 제논",
-    "발행조건확정 6곳: 공모가 확정 표시 6곳과 같은 회사"
-   ],
-   "source": "DART 증권신고서(일반 기업 공모 25곳)",
-   "date": "2026-11-03"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 33012,
-  "at": "2026-11-27 23:42"
- },
- {
-  "name": "gm-ipo-issuance-cost-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "compare",
-   "title": "공모주 발행제비용은 자금 계획 중 얼마나 되나요?",
-   "answer": "11월 2일 집계 기준 자금 계획의 2.2%부터 7.7%까지",
-   "compare": {
-    "head": [
-     "회사",
-     "발행제비용(비중)",
-     "인수수수료율"
-    ],
-    "rows": [
-     [
-      "에스에프씨",
-      "29.6억 원(2.2%)",
-      "1.8%"
-     ],
-     [
-      "KTE",
-      "14.9억 원(2.7%)",
-      "2.55%"
-     ],
-     [
-      "데스틴파워",
-      "9.6억 원(5.3%)",
-      "5.15%"
-     ],
-     [
-      "유캐스트",
-      "12억 원(7.7%)",
-      "7.21%"
-     ]
-    ]
-   },
-   "source": "DART 증권신고서(KTE·데스틴파워·유캐스트 등)",
-   "date": "2026-11-02"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 30892,
-  "at": "2026-11-27 23:42"
- },
- {
   "name": "gm-mothers-pharm-ipo-2026-12-card",
   "ok": true,
   "card": {
@@ -5923,5 +5852,31 @@
   "ok": false,
   "error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1\nCall log:\n  - navigating to \"https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1\", waiting until \"networkidle\"\n",
   "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1"
+ },
+ {
+  "name": "dr-drone-1class-license-2026-admrul",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치 조종자의 자격 및 전문교육기관 지정기준 > 행정규칙 | 국가법령정보센터",
+  "size": [
+   760,
+   900
+  ],
+  "bytes": 49298,
+  "url": "https://www.law.go.kr/행정규칙/무인비행장치조종자의자격및전문교육기관지정기준",
+  "at": "2026-12-06 12:35"
+ },
+ {
+  "name": "dr-drone-1class-license-2026-easylaw-pc",
+  "ok": true,
+  "status": 200,
+  "title": "생활법령 포털 | 찾기 쉬운 생활법령",
+  "size": [
+   760,
+   900
+  ],
+  "bytes": 41776,
+  "url": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
+  "at": "2026-12-06 12:35"
  }
 ]
