@@ -2,37 +2,37 @@
  "lawd": "11350",
  "name": "서울특별시 노원구",
  "months": 12,
- "updated": "2026-12-07",
- "trade_count": 6666,
+ "updated": "2026-12-08",
+ "trade_count": 6697,
  "cancel_count": 152,
- "n84": 1304,
+ "n84": 1310,
  "median84": 83000,
  "p25_84": 68000,
- "p75_84": 97425,
- "median84_pyeong_excl": 3249,
+ "p75_84": 97500,
+ "median84_pyeong_excl": 3253,
  "new_n84": 65,
  "new_median84": 115000,
  "new_build_years": 5,
  "umd84": {
-  "공릉동": {
-   "n": 261,
-   "median": 80000
+  "중계동": {
+   "n": 302,
+   "median": 86400
   },
   "상계동": {
-   "n": 377,
-   "median": 68500
+   "n": 378,
+   "median": 68650
   },
-  "중계동": {
-   "n": 299,
-   "median": 86300
+  "월계동": {
+   "n": 221,
+   "median": 93700
+  },
+  "공릉동": {
+   "n": 262,
+   "median": 80000
   },
   "하계동": {
    "n": 147,
    "median": 89800
-  },
-  "월계동": {
-   "n": 220,
-   "median": 93350
   }
  },
  "monthly": [
@@ -92,45 +92,45 @@
   },
   {
    "month": "2026-11",
-   "count": 336,
-   "n84": 71,
-   "median84": 84000
+   "count": 354,
+   "n84": 73,
+   "median84": 84500
   },
   {
    "month": "2026-12",
-   "count": 5,
-   "n84": 0,
-   "median84": null
+   "count": 18,
+   "n84": 4,
+   "median84": 89000
   }
  ],
  "top_apts": [
   {
    "name": "상계동 상계주공9(고층)",
-   "count": 168,
+   "count": 169,
    "median84": null,
    "built": 1988
   },
   {
    "name": "상계동 상계주공6(고층)",
-   "count": 159,
+   "count": 160,
    "median84": null,
    "built": 1988
   },
   {
    "name": "중계동 중계그린1단지",
-   "count": 159,
+   "count": 160,
    "median84": null,
    "built": 1990
   },
   {
    "name": "상계동 상계주공7(고층)",
-   "count": 157,
+   "count": 159,
    "median84": null,
    "built": 1988
   },
   {
    "name": "중계동 중계무지개",
-   "count": 138,
+   "count": 139,
    "median84": null,
    "built": 1991
   },
@@ -148,7 +148,7 @@
   },
   {
    "name": "상계동 상계주공16(고층)",
-   "count": 128,
+   "count": 130,
    "median84": null,
    "built": 1988
   },

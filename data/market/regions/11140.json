@@ -2,18 +2,22 @@
  "lawd": "11140",
  "name": "서울특별시 중구",
  "months": 12,
- "updated": "2026-12-07",
- "trade_count": 707,
- "cancel_count": 47,
- "n84": 203,
+ "updated": "2026-12-08",
+ "trade_count": 708,
+ "cancel_count": 48,
+ "n84": 204,
  "median84": 161000,
- "p25_84": 119000,
+ "p25_84": 119125,
  "p75_84": 175000,
- "median84_pyeong_excl": 6265,
+ "median84_pyeong_excl": 6275,
  "new_n84": 0,
  "new_median84": null,
  "new_build_years": 5,
  "umd84": {
+  "순화동": {
+   "n": 6,
+   "median": 155500
+  },
   "황학동": {
    "n": 54,
    "median": 118500
@@ -25,10 +29,6 @@
   "중림동": {
    "n": 5,
    "median": 176000
-  },
-  "순화동": {
-   "n": 5,
-   "median": 128000
   },
   "만리동2가": {
    "n": 11,
@@ -100,15 +100,15 @@
   },
   {
    "month": "2026-11",
-   "count": 32,
-   "n84": 6,
-   "median84": 160250
+   "count": 33,
+   "n84": 7,
+   "median84": 176000
   }
  ],
  "top_apts": [
   {
    "name": "신당동 남산타운",
-   "count": 116,
+   "count": 115,
    "median84": 171800,
    "built": 2002
   },
@@ -120,7 +120,7 @@
   },
   {
    "name": "신당동 약수하이츠",
-   "count": 49,
+   "count": 50,
    "median84": 175000,
    "built": 1999
   },
