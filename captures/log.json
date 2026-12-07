@@ -1,20 +1,5 @@
 [
  {
-  "name": "cy-2026000592-chart-gyeongbuk",
-  "ok": true,
-  "chart": {
-   "type": "cheongyak_region",
-   "region": "경북",
-   "no": "2026000592"
-  },
-  "size": [
-   760,
-   320
-  ],
-  "bytes": 13750,
-  "at": "2026-11-29 18:39"
- },
- {
   "name": "cy-gyeongbuk-dochung-prugio-firstion-bunyangga-2026-11-card",
   "ok": true,
   "card": {
@@ -5849,5 +5834,41 @@
   ],
   "bytes": 28378,
   "at": "2026-12-07 20:26"
+ },
+ {
+  "name": "gw-sanggye-boram-management-fee-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "상계보람 관리비는 한 달 얼마이고 왜 노원구 1위였나요?",
+   "answer": "2026년 8월 세대 평균 35만 1,927원, 위탁관리수수료 한 칸이 ㎡당 1,743원이었어요",
+   "points": [
+    {
+     "label": "세대 평균 합계",
+     "value": "35만 1,927원"
+    },
+    {
+     "label": "노원구 세대당 중앙값",
+     "value": "22만 1,424원"
+    },
+    {
+     "label": "위탁관리수수료 ㎡당",
+     "value": "1,743원 (중앙값 7원)"
+    },
+    {
+     "label": "합계 ㎡당 순위",
+     "value": "105곳 중 1위"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
+   "date": "2026-10-19"
+  },
+  "size": [
+   760,
+   520
+  ],
+  "bytes": 36300,
+  "at": "2026-12-07 21:18"
  }
 ]
