@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 17:46",
+ "updated": "2026-12-07 10:50",
  "stage": 2,
  "band": [
   300,
@@ -20,7 +20,7 @@
   },
   {
    "keyword": "장기수선계획",
-   "volume": 390,
+   "volume": 370,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -80,7 +80,7 @@
   },
   {
    "keyword": "장기수선충당금",
-   "volume": 12210,
+   "volume": 12160,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -104,7 +104,7 @@
   },
   {
    "keyword": "관리비항목",
-   "volume": 50,
+   "volume": 40,
    "comp": "낮음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -264,18 +264,6 @@
    "comp": "낮음",
    "entity": "세운푸르지오헤리시티",
    "entity_id": "A10023352",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "신당남산타운관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "신당남산타운",
-   "entity_id": "A10045302",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -6440,7 +6428,7 @@
   },
   {
    "keyword": "아파트관리사무소",
-   "volume": 1090,
+   "volume": 1070,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6452,7 +6440,7 @@
   },
   {
    "keyword": "관리사무소",
-   "volume": 2910,
+   "volume": 2860,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6680,7 +6668,7 @@
   },
   {
    "keyword": "관리비고지서대행",
-   "volume": 20,
+   "volume": 15,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6739,18 +6727,6 @@
    "used": false
   },
   {
-   "keyword": "한남더힐관리비",
-   "volume": 150,
-   "comp": "높음",
-   "entity": "한남더힐",
-   "entity_id": "A14077902",
-   "base_score": 42.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 12.6,
-   "used": true
-  },
-  {
    "keyword": "종로구관리비",
    "volume": 10,
    "comp": "낮음",
@@ -6785,6 +6761,18 @@
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
    "score": 6.0,
    "used": false
+  },
+  {
+   "keyword": "신당남산타운관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "신당남산타운",
+   "entity_id": "A10045302",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
   },
   {
    "keyword": "중구아파트관리비",
@@ -7103,7 +7091,7 @@
    "volume": 10,
    "comp": "낮음",
    "entity": "성원",
-   "entity_id": "A13905302",
+   "entity_id": "A60482708",
    "base_score": 20.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -7244,7 +7232,7 @@
   },
   {
    "keyword": "아파트관리비확인",
-   "volume": 40,
+   "volume": 50,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -7316,7 +7304,7 @@
   },
   {
    "keyword": "아파트관리비명세서",
-   "volume": 40,
+   "volume": 35,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -7508,7 +7496,7 @@
   },
   {
    "keyword": "건물관리비용",
-   "volume": 50,
+   "volume": 40,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7529,6 +7517,18 @@
    "why": "",
    "score": 4.2,
    "used": false
+  },
+  {
+   "keyword": "한남더힐관리비",
+   "volume": 140,
+   "comp": "높음",
+   "entity": "한남더힐",
+   "entity_id": "A14077902",
+   "base_score": 14.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 4.2,
+   "used": true
   },
   {
    "keyword": "이문아이파크자이관리비",
@@ -7580,7 +7580,7 @@
   },
   {
    "keyword": "관리비내역",
-   "volume": 40,
+   "volume": 50,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7628,7 +7628,7 @@
   },
   {
    "keyword": "건물관리비",
-   "volume": 50,
+   "volume": 60,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7652,7 +7652,7 @@
   },
   {
    "keyword": "관리비부과대행",
-   "volume": 60,
+   "volume": 50,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
