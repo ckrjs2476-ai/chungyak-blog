@@ -1,1 +1,91 @@
-[]
+[
+ {
+  "name": "harrington-place-mullae-score-2026-12-calc-1",
+  "page": "pages/calculator.md",
+  "width": 760,
+  "steps": [
+   {
+    "pick": [
+     "#h",
+     "10년 이상 11년 미만"
+    ]
+   },
+   {
+    "pick": [
+     "#f",
+     "3명"
+    ]
+   },
+   {
+    "pick": [
+     "#a",
+     "12년 이상 13년 미만"
+    ]
+   }
+  ],
+  "crop": {
+   "from": "무주택기간",
+   "to": "점수는 이렇게"
+  },
+  "pad": 16
+ },
+ {
+  "name": "harrington-place-mullae-score-2026-12-calc-2",
+  "page": "pages/calculator.md",
+  "width": 760,
+  "steps": [
+   {
+    "pick": [
+     "#h",
+     "10년 이상 11년 미만"
+    ]
+   },
+   {
+    "pick": [
+     "#f",
+     "2명"
+    ]
+   },
+   {
+    "pick": [
+     "#a",
+     "9년 이상 10년 미만"
+    ]
+   }
+  ],
+  "crop": {
+   "from": "무주택기간",
+   "to": "점수는 이렇게"
+  },
+  "pad": 16
+ },
+ {
+  "name": "cy-harrington-place-mullae-score-2026-12-card",
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "해링턴 플레이스 문래 당첨 가점은?",
+   "answer": "서울 거주자 커트라인 84A 56점, 84C 50점, 84B 48점이었어요",
+   "points": [
+    {
+     "label": "84A 커트라인",
+     "value": "56점"
+    },
+    {
+     "label": "84C 커트라인",
+     "value": "50점"
+    },
+    {
+     "label": "84B 커트라인",
+     "value": "48점"
+    },
+    {
+     "label": "1순위 평균 경쟁률",
+     "value": "10.75대 1 (서울 민영 11곳 중 10위)"
+    }
+   ],
+   "source": "청약홈 당첨 가점·경쟁률 자료",
+   "date": "2026년 12월 2일 발표"
+  }
+ }
+]
