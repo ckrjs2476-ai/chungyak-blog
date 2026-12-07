@@ -1,119 +1,5 @@
 [
  {
-  "name": "cy-gyeyang-kaib-yubora-ac3-ac4-bunyangga-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "계양신도시 카이브 유보라 분양가는 얼마인가요?",
-   "answer": "AC3 2,443만 원, AC4 2,433만 원으로 인천 평균보다 13%, 14% 낮아요",
-   "compare": {
-    "head": [
-     "구분",
-     "3.3㎡당 평균",
-     "16곳 중 순위"
-    ],
-    "rows": [
-     [
-      "AC3블록",
-      "2,443만 원",
-      "10위"
-     ],
-     [
-      "AC4블록",
-      "2,433만 원",
-      "11위"
-     ],
-     [
-      "인천 민영 15곳 평균",
-      "2,817만 원",
-      "-"
-     ]
-    ]
-   },
-   "source": "청약홈 입주자모집공고",
-   "date": "2026-10-23"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 26318,
-  "at": "2026-11-29 22:45"
- },
- {
-  "name": "js-ulsan-nam-gu-sinjeong-dong-jeonse-flow-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "신정동 아파트 전세는 얼마입니까?",
-   "answer": "신정동 84㎡ 보증금 중앙값은 5억 1,500만 원, 남구는 석 달 새 10.3% 올랐습니다",
-   "points": [
-    {
-     "label": "신정동 84㎡ 보증금 중앙값",
-     "value": "5억 1,500만 원"
-    },
-    {
-     "label": "남구 최근 3개월 중앙값",
-     "value": "4억 3,000만 원"
-    },
-    {
-     "label": "남구 그 앞 3개월",
-     "value": "3억 9,000만 원"
-    },
-    {
-     "label": "남구 전세가율(179곳 중 35위)",
-     "value": "84.5%"
-    }
-   ],
-   "source": "국토교통부 실거래가 공개시스템",
-   "date": "2026-10-27"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 33106,
-  "at": "2026-11-29 22:45"
- },
- {
-  "name": "js-seongdong-gu-jeonse-ratio-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "성동구 아파트 전세는 얼마입니까?",
-   "answer": "84㎡ 전세 실거래 중앙값 8억 1,900만 원, 전세가율은 44.7%입니다",
-   "points": [
-    {
-     "label": "84㎡ 전세 중앙값(1,835건)",
-     "value": "8억 1,900만 원"
-    },
-    {
-     "label": "성동구 전세가율",
-     "value": "44.7%"
-    },
-    {
-     "label": "단지 70곳 중 최고 전세가율",
-     "value": "58.2%"
-    },
-    {
-     "label": "전세가율 70% 넘는 단지",
-     "value": "0곳"
-    }
-   ],
-   "source": "국토교통부 실거래가 공개시스템",
-   "date": "2026-11-24"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 28070,
-  "at": "2026-11-29 22:45"
- },
- {
   "name": "js-bukgajwa-dong-seoul-dong-gap-jeonse-ratio-2026-10-card",
   "ok": true,
   "card": {
@@ -5945,5 +5831,67 @@
   ],
   "bytes": 43266,
   "at": "2026-12-07 23:43"
+ },
+ {
+  "name": "dr-drone-academy-national-funding-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론학원 국비지원은 얼마까지 되나요?",
+   "answer": "고용24에 올라온 정부승인 훈련과정이면 내일배움카드로 5년간 300만 원 한도예요",
+   "points": [
+    {
+     "label": "기본 계좌 한도",
+     "value": "5년간 300만 원"
+    },
+    {
+     "label": "추가 지원 포함 총 한도",
+     "value": "500만 원"
+    },
+    {
+     "label": "본인 부담",
+     "value": "정부승인 훈련비의 0~55%"
+    },
+    {
+     "label": "하루 5시간 이상 훈련장려금",
+     "value": "일 5,800원, 월 최대 116,000원"
+    }
+   ],
+   "source": "고용노동부 국민내일배움카드 운영규정, 고용24",
+   "date": "2026년 12월 8일 기준"
+  },
+  "size": [
+   760,
+   516
+  ],
+  "bytes": 38654,
+  "at": "2026-12-08 08:53"
+ },
+ {
+  "name": "dr-work24-naeil-card-guide-2026-12-08",
+  "ok": true,
+  "status": 200,
+  "title": "발급안내 | 국민내일배움카드 | 직업능력개발",
+  "size": [
+   760,
+   700
+  ],
+  "bytes": 21212,
+  "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do",
+  "at": "2026-12-08 08:53"
+ },
+ {
+  "name": "dr-work24-naeil-card-guide-top-2026-12-08",
+  "ok": true,
+  "status": 200,
+  "title": "발급안내 | 국민내일배움카드 | 직업능력개발",
+  "size": [
+   760,
+   900
+  ],
+  "bytes": 34426,
+  "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do",
+  "at": "2026-12-08 08:53"
  }
 ]
