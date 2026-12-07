@@ -1,60 +1,5 @@
 [
  {
-  "name": "cy-2026000588-price-1129",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   265
-  ],
-  "bytes": 9394,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588",
-  "at": "2026-11-29 09:53"
- },
- {
-  "name": "gw-jongno-gu-apartment-management-fee-items-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "종로구 아파트 관리비는 세대당 한 달 얼마인가요?",
-   "answer": "세대당 가운데 값 28만 9,378원, 공용 칸 가운데 경비비가 단지마다 가장 크게 벌어졌어요",
-   "compare": {
-    "head": [
-     "항목(㎡당)",
-     "종로구 중앙값",
-     "12곳 범위"
-    ],
-    "rows": [
-     [
-      "인건비",
-      "434원",
-      "378~595원"
-     ],
-     [
-      "경비비",
-      "330원",
-      "108~708원"
-     ],
-     [
-      "청소비",
-      "212원",
-      "112~408원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-25"
-  },
-  "size": [
-   760,
-   460
-  ],
-  "bytes": 30224,
-  "at": "2026-11-29 11:28"
- },
- {
   "name": "gw-jongno-gu-apartment-management-fee-items-2026-08-card",
   "ok": true,
   "card": {
@@ -5854,5 +5799,65 @@
   ],
   "bytes": 30714,
   "at": "2026-12-07 14:19"
+ },
+ {
+  "name": "cy-wangsuk-hanshin-thehue-centum-competition-2026-12-1w-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "왕숙 한신더휴 센텀 경쟁률은?",
+   "answer": "1순위 평균 77.84대 1로 12월 1주 10곳 중 1위",
+   "compare": {
+    "head": [
+     "단지",
+     "1순위 평균",
+     "남은 세대"
+    ],
+    "rows": [
+     [
+      "왕숙 한신더휴 센텀",
+      "77.84대 1",
+      "0세대"
+     ],
+     [
+      "고양 한신더휴 퍼스트원",
+      "14.12대 1",
+      "0세대"
+     ],
+     [
+      "더샵 천안라크원",
+      "5.42대 1",
+      "299세대"
+     ],
+     [
+      "고창 데시앙 2블록 공공",
+      "0.08대 1",
+      "163세대"
+     ]
+    ]
+   },
+   "source": "청약홈 경쟁률 자료",
+   "date": "2026-12-07 집계"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 26614,
+  "at": "2026-12-07 19:10"
+ },
+ {
+  "name": "cy-2026000575-schedule-1207",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   488
+  ],
+  "bytes": 20222,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+  "at": "2026-12-07 19:10"
  }
 ]
