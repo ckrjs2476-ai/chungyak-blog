@@ -1,1 +1,5 @@
-[]
+[
+ {"name": "js-yeongtong-gu-jeonse-1207-card", "card": {"blog": "jeonse", "layout": "points", "title": "영통구 아파트 전세는 84㎡ 기준 얼마입니까?", "answer": "5억 2,500만 원, 전세가율 66.9%이고 동별로는 하동 49.3%부터 망포동 70.9%까지 갈립니다", "points": [{"label": "영통구 84㎡ 전세", "value": "5억 2,500만 원"}, {"label": "망포동 전세가율", "value": "70.9%"}, {"label": "하동 전세가율", "value": "49.3%"}, {"label": "70% 이상 단지", "value": "76곳 중 21곳"}], "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-11-24"}},
+ {"name": "js-41117-dong-1207", "chart": {"type": "jeonse_dong", "lawd": "41117", "highlight": "매탄동"}},
+ {"name": "js-41117-maetan-calc-1207", "page": "blogs/jeonse/pages/calculator.md", "width": 760, "steps": [{"fill": ["#sale", "52500"]}, {"fill": ["#dep", "42500"]}, {"pick": ["#reg", "영통구"]}], "crop": {"from": "매매가(만 원)", "to": "전세가율은 이렇게"}, "pad": 16}
+]
