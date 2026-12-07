@@ -1,95 +1,5 @@
 [
  {
-  "name": "js-ulsan-nam-gu-sinjeong-dong-jeonse-flow-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "steps",
-   "title": "신정동 아파트 전세는 얼마입니까?",
-   "answer": "신정동 84㎡ 보증금 중앙값 5억 1,500만 원, 동 전세가율 90.7%",
-   "steps": [
-    "남구 84㎡ 전세 872건 중 344건이 신정동 계약",
-    "신정동 보증금 중앙값 5억 1,500만 원 확인",
-    "매매 중앙값 5억 6,800만 원과 견주면 90.7%",
-    "남구 최근 3개월 보증금 4억 3,000만 원, 10.3% 상승"
-   ],
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-10-16"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 34140,
-  "at": "2026-11-28 22:46"
- },
- {
-  "name": "gw-gwanak-gu-apartment-management-fee-by-size-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "관악구 아파트 관리비는 세대당 한 달 얼마인가요?",
-   "answer": "세대 평균 중앙값 23만 5,562원, 공용관리비는 세대 수가 많은 묶음일수록 낮았어요",
-   "compare": {
-    "head": [
-     "세대 수",
-     "공용관리비 ㎡당 중앙값",
-     "단지 수"
-    ],
-    "rows": [
-     [
-      "300~499세대",
-      "1,234원",
-      "12곳"
-     ],
-     [
-      "500~999세대",
-      "1,012원",
-      "8곳"
-     ],
-     [
-      "1,000세대 이상",
-      "866원",
-      "13곳"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-21"
-  },
-  "size": [
-   760,
-   460
-  ],
-  "bytes": 30484,
-  "at": "2026-11-28 22:46"
- },
- {
-  "name": "gw-jamsil-els-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "steps",
-   "title": "잠실엘스 관리비에서 장기수선충당금은 얼마인가요?",
-   "answer": "㎡당 360원으로 송파구 74곳 중 6위, 세대 평균 한 달 3만 9,225원이에요",
-   "steps": [
-    "㎡당 360원, 송파구 중앙값 200원보다 80.0% 많음",
-    "세대 평균으로 한 달 3만 9,225원",
-    "8월 걷은 돈 2억 2,271만 9,680원, 쓴 돈 2억 2,086만 9,800원",
-    "세대당 적립 잔액 67만 8,804원(같은 360원 잠실리센츠 11만 5,568원)"
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-13"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 40618,
-  "at": "2026-11-28 22:46"
- },
- {
   "name": "gw-guro-gu-apartment-management-fee-by-heating-2026-08-card",
   "ok": true,
   "card": {
@@ -5866,5 +5776,67 @@
   ],
   "bytes": 34590,
   "at": "2026-12-07 08:53"
+ },
+ {
+  "name": "cy-harrington-place-mullae-score-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "해링턴 플레이스 문래 당첨 가점은?",
+   "answer": "서울 거주자 커트라인 84A 56점, 84C 50점, 84B 48점이었어요",
+   "points": [
+    {
+     "label": "84A 커트라인",
+     "value": "56점"
+    },
+    {
+     "label": "84C 커트라인",
+     "value": "50점"
+    },
+    {
+     "label": "84B 커트라인",
+     "value": "48점"
+    },
+    {
+     "label": "1순위 평균 경쟁률",
+     "value": "10.75대 1 (서울 민영 11곳 중 10위)"
+    }
+   ],
+   "source": "청약홈 당첨 가점·경쟁률 자료",
+   "date": "2026년 12월 2일 발표"
+  },
+  "size": [
+   760,
+   485
+  ],
+  "bytes": 27372,
+  "at": "2026-12-07 09:54"
+ },
+ {
+  "name": "harrington-place-mullae-score-2026-12-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 19384,
+  "url": "pages/calculator.md",
+  "at": "2026-12-07 09:54"
+ },
+ {
+  "name": "harrington-place-mullae-score-2026-12-calc-2",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 19352,
+  "url": "pages/calculator.md",
+  "at": "2026-12-07 09:54"
  }
 ]
