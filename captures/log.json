@@ -1,108 +1,5 @@
 [
  {
-  "name": "gw-jongno-gu-apartment-management-fee-items-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "종로구 아파트 관리비는 세대당 한 달 얼마인가요?",
-   "answer": "세대당 가운데 값 28만 9,378원, 공용 칸 가운데 경비비가 단지마다 가장 크게 벌어졌어요",
-   "compare": {
-    "head": [
-     "항목(㎡당)",
-     "종로구 중앙값",
-     "12곳 범위"
-    ],
-    "rows": [
-     [
-      "인건비",
-      "434원",
-      "319~595원"
-     ],
-     [
-      "경비비",
-      "330원",
-      "108~708원"
-     ],
-     [
-      "청소비",
-      "212원",
-      "112~408원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-25"
-  },
-  "size": [
-   760,
-   460
-  ],
-  "bytes": 30290,
-  "at": "2026-11-29 11:29"
- },
- {
-  "name": "js-yeomchang-dong-jeonse-1129-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "염창동 아파트 전세는 얼마입니까?",
-   "answer": "염창동 84㎡ 전세 중앙값은 6억 원, 전세가율은 55.0%입니다",
-   "points": [
-    {
-     "label": "염창동 전세(340건)",
-     "value": "6억 원 · 55.0%"
-    },
-    {
-     "label": "신월동 전세(400건)",
-     "value": "5억 8,000만 원 · 77.3%"
-    },
-    {
-     "label": "목동 전세(420건)",
-     "value": "7억 9,535만 원 · 55.2%"
-    },
-    {
-     "label": "강서구 전체",
-     "value": "55.2% · 119곳 중 101위"
-    }
-   ],
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-24"
-  },
-  "size": [
-   760,
-   521
-  ],
-  "bytes": 35500,
-  "at": "2026-11-29 12:42"
- },
- {
-  "name": "dr-drone-diy-build-registration-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "steps",
-   "title": "직접 만든 드론도 신고해야 하나요?",
-   "answer": "배터리까지 넣은 최대이륙중량이 2kg을 넘거나 돈을 받고 쓰면 신고해요",
-   "steps": [
-    "배터리 포함 최대이륙중량이 2kg을 넘는지 보기",
-    "신고 제외 5가지에 개인 취미 제작은 없음",
-    "제작증명서 등·제원 성능표·15×10cm 측면사진 준비",
-    "권리가 생긴 날부터 30일 안에 신고, 7일 안에 수리 통지",
-    "신고번호 표시, 안 하면 100만 원 이하 과태료"
-   ],
-   "source": "법제처 생활법령정보·항공안전법 제122조",
-   "date": "2026-11-29"
-  },
-  "size": [
-   760,
-   567
-  ],
-  "bytes": 39160,
-  "at": "2026-11-29 14:27"
- },
- {
   "name": "dr-drone-diy-build-registration-2026-easylaw",
   "ok": true,
   "status": 200,
@@ -5859,5 +5756,69 @@
   "bytes": 20222,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
   "at": "2026-12-07 19:10"
+ },
+ {
+  "name": "js-41117-dong-1207",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "41117",
+   "highlight": "매탄동"
+  },
+  "size": [
+   760,
+   364
+  ],
+  "bytes": 13530,
+  "at": "2026-12-07 19:47"
+ },
+ {
+  "name": "js-yeongtong-gu-jeonse-1207-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "영통구 아파트 전세는 84㎡ 기준 얼마입니까?",
+   "answer": "5억 2,500만 원, 전세가율 66.9%이고 동별로는 하동 49.3%부터 망포동 70.9%까지 갈립니다",
+   "points": [
+    {
+     "label": "영통구 84㎡ 전세",
+     "value": "5억 2,500만 원"
+    },
+    {
+     "label": "망포동 전세가율",
+     "value": "70.9%"
+    },
+    {
+     "label": "하동 전세가율",
+     "value": "49.3%"
+    },
+    {
+     "label": "70% 이상 단지",
+     "value": "76곳 중 21곳"
+    }
+   ],
+   "source": "국토교통부 아파트 전월세·매매 실거래가",
+   "date": "2026-11-24"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 32698,
+  "at": "2026-12-07 19:47"
+ },
+ {
+  "name": "js-41117-maetan-calc-1207",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   381
+  ],
+  "bytes": 14876,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-07 19:48"
  }
 ]
