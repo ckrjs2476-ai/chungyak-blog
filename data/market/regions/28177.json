@@ -2,18 +2,22 @@
  "lawd": "28177",
  "name": "인천광역시 미추홀구",
  "months": 12,
- "updated": "2026-12-08",
- "trade_count": 2735,
+ "updated": "2026-12-09",
+ "trade_count": 2749,
  "cancel_count": 110,
- "n84": 752,
+ "n84": 757,
  "median84": 39000,
- "p25_84": 29462,
+ "p25_84": 29375,
  "p75_84": 55000,
- "median84_pyeong_excl": 1522,
+ "median84_pyeong_excl": 1521,
  "new_n84": 125,
  "new_median84": 59500,
  "new_build_years": 5,
  "umd84": {
+  "용현동": {
+   "n": 253,
+   "median": 35000
+  },
   "도화동": {
    "n": 92,
    "median": 52500
@@ -23,20 +27,16 @@
    "median": 36900
   },
   "주안동": {
-   "n": 159,
-   "median": 46300
+   "n": 160,
+   "median": 46150
   },
-  "용현동": {
-   "n": 250,
-   "median": 35000
+  "숭의동": {
+   "n": 35,
+   "median": 44000
   },
   "학익동": {
    "n": 147,
    "median": 37000
-  },
-  "숭의동": {
-   "n": 34,
-   "median": 44000
   }
  },
  "monthly": [
@@ -102,33 +102,33 @@
   },
   {
    "month": "2026-11",
-   "count": 183,
-   "n84": 50,
-   "median84": 53300
+   "count": 188,
+   "n84": 52,
+   "median84": 52900
   },
   {
    "month": "2026-12",
-   "count": 24,
-   "n84": 4,
-   "median84": 54650
+   "count": 33,
+   "n84": 7,
+   "median84": 46000
   }
  ],
  "top_apts": [
   {
    "name": "주안동 힐스테이트푸르지오주안",
-   "count": 176,
+   "count": 177,
    "median84": 66800,
    "built": 2023
   },
   {
    "name": "용현동 인천 SK Sky VIEW",
-   "count": 145,
-   "median84": 57250,
+   "count": 146,
+   "median84": 57125,
    "built": 2016
   },
   {
    "name": "주안동 주안파크자이더플래티넘",
-   "count": 112,
+   "count": 113,
    "median84": 58250,
    "built": 2023
   },

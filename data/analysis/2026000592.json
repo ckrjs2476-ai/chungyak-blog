@@ -71,6 +71,46 @@
   "노부모 부양": 35,
   "기관추천": 116
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "84.8903A",
+    "supply": 440,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 128
+   },
+   {
+    "ty": "84.9376B",
+    "supply": 289,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 282
+   },
+   {
+    "ty": "84.7139C",
+    "supply": 137,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 105
+   },
+   {
+    "ty": "84.9858D",
+    "supply": 219,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 169
+   }
+  ],
+  "req_total": 401,
+  "rank1_req": 401,
+  "supply_total": 1085,
+  "final_shortfall_total": 684,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 4,
+  "rank1_avg_rate": 0.37
+ },
  "region_price": {
   "scope": "경북",
   "supply_kind": "민영",
@@ -94,5 +134,19 @@
   "peer_count": 4,
   "peer_avg_rate": 2.94,
   "peer_max_rate": 8.72
+ },
+ "region_competition": {
+  "scope": "경북",
+  "peer_count": 5,
+  "peers": [
+   "펜타힐즈 더블유 1단지",
+   "형곡 센트럴 아테라",
+   "구미 파크원 데시앙",
+   "리첼 에듀포레 경산역",
+   "트리븐 가흥"
+  ],
+  "peer_avg_rate": 2.62,
+  "rank": 5,
+  "of": 6
  }
 }

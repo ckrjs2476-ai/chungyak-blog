@@ -61,6 +61,44 @@
   "노부모 부양": 14,
   "기관추천": 45
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "84.9442A",
+    "supply": 114,
+    "closed_at": "1순위 해당지역",
+    "rate": 14.54,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84B",
+    "supply": 64,
+    "closed_at": "1순위 해당지역",
+    "rate": 6.55,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.9652C",
+    "supply": 39,
+    "closed_at": "1순위 해당지역",
+    "rate": 9.52,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 2344,
+  "rank1_req": 2344,
+  "supply_total": 217,
+  "final_shortfall_total": 0,
+  "closed_types": 3,
+  "rank1_closed_types": 3,
+  "type_count": 3,
+  "rank1_avg_rate": 10.8,
+  "best": {
+   "ty": "84.9442A",
+   "rate": 14.54,
+   "stage": "1순위 해당지역"
+  }
+ },
  "region_price": {
   "scope": "합강동",
   "supply_kind": "민영",
@@ -94,21 +132,33 @@
   "rank": 3,
   "of": 5
  },
+ "region_competition": {
+  "scope": "합강동",
+  "peer_count": 3,
+  "peers": [
+   "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지)",
+   "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L7블록, 꽃나루마을 24단지)",
+   "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지)"
+  ],
+  "peer_avg_rate": 12.19,
+  "rank": 2,
+  "of": 4
+ },
  "market": {
   "region": "세종특별자치시",
   "lawd": "36110",
   "months": 12,
-  "updated": "2026-12-08",
-  "n84": 1559,
-  "median84": 59800,
-  "p25_84": 49500,
+  "updated": "2026-12-09",
+  "n84": 1563,
+  "median84": 59700,
+  "p25_84": 49450,
   "p75_84": 69500,
-  "new_n84": 201,
-  "new_median84": 75000,
+  "new_n84": 202,
+  "new_median84": 74900,
   "new_build_years": 5,
-  "diff_vs_median84": 5990,
+  "diff_vs_median84": 6090,
   "diff_pct_vs_median84": 10,
-  "diff_vs_new_median84": -9210,
+  "diff_vs_new_median84": -9110,
   "diff_pct_vs_new_median84": -12
  }
 }

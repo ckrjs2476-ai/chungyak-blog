@@ -81,6 +81,53 @@
   "노부모 부양": 19,
   "기관추천": 61
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "84.889A",
+    "supply": 157,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 142
+   },
+   {
+    "ty": "84.815B",
+    "supply": 47,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 44
+   },
+   {
+    "ty": "84.8052C",
+    "supply": 93,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 92
+   },
+   {
+    "ty": "84.8959D",
+    "supply": 187,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 176
+   },
+   {
+    "ty": "84.804E",
+    "supply": 93,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 67
+   }
+  ],
+  "req_total": 56,
+  "rank1_req": 56,
+  "supply_total": 577,
+  "final_shortfall_total": 521,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 5,
+  "rank1_avg_rate": 0.1
+ },
  "region_price": {
   "scope": "인천",
   "supply_kind": "민영",
@@ -107,5 +154,22 @@
   "peer_count": 8,
   "peer_avg_rate": 2.48,
   "peer_max_rate": 7.15
+ },
+ "region_competition": {
+  "scope": "인천",
+  "peer_count": 8,
+  "peers": [
+   "더샵 검단레이크파크(AB22BL)",
+   "더샵 검단레이크파크(AB23BL)",
+   "시티오씨엘 9단지 오션파크뷰",
+   "숭의역 노르웨이숲 더 스카이",
+   "산곡역자이힐스테이트앤하늘채",
+   "청라 아크원 푸르지오",
+   "계양신도시 카이브 유보라(AC3BL)",
+   "계양신도시 카이브 유보라(AC4BL)"
+  ],
+  "peer_avg_rate": 2.48,
+  "rank": 9,
+  "of": 9
  }
 }

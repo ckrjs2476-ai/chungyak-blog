@@ -2,18 +2,22 @@
  "lawd": "30140",
  "name": "대전광역시 중구",
  "months": 12,
- "updated": "2026-12-08",
- "trade_count": 1712,
- "cancel_count": 84,
- "n84": 676,
+ "updated": "2026-12-09",
+ "trade_count": 1719,
+ "cancel_count": 85,
+ "n84": 677,
  "median84": 37500,
  "p25_84": 27000,
  "p75_84": 46000,
- "median84_pyeong_excl": 1463,
+ "median84_pyeong_excl": 1462,
  "new_n84": 162,
  "new_median84": 55250,
  "new_build_years": 5,
  "umd84": {
+  "오류동": {
+   "n": 33,
+   "median": 39000
+  },
   "문화동": {
    "n": 83,
    "median": 41000
@@ -41,10 +45,6 @@
   "대흥동": {
    "n": 31,
    "median": 45000
-  },
-  "오류동": {
-   "n": 32,
-   "median": 39250
   },
   "유천동": {
    "n": 41,
@@ -116,21 +116,21 @@
   },
   {
    "month": "2026-11",
-   "count": 173,
+   "count": 178,
    "n84": 75,
    "median84": 41800
   },
   {
    "month": "2026-12",
-   "count": 16,
-   "n84": 9,
-   "median84": 42000
+   "count": 18,
+   "n84": 10,
+   "median84": 38500
   }
  ],
  "top_apts": [
   {
    "name": "태평동 버드내1",
-   "count": 88,
+   "count": 90,
    "median84": 33000,
    "built": 2000
   },
@@ -159,16 +159,16 @@
    "built": 1998
   },
   {
+   "name": "유천동 유천현대아파트",
+   "count": 52,
+   "median84": 24000,
+   "built": 1990
+  },
+  {
    "name": "오류동 삼성",
    "count": 51,
    "median84": 39750,
    "built": 1986
-  },
-  {
-   "name": "유천동 유천현대아파트",
-   "count": 51,
-   "median84": 24000,
-   "built": 1990
   },
   {
    "name": "용두동 미르마을",
