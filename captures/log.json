@@ -1,69 +1,5 @@
 [
  {
-  "name": "cy-2026000301-price-1201",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   321
-  ],
-  "bytes": 10986,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000301&pblancNo=2026000301",
-  "at": "2026-12-01 18:53"
- },
- {
-  "name": "js-11320-dong-1201",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "11320",
-   "highlight": "쌍문동"
-  },
-  "size": [
-   760,
-   320
-  ],
-  "bytes": 10698,
-  "at": "2026-12-01 19:47"
- },
- {
-  "name": "js-dobong-gu-jeonse-1201-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "도봉구 아파트 전세는 얼마이고 단지별 전세가율은 어떻게 나뉩니까?",
-   "answer": "84㎡ 전세 중앙값 4억 2,000만 원, 전세가율 67.7%로 119곳 중 61위입니다",
-   "points": [
-    {
-     "label": "도봉구 전세가율 70% 이상 단지",
-     "value": "71곳 중 21곳"
-    },
-    {
-     "label": "의정부시 전세가율 70% 이상 단지",
-     "value": "130곳 중 94곳"
-    },
-    {
-     "label": "쌍문동 전세가율",
-     "value": "72.4%"
-    },
-    {
-     "label": "창동 전세가율",
-     "value": "57.4%"
-    }
-   ],
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-12-01"
-  },
-  "size": [
-   760,
-   520
-  ],
-  "bytes": 34980,
-  "at": "2026-12-01 19:47"
- },
- {
   "name": "js-11320-rt-form-1201",
   "ok": true,
   "status": 200,
@@ -5777,5 +5713,67 @@
   "bytes": 24012,
   "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm=공간정보의구축및관리등에관한법률시행령&bylNo=0005&bylBrNo=00&bylCls=BE&bylEfYd=&bylEfYdYn=Y",
   "at": "2026-12-08 14:21"
+ },
+ {
+  "name": "cy-gyeonghuigung-epit-score-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "경희궁 에피트 당첨 가점은?",
+   "answer": "서울 거주자 커트라인은 84A 49점, 84B 52점, 39·59㎡ 64점이었어요",
+   "points": [
+    {
+     "label": "84A 커트라인",
+     "value": "49점"
+    },
+    {
+     "label": "84B 커트라인",
+     "value": "52점"
+    },
+    {
+     "label": "39·59㎡ 커트라인",
+     "value": "64점"
+    },
+    {
+     "label": "1순위 평균 경쟁률",
+     "value": "27.89대 1"
+    }
+   ],
+   "source": "청약홈 당첨 가점·경쟁률 자료",
+   "date": "2026-12-04"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 23488,
+  "at": "2026-12-08 18:38"
+ },
+ {
+  "name": "gyeonghuigung-epit-score-2026-12-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 18986,
+  "url": "pages/calculator.md",
+  "at": "2026-12-08 18:38"
+ },
+ {
+  "name": "gyeonghuigung-epit-score-2026-12-calc-2",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 19350,
+  "url": "pages/calculator.md",
+  "at": "2026-12-08 18:39"
  }
 ]
