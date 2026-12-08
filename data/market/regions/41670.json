@@ -2,25 +2,29 @@
  "lawd": "41670",
  "name": "경기도 여주시",
  "months": 12,
- "updated": "2026-12-07",
- "trade_count": 689,
+ "updated": "2026-12-08",
+ "trade_count": 696,
  "cancel_count": 47,
- "n84": 255,
- "median84": 28500,
+ "n84": 260,
+ "median84": 28750,
  "p25_84": 20500,
- "p75_84": 44000,
- "median84_pyeong_excl": 1109,
- "new_n84": 75,
+ "p75_84": 43950,
+ "median84_pyeong_excl": 1121,
+ "new_n84": 76,
  "new_median84": 46000,
  "new_build_years": 5,
  "umd84": {
-  "교동": {
-   "n": 116,
-   "median": 43200
-  },
   "현암동": {
-   "n": 60,
-   "median": 29150
+   "n": 63,
+   "median": 29300
+  },
+  "교동": {
+   "n": 117,
+   "median": 43400
+  },
+  "월송동": {
+   "n": 17,
+   "median": 19700
   },
   "연양동": {
    "n": 19,
@@ -41,10 +45,6 @@
   "홍문동": {
    "n": 11,
    "median": 20000
-  },
-  "월송동": {
-   "n": 16,
-   "median": 19750
   },
   "점봉동": {
    "n": 4,
@@ -114,21 +114,21 @@
   },
   {
    "month": "2026-11",
-   "count": 52,
-   "n84": 17,
-   "median84": 40000
+   "count": 53,
+   "n84": 18,
+   "median84": 37800
   },
   {
    "month": "2026-12",
-   "count": 3,
-   "n84": 0,
-   "median84": null
+   "count": 9,
+   "n84": 4,
+   "median84": 37150
   }
  ],
  "top_apts": [
   {
    "name": "점봉동 부영사랑으로",
-   "count": 55,
+   "count": 56,
    "median84": null,
    "built": 2000
   },
@@ -140,7 +140,7 @@
   },
   {
    "name": "교동 여주역금호어울림베르티스",
-   "count": 38,
+   "count": 39,
    "median84": 44800,
    "built": 2022
   },
@@ -158,21 +158,21 @@
   },
   {
    "name": "현암동 여주아이파크",
-   "count": 28,
+   "count": 30,
    "median84": 36900,
    "built": 2020
+  },
+  {
+   "name": "홍문동 동원",
+   "count": 26,
+   "median84": null,
+   "built": 2001
   },
   {
    "name": "홍문동 홍문현대",
    "count": 26,
    "median84": 21750,
    "built": 1996
-  },
-  {
-   "name": "홍문동 동원",
-   "count": 25,
-   "median84": null,
-   "built": 2001
   },
   {
    "name": "교동 호반리젠시빌",

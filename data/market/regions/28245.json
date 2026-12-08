@@ -2,18 +2,22 @@
  "lawd": "28245",
  "name": "인천광역시 계양구",
  "months": 12,
- "updated": "2026-12-07",
- "trade_count": 2505,
+ "updated": "2026-12-08",
+ "trade_count": 2512,
  "cancel_count": 104,
- "n84": 539,
- "median84": 35900,
+ "n84": 540,
+ "median84": 35850,
  "p25_84": 30000,
  "p75_84": 42000,
- "median84_pyeong_excl": 1397,
+ "median84_pyeong_excl": 1395,
  "new_n84": 58,
  "new_median84": 64000,
  "new_build_years": 5,
  "umd84": {
+  "효성동": {
+   "n": 126,
+   "median": 29500
+  },
   "작전동": {
    "n": 143,
    "median": 33000
@@ -25,10 +29,6 @@
   "귤현동": {
    "n": 38,
    "median": 46400
-  },
-  "효성동": {
-   "n": 125,
-   "median": 29500
   },
   "동양동": {
    "n": 20,
@@ -118,15 +118,15 @@
   },
   {
    "month": "2026-11",
-   "count": 175,
+   "count": 178,
    "n84": 38,
    "median84": 37500
   },
   {
    "month": "2026-12",
-   "count": 10,
-   "n84": 2,
-   "median84": 33500
+   "count": 14,
+   "n84": 3,
+   "median84": 29300
   }
  ],
  "top_apts": [
@@ -144,7 +144,7 @@
   },
   {
    "name": "효성동 e편한세상 계양 더프리미어",
-   "count": 91,
+   "count": 92,
    "median84": 62800,
    "built": 2021
   },
@@ -156,7 +156,7 @@
   },
   {
    "name": "병방동 학마을서해",
-   "count": 68,
+   "count": 69,
    "median84": null,
    "built": 1997
   },
