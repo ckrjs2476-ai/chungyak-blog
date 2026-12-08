@@ -205,3 +205,11 @@
 - 12-07 밤(20:25~) 3건 요청 후 컴퓨터 연결 끊김(브라우저 응답 없음)으로 중단
   - 드론 3: drone-fixed-wing-unmanned-airplane-2026, drone-education-certificate-2026, drone-filming-license-2026
   - 다음 실행 12-08 20:25: 공모주(ipo-week-2026-12-07 먼저) → 청약 → 관리비 → 전세 → 드론
+
+- 12-08 밤(20:25~) 9건 요청 → 10번째(관리비 raemian-weave)에서 할당량 초과로 중단
+  - 드론 2: drone-academy-national-funding-2026(교육), drone-survey-license-2026
+  - 공모주 1: ipo-week-2026-12-07
+  - 청약 3: gyeonghuigung-epit-score-2026-12, hwajeong1-arel-score-2026-12, harrington-place-mullae-score-2026-12
+  - 관리비 2: changdong-jugong-3-management-fee-2026, sanggye-boram-management-fee-2026-08
+  - 전세 1: incheon-michuhol-gu-jeonse-yonghyeon
+  - 다음 실행 12-09 20:25: 관리비(raemian-weave-management-fee-2026-08 먼저) → 전세 → 드론 → 공모주 → 청약
