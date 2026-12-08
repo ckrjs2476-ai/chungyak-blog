@@ -1,65 +1,65 @@
 {
  "lawd": "11260",
  "name": "서울특별시 중랑구",
- "updated": "2026-11-24",
+ "updated": "2026-12-08",
  "months": 12,
- "jeonse_count": 2705,
- "wolse_count": 5475,
- "wolse_share_pct": 66.9,
- "renew_share_pct": 58.8,
- "jeonse_n84": 882,
- "jeonse_median84": 49350,
- "sale_n84": 894,
- "sale_median84": 75950,
- "ratio84": 65.0,
- "jeonse_recent3_median84": 50000,
+ "jeonse_count": 2534,
+ "wolse_count": 5023,
+ "wolse_share_pct": 66.5,
+ "renew_share_pct": 60.0,
+ "jeonse_n84": 819,
+ "jeonse_median84": 50000,
+ "sale_n84": 860,
+ "sale_median84": 76000,
+ "ratio84": 65.8,
+ "jeonse_recent3_median84": 53642,
  "jeonse_prev3_median84": 50000,
- "jeonse_change_pct": 0.0,
- "apts_with_both": 80,
+ "jeonse_change_pct": 7.3,
+ "apts_with_both": 78,
  "apts_ratio_80_plus": 2,
- "apts_ratio_70_plus": 19,
+ "apts_ratio_70_plus": 17,
  "umd": {
   "망우동": {
-   "jeonse_n": 116,
-   "jeonse_median84": 52940,
-   "sale_n": 86,
+   "jeonse_n": 95,
+   "jeonse_median84": 52500,
+   "sale_n": 84,
    "sale_median84": 69850,
-   "ratio": 75.8
+   "ratio": 75.2
   },
   "면목동": {
-   "jeonse_n": 261,
+   "jeonse_n": 246,
    "jeonse_median84": 55000,
-   "sale_n": 314,
-   "sale_median84": 78600,
-   "ratio": 70.0
+   "sale_n": 296,
+   "sale_median84": 79300,
+   "ratio": 69.4
   },
   "묵동": {
-   "jeonse_n": 94,
+   "jeonse_n": 88,
    "jeonse_median84": 55000,
-   "sale_n": 99,
+   "sale_n": 98,
    "sale_median84": 77000,
    "ratio": 71.4
   },
   "상봉동": {
-   "jeonse_n": 104,
-   "jeonse_median84": 48150,
-   "sale_n": 108,
+   "jeonse_n": 92,
+   "jeonse_median84": 48650,
+   "sale_n": 102,
    "sale_median84": 82850,
-   "ratio": 58.1
+   "ratio": 58.7
   },
   "신내동": {
-   "jeonse_n": 253,
+   "jeonse_n": 246,
    "jeonse_median84": 40000,
-   "sale_n": 223,
-   "sale_median84": 72000,
-   "ratio": 55.6
+   "sale_n": 216,
+   "sale_median84": 72400,
+   "ratio": 55.2
   },
   "중화동": {
-   "jeonse_n": 54,
+   "jeonse_n": 52,
    "jeonse_median84": 50000,
    "sale_n": 64,
-   "sale_median84": 79750,
-   "ratio": 62.7
+   "sale_median84": 78750,
+   "ratio": 63.5
   }
  },
  "top_ratio_apts": [
@@ -84,34 +84,24 @@
    "ratio": 80.3
   },
   {
+   "umd": "망우동",
+   "apt": "금호어울림(580-1)",
+   "built": 2006,
+   "jeonse_n": 3,
+   "jeonse_median84": 50000,
+   "sale_n": 2,
+   "sale_median84": 64250,
+   "ratio": 77.8
+  },
+  {
    "umd": "면목동",
    "apt": "아람플러스",
    "built": 2009,
    "jeonse_n": 2,
    "jeonse_median84": 49000,
-   "sale_n": 5,
-   "sale_median84": 63000,
-   "ratio": 77.8
-  },
-  {
-   "umd": "망우동",
-   "apt": "금호어울림(580-1)",
-   "built": 2006,
-   "jeonse_n": 4,
-   "jeonse_median84": 48500,
-   "sale_n": 2,
-   "sale_median84": 64250,
-   "ratio": 75.5
-  },
-  {
-   "umd": "망우동",
-   "apt": "중랑숲리가",
-   "built": 2012,
-   "jeonse_n": 7,
-   "jeonse_median84": 55000,
-   "sale_n": 7,
-   "sale_median84": 72800,
-   "ratio": 75.5
+   "sale_n": 6,
+   "sale_median84": 64500,
+   "ratio": 76.0
   },
   {
    "umd": "묵동",
@@ -137,7 +127,7 @@
    "umd": "면목동",
    "apt": "면목삼호101",
    "built": 2000,
-   "jeonse_n": 8,
+   "jeonse_n": 7,
    "jeonse_median84": 50000,
    "sale_n": 7,
    "sale_median84": 67000,
@@ -147,7 +137,7 @@
    "umd": "면목동",
    "apt": "두원",
    "built": 1998,
-   "jeonse_n": 4,
+   "jeonse_n": 5,
    "jeonse_median84": 49000,
    "sale_n": 4,
    "sale_median84": 65750,
@@ -162,28 +152,38 @@
    "sale_n": 11,
    "sale_median84": 61000,
    "ratio": 73.8
+  },
+  {
+   "umd": "망우동",
+   "apt": "중랑숲리가",
+   "built": 2012,
+   "jeonse_n": 8,
+   "jeonse_median84": 53500,
+   "sale_n": 7,
+   "sale_median84": 72800,
+   "ratio": 73.5
   }
  ],
  "low_ratio_apts": [
+  {
+   "umd": "중화동",
+   "apt": "청광플러스원",
+   "built": 2007,
+   "jeonse_n": 4,
+   "jeonse_median84": 30678,
+   "sale_n": 5,
+   "sale_median84": 84000,
+   "ratio": 36.5
+  },
   {
    "umd": "신내동",
    "apt": "데시앙",
    "built": 2010,
    "jeonse_n": 62,
    "jeonse_median84": 32462,
-   "sale_n": 9,
+   "sale_n": 8,
    "sale_median84": 88500,
    "ratio": 36.7
-  },
-  {
-   "umd": "중화동",
-   "apt": "청광플러스원",
-   "built": 2007,
-   "jeonse_n": 5,
-   "jeonse_median84": 32707,
-   "sale_n": 5,
-   "sale_median84": 84000,
-   "ratio": 38.9
   },
   {
    "umd": "신내동",
@@ -206,23 +206,17 @@
    "ratio": 42.7
   },
   {
-   "umd": "면목동",
-   "apt": "신우",
-   "built": 1998,
-   "jeonse_n": 2,
-   "jeonse_median84": 32500,
-   "sale_n": 2,
-   "sale_median84": 65400,
-   "ratio": 49.7
+   "umd": "묵동",
+   "apt": "월드메르디앙",
+   "built": 2009,
+   "jeonse_n": 9,
+   "jeonse_median84": 38064,
+   "sale_n": 5,
+   "sale_median84": 78700,
+   "ratio": 48.4
   }
  ],
  "monthly": [
-  {
-   "month": "2025-12",
-   "jeonse_count": 234,
-   "n84": 92,
-   "jeonse_median84": 49000
-  },
   {
    "month": "2026-01",
    "jeonse_count": 297,
@@ -261,47 +255,53 @@
   },
   {
    "month": "2026-07",
-   "jeonse_count": 208,
+   "jeonse_count": 209,
    "n84": 89,
    "jeonse_median84": 50000
   },
   {
    "month": "2026-08",
-   "jeonse_count": 323,
-   "n84": 76,
-   "jeonse_median84": 47625
+   "jeonse_count": 324,
+   "n84": 77,
+   "jeonse_median84": 47250
   },
   {
    "month": "2026-09",
-   "jeonse_count": 130,
+   "jeonse_count": 131,
    "n84": 49,
    "jeonse_median84": 53000
   },
   {
    "month": "2026-10",
-   "jeonse_count": 140,
-   "n84": 50,
+   "jeonse_count": 143,
+   "n84": 51,
    "jeonse_median84": 55000
   },
   {
    "month": "2026-11",
-   "jeonse_count": 66,
-   "n84": 24,
-   "jeonse_median84": 50000
+   "jeonse_count": 108,
+   "n84": 42,
+   "jeonse_median84": 51000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 15,
+   "n84": 9,
+   "jeonse_median84": 55000
   }
  ],
- "rank": 73,
+ "rank": 68,
  "rank_of": 117,
  "avg_ratio84_all": 69.0,
- "ratio_vs_avg_pp": -4.0,
+ "ratio_vs_avg_pp": -3.2,
  "umd_ratio_high": {
   "name": "망우동",
-  "ratio": 75.8
+  "ratio": 75.2
  },
  "umd_ratio_low": {
   "name": "신내동",
-  "ratio": 55.6
+  "ratio": 55.2
  },
- "umd_spread_pp": 20.2,
- "gap84": 26600
+ "umd_spread_pp": 20.0,
+ "gap84": 26000
 }

@@ -1,30 +1,30 @@
 {
  "lawd": "11500",
  "name": "서울특별시 강서구",
- "updated": "2026-11-24",
+ "updated": "2026-12-08",
  "months": 12,
- "jeonse_count": 7086,
- "wolse_count": 6196,
- "wolse_share_pct": 46.6,
- "renew_share_pct": 55.9,
- "jeonse_n84": 2375,
+ "jeonse_count": 6740,
+ "wolse_count": 5728,
+ "wolse_share_pct": 45.9,
+ "renew_share_pct": 56.5,
+ "jeonse_n84": 2229,
  "jeonse_median84": 57750,
- "sale_n84": 1412,
- "sale_median84": 104600,
- "ratio84": 55.2,
- "jeonse_recent3_median84": 59904,
- "jeonse_prev3_median84": 55650,
- "jeonse_change_pct": 7.6,
- "apts_with_both": 153,
+ "sale_n84": 1328,
+ "sale_median84": 105000,
+ "ratio84": 55.0,
+ "jeonse_recent3_median84": 62250,
+ "jeonse_prev3_median84": 51000,
+ "jeonse_change_pct": 22.1,
+ "apts_with_both": 150,
  "apts_ratio_80_plus": 1,
  "apts_ratio_70_plus": 9,
  "umd": {
   "가양동": {
-   "jeonse_n": 183,
+   "jeonse_n": 161,
    "jeonse_median84": 58800,
-   "sale_n": 83,
-   "sale_median84": 123000,
-   "ratio": 47.8
+   "sale_n": 81,
+   "sale_median84": 126000,
+   "ratio": 46.7
   },
   "공항동": {
    "jeonse_n": 14,
@@ -34,46 +34,46 @@
    "ratio": 61.7
   },
   "내발산동": {
-   "jeonse_n": 341,
-   "jeonse_median84": 60000,
-   "sale_n": 209,
+   "jeonse_n": 315,
+   "jeonse_median84": 60900,
+   "sale_n": 194,
    "sale_median84": 113000,
-   "ratio": 53.1
+   "ratio": 53.9
   },
   "등촌동": {
-   "jeonse_n": 222,
+   "jeonse_n": 201,
    "jeonse_median84": 55000,
-   "sale_n": 221,
-   "sale_median84": 103000,
-   "ratio": 53.4
+   "sale_n": 207,
+   "sale_median84": 104500,
+   "ratio": 52.6
   },
   "마곡동": {
-   "jeonse_n": 817,
+   "jeonse_n": 788,
    "jeonse_median84": 57000,
-   "sale_n": 204,
-   "sale_median84": 133750,
-   "ratio": 42.6
+   "sale_n": 196,
+   "sale_median84": 129000,
+   "ratio": 44.2
   },
   "방화동": {
-   "jeonse_n": 158,
-   "jeonse_median84": 49000,
-   "sale_n": 164,
-   "sale_median84": 76900,
-   "ratio": 63.7
+   "jeonse_n": 154,
+   "jeonse_median84": 49175,
+   "sale_n": 158,
+   "sale_median84": 76500,
+   "ratio": 64.3
   },
   "염창동": {
-   "jeonse_n": 340,
+   "jeonse_n": 316,
    "jeonse_median84": 60000,
-   "sale_n": 299,
-   "sale_median84": 109000,
-   "ratio": 55.0
+   "sale_n": 273,
+   "sale_median84": 110000,
+   "ratio": 54.5
   },
   "화곡동": {
-   "jeonse_n": 300,
-   "jeonse_median84": 68000,
-   "sale_n": 217,
-   "sale_median84": 118500,
-   "ratio": 57.4
+   "jeonse_n": 280,
+   "jeonse_median84": 67600,
+   "sale_n": 204,
+   "sale_median84": 117000,
+   "ratio": 57.8
   }
  },
  "top_ratio_apts": [
@@ -93,39 +93,29 @@
    "built": 2004,
    "jeonse_n": 2,
    "jeonse_median84": 54500,
-   "sale_n": 3,
-   "sale_median84": 69000,
-   "ratio": 79.0
-  },
-  {
-   "umd": "등촌동",
-   "apt": "다울",
-   "built": 2002,
-   "jeonse_n": 4,
-   "jeonse_median84": 53000,
    "sale_n": 2,
-   "sale_median84": 71250,
-   "ratio": 74.4
+   "sale_median84": 69900,
+   "ratio": 78.0
   },
   {
    "umd": "내발산동",
    "apt": "원다벨라빌",
    "built": 2001,
-   "jeonse_n": 5,
-   "jeonse_median84": 47000,
+   "jeonse_n": 3,
+   "jeonse_median84": 47840,
    "sale_n": 3,
    "sale_median84": 64000,
-   "ratio": 73.4
+   "ratio": 74.8
   },
   {
-   "umd": "방화동",
-   "apt": "청성",
+   "umd": "등촌동",
+   "apt": "다울",
    "built": 2002,
    "jeonse_n": 3,
-   "jeonse_median84": 50000,
+   "jeonse_median84": 53000,
    "sale_n": 2,
-   "sale_median84": 69000,
-   "ratio": 72.5
+   "sale_median84": 71250,
+   "ratio": 74.4
   },
   {
    "umd": "방화동",
@@ -138,6 +128,16 @@
    "ratio": 71.8
   },
   {
+   "umd": "방화동",
+   "apt": "청성",
+   "built": 2002,
+   "jeonse_n": 3,
+   "jeonse_median84": 50000,
+   "sale_n": 3,
+   "sale_median84": 70000,
+   "ratio": 71.4
+  },
+  {
    "umd": "내발산동",
    "apt": "내발산우신웨스트빌",
    "built": 2005,
@@ -148,14 +148,14 @@
    "ratio": 71.1
   },
   {
-   "umd": "염창동",
-   "apt": "송촌",
-   "built": 2005,
-   "jeonse_n": 2,
-   "jeonse_median84": 60500,
-   "sale_n": 4,
-   "sale_median84": 86000,
-   "ratio": 70.3
+   "umd": "방화동",
+   "apt": "동부센트레빌",
+   "built": 2003,
+   "jeonse_n": 3,
+   "jeonse_median84": 57500,
+   "sale_n": 6,
+   "sale_median84": 82100,
+   "ratio": 70.0
   },
   {
    "umd": "화곡동",
@@ -171,7 +171,7 @@
    "umd": "내발산동",
    "apt": "우장산월드메르디앙",
    "built": 2005,
-   "jeonse_n": 4,
+   "jeonse_n": 3,
    "jeonse_median84": 65000,
    "sale_n": 6,
    "sale_median84": 93250,
@@ -193,7 +193,7 @@
    "umd": "마곡동",
    "apt": "마곡엠벨리(14단지)",
    "built": 2014,
-   "jeonse_n": 133,
+   "jeonse_n": 126,
    "jeonse_median84": 26038,
    "sale_n": 7,
    "sale_median84": 172500,
@@ -203,40 +203,34 @@
    "umd": "마곡동",
    "apt": "마곡엠밸리6단지",
    "built": 2014,
-   "jeonse_n": 131,
+   "jeonse_n": 133,
    "jeonse_median84": 27101,
    "sale_n": 9,
-   "sale_median84": 172000,
-   "ratio": 15.8
+   "sale_median84": 173000,
+   "ratio": 15.7
   },
   {
    "umd": "마곡동",
    "apt": "마곡엠벨리(15단지)",
    "built": 2014,
-   "jeonse_n": 66,
+   "jeonse_n": 62,
    "jeonse_median84": 45776,
    "sale_n": 3,
    "sale_median84": 169000,
    "ratio": 27.1
   },
   {
-   "umd": "마곡동",
-   "apt": "마곡엠밸리5단지",
-   "built": 2014,
-   "jeonse_n": 21,
-   "jeonse_median84": 43410,
-   "sale_n": 2,
-   "sale_median84": 148500,
-   "ratio": 29.2
+   "umd": "내발산동",
+   "apt": "마곡수명산파크3단지",
+   "built": 2007,
+   "jeonse_n": 75,
+   "jeonse_median84": 38587,
+   "sale_n": 16,
+   "sale_median84": 119500,
+   "ratio": 32.3
   }
  ],
  "monthly": [
-  {
-   "month": "2025-12",
-   "jeonse_count": 605,
-   "n84": 227,
-   "jeonse_median84": 59000
-  },
   {
    "month": "2026-01",
    "jeonse_count": 649,
@@ -275,47 +269,53 @@
   },
   {
    "month": "2026-07",
-   "jeonse_count": 758,
+   "jeonse_count": 759,
    "n84": 280,
    "jeonse_median84": 50000
   },
   {
    "month": "2026-08",
-   "jeonse_count": 797,
+   "jeonse_count": 799,
    "n84": 297,
    "jeonse_median84": 30300
   },
   {
    "month": "2026-09",
-   "jeonse_count": 416,
-   "n84": 134,
-   "jeonse_median84": 63500
+   "jeonse_count": 421,
+   "n84": 135,
+   "jeonse_median84": 64000
   },
   {
    "month": "2026-10",
-   "jeonse_count": 661,
-   "n84": 191,
-   "jeonse_median84": 63000
+   "jeonse_count": 676,
+   "n84": 197,
+   "jeonse_median84": 62500
   },
   {
    "month": "2026-11",
-   "jeonse_count": 326,
-   "n84": 86,
-   "jeonse_median84": 60000
+   "jeonse_count": 489,
+   "n84": 137,
+   "jeonse_median84": 60500
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 73,
+   "n84": 23,
+   "jeonse_median84": 57750
   }
  ],
  "rank": 98,
  "rank_of": 117,
  "avg_ratio84_all": 69.0,
- "ratio_vs_avg_pp": -13.8,
+ "ratio_vs_avg_pp": -14.0,
  "umd_ratio_high": {
   "name": "방화동",
-  "ratio": 63.7
+  "ratio": 64.3
  },
  "umd_ratio_low": {
   "name": "마곡동",
-  "ratio": 42.6
+  "ratio": 44.2
  },
- "umd_spread_pp": 21.1,
- "gap84": 46850
+ "umd_spread_pp": 20.1,
+ "gap84": 47250
 }
