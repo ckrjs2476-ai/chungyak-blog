@@ -1,67 +1,5 @@
 [
  {
-  "name": "js-11320-rt-form-1201",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7336,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-12-01 19:47"
- },
- {
-  "name": "dr-drone-underwater-drone-law-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "잠수드론도 법에서 드론인가요?",
-   "answer": "드론법의 드론은 '비행체'라, 물속만 다니는 기체는 정의 밖이에요",
-   "points": [
-    {
-     "label": "드론법 무인동력비행장치",
-     "value": "자체중량 150kg 이하 비행체"
-    },
-    {
-     "label": "드론법 무인비행선",
-     "value": "180kg 이하·길이 20m 이하"
-    },
-    {
-     "label": "선박안전법·해양환경관리법 선박",
-     "value": "수상 또는 수중에서 항해용"
-    },
-    {
-     "label": "항만시설 위 무단 비행",
-     "value": "300만 원 이하 과태료"
-    }
-   ],
-   "source": "법제처 생활법령정보·국가법령정보센터·해양수산부",
-   "date": "2026-12-01"
-  },
-  "size": [
-   760,
-   521
-  ],
-  "bytes": 40130,
-  "at": "2026-12-01 20:27"
- },
- {
-  "name": "dr-drone-underwater-drone-law-2026-easylaw",
-  "ok": true,
-  "status": 200,
-  "title": "무인비행장치(드론) > 드론 이해하기 > 드론 알아보기 > “드론”이란? < 책자형 생활법령 : 모바일 생활법령",
-  "size": [
-   760,
-   520
-  ],
-  "bytes": 40180,
-  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=1&cciNo=1&cnpClsNo=1",
-  "at": "2026-12-01 20:27"
- },
- {
   "name": "gw-11350-junggye-green-chart",
   "ok": true,
   "chart": {
@@ -5775,5 +5713,69 @@
   "bytes": 19350,
   "url": "pages/calculator.md",
   "at": "2026-12-08 18:39"
+ },
+ {
+  "name": "js-11170-dong-1208",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "11170",
+   "highlight": "보광동"
+  },
+  "size": [
+   760,
+   620
+  ],
+  "bytes": 20514,
+  "at": "2026-12-08 19:49"
+ },
+ {
+  "name": "js-yongsan-gu-jeonse-1208-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "용산구 아파트 전세는 84㎡ 기준 얼마입니까?",
+   "answer": "중앙값 7억 8,000만 원으로 매매 19억 2,500만 원의 40.5%이고, 12월 8일 집계 117곳 중 112위입니다",
+   "points": [
+    {
+     "label": "84㎡ 전세 중앙값",
+     "value": "7억 8,000만 원"
+    },
+    {
+     "label": "84㎡ 매매 중앙값",
+     "value": "19억 2,500만 원"
+    },
+    {
+     "label": "전세가율",
+     "value": "40.5%"
+    },
+    {
+     "label": "70% 넘는 단지",
+     "value": "42곳 중 0곳"
+    }
+   ],
+   "source": "국토교통부 아파트 전월세·매매 실거래가",
+   "date": "2026-11-24"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 34224,
+  "at": "2026-12-08 19:49"
+ },
+ {
+  "name": "js-11170-prime-calc-1208",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14912,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-08 19:49"
  }
 ]
