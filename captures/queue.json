@@ -1,1 +1,5 @@
-[]
+[
+ {"name": "js-yongsan-gu-jeonse-1208-card", "card": {"blog": "jeonse", "layout": "points", "title": "용산구 아파트 전세는 84㎡ 기준 얼마입니까?", "answer": "중앙값 7억 8,000만 원으로 매매 19억 2,500만 원의 40.5%이고, 12월 8일 집계 117곳 중 112위입니다", "points": [{"label": "84㎡ 전세 중앙값", "value": "7억 8,000만 원"}, {"label": "84㎡ 매매 중앙값", "value": "19억 2,500만 원"}, {"label": "전세가율", "value": "40.5%"}, {"label": "70% 넘는 단지", "value": "42곳 중 0곳"}], "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-11-24"}},
+ {"name": "js-11170-dong-1208", "chart": {"type": "jeonse_dong", "lawd": "11170", "highlight": "보광동"}},
+ {"name": "js-11170-prime-calc-1208", "page": "blogs/jeonse/pages/calculator.md", "width": 760, "steps": [{"fill": ["#sale", "179500"]}, {"fill": ["#dep", "94500"]}, {"pick": ["#reg", "용산구"]}], "crop": {"from": "매매가(만 원)", "to": "전세가율은 이렇게"}, "pad": 16}
+]
