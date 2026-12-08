@@ -48,5 +48,42 @@
   "name": "dr-drone-license-validity-2026-easylaw-top",
   "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1814/2-3-1-5/parsed/content.view.html",
   "sleep": 4
+ },
+ {
+  "name": "gw-gaegeum-jugong-3-management-fee-2026-10-card",
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "개금주공3단지 장기수선충당금은 얼마인가요?",
+   "answer": "10월 세대 평균 2만 4,762원, ㎡당 351원으로 부산진구 73곳 중 6위예요",
+   "points": [
+    {
+     "label": "3단지 ㎡당 충당금",
+     "value": "351원"
+    },
+    {
+     "label": "2단지 ㎡당 충당금",
+     "value": "162원"
+    },
+    {
+     "label": "3단지 세대당 잔액",
+     "value": "35만 1,504원"
+    },
+    {
+     "label": "2단지 세대당 잔액",
+     "value": "81만 228원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt) 10월 부과분",
+   "date": "2026년 12월 3일 갱신"
+  }
+ },
+ {
+  "name": "gw-26230-gaegeum3-chart-1208",
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "26230",
+   "code": "A61482207"
+  }
  }
 ]
