@@ -1,115 +1,5 @@
 [
  {
-  "name": "gm-al-robot-ipo-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "points",
-   "title": "에이엘로봇 공모주 청약일과 공모가는?",
-   "answer": "11월 6일~9일 대신증권에서 청약, 확정 공모가는 15,700원이었어요",
-   "points": [
-    {
-     "label": "확정 공모가",
-     "value": "15,700원"
-    },
-    {
-     "label": "공모 규모(28곳 중 9위)",
-     "value": "376.8억 원"
-    },
-    {
-     "label": "28곳 중앙값 대비",
-     "value": "28.4% 큼"
-    },
-    {
-     "label": "업력(28곳 중 가장 짧음)",
-     "value": "3년 차"
-    }
-   ],
-   "source": "DART 증권신고서",
-   "date": "2026-11-04"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 28206,
-  "at": "2026-11-29 22:45"
- },
- {
-  "name": "gm-ipo-week-2026-11-02-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "points",
-   "title": "동원파츠 공모가는 얼마로 정해졌나요?",
-   "answer": "10월 30일 발행조건확정 신고서에서 23,000원, 청약은 11월 2~3일이에요",
-   "points": [
-    {
-     "label": "동원파츠 확정 공모가",
-     "value": "23,000원"
-    },
-    {
-     "label": "11곳 중 공모가 확정",
-     "value": "4곳"
-    },
-    {
-     "label": "동원파츠 공모 규모(27곳 중 6위)",
-     "value": "466.9억 원"
-    },
-    {
-     "label": "27곳 중앙값",
-     "value": "295억 원"
-    }
-   ],
-   "source": "DART 증권신고서",
-   "date": "2026-11-02"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 29078,
-  "at": "2026-11-29 22:45"
- },
- {
-  "name": "gm-jntg-ipo-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "compare",
-   "title": "제이앤티지 공모주 수수료율은 다른 공모와 비교하면?",
-   "answer": "11월 12~13일 청약, 수수료율 2.52%로 28곳 중앙값 4.12%보다 낮았어요",
-   "compare": {
-    "head": [
-     "구분",
-     "수수료율"
-    ],
-    "rows": [
-     [
-      "제이앤티지",
-      "2.52%"
-     ],
-     [
-      "28곳 중앙값",
-      "4.12%"
-     ],
-     [
-      "에스에프씨(유일하게 더 낮음)",
-      "1.8%"
-     ]
-    ]
-   },
-   "source": "DART 증권신고서",
-   "date": "2026-10-27"
-  },
-  "size": [
-   760,
-   460
-  ],
-  "bytes": 25844,
-  "at": "2026-11-29 22:45"
- },
- {
   "name": "gw-yeongtong-forest-park-one-management-fee-2026-08-card",
   "ok": true,
   "card": {
@@ -5868,5 +5758,73 @@
   "bytes": 12152,
   "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do",
   "at": "2026-12-08 08:54"
+ },
+ {
+  "name": "cy-hwajeong1-arel-score-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "화정1지구 아르엘 당첨 가점은?",
+   "answer": "울산 거주자 커트라인 59A 50점, 84A 35점, 84C 31점이었어요",
+   "compare": {
+    "head": [
+     "타입",
+     "커트라인",
+     "1순위 경쟁률"
+    ],
+    "rows": [
+     [
+      "59A",
+      "50점",
+      "8.69대 1"
+     ],
+     [
+      "84A",
+      "35점",
+      "1.80대 1"
+     ],
+     [
+      "84C",
+      "31점",
+      "1.53대 1"
+     ]
+    ]
+   },
+   "source": "청약홈 당첨 가점·경쟁률 자료",
+   "date": "2026-12-01"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 21934,
+  "at": "2026-12-08 09:53"
+ },
+ {
+  "name": "hwajeong1-arel-score-2026-12-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 19350,
+  "url": "pages/calculator.md",
+  "at": "2026-12-08 09:53"
+ },
+ {
+  "name": "hwajeong1-arel-score-2026-12-calc-2",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 19184,
+  "url": "pages/calculator.md",
+  "at": "2026-12-08 09:53"
  }
 ]
