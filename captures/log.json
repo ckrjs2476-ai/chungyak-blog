@@ -1,154 +1,5 @@
 [
  {
-  "name": "gw-11350-junggye-green-chart",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "11350",
-   "code": "A13986306"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 15608,
-  "at": "2026-12-01 21:19"
- },
- {
-  "name": "gw-junggye-green-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "중계그린 관리비는 세대당 한 달 얼마인가요?",
-   "answer": "세대 평균 15만 5,453원, ㎡당 2,279원으로 노원구 105곳 중 84위예요",
-   "compare": {
-    "head": [
-     "중계동 대단지",
-     "세대 평균 · ㎡당 합계"
-    ],
-    "rows": [
-     [
-      "중계그린(3,481세대)",
-      "15만 5,453원 · 2,279원"
-     ],
-     [
-      "중계무지개(2,433세대)",
-      "16만 8,346원 · 2,453원"
-     ],
-     [
-      "중계주공5단지(2,328세대)",
-      "20만 6,481원 · 2,753원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-19"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 33228,
-  "at": "2026-12-01 21:19"
- },
- {
-  "name": "gm-dabeeo-ipo-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "points",
-   "title": "다비오 공모주 청약일과 공모가는?",
-   "answer": "12월 9~10일 청약, 신고서 기준 공모가 12,300원이에요",
-   "points": [
-    {
-     "label": "청약일",
-     "value": "12월 9~10일"
-    },
-    {
-     "label": "신고서 기준 공모가",
-     "value": "12,300원"
-    },
-    {
-     "label": "배정 공고·납입",
-     "value": "12월 14일"
-    },
-    {
-     "label": "공모 총액",
-     "value": "123억 원, 27곳 중 27위"
-    }
-   ],
-   "source": "DART 다비오 기재정정 증권신고서",
-   "date": "2026-11-25"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 27840,
-  "at": "2026-12-01 22:46"
- },
- {
-  "name": "gm-cnm-ipo-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "steps",
-   "title": "씨앤엠 공모주 청약 일정은 어땠나요?",
-   "answer": "11월 12~13일 청약, 공모가는 신고서 기준 10,000원",
-   "steps": [
-    "11월 12~13일 한국투자증권에서 청약",
-    "공모가 10,000원 (11월 3일 기재정정 신고서)",
-    "11월 17일 배정 공고와 납입",
-    "295만 주 모두 신주, 총액 295억 원"
-   ],
-   "source": "DART 씨앤엠 기재정정 증권신고서",
-   "date": "2026-11-03"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 30172,
-  "at": "2026-12-01 22:46"
- },
- {
-  "name": "cy-jeju-idoidong-irin-8-competition-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "아이린8차 아파트 경쟁률은?",
-   "answer": "1순위 평균 0.2대 1, 2순위까지 45세대 중 33세대 남음",
-   "points": [
-    {
-     "label": "1순위 평균 경쟁률",
-     "value": "0.2대 1"
-    },
-    {
-     "label": "2순위 뒤 남은 세대",
-     "value": "33세대"
-    },
-    {
-     "label": "1·2순위 신청 합계",
-     "value": "12건"
-    },
-    {
-     "label": "제주시 민영 3곳 1순위 평균",
-     "value": "0.07대 1"
-    }
-   ],
-   "source": "청약홈 경쟁률 자료",
-   "date": "2026-10-13"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 22336,
-  "at": "2026-12-01 22:46"
- },
- {
   "name": "cy-cheonan-apartment-pyeong-price-2026-02-10-card",
   "ok": true,
   "card": {
@@ -5777,5 +5628,124 @@
   "bytes": 14912,
   "url": "blogs/jeonse/pages/calculator.md",
   "at": "2026-12-08 19:49"
+ },
+ {
+  "name": "gw-26230-gaegeum3-chart-1208",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "26230",
+   "code": "A61482207"
+  },
+  "size": [
+   760,
+   420
+  ],
+  "bytes": 16198,
+  "at": "2026-12-08 21:30"
+ },
+ {
+  "name": "dr-drone-license-validity-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론 자격증 유효 기간이 있나요?",
+   "answer": "갱신 기한 안내는 없고, 11가지 사유에 걸리면 정지나 취소예요",
+   "compare": {
+    "head": [
+     "구분",
+     "반드시 취소",
+     "취소 또는 정지"
+    ],
+    "rows": [
+     [
+      "사유 수",
+      "5가지",
+      "6가지"
+     ],
+     [
+      "예",
+      "증명 대여, 측정 거부",
+      "준수사항 위반, 음주 비행"
+     ],
+     [
+      "정지 기간",
+      "없음(바로 취소)",
+      "1년 이내"
+     ]
+    ]
+   },
+   "source": "생활법령정보, 항공안전법 제125조제5항",
+   "date": "2026-12-08"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 26752,
+  "at": "2026-12-08 21:30"
+ },
+ {
+  "name": "gw-gaegeum-jugong-3-management-fee-2026-10-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "개금주공3단지 장기수선충당금은 얼마인가요?",
+   "answer": "10월 세대 평균 2만 4,762원, ㎡당 351원으로 부산진구 73곳 중 6위예요",
+   "points": [
+    {
+     "label": "3단지 ㎡당 충당금",
+     "value": "351원"
+    },
+    {
+     "label": "2단지 ㎡당 충당금",
+     "value": "162원"
+    },
+    {
+     "label": "3단지 세대당 잔액",
+     "value": "35만 1,504원"
+    },
+    {
+     "label": "2단지 세대당 잔액",
+     "value": "81만 228원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt) 10월 부과분",
+   "date": "2026년 12월 3일 갱신"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 30626,
+  "at": "2026-12-08 21:30"
+ },
+ {
+  "name": "dr-drone-license-validity-2026-easylaw",
+  "ok": true,
+  "status": 200,
+  "title": "content",
+  "size": [
+   760,
+   436
+  ],
+  "bytes": 35516,
+  "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1814/2-3-1-5/parsed/content.view.html",
+  "at": "2026-12-08 21:30"
+ },
+ {
+  "name": "dr-drone-license-validity-2026-easylaw-top",
+  "ok": true,
+  "status": 200,
+  "title": "content",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 40362,
+  "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1814/2-3-1-5/parsed/content.view.html",
+  "at": "2026-12-08 21:31"
  }
 ]
