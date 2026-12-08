@@ -1,96 +1,5 @@
 [
  {
-  "name": "cy-sejong-smartcity-l-sujain-bunyangga-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "세종스마트시티 엘 수자인 분양가는 블록별로 얼마인가요?",
-   "answer": "84㎡ 최고가 6억 3,830만~6억 8,060만 원, 세종 신축 84㎡ 중앙값 7억 5,000만 원보다 9~12% 낮아요",
-   "compare": {
-    "head": [
-     "블록·84㎡ 최고가",
-     "당첨자 발표·입주 예정"
-    ],
-    "rows": [
-     [
-      "L6 6억 5,470만~6억 8,060만 원",
-      "12월 15일 · 2030년 1월"
-     ],
-     [
-      "L7 6억 5,660만~6억 5,670만 원",
-      "12월 15일 · 2029년 10월"
-     ],
-     [
-      "L8 6억 4,400만~6억 6,380만 원",
-      "12월 17일 · 2029년 5월"
-     ],
-     [
-      "L11 6억 3,830만~6억 5,790만 원",
-      "12월 16일 · 2029년 11월"
-     ]
-    ]
-   },
-   "source": "청약홈 입주자모집공고·국토교통부 실거래가",
-   "date": "2026-12-01"
-  },
-  "size": [
-   760,
-   547
-  ],
-  "bytes": 43188,
-  "at": "2026-12-01 18:49"
- },
- {
-  "name": "cy-2026000570-special-1201",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   289
-  ],
-  "bytes": 14914,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000570&pblancNo=2026000570",
-  "at": "2026-12-01 18:49"
- },
- {
-  "name": "cy-uiwang-bunyang-2025-11-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "의왕 분양 1년, 세 곳은 얼마였고 몇 대 1이었나요?",
-   "answer": "3.3㎡당 2,678만~3,273만 원, 1순위는 모두 마감됐고 무순위 59A 4세대엔 120대 1",
-   "points": [
-    {
-     "label": "의왕역 SK VIEW 3.3㎡당",
-     "value": "3,273만 원"
-    },
-    {
-     "label": "의왕역 한신더휴 1순위 평균",
-     "value": "6.53대 1"
-    },
-    {
-     "label": "SK VIEW 59A 무순위",
-     "value": "120대 1"
-    },
-    {
-     "label": "의왕 신축 84㎡ 중앙값",
-     "value": "9억 3,400만 원"
-    }
-   ],
-   "source": "청약홈 공고·경쟁률, 국토교통부 실거래가",
-   "date": "2026-12-01"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 32338,
-  "at": "2026-12-01 18:53"
- },
- {
   "name": "cy-2026000301-price-1201",
   "ok": true,
   "status": 200,
@@ -5795,5 +5704,78 @@
   "bytes": 15150,
   "url": "blogs/jeonse/pages/calculator.md",
   "at": "2026-12-08 12:45"
+ },
+ {
+  "name": "dr-drone-survey-license-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론 측량 자격증은 무엇이 필요한가요?",
+   "answer": "조종자 증명과 측량기술자 자격을 따로 갖춰요",
+   "compare": {
+    "head": [
+     "구분",
+     "조종 쪽",
+     "측량 쪽"
+    ],
+    "rows": [
+     [
+      "근거",
+      "항공안전법·고시 제2025-185호",
+      "공간정보관리법 시행령 별표 5"
+     ],
+     [
+      "등급 잣대",
+      "최대이륙중량",
+      "기능사 자격 + 경력"
+     ],
+     [
+      "문턱",
+      "250g 초과부터 4종",
+      "초급기능사 경력 1~5년"
+     ],
+     [
+      "위 등급",
+      "25kg 초과 1종",
+      "고급기능사 7년 이상"
+     ]
+    ]
+   },
+   "source": "국가법령정보센터",
+   "date": "2026년 12월 8일 기준"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 32108,
+  "at": "2026-12-08 14:20"
+ },
+ {
+  "name": "dr-drone-survey-license-2026-law",
+  "ok": true,
+  "status": 200,
+  "title": "공간정보의 구축 및 관리 등에 관한 법률 시행령 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 41390,
+  "url": "https://www.law.go.kr/법령/공간정보의구축및관리등에관한법률시행령",
+  "at": "2026-12-08 14:21"
+ },
+ {
+  "name": "dr-drone-survey-license-2026-byl5",
+  "ok": true,
+  "status": 200,
+  "title": "측량기술자의 자격기준 등(제32조 관련) > 별표·서식 | 법제처 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 24012,
+  "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm=공간정보의구축및관리등에관한법률시행령&bylNo=0005&bylBrNo=00&bylCls=BE&bylEfYd=&bylEfYdYn=Y",
+  "at": "2026-12-08 14:21"
  }
 ]
