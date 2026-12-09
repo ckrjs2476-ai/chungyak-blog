@@ -1,56 +1,5 @@
 [
  {
-  "name": "gw-dmc-raemian-e-pyeonhan-sesang-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "DMC래미안e편한세상 관리비는 한 달 얼마였나요?",
-   "answer": "2026년 8월 세대 평균 30만 6,139원, 승강기유지비 ㎡당 93원이 서대문구 37곳 중 가장 높았어요",
-   "points": [
-    {
-     "label": "세대 평균",
-     "value": "30만 6,139원"
-    },
-    {
-     "label": "㎡당 합계",
-     "value": "2,781원 (35곳 중 14위)"
-    },
-    {
-     "label": "승강기유지비",
-     "value": "㎡당 93원 (중앙값 28원)"
-    },
-    {
-     "label": "공용관리비",
-     "value": "㎡당 1,034원 (중앙값 대비 -12.0%)"
-    }
-   ],
-   "source": "K-apt 2026년 8월 부과분",
-   "date": "2026-10-19"
-  },
-  "size": [
-   760,
-   516
-  ],
-  "bytes": 39904,
-  "at": "2026-12-02 11:29"
- },
- {
-  "name": "js-41210-dong-1202",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "41210",
-   "highlight": "철산동"
-  },
-  "size": [
-   760,
-   320
-  ],
-  "bytes": 11204,
-  "at": "2026-12-02 12:53"
- },
- {
   "name": "js-gwangmyeong-si-jeonse-1202-card",
   "ok": true,
   "card": {
@@ -5781,5 +5730,43 @@
   "bytes": 7324,
   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
   "at": "2026-12-09 12:44"
+ },
+ {
+  "name": "cy-ilgwang-the-s-competition-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "steps",
+   "title": "일광 THE S 경쟁률은 얼마였나요?",
+   "answer": "1순위 평균 0.13대 1, 1,952세대에 260건이 들어왔어요",
+   "steps": [
+    "12월 7일 특별공급 접수",
+    "12월 8일 1순위: 260건, 다섯 타입 모두 미달",
+    "84㎡ 해당지역 164건, 468세대 남음",
+    "12월 9일 2순위: 남은 1,692세대 접수",
+    "12월 15일 당첨자 발표, 12월 28~30일 계약"
+   ],
+   "source": "청약홈 경쟁률 자료",
+   "date": "2026-12-09"
+  },
+  "size": [
+   760,
+   567
+  ],
+  "bytes": 31884,
+  "at": "2026-12-09 18:40"
+ },
+ {
+  "name": "cy-2026000588-special-1209",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   316
+  ],
+  "bytes": 15278,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588",
+  "at": "2026-12-09 18:40"
  }
 ]
