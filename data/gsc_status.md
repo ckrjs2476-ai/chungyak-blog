@@ -213,3 +213,11 @@
   - 관리비 2: changdong-jugong-3-management-fee-2026, sanggye-boram-management-fee-2026-08
   - 전세 1: incheon-michuhol-gu-jeonse-yonghyeon
   - 다음 실행 12-09 20:25: 관리비(raemian-weave-management-fee-2026-08 먼저) → 전세 → 드론 → 공모주 → 청약
+
+- 12-09 밤(20:25~) 9건 요청 → 10번째(관리비 sindang-namsan-town)에서 할당량 초과로 중단
+  - 관리비 2: raemian-weave-management-fee-2026-08, gaegeum-jugong-3-management-fee-2026-10
+  - 전세 2: seoul-yongsan-gu-jeonse-ratio-2026-12, suwon-yeongtong-gu-jeonse-dong-split
+  - 드론 2(교육): drone-license-validity-2026, drone-online-education-4class-2026
+  - 공모주 1: hana-aerodynamics-ipo-2026-11
+  - 청약 2: ilgwang-s-competition-2026-12, sejong-smartcity-l-sujain-competition
+  - 다음 실행 12-10 20:25: 전세 → 드론 → 공모주 → 청약 → 관리비(sindang-namsan-town-management-fee-2026 포함)
