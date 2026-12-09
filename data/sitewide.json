@@ -3,20 +3,7 @@
  "blogs": {
   "cheongyak": {
    "posts": 107,
-   "skeleton_pairs": [
-    [
-     "2026-11-02-2026000492-score.md",
-     "2026-12-09-2026000588-competition.md",
-     0.82,
-     0.0
-    ],
-    [
-     "2026-11-25-2026000505-notice.md",
-     "2026-12-09-2026000572-competition.md",
-     0.8,
-     0.0
-    ]
-   ],
+   "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
     "notice": 2,
@@ -28,7 +15,7 @@
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 2
+   "to_fix": 0
   },
   "jeonse": {
    "posts": 86,
@@ -56,50 +43,20 @@
    },
    "format_concentrated": false,
    "stale": {
-    "2026-10-27-01706509-ipo.md": [
-     "공모가가 확정됐는데 '아직 확정 전'으로 씀"
-    ],
     "2026-11-25-innovo-topic.md": [
      "지난 날짜를 앞으로의 일처럼 씀: '12월 7일~8일, 납입일은 12월 10일이에요'"
-    ],
-    "2026-12-07-wk1207-weekly.md": [
-     "지난 날짜를 앞으로의 일처럼 씀: '12월 7일부터 11일 사이 청약을 시작'"
     ]
    },
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 3
+   "to_fix": 1
   },
   "gwanribi": {
    "posts": 93,
    "skeleton_pairs": [
     [
-     "2026-10-27-41113-topic.md",
-     "2026-11-29-A12185004-complex.md",
-     0.8,
-     0.0
-    ],
-    [
-     "2026-10-27-41113-topic.md",
-     "2026-12-09-41390-topic.md",
-     0.8,
-     0.0
-    ],
-    [
      "2026-11-26-A12175203-complex.md",
      "2026-12-08-A61482207-complex.md",
-     0.81,
-     0.0
-    ],
-    [
-     "2026-11-27-A13071302-complex.md",
-     "2026-11-29-A12185004-complex.md",
-     0.83,
-     0.0
-    ],
-    [
-     "2026-11-29-A12185004-complex.md",
-     "2026-12-04-41463-topic.md",
      0.81,
      0.0
     ]
@@ -114,7 +71,7 @@
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 5
+   "to_fix": 1
   },
   "drone": {
    "posts": 74,
