@@ -1,58 +1,5 @@
 [
  {
-  "name": "js-41210-rt-form-1202",
-  "ok": false,
-  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=\", waiting until \"networkidle\"\n",
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt="
- },
- {
-  "name": "js-gwangmyeong-si-jeonse-1202b-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "compare",
-   "title": "광명시 아파트 전세는 얼마이고 동마다 전세가율은 어떻게 다릅니까?",
-   "answer": "84㎡ 전세 중앙값 5억 7,000만 원, 전세가율 65.5%로 117곳 중 72위입니다",
-   "compare": {
-    "head": [
-     "구분",
-     "84㎡ 전세 중앙값",
-     "전세가율"
-    ],
-    "rows": [
-     [
-      "광명시 전체",
-      "5억 7,000만 원",
-      "65.5%"
-     ],
-     [
-      "광명동",
-      "5억 4,600만 원",
-      "68.0%"
-     ],
-     [
-      "철산동",
-      "4억 6,100만 원",
-      "47.2%"
-     ],
-     [
-      "일직동",
-      "6억 4,000만 원",
-      "46.7%"
-     ]
-    ]
-   },
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-24"
-  },
-  "size": [
-   760,
-   547
-  ],
-  "bytes": 34826,
-  "at": "2026-12-02 12:58"
- },
- {
   "name": "js-41210-rt-form-1202b",
   "ok": true,
   "status": 200,
@@ -5746,5 +5693,42 @@
   "bytes": 7356,
   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
   "at": "2026-12-09 19:48"
+ },
+ {
+  "name": "dr-drone-license-age-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "드론 자격증 나이는 몇 살부터인가요?",
+   "answer": "4종은 만 10세, 1~3종은 만 14세부터예요",
+   "steps": [
+    "만 10세: 4종, 공단 이러닝교육 이수",
+    "만 14세: 1~3종 조종자 증명",
+    "만 18세: 교관 100시간·실기평가 150시간",
+    "만 25세: 전문교육기관 설치자"
+   ],
+   "source": "국토교통부 고시 제2025-185호",
+   "date": "2026년 12월 9일 기준"
+  },
+  "size": [
+   760,
+   500
+  ],
+  "bytes": 27290,
+  "at": "2026-12-09 20:24"
+ },
+ {
+  "name": "dr-drone-license-age-2026-admrul",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치 조종자의 자격 및 전문교육기관 지정기준 > 행정규칙 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 37848,
+  "url": "https://www.law.go.kr/행정규칙/무인비행장치조종자의자격및전문교육기관지정기준",
+  "at": "2026-12-09 20:24"
  }
 ]
