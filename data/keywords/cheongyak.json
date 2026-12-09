@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 13:43",
+ "updated": "2026-12-09 22:50",
  "stage": 2,
  "band": [
   300,
@@ -144,18 +144,6 @@
    "comp": "낮음",
    "entity": "경북도청푸르지오퍼스티온",
    "entity_id": "2026000592",
-   "base_score": 20.0,
-   "growth": 1.1,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
-   "score": 22.0,
-   "used": false
-  },
-  {
-   "keyword": "일광THES경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "일광THES",
-   "entity_id": "2026000588",
    "base_score": 20.0,
    "growth": 1.1,
    "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
@@ -1577,6 +1565,18 @@
    "why": "지금 쓸 글(competition)이 답하는 질문과 다름",
    "score": 7.0,
    "used": false
+  },
+  {
+   "keyword": "일광THES경쟁률",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "일광THES",
+   "entity_id": "2026000588",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
   },
   {
    "keyword": "상도푸르지오클라베뉴무순위",
