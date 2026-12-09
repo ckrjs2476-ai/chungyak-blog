@@ -1,65 +1,5 @@
 [
  {
-  "name": "gw-management-fee-items-mapo-gu-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "steps",
-   "title": "관리비 항목, 고지서에서 어떤 순서로 보면 되나요?",
-   "answer": "세 덩어리를 먼저 나누고, 공용 쪽은 경비비·인건비 칸부터 봐요",
-   "steps": [
-    "공용관리비: 마포구 중앙값 ㎡당 1,213원",
-    "공용 안 경비비 348원 · 인건비 466원 칸 확인",
-    "개별사용료 1,358원 중 전기료 1,013원 (사용량 따라 다름)",
-    "장기수선충당금 275원 · 수선비 70원 (서로 다른 칸)"
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-19"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 36000,
-  "at": "2026-12-01 22:46"
- },
- {
-  "name": "gw-gasan-doosan-weve-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "가산두산위브 관리비는 어느 칸에서 높았나요?",
-   "answer": "경비비 ㎡당 526원, 금천구 중앙값보다 61.3% 높아요",
-   "points": [
-    {
-     "label": "세대 평균 한 달 관리비",
-     "value": "32만 1,063원"
-    },
-    {
-     "label": "㎡당 관리비 (금천구 16곳 중 1위)",
-     "value": "3,145원"
-    },
-    {
-     "label": "경비비 ㎡당 (구 중앙값 326원)",
-     "value": "526원"
-    },
-    {
-     "label": "장기수선충당금 ㎡당 (금천구 1위)",
-     "value": "747원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-22"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 30258,
-  "at": "2026-12-01 22:46"
- },
- {
   "name": "dr-drone-delivery-business-steps-2026-card",
   "ok": true,
   "card": {
@@ -5758,5 +5698,65 @@
   ],
   "bytes": 23586,
   "at": "2026-12-08 22:42"
+ },
+ {
+  "name": "cy-sejong-smartcity-l-sujain-competition-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "세종스마트시티 엘 수자인 경쟁률은 블록마다 얼마였나요?",
+   "answer": "L8 24.85대 1이 가장 높고, 일반공급이 441세대로 불어난 L7은 2.42대 1",
+   "compare": {
+    "head": [
+     "블록",
+     "1순위 일반공급",
+     "1순위 평균"
+    ],
+    "rows": [
+     [
+      "L8",
+      "80세대",
+      "24.85대 1"
+     ],
+     [
+      "L11",
+      "217세대",
+      "10.8대 1"
+     ],
+     [
+      "L6",
+      "375세대",
+      "9.31대 1"
+     ],
+     [
+      "L7",
+      "441세대",
+      "2.42대 1"
+     ]
+    ]
+   },
+   "source": "청약홈 모집공고·경쟁률 자료",
+   "date": "2026-12-09"
+  },
+  "size": [
+   760,
+   517
+  ],
+  "bytes": 28048,
+  "at": "2026-12-09 09:54"
+ },
+ {
+  "name": "cy-2026000571-special-1209",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   289
+  ],
+  "bytes": 14612,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000571&pblancNo=2026000571",
+  "at": "2026-12-09 09:55"
  }
 ]
