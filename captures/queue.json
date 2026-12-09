@@ -1,1 +1,6 @@
-[]
+[
+ {"name": "js-junggye-dong-jeonse-1209-card", "card": {"blog": "jeonse", "layout": "compare", "title": "중계동 아파트 전세는 84㎡ 기준 얼마입니까?", "answer": "중앙값 6억 250만 원으로 노원·도봉·강북 열세 동 가운데 가장 높고, 매매가가 같은 창동은 5억 원입니다", "compare": {"head": ["84㎡ 기준", "중계동", "창동"], "rows": [["전세 중앙값", "6억 250만 원", "5억 원"], ["매매 중앙값", "8억 7,000만 원", "8억 7,000만 원"], ["전세가율", "69.3%", "57.5%"], ["전세 신고", "430건", "274건"]]}, "source": "국토교통부 아파트 전월세·매매 실거래가", "date": "2026-12-08"}},
+ {"name": "js-11350-junggye-calc-1209", "page": "blogs/jeonse/pages/calculator.md", "width": 760, "steps": [{"fill": ["#sale", "87000"]}, {"fill": ["#dep", "60250"]}, {"pick": ["#reg", "노원구"]}], "crop": {"from": "매매가(만 원)", "to": "전세가율은 이렇게"}, "pad": 16},
+ {"name": "js-11320-changdong-calc-1209", "page": "blogs/jeonse/pages/calculator.md", "width": 760, "steps": [{"fill": ["#sale", "87000"]}, {"fill": ["#dep", "50000"]}, {"pick": ["#reg", "도봉구"]}], "crop": {"from": "매매가(만 원)", "to": "전세가율은 이렇게"}, "pad": 16},
+ {"name": "js-11350-rt-1209", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "서울"], "wait": 2}, {"pick": ["#srhSggCd", "노원"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
+]
