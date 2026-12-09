@@ -2,20 +2,20 @@
  "lawd": "12860",
  "name": "전남광주통합특별시 진도군",
  "months": 12,
- "updated": "2026-12-08",
- "trade_count": 34,
+ "updated": "2026-12-09",
+ "trade_count": 35,
  "cancel_count": 4,
- "n84": 15,
+ "n84": 16,
  "median84": 23000,
- "p25_84": 18800,
- "p75_84": 24000,
+ "p25_84": 19350,
+ "p75_84": 30375,
  "median84_pyeong_excl": 895,
  "new_n84": 0,
  "new_median84": null,
  "new_build_years": 5,
  "umd84": {
   "진도읍": {
-   "n": 14,
+   "n": 15,
    "median": 23000
   },
   "진도읍 교동리": {
@@ -84,9 +84,9 @@
   },
   {
    "month": "2026-12",
-   "count": 1,
-   "n84": 0,
-   "median84": null
+   "count": 2,
+   "n84": 1,
+   "median84": 34000
   }
  ],
  "top_apts": [
@@ -127,6 +127,12 @@
    "built": 1995
   },
   {
+   "name": "진도읍 동외리 팰리체2차",
+   "count": 2,
+   "median84": 33250,
+   "built": 2016
+  },
+  {
    "name": "진도읍 교동리 대일임대",
    "count": 2,
    "median84": 17350,
@@ -143,12 +149,6 @@
    "count": 1,
    "median84": null,
    "built": 1990
-  },
-  {
-   "name": "진도읍 쌍정리 진도팰리체1차",
-   "count": 1,
-   "median84": 35000,
-   "built": 2015
   }
  ]
 }

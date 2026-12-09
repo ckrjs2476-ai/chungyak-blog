@@ -2,25 +2,25 @@
  "lawd": "41196",
  "name": "경기도 부천시 오정구",
  "months": 12,
- "updated": "2026-12-08",
- "trade_count": 574,
+ "updated": "2026-12-09",
+ "trade_count": 575,
  "cancel_count": 18,
- "n84": 102,
- "median84": 61500,
+ "n84": 103,
+ "median84": 62000,
  "p25_84": 49000,
- "p75_84": 74200,
- "median84_pyeong_excl": 2394,
+ "p75_84": 74800,
+ "median84_pyeong_excl": 2412,
  "new_n84": 7,
  "new_median84": 50000,
  "new_build_years": 5,
  "umd84": {
+  "여월동": {
+   "n": 42,
+   "median": 76000
+  },
   "오정동": {
    "n": 37,
    "median": 57500
-  },
-  "여월동": {
-   "n": 41,
-   "median": 76000
   },
   "삼정동": {
    "n": 3,
@@ -104,9 +104,9 @@
   },
   {
    "month": "2026-12",
-   "count": 4,
-   "n84": 2,
-   "median84": 61000
+   "count": 5,
+   "n84": 3,
+   "median84": 64000
   }
  ],
  "top_apts": [
@@ -133,6 +133,12 @@
    "count": 18,
    "median84": null,
    "built": 2013
+  },
+  {
+   "name": "여월동 여월휴먼시아(4단지)",
+   "count": 14,
+   "median84": 80200,
+   "built": 2010
   },
   {
    "name": "오정동 오정휴먼시아2단지",
@@ -163,12 +169,6 @@
    "count": 13,
    "median84": null,
    "built": 2021
-  },
-  {
-   "name": "원종동 원종동금호어울림",
-   "count": 13,
-   "median84": 64500,
-   "built": 2011
   }
  ]
 }
