@@ -1,93 +1,5 @@
 [
  {
-  "name": "cy-junghwa-raon-private-centro-score-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "중화역 라온프라이빗 센트로 당첨 가점은 몇 점이었나요?",
-   "answer": "서울 거주자 커트라인은 59㎡ 66점이 가장 높고 84㎡는 54점, 최고점은 69점",
-   "compare": {
-    "head": [
-     "타입",
-     "1순위 경쟁률",
-     "커트라인"
-    ],
-    "rows": [
-     [
-      "45㎡",
-      "65.5대 1",
-      "62점"
-     ],
-     [
-      "59㎡",
-      "38.78대 1",
-      "66점"
-     ],
-     [
-      "70㎡",
-      "6.7대 1",
-      "56점"
-     ],
-     [
-      "84㎡",
-      "6.73대 1",
-      "54점"
-     ]
-    ]
-   },
-   "source": "청약홈 경쟁률·당첨 가점",
-   "date": "2026-12-01"
-  },
-  "size": [
-   760,
-   547
-  ],
-  "bytes": 28244,
-  "at": "2026-12-02 09:52"
- },
- {
-  "name": "junghwa-raon-private-centro-score-2026-11-calc-1",
-  "ok": true,
-  "status": null,
-  "title": "pages/calculator.md",
-  "size": [
-   760,
-   431
-  ],
-  "bytes": 19032,
-  "url": "pages/calculator.md",
-  "at": "2026-12-02 09:52"
- },
- {
-  "name": "junghwa-raon-private-centro-score-2026-11-calc-2",
-  "ok": true,
-  "status": null,
-  "title": "pages/calculator.md",
-  "size": [
-   760,
-   431
-  ],
-  "bytes": 19354,
-  "url": "pages/calculator.md",
-  "at": "2026-12-02 09:52"
- },
- {
-  "name": "gw-11410-dmc-raemian-e-pyeonhan-chart",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "11410",
-   "code": "A12013003"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 16178,
-  "at": "2026-12-02 11:29"
- },
- {
   "name": "gw-dmc-raemian-e-pyeonhan-sesang-management-fee-2026-08-card",
   "ok": true,
   "card": {
@@ -5783,5 +5695,91 @@
   ],
   "bytes": 31302,
   "at": "2026-12-09 11:28"
+ },
+ {
+  "name": "js-junggye-dong-jeonse-1209-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "중계동 아파트 전세는 84㎡ 기준 얼마입니까?",
+   "answer": "중앙값 6억 250만 원으로 노원·도봉·강북 열세 동 가운데 가장 높고, 매매가가 같은 창동은 5억 원입니다",
+   "compare": {
+    "head": [
+     "84㎡ 기준",
+     "중계동",
+     "창동"
+    ],
+    "rows": [
+     [
+      "전세 중앙값",
+      "6억 250만 원",
+      "5억 원"
+     ],
+     [
+      "매매 중앙값",
+      "8억 7,000만 원",
+      "8억 7,000만 원"
+     ],
+     [
+      "전세가율",
+      "69.3%",
+      "57.5%"
+     ],
+     [
+      "전세 신고",
+      "430건",
+      "274건"
+     ]
+    ]
+   },
+   "source": "국토교통부 아파트 전월세·매매 실거래가",
+   "date": "2026-12-08"
+  },
+  "size": [
+   760,
+   507
+  ],
+  "bytes": 34254,
+  "at": "2026-12-09 12:43"
+ },
+ {
+  "name": "js-11350-junggye-calc-1209",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14828,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-09 12:43"
+ },
+ {
+  "name": "js-11320-changdong-calc-1209",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14776,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-09 12:43"
+ },
+ {
+  "name": "js-11350-rt-1209",
+  "ok": true,
+  "status": 200,
+  "title": "국토교통부 실거래가공개시스템 자료제공",
+  "size": [
+   760,
+   387
+  ],
+  "bytes": 7324,
+  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
+  "at": "2026-12-09 12:44"
  }
 ]
