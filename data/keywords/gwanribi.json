@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 22:50",
+ "updated": "2026-12-10 17:49",
  "stage": 2,
  "band": [
   300,
@@ -8,7 +8,7 @@
  "keywords": [
   {
    "keyword": "아파트장기수선충당금",
-   "volume": 1160,
+   "volume": 1170,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -20,7 +20,7 @@
   },
   {
    "keyword": "장기수선계획",
-   "volume": 390,
+   "volume": 400,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -56,7 +56,7 @@
   },
   {
    "keyword": "아파트관리비고지서",
-   "volume": 240,
+   "volume": 250,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -80,7 +80,7 @@
   },
   {
    "keyword": "장기수선충당금",
-   "volume": 12610,
+   "volume": 12500,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -104,7 +104,7 @@
   },
   {
    "keyword": "관리비항목",
-   "volume": 50,
+   "volume": 40,
    "comp": "낮음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -776,7 +776,7 @@
   },
   {
    "keyword": "용산원효루미니관리비",
-   "volume": 20,
+   "volume": 15,
    "comp": "낮음",
    "entity": "용산원효루미니",
    "entity_id": "A10023798",
@@ -6224,7 +6224,7 @@
   },
   {
    "keyword": "서울가좌행복주택관리비",
-   "volume": 10,
+   "volume": 15,
    "comp": "낮음",
    "entity": "서울가좌행복주택",
    "entity_id": "A10027157",
@@ -6296,7 +6296,7 @@
   },
   {
    "keyword": "장기수선계획조정",
-   "volume": 50,
+   "volume": 60,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6320,7 +6320,7 @@
   },
   {
    "keyword": "장기수선충당금인상",
-   "volume": 60,
+   "volume": 70,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6368,7 +6368,7 @@
   },
   {
    "keyword": "아파트관리비",
-   "volume": 3050,
+   "volume": 3090,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6380,7 +6380,7 @@
   },
   {
    "keyword": "관리비",
-   "volume": 1350,
+   "volume": 1380,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6392,7 +6392,7 @@
   },
   {
    "keyword": "아파트관리사무소",
-   "volume": 1120,
+   "volume": 1110,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6404,7 +6404,7 @@
   },
   {
    "keyword": "관리사무소",
-   "volume": 3000,
+   "volume": 2980,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6492,18 +6492,6 @@
    "comp": "중간",
    "entity": "창동주공4단지",
    "entity_id": "A13204104",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "상계주공9단지관리비",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "상계주공9단지",
-   "entity_id": "A13921005",
    "base_score": 17.0,
    "growth": 1.0,
    "why": "",
@@ -6608,7 +6596,7 @@
   },
   {
    "keyword": "장기수선계획검토서",
-   "volume": 15,
+   "volume": 10,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -7219,6 +7207,18 @@
    "used": true
   },
   {
+   "keyword": "상계주공9단지관리비",
+   "volume": 10,
+   "comp": "중간",
+   "entity": "상계주공9단지",
+   "entity_id": "A13921005",
+   "base_score": 17.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 5.1,
+   "used": true
+  },
+  {
    "keyword": "메세나폴리스관리비",
    "volume": 100,
    "comp": "중간",
@@ -7304,7 +7304,7 @@
   },
   {
    "keyword": "아파트관리비명세서",
-   "volume": 35,
+   "volume": 40,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -7472,7 +7472,7 @@
   },
   {
    "keyword": "아파트관리비프로그램",
-   "volume": 15,
+   "volume": 10,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7520,7 +7520,7 @@
   },
   {
    "keyword": "한남더힐관리비",
-   "volume": 140,
+   "volume": 120,
    "comp": "높음",
    "entity": "한남더힐",
    "entity_id": "A14077902",
@@ -7580,7 +7580,7 @@
   },
   {
    "keyword": "관리비내역",
-   "volume": 40,
+   "volume": 50,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7652,7 +7652,7 @@
   },
   {
    "keyword": "관리비부과대행",
-   "volume": 50,
+   "volume": 60,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
