@@ -6,66 +6,6 @@
    "blog": "cheongyak",
    "layout": "compare",
    "title": "해운대 아파트 분양 4곳, 1순위 결과는 어땠나요?",
-   "answer": "3.3㎡당 4,079만 원 베뉴브 해운대만 21.16대 1, 나머지는 1.07대 1 이하였어요",
-   "compare": {
-    "head": [
-     "단지",
-     "3.3㎡당 평균",
-     "1순위 평균"
-    ],
-    "rows": [
-     [
-      "베뉴브 해운대",
-      "4,079만 원",
-      "21.16대 1"
-     ],
-     [
-      "해운대 마티안 디 에디션",
-      "2,830만 원",
-      "0.46대 1"
-     ],
-     [
-      "e편한세상 센텀 하이베뉴",
-      "2,421만 원",
-      "1.07대 1"
-     ],
-     [
-      "트리븐센텀 1단지",
-      "2,354만 원",
-      "0.19대 1"
-     ]
-    ]
-   },
-   "source": "청약홈 모집공고·경쟁률",
-   "date": "2026-12-02"
-  },
-  "size": [
-   760,
-   507
-  ],
-  "bytes": 32636,
-  "at": "2026-12-02 18:49"
- },
- {
-  "name": "cy-2026000002-schedule",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   433
-  ],
-  "bytes": 16036,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000002&pblancNo=2026000002",
-  "at": "2026-12-02 18:49"
- },
- {
-  "name": "cy-haeundae-apartment-bunyang-2025-09-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "해운대 아파트 분양 4곳, 1순위 결과는 어땠나요?",
    "answer": "3.3㎡당 4,079만 원 베뉴브 해운대만 21.16대 1, 나머지는 1.3대 1 이하였어요",
    "compare": {
     "head": [
@@ -5835,5 +5775,65 @@
   "bytes": 37838,
   "url": "https://www.law.go.kr/행정규칙/무인비행장치조종자의자격및전문교육기관지정기준",
   "at": "2026-12-10 08:54"
+ },
+ {
+  "name": "cy-gyeongbuk-dochung-prugio-firstion-competition-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "경북도청 푸르지오 퍼스티온 경쟁률은?",
+   "answer": "1순위 평균 0.37대 1, 2순위까지 받고도 580세대가 남았어요",
+   "compare": {
+    "head": [
+     "타입",
+     "1순위 해당 / 기타",
+     "2순위 뒤 남은 세대"
+    ],
+    "rows": [
+     [
+      "84A (440세대)",
+      "235건 / 77건",
+      "53세대"
+     ],
+     [
+      "84B (289세대)",
+      "5건 / 2건",
+      "278세대"
+     ],
+     [
+      "84C (137세대)",
+      "23건 / 9건",
+      "98세대"
+     ],
+     [
+      "84D (219세대)",
+      "42건 / 8건",
+      "151세대"
+     ]
+    ]
+   },
+   "source": "청약홈 경쟁률 자료",
+   "date": "2026-12-10"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 29522,
+  "at": "2026-12-10 09:55"
+ },
+ {
+  "name": "cy-2026000592-supply-1210",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   515
+  ],
+  "bytes": 21116,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592",
+  "at": "2026-12-10 09:55"
  }
 ]
