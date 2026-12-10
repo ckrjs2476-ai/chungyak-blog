@@ -1,4 +1,4 @@
-# 애드센스 기준 점검: gongmoju (2026-12-09 22:49 KST)
+# 애드센스 기준 점검: gongmoju (2026-12-10 23:59 KST)
 
 - 공개 글: 46편
 - 2편 이상에 반복된 문장 비율: 0% (목표 5% 미만)
@@ -34,18 +34,18 @@
 | 90 | [에이엘로봇 공모주 376.8억 원, 설립 3년 차가](https://gongmoju-breakdown.blogspot.com/2026/10/al-robot-ipo-2026-11.html) `2026-10-25-01797635-ipo.md` | 2312 | 1 | 1 | - |
 | 90 | [엔키화이트햇 공모주 221억 원, 신영증권 단독 인](https://gongmoju-breakdown.blogspot.com/2026/11/enki-whitehat-ipo-2026-12.html) `2026-11-01-01795859-ipo.md` | 3002 | 1 | 2 | - |
 | 90 | [엠비디 공모주 192억 원, 다섯 갈래 자금 중 타](https://gongmoju-breakdown.blogspot.com/2026/10/mbd-ipo-2026-11.html) `2026-10-29-01705740-ipo.md` | 2500 | 1 | 3 | - |
-| 90 | [제논 수요예측: 신고서 공모가 9,700원, 12월](https://gongmoju-breakdown.blogspot.com/2026/12/ipo-week-2026-12-07.html) `2026-12-07-wk1207-weekly.md` | 3620 | 1 | 3 | - |
+| 90 | [제논 수요예측: 신고서 공모가 9,700원, 12월](https://gongmoju-breakdown.blogspot.com/2026/12/ipo-week-2026-12-07.html) `2026-12-07-wk1207-weekly.md` | 3642 | 1 | 3 | - |
 | 90 | [태석광학 공모주 433.6억 원, 23곳 중 규모 ](https://gongmoju-breakdown.blogspot.com/2026/11/taeseok-optical-ipo-2026-12.html) `2026-11-13-01912128-ipo.md` | 3130 | 1 | 5 | - |
 | 100 | [12월 공모주 10월 31일 기준 7곳, 27곳 중](https://gongmoju-breakdown.blogspot.com/2026/10/ipo-december-2026-12.html) `2026-10-30-december-topic.md` | 3922 | 0 | 4 | - |
 | 100 | [KTE 공모주 535억 원, NH투자증권 단독 인수](https://gongmoju-breakdown.blogspot.com/2026/11/kte-ipo-2026-12.html) `2026-11-04-00208709-ipo.md` | 3372 | 0 | 1 | - |
 | 100 | [Simwon America 공모주 669.6억 원,](https://gongmoju-breakdown.blogspot.com/2026/10/simwon-america-ipo-2026-11.html) `2026-10-24-02038432-ipo.md` | 2874 | 0 | 1 | - |
 | 100 | [공모주 청약 증거금, 공모가 19,000원 두 곳이](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-offer-price-2026-11.html) `2026-11-08-gongmoga-topic.md` | 2611 | 0 | 2 | - |
 | 100 | [넥스아이 공모주 525억 원, 자금 계획 86.9%](https://gongmoju-breakdown.blogspot.com/2026/10/nexi-ipo-2026-11.html) `2026-10-22-01863318-ipo.md` | 2564 | 0 | 1 | - |
-| 100 | [다비오 공모주 123억 원, 수수료율 4.63% 네](https://gongmoju-breakdown.blogspot.com/2026/10/dabeeo-ipo-2026-11.html) `2026-10-27-01706509-ipo.md` | 2705 | 0 | 2 | - |
+| 100 | [다비오 공모주 123억 원, 수수료율 4.63% 네](https://gongmoju-breakdown.blogspot.com/2026/10/dabeeo-ipo-2026-11.html) `2026-10-27-01706509-ipo.md` | 2664 | 0 | 2 | - |
 | 100 | [데스틴파워 공모주 176억 원, 24곳 중 22위에](https://gongmoju-breakdown.blogspot.com/2026/11/destinpower-ipo-2026-12.html) `2026-11-05-01135039-ipo.md` | 2755 | 0 | 2 | - |
 | 100 | [동원파츠 공모주 466.9억 원, 자금 계획 30.](https://gongmoju-breakdown.blogspot.com/2026/10/dongwonparts-ipo-2026-11.html) `2026-10-19-00784184-ipo.md` | 2323 | 0 | 1 | - |
 | 100 | [래블업 공모가 19,000원 확정, 공모주 414.](https://gongmoju-breakdown.blogspot.com/2026/10/lablup-ipo-2026-10.html) `2026-10-18-01956751-ipo.md` | 2528 | 0 | 1 | - |
-| 100 | [마더스제약 공모주, 수수료율 2.06%로 23곳 중](https://gongmoju-breakdown.blogspot.com/2026/11/mothers-pharm-ipo-2026-12.html) `2026-11-11-01136597-ipo.md` | 2797 | 0 | 2 | - |
+| 100 | [마더스제약 공모주, 수수료율 2.06%로 23곳 중](https://gongmoju-breakdown.blogspot.com/2026/11/mothers-pharm-ipo-2026-12.html) `2026-11-11-01136597-ipo.md` | 2811 | 0 | 2 | - |
 | 100 | [바로팜 공모주 291.9억 원, 자금 46.6%는 ](https://gongmoju-breakdown.blogspot.com/2026/10/baropharm-ipo-2026-11.html) `2026-10-21-01835829-ipo.md` | 2530 | 0 | 2 | - |
 | 100 | [범한메카텍 공모주 청약 1,983.6억 원, 최근 ](https://gongmoju-breakdown.blogspot.com/2026/11/bumhan-mecatec-ipo-2026-12.html) `2026-11-25-01182790-ipo.md` | 3258 | 0 | 3 | - |
 | 100 | [스팩 공모주 5곳, 공모가 2,000원에 규모 10](https://gongmoju-breakdown.blogspot.com/2026/11/spac-ipo-2026-11.html) `2026-11-12-spac-topic.md` | 3050 | 0 | 2 | - |
@@ -58,7 +58,7 @@
 | 100 | [영광와이케이엠씨 공모주 수수료율 4.63%, 중앙값](https://gongmoju-breakdown.blogspot.com/2026/10/ykmc-ipo-2026-11.html) `2026-10-22-00960234-ipo.md` | 2844 | 0 | 2 | - |
 | 100 | [옵토닉스 공모주 220억 원, 316.4억 원 영광](https://gongmoju-breakdown.blogspot.com/2026/10/optonics-ipo-2026-11.html) `2026-10-23-01658035-ipo.md` | 2386 | 0 | 1 | - |
 | 100 | [유캐스트 공모주 152억 원, 정정 뒤 11월 18](https://gongmoju-breakdown.blogspot.com/2026/10/ucast-ipo-2026-10.html) `2026-10-13-01705573-ipo.md` | 2583 | 0 | 3 | - |
-| 100 | [이노보테라퓨틱스 공모가 20,000원 그대로, 공모](https://gongmoju-breakdown.blogspot.com/2026/11/innovo-therapeutics-rank-2026-11.html) `2026-11-25-innovo-topic.md` | 2850 | 0 | 3 | - |
+| 100 | [이노보테라퓨틱스 공모가 20,000원 그대로, 공모](https://gongmoju-breakdown.blogspot.com/2026/11/innovo-therapeutics-rank-2026-11.html) `2026-11-25-innovo-topic.md` | 2859 | 0 | 3 | - |
 | 100 | [이노보테라퓨틱스 공모주 440억 원, 18곳 중 5](https://gongmoju-breakdown.blogspot.com/2026/11/innovo-therapeutics-ipo-2026-12.html) `2026-11-01-01783687-ipo.md` | 3158 | 0 | 2 | - |
 | 100 | [이에스티 공모주 시설자금 80.7%, 수수료율 3.](https://gongmoju-breakdown.blogspot.com/2026/10/est-ipo-2026-10.html) `2026-10-17-01378005-ipo.md` | 2073 | 0 | 2 | - |
 | 100 | [인터엑스 공모주 운영자금 63.5%, 한국투자증권 ](https://gongmoju-breakdown.blogspot.com/2026/11/interx-ipo-2026-12.html) `2026-11-02-01860700-ipo.md` | 3198 | 0 | 2 | - |
