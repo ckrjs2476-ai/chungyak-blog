@@ -1,65 +1,65 @@
 {
  "lawd": "41287",
  "name": "경기도 고양시 일산서구",
- "updated": "2026-11-26",
+ "updated": "2026-12-10",
  "months": 12,
- "jeonse_count": 4743,
- "wolse_count": 2490,
- "wolse_share_pct": 34.4,
- "renew_share_pct": 39.4,
- "jeonse_n84": 1257,
+ "jeonse_count": 4520,
+ "wolse_count": 2350,
+ "wolse_share_pct": 34.2,
+ "renew_share_pct": 39.5,
+ "jeonse_n84": 1193,
  "jeonse_median84": 31000,
- "sale_n84": 863,
+ "sale_n84": 844,
  "sale_median84": 40700,
  "ratio84": 76.2,
- "jeonse_recent3_median84": 31950,
- "jeonse_prev3_median84": 31000,
- "jeonse_change_pct": 3.1,
- "apts_with_both": 82,
- "apts_ratio_80_plus": 33,
- "apts_ratio_70_plus": 72,
+ "jeonse_recent3_median84": 31500,
+ "jeonse_prev3_median84": 32000,
+ "jeonse_change_pct": -1.6,
+ "apts_with_both": 80,
+ "apts_ratio_80_plus": 32,
+ "apts_ratio_70_plus": 71,
  "umd": {
   "가좌동": {
-   "jeonse_n": 104,
+   "jeonse_n": 102,
    "jeonse_median84": 25500,
-   "sale_n": 73,
-   "sale_median84": 31800,
-   "ratio": 80.2
+   "sale_n": 64,
+   "sale_median84": 31600,
+   "ratio": 80.7
   },
   "대화동": {
-   "jeonse_n": 243,
+   "jeonse_n": 229,
    "jeonse_median84": 31500,
-   "sale_n": 180,
-   "sale_median84": 40700,
-   "ratio": 77.4
+   "sale_n": 175,
+   "sale_median84": 40250,
+   "ratio": 78.3
   },
   "덕이동": {
-   "jeonse_n": 91,
-   "jeonse_median84": 31500,
-   "sale_n": 63,
-   "sale_median84": 42000,
-   "ratio": 75.0
+   "jeonse_n": 84,
+   "jeonse_median84": 33000,
+   "sale_n": 62,
+   "sale_median84": 41100,
+   "ratio": 80.3
   },
   "일산동": {
-   "jeonse_n": 485,
+   "jeonse_n": 468,
    "jeonse_median84": 32000,
-   "sale_n": 317,
-   "sale_median84": 41000,
-   "ratio": 78.0
+   "sale_n": 313,
+   "sale_median84": 40800,
+   "ratio": 78.4
   },
   "주엽동": {
-   "jeonse_n": 179,
+   "jeonse_n": 161,
    "jeonse_median84": 39000,
    "sale_n": 104,
-   "sale_median84": 53350,
-   "ratio": 73.1
+   "sale_median84": 53100,
+   "ratio": 73.4
   },
   "탄현동": {
-   "jeonse_n": 155,
-   "jeonse_median84": 27300,
+   "jeonse_n": 149,
+   "jeonse_median84": 27000,
    "sale_n": 126,
    "sale_median84": 33500,
-   "ratio": 81.5
+   "ratio": 80.6
   }
  },
  "top_ratio_apts": [
@@ -67,7 +67,7 @@
    "umd": "탄현동",
    "apt": "탄현마을(동문)",
    "built": 1995,
-   "jeonse_n": 8,
+   "jeonse_n": 6,
    "jeonse_median84": 26000,
    "sale_n": 3,
    "sale_median84": 27800,
@@ -77,37 +77,47 @@
    "umd": "탄현동",
    "apt": "탄현마을(현대)",
    "built": 1994,
-   "jeonse_n": 16,
-   "jeonse_median84": 26650,
+   "jeonse_n": 15,
+   "jeonse_median84": 26800,
    "sale_n": 7,
    "sale_median84": 29500,
-   "ratio": 90.3
+   "ratio": 90.8
   },
   {
    "umd": "일산동",
    "apt": "주은1",
    "built": 1999,
-   "jeonse_n": 4,
-   "jeonse_median84": 24000,
-   "sale_n": 3,
-   "sale_median84": 27000,
-   "ratio": 88.9
+   "jeonse_n": 3,
+   "jeonse_median84": 23100,
+   "sale_n": 2,
+   "sale_median84": 25725,
+   "ratio": 89.8
+  },
+  {
+   "umd": "일산동",
+   "apt": "일산동문(2)",
+   "built": 1997,
+   "jeonse_n": 13,
+   "jeonse_median84": 27000,
+   "sale_n": 8,
+   "sale_median84": 30500,
+   "ratio": 88.5
   },
   {
    "umd": "일산동",
    "apt": "일신.삼익아파트",
    "built": 2000,
-   "jeonse_n": 10,
-   "jeonse_median84": 28325,
+   "jeonse_n": 9,
+   "jeonse_median84": 28300,
    "sale_n": 5,
    "sale_median84": 32000,
-   "ratio": 88.5
+   "ratio": 88.4
   },
   {
    "umd": "가좌동",
    "apt": "가좌마을1단지양우",
    "built": 2005,
-   "jeonse_n": 16,
+   "jeonse_n": 15,
    "jeonse_median84": 25000,
    "sale_n": 12,
    "sale_median84": 28400,
@@ -115,53 +125,43 @@
   },
   {
    "umd": "일산동",
-   "apt": "일산동문(2)",
-   "built": 1997,
-   "jeonse_n": 12,
-   "jeonse_median84": 26600,
-   "sale_n": 8,
-   "sale_median84": 30500,
-   "ratio": 87.2
-  },
-  {
-   "umd": "일산동",
    "apt": "일신휴먼빌(1655)",
    "built": 2003,
-   "jeonse_n": 24,
-   "jeonse_median84": 29200,
+   "jeonse_n": 23,
+   "jeonse_median84": 29400,
    "sale_n": 16,
    "sale_median84": 33600,
-   "ratio": 86.9
+   "ratio": 87.5
   },
   {
-   "umd": "탄현동",
-   "apt": "탄현마을(한신)",
+   "umd": "주엽동",
+   "apt": "문촌마을1단지우성",
    "built": 1994,
-   "jeonse_n": 13,
-   "jeonse_median84": 26000,
-   "sale_n": 10,
-   "sale_median84": 29950,
-   "ratio": 86.8
+   "jeonse_n": 20,
+   "jeonse_median84": 43500,
+   "sale_n": 20,
+   "sale_median84": 50000,
+   "ratio": 87.0
+  },
+  {
+   "umd": "덕이동",
+   "apt": "하이파크시티일산아이파크1단지",
+   "built": 2011,
+   "jeonse_n": 9,
+   "jeonse_median84": 36500,
+   "sale_n": 5,
+   "sale_median84": 42000,
+   "ratio": 86.9
   },
   {
    "umd": "일산동",
    "apt": "일산동문(600-32)",
    "built": 2000,
-   "jeonse_n": 8,
+   "jeonse_n": 7,
    "jeonse_median84": 25000,
-   "sale_n": 4,
-   "sale_median84": 28900,
-   "ratio": 86.5
-  },
-  {
-   "umd": "탄현동",
-   "apt": "탄현마을주은",
-   "built": 2000,
-   "jeonse_n": 2,
-   "jeonse_median84": 27000,
-   "sale_n": 4,
-   "sale_median84": 31250,
-   "ratio": 86.4
+   "sale_n": 3,
+   "sale_median84": 28800,
+   "ratio": 86.8
   }
  ],
  "low_ratio_apts": [
@@ -169,63 +169,57 @@
    "umd": "대화동",
    "apt": "한화 포레나 킨텍스",
    "built": 2019,
-   "jeonse_n": 46,
-   "jeonse_median84": 60000,
-   "sale_n": 32,
-   "sale_median84": 113250,
-   "ratio": 53.0
+   "jeonse_n": 42,
+   "jeonse_median84": 58650,
+   "sale_n": 29,
+   "sale_median84": 115000,
+   "ratio": 51.0
   },
   {
    "umd": "주엽동",
    "apt": "문촌마을19단지신우",
    "built": 1994,
-   "jeonse_n": 9,
-   "jeonse_median84": 38000,
+   "jeonse_n": 7,
+   "jeonse_median84": 36000,
    "sale_n": 3,
    "sale_median84": 69700,
-   "ratio": 54.5
+   "ratio": 51.6
   },
   {
    "umd": "주엽동",
    "apt": "문촌마을16단지뉴삼익",
    "built": 1994,
-   "jeonse_n": 21,
-   "jeonse_median84": 39000,
-   "sale_n": 18,
+   "jeonse_n": 22,
+   "jeonse_median84": 39500,
+   "sale_n": 17,
    "sale_median84": 59500,
-   "ratio": 65.5
+   "ratio": 66.4
   },
   {
    "umd": "주엽동",
    "apt": "강선마을14단지두산",
    "built": 1994,
-   "jeonse_n": 7,
-   "jeonse_median84": 42000,
+   "jeonse_n": 6,
+   "jeonse_median84": 42500,
    "sale_n": 5,
    "sale_median84": 64000,
-   "ratio": 65.6
+   "ratio": 66.4
   },
   {
    "umd": "대화동",
    "apt": "성저마을(풍림)",
    "built": 1996,
-   "jeonse_n": 26,
+   "jeonse_n": 25,
    "jeonse_median84": 34000,
-   "sale_n": 6,
-   "sale_median84": 51250,
-   "ratio": 66.3
+   "sale_n": 5,
+   "sale_median84": 51000,
+   "ratio": 66.7
   }
  ],
  "monthly": [
   {
-   "month": "2025-12",
-   "jeonse_count": 431,
-   "n84": 118,
-   "jeonse_median84": 33800
-  },
-  {
    "month": "2026-01",
-   "jeonse_count": 499,
+   "jeonse_count": 500,
    "n84": 134,
    "jeonse_median84": 30000
   },
@@ -237,13 +231,13 @@
   },
   {
    "month": "2026-03",
-   "jeonse_count": 493,
+   "jeonse_count": 494,
    "n84": 120,
    "jeonse_median84": 29450
   },
   {
    "month": "2026-04",
-   "jeonse_count": 412,
+   "jeonse_count": 413,
    "n84": 99,
    "jeonse_median84": 29000
   },
@@ -261,33 +255,39 @@
   },
   {
    "month": "2026-07",
-   "jeonse_count": 405,
+   "jeonse_count": 406,
    "n84": 97,
    "jeonse_median84": 32000
   },
   {
    "month": "2026-08",
-   "jeonse_count": 343,
-   "n84": 100,
-   "jeonse_median84": 33000
+   "jeonse_count": 348,
+   "n84": 102,
+   "jeonse_median84": 33500
   },
   {
    "month": "2026-09",
-   "jeonse_count": 305,
-   "n84": 77,
+   "jeonse_count": 308,
+   "n84": 79,
    "jeonse_median84": 30200
   },
   {
    "month": "2026-10",
-   "jeonse_count": 384,
-   "n84": 128,
+   "jeonse_count": 396,
+   "n84": 132,
    "jeonse_median84": 31000
   },
   {
    "month": "2026-11",
-   "jeonse_count": 256,
-   "n84": 70,
-   "jeonse_median84": 32000
+   "jeonse_count": 358,
+   "n84": 96,
+   "jeonse_median84": 33000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 82,
+   "n84": 20,
+   "jeonse_median84": 31500
   }
  ],
  "rank": 27,
@@ -295,13 +295,13 @@
  "avg_ratio84_all": 69.0,
  "ratio_vs_avg_pp": 7.2,
  "umd_ratio_high": {
-  "name": "탄현동",
-  "ratio": 81.5
+  "name": "가좌동",
+  "ratio": 80.7
  },
  "umd_ratio_low": {
   "name": "주엽동",
-  "ratio": 73.1
+  "ratio": 73.4
  },
- "umd_spread_pp": 8.4,
+ "umd_spread_pp": 7.3,
  "gap84": 9700
 }
