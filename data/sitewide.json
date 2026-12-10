@@ -1,36 +1,50 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "blogs": {
   "cheongyak": {
-   "posts": 107,
-   "skeleton_pairs": [],
+   "posts": 109,
+   "skeleton_pairs": [
+    [
+     "2026-10-22-remainder-1026-remainder.md",
+     "2026-12-07-2026000560-score.md",
+     0.81,
+     0.01
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
-    "notice": 2,
     "score": 3,
     "stats": 1,
-    "competition": 2
+    "competition": 3,
+    "remainder": 1
    },
    "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 1
   },
   "jeonse": {
-   "posts": 86,
-   "skeleton_pairs": [],
+   "posts": 89,
+   "skeleton_pairs": [
+    [
+     "2026-10-30-41591-region.md",
+     "2026-12-04-41150-region.md",
+     0.8,
+     0.0
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
     "region": 6,
-    "topic": 1,
-    "ranking": 1
+    "ranking": 1,
+    "topic": 1
    },
    "format_concentrated": true,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 1
   },
   "gongmoju": {
    "posts": 46,
@@ -42,46 +56,34 @@
     "topic": 1
    },
    "format_concentrated": false,
-   "stale": {
-    "2026-11-25-innovo-topic.md": [
-     "지난 날짜를 앞으로의 일처럼 씀: '12월 7일~8일, 납입일은 12월 10일이에요'"
-    ]
-   },
-   "conflicts": [],
-   "anomalies": {},
-   "to_fix": 1
-  },
-  "gwanribi": {
-   "posts": 93,
-   "skeleton_pairs": [
-    [
-     "2026-11-26-A12175203-complex.md",
-     "2026-12-08-A61482207-complex.md",
-     0.81,
-     0.0
-    ]
-   ],
-   "overlap_pairs": [],
-   "type_share": {
-    "topic": 2,
-    "region": 1,
-    "complex": 5
-   },
-   "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 1
+   "to_fix": 0
   },
-  "drone": {
-   "posts": 74,
+  "gwanribi": {
+   "posts": 95,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "rule": 2,
-    "edu": 4,
+    "complex": 6,
+    "topic": 2
+   },
+   "format_concentrated": true,
+   "stale": {},
+   "conflicts": [],
+   "anomalies": {},
+   "to_fix": 0
+  },
+  "drone": {
+   "posts": 76,
+   "skeleton_pairs": [],
+   "overlap_pairs": [],
+   "type_share": {
+    "edu": 5,
     "news": 1,
-    "job": 1
+    "job": 1,
+    "rule": 1
    },
    "format_concentrated": false,
    "stale": {},
