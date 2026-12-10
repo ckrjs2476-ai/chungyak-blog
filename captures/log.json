@@ -1,103 +1,5 @@
 [
  {
-  "name": "cy-haeundae-apartment-bunyang-2025-09-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "해운대 아파트 분양 4곳, 1순위 결과는 어땠나요?",
-   "answer": "3.3㎡당 4,079만 원인 베뉴브 해운대가 21.16대 1로 가장 높았어요",
-   "compare": {
-    "head": [
-     "단지",
-     "3.3㎡당 평균",
-     "1순위 평균"
-    ],
-    "rows": [
-     [
-      "베뉴브 해운대",
-      "4,079만 원",
-      "21.16대 1"
-     ],
-     [
-      "해운대 마티안 디 에디션",
-      "2,830만 원",
-      "0.46대 1"
-     ],
-     [
-      "e편한세상 센텀 하이베뉴",
-      "2,421만 원",
-      "1.3대 1"
-     ],
-     [
-      "트리븐센텀 1단지",
-      "2,354만 원",
-      "0.19대 1"
-     ]
-    ]
-   },
-   "source": "청약홈 모집공고·경쟁률",
-   "date": "2026-12-02"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 31590,
-  "at": "2026-12-02 19:00"
- },
- {
-  "name": "js-26290-dong-1202",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "26290",
-   "highlight": "대연동"
-  },
-  "size": [
-   760,
-   320
-  ],
-  "bytes": 11208,
-  "at": "2026-12-02 19:51"
- },
- {
-  "name": "js-daeyeon-dong-jeonse-1202-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "대연동 아파트 전세는 84㎡ 기준 얼마입니까?",
-   "answer": "보증금 4억 5,000만 원, 전세가율 60.6%로 남구 여섯 동 중 가장 낮습니다",
-   "points": [
-    {
-     "label": "대연동 84㎡ 전세",
-     "value": "4억 5,000만 원"
-    },
-    {
-     "label": "대연동 전세가율",
-     "value": "60.6%"
-    },
-    {
-     "label": "문현동 전세가율",
-     "value": "73.9%"
-    },
-    {
-     "label": "남구 최근 석 달 보증금 변화",
-     "value": "+18.2%"
-    }
-   ],
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-27"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 30382,
-  "at": "2026-12-02 19:51"
- },
- {
   "name": "js-26290-rt-form-1202",
   "ok": false,
   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=\", waiting until \"networkidle\"\n",
@@ -5824,5 +5726,67 @@
   ],
   "bytes": 35984,
   "at": "2026-12-10 11:33"
+ },
+ {
+  "name": "dr-drone-hobby-flight-approval-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "취미용 드론도 비행승인을 받아야 하나요?",
+   "answer": "25kg 이하는 원칙적으로 면제, 아래 4가지 상황에선 무게와 관계없이 받아요",
+   "points": [
+    {
+     "label": "공항 주변 관제권",
+     "value": "반경 9.3km 안"
+    },
+    {
+     "label": "비행금지구역",
+     "value": "P73 등 12개 이름"
+    },
+    {
+     "label": "고도",
+     "value": "150m 이상"
+    },
+    {
+     "label": "야간(일몰~일출)",
+     "value": "특별비행승인, 30일 이내 처리"
+    }
+   ],
+   "source": "생활법령정보 드론 비행승인",
+   "date": "2026-12-10"
+  },
+  "size": [
+   760,
+   516
+  ],
+  "bytes": 33540,
+  "at": "2026-12-10 14:26"
+ },
+ {
+  "name": "dr-drone-hobby-flight-approval-2026-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "blogs/drone/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14694,
+  "url": "blogs/drone/pages/calculator.md",
+  "at": "2026-12-10 14:26"
+ },
+ {
+  "name": "dr-drone-hobby-flight-approval-2026-calc-2",
+  "ok": true,
+  "status": null,
+  "title": "blogs/drone/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14430,
+  "url": "blogs/drone/pages/calculator.md",
+  "at": "2026-12-10 14:26"
  }
 ]
