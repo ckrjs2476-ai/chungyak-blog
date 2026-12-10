@@ -1,1 +1,19 @@
-[]
+[
+ {
+  "name": "js-gwonseon-dong-jeonse-1210-card",
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "권선동 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 중앙값 4억 2,000만 원, 세류동과 같은 금액이지만 전세가율은 66.1%",
+   "compare": {"head": ["84㎡ 기준", "권선동", "세류동", "구운동"],
+    "rows": [["전세 중앙값", "4억 2,000만 원", "4억 2,000만 원", "2억 6,000만 원"],
+             ["매매 중앙값", "6억 3,550만 원", "6억 원", "5억 5,000만 원"],
+             ["전세가율", "66.1%", "70.0%", "47.3%"]]},
+   "source": "국토교통부 실거래가",
+   "date": "2026-12-09"
+  }
+ },
+ {"name": "js-41113-gwonseon-calc-1210", "page": "blogs/jeonse/pages/calculator.md", "width": 760, "steps": [{"fill": ["#sale", "63550"]}, {"fill": ["#dep", "42000"]}, {"pick": ["#reg", "권선"]}], "crop": {"from": "매매가(만 원)", "to": "전세가율은 이렇게"}, "pad": 16},
+ {"name": "js-41113-rt-1210", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "경기"], "wait": 2}, {"pick": ["#srhSggCd", "권선"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
+]
