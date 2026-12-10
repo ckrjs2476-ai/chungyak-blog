@@ -221,3 +221,12 @@
   - 공모주 1: hana-aerodynamics-ipo-2026-11
   - 청약 2: ilgwang-s-competition-2026-12, sejong-smartcity-l-sujain-competition
   - 다음 실행 12-10 20:25: 전세 → 드론 → 공모주 → 청약 → 관리비(sindang-namsan-town-management-fee-2026 포함)
+
+- 12-10 밤(20:25~) 11건 요청 → 12번째(공모주 simwon-america-ipo-2026-11)에서 할당량 초과로 중단
+  - 드론 3: drone-national-license-types-2026(교육), drone-license-age-2026(교육), drone-hobby-flight-approval-2026
+  - 전세 2: seoul-yangcheon-gu-mokdong-jeonse-flow, seoul-nowon-gu-junggye-dong-jeonse
+  - 공모주 1: al-robot-ipo-2026-11
+  - 청약 2: remainder-cheongyak-2026-12-14, gyeongbuk-dochung-prugio-firstion
+  - 관리비 3: sindang-namsan-town-management-fee-2026, sanggye-jugong-9-management-fee-2026-08, common-management-fee-siheung-2026-09
+  - 거부 1(요청 미완): 전세 suwon-gwonseon-gu-gwonseon-dong-jeonse — 21:23 예약 발행 전이라 실시간 테스트에서 거부됨. 다음 실행 때 다시 요청
+  - 다음 실행 12-11 20:25: 드론(edu 우선) → 공모주(simwon-america 먼저) → 청약 → 관리비 → 전세(suwon-gwonseon 포함). 발행 시각(published_at)이 지금보다 뒤인 글은 건너뜀
