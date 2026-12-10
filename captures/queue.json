@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "name": "cy-gyeongbuk-dochung-prugio-firstion-competition-2026-12-card",
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "경북도청 푸르지오 퍼스티온 경쟁률은?",
+   "answer": "1순위 평균 0.37대 1, 2순위까지 받고도 580세대가 남았어요",
+   "compare": {
+    "head": ["타입", "1순위 해당 / 기타", "2순위 뒤 남은 세대"],
+    "rows": [
+     ["84A (440세대)", "235건 / 77건", "53세대"],
+     ["84B (289세대)", "5건 / 2건", "278세대"],
+     ["84C (137세대)", "23건 / 9건", "98세대"],
+     ["84D (219세대)", "42건 / 8건", "151세대"]
+    ]
+   },
+   "source": "청약홈 경쟁률 자료",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "name": "cy-2026000592-supply-1210",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592",
+  "crop": {"from": "청약일정", "to": "특별공급 공급대상"}
+ }
+]
