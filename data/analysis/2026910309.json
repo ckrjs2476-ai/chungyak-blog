@@ -38,6 +38,32 @@
  "special_share_pct": 0,
  "price_84_min": 81450,
  "price_84_max": 82200,
+ "competition": {
+  "types": [
+   {
+    "ty": "84.3473A",
+    "supply": 157,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 139
+   },
+   {
+    "ty": "84.9714E",
+    "supply": 19,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 14
+   }
+  ],
+  "req_total": 23,
+  "rank1_req": 0,
+  "supply_total": 176,
+  "final_shortfall_total": 153,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 2,
+  "rank1_avg_rate": 0.0
+ },
  "market": {
   "region": "인천광역시 계양구",
   "lawd": "28245",

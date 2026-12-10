@@ -166,6 +166,22 @@
    "stage": "1순위 기타지역"
   }
  },
+ "score": {
+  "min": {
+   "score": 0,
+   "ty": "59.1615D",
+   "reside": "해당지역"
+  },
+  "type_min": {
+   "59.9906A": 0,
+   "59.1615D": 0
+  },
+  "avg_min": 16.2,
+  "max": {
+   "score": 35,
+   "ty": "59.9906A"
+  }
+ },
  "region_price": {
   "scope": "부천시",
   "supply_kind": "민영",
@@ -221,22 +237,33 @@
   "rank": 3,
   "of": 4
  },
+ "region_score": {
+  "scope": "부천시",
+  "peer_count": 3,
+  "peers": [
+   "중동역 다채로움 더원",
+   "상동역 롯데캐슬 시그니처",
+   "두산위브더제니스 부천"
+  ],
+  "peer_avg_min": 0.0,
+  "diff": 0.0
+ },
  "market": {
   "region": "경기도 부천시 소사구",
   "lawd": "41194",
   "months": 12,
-  "updated": "2026-12-09",
-  "n84": 686,
-  "median84": 59725,
+  "updated": "2026-12-10",
+  "n84": 690,
+  "median84": 59600,
   "p25_84": 53275,
   "p75_84": 71850,
   "new_n84": 85,
   "new_median84": 78500,
   "new_build_years": 5,
   "umd": "소사본동",
-  "umd_n84": 181,
+  "umd_n84": 182,
   "umd_median84": 55500,
-  "diff_vs_median84": 19122,
+  "diff_vs_median84": 19247,
   "diff_pct_vs_median84": 32,
   "diff_vs_new_median84": 347,
   "diff_pct_vs_new_median84": 0,
