@@ -1,94 +1,5 @@
 [
  {
-  "name": "dr-drone-instructor-requirements-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 교관이 되려면 무엇이 필요한가요?",
-   "answer": "만 18세 이상, 1종 증명, 1종 조종경력 100시간에 교관과정 이수·공단 등록",
-   "points": [
-    {
-     "label": "나이",
-     "value": "만 18세 이상"
-    },
-    {
-     "label": "지도조종자(교관)",
-     "value": "1종 증명 + 조종경력 100시간"
-    },
-    {
-     "label": "실기평가조종자",
-     "value": "조종경력 150시간 + 실기평가과정"
-    },
-    {
-     "label": "1종 과정 최소 교육시간",
-     "value": "60시간(학과·모의·실기 합계)"
-    }
-   ],
-   "source": "국토교통부 고시 제2025-185호 별표1·2",
-   "date": "2026년 12월 2일 기준"
-  },
-  "size": [
-   760,
-   552
-  ],
-  "bytes": 39424,
-  "at": "2026-12-02 20:24"
- },
- {
-  "name": "gw-11320-banghak-sindonga-1-chart",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "11320",
-   "code": "A13202312"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 16138,
-  "at": "2026-12-02 21:18"
- },
- {
-  "name": "gw-banghak-sindonga-1-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "방학신동아1단지 관리비는 세대당 한 달 얼마인가요?",
-   "answer": "세대 평균 19만 5,493원, 장기수선충당금은 ㎡당 154원으로 도봉구 49곳 중 48위예요",
-   "compare": {
-    "head": [
-     "도봉구 대단지",
-     "충당금 ㎡당 · 세대당 잔액"
-    ],
-    "rows": [
-     [
-      "방학신동아1단지(3,169세대)",
-      "154원 · 69만 5,215원"
-     ],
-     [
-      "창동주공3단지(2,856세대)",
-      "252원 · 224만 4,155원"
-     ],
-     [
-      "도봉한신(2,678세대)",
-      "390원 · 56만 4,669원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-21"
-  },
-  "size": [
-   760,
-   460
-  ],
-  "bytes": 36028,
-  "at": "2026-12-02 21:18"
- },
- {
   "name": "cy-daejeon-apartment-pyeong-price-2025-10-2026-10-card",
   "ok": true,
   "card": {
@@ -5818,5 +5729,77 @@
   "bytes": 28896,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
   "at": "2026-12-10 18:41"
+ },
+ {
+  "name": "js-gwonseon-dong-jeonse-1210-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "권선동 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 중앙값 4억 2,000만 원, 세류동과 같은 금액이지만 전세가율은 66.1%",
+   "compare": {
+    "head": [
+     "84㎡ 기준",
+     "권선동",
+     "세류동",
+     "구운동"
+    ],
+    "rows": [
+     [
+      "전세 중앙값",
+      "4억 2,000만 원",
+      "4억 2,000만 원",
+      "2억 6,000만 원"
+     ],
+     [
+      "매매 중앙값",
+      "6억 3,550만 원",
+      "6억 원",
+      "5억 5,000만 원"
+     ],
+     [
+      "전세가율",
+      "66.1%",
+      "70.0%",
+      "47.3%"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가",
+   "date": "2026-12-09"
+  },
+  "size": [
+   760,
+   460
+  ],
+  "bytes": 31338,
+  "at": "2026-12-10 19:49"
+ },
+ {
+  "name": "js-41113-gwonseon-calc-1210",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14996,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-10 19:49"
+ },
+ {
+  "name": "js-41113-rt-1210",
+  "ok": true,
+  "status": 200,
+  "title": "국토교통부 실거래가공개시스템 자료제공",
+  "size": [
+   760,
+   387
+  ],
+  "bytes": 7380,
+  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
+  "at": "2026-12-10 19:50"
  }
 ]
