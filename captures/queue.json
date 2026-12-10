@@ -1,1 +1,91 @@
-[]
+[
+ {
+  "name": "dr-drone-hobby-flight-approval-2026-card",
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "취미용 드론도 비행승인을 받아야 하나요?",
+   "answer": "25kg 이하는 원칙적으로 면제, 아래 4가지 상황에선 무게와 관계없이 받아요",
+   "points": [
+    {
+     "label": "공항 주변 관제권",
+     "value": "반경 9.3km 안"
+    },
+    {
+     "label": "비행금지구역",
+     "value": "P73 등 12개 이름"
+    },
+    {
+     "label": "고도",
+     "value": "150m 이상"
+    },
+    {
+     "label": "야간(일몰~일출)",
+     "value": "특별비행승인, 30일 이내 처리"
+    }
+   ],
+   "source": "생활법령정보 드론 비행승인",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "name": "dr-drone-hobby-flight-approval-2026-calc-1",
+  "page": "blogs/drone/pages/calculator.md",
+  "width": 760,
+  "steps": [
+   {
+    "fill": [
+     "#w",
+     "1.5"
+    ]
+   },
+   {
+    "pick": [
+     "#use",
+     "개인 취미"
+    ]
+   },
+   {
+    "pick": [
+     "#where",
+     "150m 미만"
+    ]
+   }
+  ],
+  "crop": {
+   "from": "최대이륙중량(kg)",
+   "to": "이 기준으로 판단해요"
+  },
+  "pad": 16
+ },
+ {
+  "name": "dr-drone-hobby-flight-approval-2026-calc-2",
+  "page": "blogs/drone/pages/calculator.md",
+  "width": 760,
+  "steps": [
+   {
+    "fill": [
+     "#w",
+     "1.5"
+    ]
+   },
+   {
+    "pick": [
+     "#use",
+     "개인 취미"
+    ]
+   },
+   {
+    "pick": [
+     "#where",
+     "공항 주변"
+    ]
+   }
+  ],
+  "crop": {
+   "from": "최대이륙중량(kg)",
+   "to": "이 기준으로 판단해요"
+  },
+  "pad": 16
+ }
+]
