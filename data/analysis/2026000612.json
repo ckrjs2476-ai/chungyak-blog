@@ -78,38 +78,43 @@
     "supply": 147,
     "closed_at": null,
     "rate": null,
-    "final_shortfall": 57
+    "final_shortfall": 22
    },
    {
     "ty": "59.8977B",
     "supply": 100,
     "closed_at": null,
     "rate": null,
-    "final_shortfall": 70
+    "final_shortfall": 56
    },
    {
     "ty": "71.8211B",
     "supply": 111,
     "closed_at": null,
     "rate": null,
-    "final_shortfall": 83
+    "final_shortfall": 77
    },
    {
     "ty": "84.7577A",
     "supply": 104,
-    "closed_at": null,
-    "rate": null,
-    "final_shortfall": 27
+    "closed_at": "2순위 기타지역",
+    "rate": 1.41,
+    "final_shortfall": 0
    }
   ],
-  "req_total": 225,
+  "req_total": 316,
   "rank1_req": 225,
   "supply_total": 462,
-  "final_shortfall_total": 237,
-  "closed_types": 0,
+  "final_shortfall_total": 155,
+  "closed_types": 1,
   "rank1_closed_types": 0,
   "type_count": 4,
-  "rank1_avg_rate": 0.49
+  "rank1_avg_rate": 0.49,
+  "best": {
+   "ty": "84.7577A",
+   "rate": 1.41,
+   "stage": "2순위 기타지역"
+  }
  },
  "region_price": {
   "scope": "용인시",
@@ -168,12 +173,12 @@
   "region": "경기도 용인시 처인구",
   "lawd": "41461",
   "months": 12,
-  "updated": "2026-12-10",
-  "n84": 908,
+  "updated": "2026-12-11",
+  "n84": 914,
   "median84": 42000,
   "p25_84": 31500,
   "p75_84": 52500,
-  "new_n84": 111,
+  "new_n84": 113,
   "new_median84": 61500,
   "new_build_years": 5,
   "umd": "원삼면",

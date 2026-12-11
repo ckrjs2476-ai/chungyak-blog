@@ -116,6 +116,22 @@
    "stage": "1순위 해당지역"
   }
  },
+ "score": {
+  "min": {
+   "score": 0,
+   "ty": "84.98A",
+   "reside": "기타지역"
+  },
+  "type_min": {
+   "84.98A": 0,
+   "84.98B": 0
+  },
+  "avg_min": 19.5,
+  "max": {
+   "score": 72,
+   "ty": "84.98A"
+  }
+ },
  "region_price": {
   "scope": "천안시",
   "supply_kind": "민영",
@@ -180,6 +196,16 @@
   "peer_avg_rate": 0.8,
   "rank": 1,
   "of": 9
+ },
+ "region_score": {
+  "scope": "천안시",
+  "peer_count": 2,
+  "peers": [
+   "백석시그니처자이 1단지",
+   "천안 아이파크 시티 1단지(2회차)"
+  ],
+  "peer_avg_min": 0.0,
+  "diff": 0.0
  },
  "market": {
   "region": "충청남도 천안시 서북구",

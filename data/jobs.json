@@ -1,22 +1,12 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "jobs": [
-  {
-   "house_manage_no": "2026000612",
-   "type": "competition",
-   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
-   "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
-   "priority": 126,
-   "search_volume": 1240,
-   "rank1_date": "2026-12-09",
-   "winner_date": "2026-12-16"
-  },
   {
    "house_manage_no": "2026000573",
    "type": "competition",
    "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L11블록, 꽃나루마을 28단지)",
    "address": "세종특별자치시 합강동 40번지 일원(행정중심복합도시 5-1생활권 L11BL)",
-   "priority": 119,
+   "priority": 94,
    "search_volume": 12270,
    "rank1_date": "2026-12-08",
    "winner_date": "2026-12-16"
@@ -26,17 +16,27 @@
    "type": "competition",
    "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지)",
    "address": "세종특별자치시 합강동 171-3번지 일원 (행정중심복합도시 5-1생활권 L6BL)",
-   "priority": 114,
+   "priority": 89,
    "search_volume": 11940,
    "rank1_date": "2026-12-08",
    "winner_date": "2026-12-15"
+  },
+  {
+   "house_manage_no": "2026000585",
+   "type": "score",
+   "name": "고양 한신더휴 퍼스트원",
+   "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+   "priority": 87,
+   "search_volume": 8980,
+   "rank1_date": "2026-12-01",
+   "winner_date": "2026-12-09"
   },
   {
    "house_manage_no": "2026000571",
    "type": "competition",
    "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L7블록, 꽃나루마을 24단지)",
    "address": "세종특별자치시 합강동 산74-1번지 일원(행정중심복합도시 5-1생활권 L7BL)",
-   "priority": 108,
+   "priority": 83,
    "search_volume": 12270,
    "rank1_date": "2026-12-08",
    "winner_date": "2026-12-15"
@@ -46,18 +46,8 @@
    "type": "competition",
    "name": "사천선인지구 S4블록(한림풀에버)",
    "address": "경상남도 사천시 사천선인 공공주택지구 S-4BL",
-   "priority": 104,
+   "priority": 79,
    "search_volume": 2050,
-   "rank1_date": "2026-12-08",
-   "winner_date": "2026-12-15"
-  },
-  {
-   "house_manage_no": "2026000574",
-   "type": "competition",
-   "name": "송도 대광로제비앙 모아엘가",
-   "address": "인천광역시 연수구 송도동 544 (송도국제도시 11공구 RC2BL)",
-   "priority": 84,
-   "search_volume": 1620,
    "rank1_date": "2026-12-08",
    "winner_date": "2026-12-15"
   },
@@ -66,7 +56,7 @@
    "type": "notice",
    "name": "의정부법조타운지구 S3블록 공공분양주택",
    "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
-   "priority": 75,
+   "priority": 74,
    "search_volume": 10,
    "rank1_date": "2026-12-15",
    "winner_date": "2027-01-05"
@@ -76,10 +66,20 @@
    "type": "notice",
    "name": "의정부법조타운지구 S1블록 공공분양주택",
    "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
-   "priority": 74,
-   "search_volume": 15,
+   "priority": 73,
+   "search_volume": 20,
    "rank1_date": "2026-12-15",
    "winner_date": "2027-01-06"
+  },
+  {
+   "house_manage_no": "2026000521",
+   "type": "score",
+   "name": "더샵 천안라크원",
+   "address": "충청남도 천안시 서북구 부대동 354번지 일원",
+   "priority": 72,
+   "search_volume": 6480,
+   "rank1_date": "2026-12-01",
+   "winner_date": "2026-12-09"
   },
   {
    "house_manage_no": "2026000563",
@@ -87,7 +87,7 @@
    "name": "더샵 트리센트(조합원 자격상실 세대분)",
    "address": "부산광역시 남구 문현동 334번지 일원",
    "priority": 72,
-   "search_volume": 12320,
+   "search_volume": 12570,
    "rank1_date": "2026-11-24",
    "winner_date": "2026-12-01"
   },
@@ -107,19 +107,19 @@
    "name": "호반써밋 초량",
    "address": "부산광역시 동구 초량3동 659번지 일원",
    "priority": 63,
-   "search_volume": 7460,
+   "search_volume": 7320,
    "rank1_date": "2026-11-24",
    "winner_date": "2026-12-01"
   },
   {
-   "house_manage_no": "2026000589",
+   "house_manage_no": "2026000574",
    "type": "competition",
-   "name": "트리븐 가흥",
-   "address": "경상북도 영주시 가흥동 1059-10 일원",
-   "priority": 63,
-   "search_volume": 6770,
-   "rank1_date": "2026-12-03",
-   "winner_date": "2026-12-10"
+   "name": "송도 대광로제비앙 모아엘가",
+   "address": "인천광역시 연수구 송도동 544 (송도국제도시 11공구 RC2BL)",
+   "priority": 59,
+   "search_volume": 1620,
+   "rank1_date": "2026-12-08",
+   "winner_date": "2026-12-15"
   },
   {
    "house_manage_no": "2026000590",

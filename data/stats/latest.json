@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "weekly_competition": [
   {
    "no": "2026000572",
@@ -58,26 +58,16 @@
    "type_count": 4
   },
   {
-   "no": "2026000589",
-   "name": "트리븐 가흥",
-   "region": "경북",
-   "rank1_avg_rate": 1.37,
-   "best": {
-    "ty": "84.9772A",
-    "rate": 2.07,
-    "stage": "1순위 해당지역"
-   },
-   "final_shortfall_total": 65,
-   "rank1_closed_types": 3,
-   "type_count": 5
-  },
-  {
    "no": "2026000612",
    "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
    "region": "경기",
    "rank1_avg_rate": 0.49,
-   "best": null,
-   "final_shortfall_total": 237,
+   "best": {
+    "ty": "84.7577A",
+    "rate": 1.41,
+    "stage": "2순위 기타지역"
+   },
+   "final_shortfall_total": 155,
    "rank1_closed_types": 0,
    "type_count": 4
   },
@@ -183,66 +173,21 @@
    ]
   },
   {
-   "no": "2026910312",
-   "name": "아크메르 동탄 95",
-   "region": "경기",
-   "households": 182,
-   "rcept_date": "2026-12-07",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
+   "no": "2026910314",
+   "name": "천왕역 모아엘가 트레뷰(12차)",
+   "region": "서울",
+   "households": 18,
+   "rcept_date": "2026-12-15",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
    "types": [
     {
-     "ty": "84.997C",
-     "price": 171210,
+     "ty": "84.5396A",
+     "price": 107600,
      "pyeong_price": null
     },
     {
-     "ty": "84.9998F",
-     "price": 171530,
-     "pyeong_price": null
-    },
-    {
-     "ty": "184.9968B",
-     "price": 391150,
-     "pyeong_price": null
-    },
-    {
-     "ty": "188.9949A",
-     "price": 401320,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910313",
-   "name": "아크메르 동탄 99",
-   "region": "경기",
-   "households": 371,
-   "rcept_date": "2026-12-07",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
-   "types": [
-    {
-     "ty": "84.9916A",
-     "price": 171420,
-     "pyeong_price": null
-    },
-    {
-     "ty": "99.9965A",
-     "price": 191440,
-     "pyeong_price": null
-    },
-    {
-     "ty": "148.9945E",
-     "price": 316460,
-     "pyeong_price": null
-    },
-    {
-     "ty": "158.9937D",
-     "price": 337600,
-     "pyeong_price": null
-    },
-    {
-     "ty": "162.9999C",
-     "price": 347450,
+     "ty": "84.8949B",
+     "price": 108600,
      "pyeong_price": null
     }
    ]
@@ -273,6 +218,46 @@
     {
      "ty": "84.9932",
      "price": 85210,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026910316",
+   "name": "연산 센텀 월드메르디앙",
+   "region": "부산",
+   "households": 10,
+   "rcept_date": "2026-12-15",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
+   "types": [
+    {
+     "ty": "59.6263",
+     "price": 42316,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026910319",
+   "name": "남춘천 센트레빌",
+   "region": "강원",
+   "households": 119,
+   "rcept_date": "2026-12-15",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
+   "types": [
+    {
+     "ty": "59.996A",
+     "price": 46513,
+     "pyeong_price": null
+    },
+    {
+     "ty": "84.9888A",
+     "price": 62486,
+     "pyeong_price": null
+    },
+    {
+     "ty": "84.9928E",
+     "price": 63043,
      "pyeong_price": null
     }
    ]
@@ -324,21 +309,6 @@
      "ty": "103.8518A",
      "price": 117100,
      "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026930049",
-   "name": "e편한세상 시흥장현 퍼스트베뉴",
-   "region": "경기",
-   "households": 1,
-   "rcept_date": "2026-12-07",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
-   "types": [
-    {
-     "ty": "84.9903C",
-     "price": 45700,
-     "pyeong_price": 1380
     }
    ]
   }
@@ -1739,20 +1709,6 @@
    }
   },
   {
-   "no": "2026000103",
-   "name": "더샵 분당하이스트",
-   "region": "경기",
-   "min": {
-    "score": 0,
-    "ty": "66A",
-    "reside": "기타지역"
-   },
-   "max": {
-    "score": 69,
-    "ty": "74A"
-   }
-  },
-  {
    "no": "2026000386",
    "name": "용인 양지 서희스타힐스 하이뷰 (조합원 취소분)",
    "region": "경기",
@@ -1778,20 +1734,6 @@
    "max": {
     "score": 61,
     "ty": "84.963A"
-   }
-  },
-  {
-   "no": "2026000441",
-   "name": "문수로 비스타 더파크",
-   "region": "울산",
-   "min": {
-    "score": 0,
-    "ty": "68.472A",
-    "reside": "기타지역"
-   },
-   "max": {
-    "score": 79,
-    "ty": "68.472A"
    }
   },
   {
@@ -1834,20 +1776,6 @@
    "max": {
     "score": 64,
     "ty": "69.7032"
-   }
-  },
-  {
-   "no": "2026000449",
-   "name": "화서역 호수공원 아너스빌",
-   "region": "경기",
-   "min": {
-    "score": 0,
-    "ty": "84.7459A",
-    "reside": "해당지역"
-   },
-   "max": {
-    "score": 64,
-    "ty": "84.9663D"
    }
   },
   {
@@ -2005,6 +1933,20 @@
    }
   },
   {
+   "no": "2026000521",
+   "name": "더샵 천안라크원",
+   "region": "충남",
+   "min": {
+    "score": 0,
+    "ty": "84.98A",
+    "reside": "기타지역"
+   },
+   "max": {
+    "score": 72,
+    "ty": "84.98A"
+   }
+  },
+  {
    "no": "2026000523",
    "name": "형곡 센트럴 아테라",
    "region": "경북",
@@ -2142,6 +2084,20 @@
    "max": {
     "score": 56,
     "ty": "84.8861A"
+   }
+  },
+  {
+   "no": "2026000585",
+   "name": "고양 한신더휴 퍼스트원",
+   "region": "경기",
+   "min": {
+    "score": 0,
+    "ty": "59.8728",
+    "reside": "기타지역"
+   },
+   "max": {
+    "score": 63,
+    "ty": "84.9614"
    }
   },
   {
