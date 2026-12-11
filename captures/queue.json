@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "name": "dr-drone-written-exam-2026-card",
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 필기는 몇 개 맞혀야 붙나요?",
+   "answer": "40문항 50분, 28문항(70%) 넘기면 합격",
+   "points": [
+    {
+     "label": "문항·시간",
+     "value": "40문항 · 50분 CBT"
+    },
+    {
+     "label": "합격선",
+     "value": "28문항 (70점)"
+    },
+    {
+     "label": "응시 수수료",
+     "value": "48,400원"
+    },
+    {
+     "label": "교육기관 수료자",
+     "value": "수료 후 2년 전과목 면제"
+    }
+   ],
+   "source": "한국교통안전공단 TS국가자격시험",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "name": "dr-drone-written-exam-2026-exempt",
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "sleep": 4,
+  "width": 760,
+  "steps": [
+   {
+    "click": "학과시험 면제기준"
+   },
+   {
+    "wait": 2
+   }
+  ],
+  "crop": {
+   "from": "전문교육기관을 이수한 경우",
+   "to": "학과시험 접수안내"
+  },
+  "pad": 12
+ }
+]
