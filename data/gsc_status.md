@@ -230,3 +230,12 @@
   - 관리비 3: sindang-namsan-town-management-fee-2026, sanggye-jugong-9-management-fee-2026-08, common-management-fee-siheung-2026-09
   - 거부 1(요청 미완): 전세 suwon-gwonseon-gu-gwonseon-dong-jeonse — 21:23 예약 발행 전이라 실시간 테스트에서 거부됨. 다음 실행 때 다시 요청
   - 다음 실행 12-11 20:25: 드론(edu 우선) → 공모주(simwon-america 먼저) → 청약 → 관리비 → 전세(suwon-gwonseon 포함). 발행 시각(published_at)이 지금보다 뒤인 글은 건너뜀
+
+- 12-11 밤(20:25~) 11건 요청 → 12번째(드론 drone-gwangalli-drone-show-schedule-2026)에서 할당량 초과로 중단
+  - 드론 4: drone-3class-license-2026(리디렉션 오류 글, 실시간 테스트 '등록할 수 있음' 확인 후 재요청), drone-practical-exam-2026(교육), drone-written-exam-2026(교육), drone-agri-support-program-2026
+  - 공모주 1: simwon-america-ipo-2026-11
+  - 청약 2: gwangmyeong-cheongyak-2025-09-2026-11, yongin-dongil-highvill-parkvalley-2
+  - 관리비 2: common-management-fee-labor-security, long-term-repair-reserve-status-yeonsu
+  - 전세 2: suwon-gwonseon-gu-gwonseon-dong-jeonse, seocho-gu-jeonse-sise-followup-2026-12
+  - 리디렉션 오류 확인: drone-3class 최근 크롤링은 아직 12/6(실패: 리디렉션 오류). 오늘 실시간 테스트는 정상 → 재크롤링 결과 며칠 뒤 확인
+  - 다음 실행 12-12 20:25: 공모주 → 청약 → 관리비 → 전세 → 드론(gwangalli 먼저, 리디렉션 오류 글 실시간 테스트 후 재요청 1~2건 포함)
