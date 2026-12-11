@@ -1,77 +1,5 @@
 [
  {
-  "name": "dr-drone-2class-license-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 2종 자격증은 어떤 기체용인가요?",
-   "answer": "최대이륙중량 7kg 초과 25kg 이하 기체용, 만 14세부터 받아요",
-   "points": [
-    {
-     "label": "2종 무게 구간",
-     "value": "7kg 초과 25kg 이하"
-    },
-    {
-     "label": "나이 기준",
-     "value": "만 14세 이상"
-    },
-    {
-     "label": "조종 범위(2~4종)",
-     "value": "250g 초과 25kg 이하"
-    },
-    {
-     "label": "모의비행·실기 최소(멀티콥터)",
-     "value": "각 10시간"
-    }
-   ],
-   "source": "국토교통부 고시 제2025-185호",
-   "date": "2026-12-03"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 32402,
-  "at": "2026-12-03 09:04"
- },
- {
-  "name": "cy-the-sharp-cheonan-lakeone-competition-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "더샵 천안라크원 경쟁률은 얼마였나요?",
-   "answer": "1순위 평균 5.42대 1, 최근 6개월 천안시 민영 9곳 중 1위예요",
-   "points": [
-    {
-     "label": "84A 1순위",
-     "value": "24.74대 1"
-    },
-    {
-     "label": "118㎡ 1순위",
-     "value": "6.57대 1"
-    },
-    {
-     "label": "102㎡ 2순위 뒤 남은 세대",
-     "value": "299세대"
-    },
-    {
-     "label": "천안 민영 8곳 1순위 평균",
-     "value": "0.8대 1"
-    }
-   ],
-   "source": "청약홈 경쟁률",
-   "date": "2026-12-03"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 24902,
-  "at": "2026-12-03 09:54"
- },
- {
   "name": "cy-2026000521-special-1203",
   "ok": true,
   "status": 200,
@@ -5692,5 +5620,65 @@
   "bytes": 10172,
   "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
   "at": "2026-12-11 09:11"
+ },
+ {
+  "name": "cy-yongin-dongil-highvill-parkvalley-2-competition-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "동일하이빌 파크밸리 2단지 경쟁률은?",
+   "answer": "1순위 평균 0.49대 1, 1순위 뒤 237세대 남음",
+   "compare": {
+    "head": [
+     "구분",
+     "D1-1블록 (8월)",
+     "2단지 D1-2블록 (12월)"
+    ],
+    "rows": [
+     [
+      "3.3㎡당 평균",
+      "1,644만 원",
+      "1,749만 원"
+     ],
+     [
+      "84A 최고가",
+      "5억 3,400만 원",
+      "5억 6,800만 원"
+     ],
+     [
+      "1순위 공급",
+      "288세대",
+      "462세대"
+     ],
+     [
+      "1순위 평균",
+      "2.14대 1",
+      "0.49대 1"
+     ]
+    ]
+   },
+   "source": "청약홈 모집공고·경쟁률",
+   "date": "2026-12-11"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 28024,
+  "at": "2026-12-11 09:52"
+ },
+ {
+  "name": "cy-2026000612-special-1211",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   289
+  ],
+  "bytes": 15050,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
+  "at": "2026-12-11 09:52"
  }
 ]
