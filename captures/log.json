@@ -1,23 +1,5 @@
 [
  {
-  "name": "js-11200-seongsu2-history-1203",
-  "ok": true,
-  "chart": {
-   "type": "history",
-   "blog": "jeonse",
-   "entity": "11200:성수동2가",
-   "metric": "ratio",
-   "title": "성수동2가 84㎡ 전세가율 기록",
-   "unit": "%"
-  },
-  "size": [
-   760,
-   380
-  ],
-  "bytes": 12088,
-  "at": "2026-12-03 19:52"
- },
- {
   "name": "js-seongdong-gu-jeonse-sise-1203-card",
   "ok": true,
   "card": {
@@ -5625,5 +5607,30 @@
   "bytes": 108254,
   "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
   "at": "2026-12-11 14:17"
+ },
+ {
+  "name": "dr-drone-practical-exam-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "드론 실기시험은 어떤 순서로 보나요?",
+   "answer": "수수료 72,600원, 모든 채점 항목 S등급이면 합격",
+   "steps": [
+    "학과 합격일부터 2년 안에 실기 접수",
+    "실비행시험 전 주 월요일 23:59 접수 마감",
+    "시험 6일 전날 23:59까지 취소하면 전액 환불",
+    "구술시험과 실비행시험 2가지",
+    "시험 당일 18:00 합격 발표"
+   ],
+   "source": "한국교통안전공단 TS국가자격시험 실기시험안내",
+   "date": "2026년 12월 11일 기준"
+  },
+  "size": [
+   760,
+   567
+  ],
+  "bytes": 33334,
+  "at": "2026-12-11 14:27"
  }
 ]
