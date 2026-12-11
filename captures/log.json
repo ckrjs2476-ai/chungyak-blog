@@ -1,163 +1,5 @@
 [
  {
-  "name": "gm-kte-ipo-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "steps",
-   "title": "KTE 공모주는 언제, 얼마에 청약하나요?",
-   "answer": "12월 14일~15일 청약, 신고서 기준 공모가 19,000원, NH투자증권 단독 인수예요",
-   "steps": [
-    "10월 28일 증권신고서: 공모가 19,000원, 281만 6,000주",
-    "수요예측 뒤 발행조건확정 신고서로 공모가 확정",
-    "12월 14일~15일 청약 (NH투자증권 수수료율 2.55%)",
-    "12월 17일 납입, 공모 총액 535억 원(25곳 중 4위)"
-   ],
-   "source": "DART KTE 증권신고서 (11월 3일 스팩 제외 25곳 비교)",
-   "date": "2026-11-03"
-  },
-  "size": [
-   760,
-   531
-  ],
-  "bytes": 38120,
-  "at": "2026-12-02 22:49"
- },
- {
-  "name": "gw-management-fee-average-bundang-gu-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "분당구 아파트 관리비 평균은 얼마인가요?",
-   "answer": "2026년 8월 세대 평균 중앙값 32만 9,748원, ㎡당으로는 중앙값 2,810원이 기준이에요",
-   "compare": {
-    "head": [
-     "단지(㎡당 관리비)",
-     "세대 평균"
-    ],
-    "rows": [
-     [
-      "산운마을11단지판교포레라움(5,022원, 1위)",
-      "28만 7,807원"
-     ],
-     [
-      "정자로얄팰리스(4,211원, 4위)",
-      "97만 7,045원"
-     ],
-     [
-      "금곡청솔마을주공9단지(2,853원)",
-      "16만 1,718원"
-     ],
-     [
-      "정자정든마을동아1차(2,755원)",
-      "43만 3,383원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분, 분당구 130곳",
-   "date": "2026-10-28"
-  },
-  "size": [
-   760,
-   507
-  ],
-  "bytes": 38762,
-  "at": "2026-12-02 22:49"
- },
- {
-  "name": "gw-sannae-2-centralium-management-fee-2026-09-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "steps",
-   "title": "산내마을2단지 센트럴리움 관리비는 한 달 얼마였나요?",
-   "answer": "2026년 9월 세대 평균 19만 7,168원, ㎡당 1,548원 (파주시 98곳 중 96위)이에요",
-   "steps": [
-    "개별사용료 ㎡당 792원: 지역난방 74곳 중앙값 1,209원보다 34.5% 낮아요",
-    "그 안의 전기료 437원 (파주시 중앙값 612원, -28.6%)부터 봐요",
-    "공용관리비 666원: 125곳 중 123위, 시설유지비 55원 하나만 중앙값 위",
-    "장기수선충당금 90원: 98곳 중 93위 (세대당 잔액 22만 9,670원)"
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 9월 부과분",
-   "date": "2026-11-14"
-  },
-  "size": [
-   760,
-   531
-  ],
-  "bytes": 45538,
-  "at": "2026-12-02 22:49"
- },
- {
-  "name": "dr-drone-2class-license-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 2종 자격증은 어떤 기체용인가요?",
-   "answer": "최대이륙중량 7kg 초과 25kg 이하 기체용, 만 14세부터 받아요",
-   "points": [
-    {
-     "label": "2종 무게 구간",
-     "value": "7kg 초과 25kg 이하"
-    },
-    {
-     "label": "나이 기준",
-     "value": "만 14세 이상"
-    },
-    {
-     "label": "조종 범위(2~4종)",
-     "value": "250g 초과 25kg 이하"
-    },
-    {
-     "label": "교육 최소(멀티콥터)",
-     "value": "모의 10시간·실기 10시간"
-    }
-   ],
-   "source": "국토교통부 고시 제2025-185호",
-   "date": "2026-12-03"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 34100,
-  "at": "2026-12-03 08:56"
- },
- {
-  "name": "dr-drone-2class-license-2026-easylaw",
-  "ok": false,
-  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"완구용\").first\n",
-  "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1"
- },
- {
-  "name": "dr-drone-2class-license-2026-easylaw-top",
-  "ok": true,
-  "status": 200,
-  "title": "생활법령 포털 | 찾기 쉬운 생활법령",
-  "size": [
-   760,
-   900
-  ],
-  "bytes": 41694,
-  "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
-  "at": "2026-12-03 08:57"
- },
- {
-  "name": "dr-drone-2class-license-2026-easylaw-m",
-  "ok": true,
-  "status": 200,
-  "title": "무인비행장치(드론) > 드론 비행 전 준비절차 > 드론 조종자 증명 > 드론 조종자 증명 시험 < 책자형 생활법령 : 모바일 생활법령",
-  "size": [
-   760,
-   460
-  ],
-  "bytes": 22078,
-  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
-  "at": "2026-12-03 09:00"
- },
- {
   "name": "dr-drone-2class-license-2026-easylaw-m2",
   "ok": true,
   "status": 200,
@@ -5729,5 +5571,96 @@
   "bytes": 77884,
   "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=02020200",
   "at": "2026-12-11 09:03"
+ },
+ {
+  "name": "dr-kotsa-written-subject",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   2009
+  ],
+  "bytes": 97822,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-11 09:07"
+ },
+ {
+  "name": "dr-kotsa-written-exempt",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   2391
+  ],
+  "bytes": 113212,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-11 09:07"
+ },
+ {
+  "name": "dr-kotsa-written-apply",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   1975
+  ],
+  "bytes": 95368,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-11 09:07"
+ },
+ {
+  "name": "dr-kotsa-written-fee",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   1606
+  ],
+  "bytes": 79422,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-11 09:07"
+ },
+ {
+  "name": "dr-kotsa-written-place",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   2708
+  ],
+  "bytes": 120066,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-11 09:07"
+ },
+ {
+  "name": "dr-kotsa-written-method",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   1711
+  ],
+  "bytes": 90898,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-11 09:08"
+ },
+ {
+  "name": "dr-kotsa-written-pass",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   1994
+  ],
+  "bytes": 88740,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-11 09:08"
  }
 ]
