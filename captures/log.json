@@ -1,198 +1,5 @@
 [
  {
-  "name": "js-11620-dong-1203",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "11620",
-   "highlight": "봉천동"
-  },
-  "size": [
-   760,
-   320
-  ],
-  "bytes": 9956,
-  "at": "2026-12-03 12:43"
- },
- {
-  "name": "js-gwanak-gu-jeonse-1203-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "compare",
-   "title": "관악구 아파트 전세는 84㎡ 기준 얼마입니까?",
-   "answer": "5억 8,000만 원, 전세가율 60.4%이고 임대 신고의 56.3%가 월세입니다",
-   "compare": {
-    "head": [
-     "동",
-     "84㎡ 전세",
-     "전세가율"
-    ],
-    "rows": [
-     [
-      "봉천동",
-      "6억 원",
-      "51.5%"
-     ],
-     [
-      "신림동",
-      "4억 5,000만 원",
-      "61.6%"
-     ],
-     [
-      "남현동",
-      "6억 3,000만 원",
-      "73.3%"
-     ]
-    ]
-   },
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-24"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 27064,
-  "at": "2026-12-03 12:43"
- },
- {
-  "name": "js-11620-rt-form-1203",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7336,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-12-03 12:44"
- },
- {
-  "name": "dr-drone-training-institution-site-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "steps",
-   "title": "드론 전문교육기관은 어떻게 지정받나요?",
-   "answer": "교육장부터 갖추고 공단 신청 → 서류·현장심사 → 지정서, 그 뒤 매년 교육계획 공개",
-   "steps": [
-    "교육장 확보: 멀티콥터 80m×35m, 비행기 150m×20m 이상",
-    "한국교통안전공단에 지정신청(별지 제120호서식)",
-    "서류심사와 시설·장비 현장심사",
-    "지정서 발급(별지 제121호서식)",
-    "매년 1월 15일까지 교육계획 홈페이지 공개"
-   ],
-   "source": "국토교통부 고시 제2025-185호 제7~9조·제17조·별표 4",
-   "date": "2026년 12월 3일 기준"
-  },
-  "size": [
-   760,
-   598
-  ],
-  "bytes": 41280,
-  "at": "2026-12-03 14:27"
- },
- {
-  "name": "cy-remainder-cheongyak-2026-12-07-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "12월 7일 무순위 청약, 아크메르 동탄은 몇 세대?",
-   "answer": "95 84C 110세대로 10월 1순위 일반공급 82세대보다 많아요",
-   "points": [
-    {
-     "label": "95 84C 무순위",
-     "value": "110세대"
-    },
-    {
-     "label": "99 84A 무순위",
-     "value": "289세대"
-    },
-    {
-     "label": "동탄구 신축 대비",
-     "value": "37% 웃돎"
-    },
-    {
-     "label": "금강펜테리움 84B",
-     "value": "3세대에 2,398건"
-    }
-   ],
-   "source": "청약홈 무순위 공고·경쟁률, 국토교통부 실거래가",
-   "date": "2026-12-03"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 28626,
-  "at": "2026-12-03 18:41"
- },
- {
-  "name": "cy-2026910313-remndr",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   900
-  ],
-  "bytes": 28514,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
-  "at": "2026-12-03 18:41"
- },
- {
-  "name": "cy-yeonsu-gu-bunyang-2025-12-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "연수구 분양 아파트, 1순위 결과는 어떻게 갈렸나요?",
-   "answer": "3,602만~3,784만 원 송도그란테르는 모두 마감, 한내들·월드메르디앙은 미달",
-   "points": [
-    {
-     "label": "송도그란테르 6개 블록",
-     "value": "4.73~50.03대 1"
-    },
-    {
-     "label": "송도 한내들 센트럴리버",
-     "value": "0.38대 1"
-    },
-    {
-     "label": "연수 월드메르디앙 어반포레",
-     "value": "0.3대 1"
-    },
-    {
-     "label": "대광로제비앙 3.3㎡당",
-     "value": "2,651만 원"
-    }
-   ],
-   "source": "청약홈 입주자모집공고·경쟁률",
-   "date": "2026-12-03"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 30266,
-  "at": "2026-12-03 18:46"
- },
- {
-  "name": "cy-2026000574-price-1203",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   265
-  ],
-  "bytes": 9650,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574",
-  "at": "2026-12-03 18:46"
- },
- {
   "name": "js-11200-seongsu2-history-1203",
   "ok": true,
   "chart": {
@@ -5714,5 +5521,109 @@
   ],
   "bytes": 27262,
   "at": "2026-12-11 12:44"
+ },
+ {
+  "name": "dr-kotsa-practical-dump",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   1427
+  ],
+  "bytes": 77572,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-11 14:15"
+ },
+ {
+  "name": "dr-kotsa-practical-subject",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   1927
+  ],
+  "bytes": 94328,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-11 14:15"
+ },
+ {
+  "name": "dr-kotsa-practical-apply",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   1985
+  ],
+  "bytes": 100772,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-11 14:16"
+ },
+ {
+  "name": "dr-kotsa-practical-fee",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   1695
+  ],
+  "bytes": 81684,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-11 14:16"
+ },
+ {
+  "name": "dr-kotsa-practical-place",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   1567
+  ],
+  "bytes": 82268,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-11 14:16"
+ },
+ {
+  "name": "dr-kotsa-practical-method",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   1768
+  ],
+  "bytes": 98494,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-11 14:16"
+ },
+ {
+  "name": "dr-kotsa-practical-pass",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   1966
+  ],
+  "bytes": 92210,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-11 14:17"
+ },
+ {
+  "name": "dr-kotsa-practical-refund",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   1991
+  ],
+  "bytes": 108254,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-11 14:17"
  }
 ]
