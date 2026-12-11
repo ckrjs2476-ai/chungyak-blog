@@ -1,4 +1,4 @@
-# 애드센스 기준 점검: gongmoju (2026-12-10 23:59 KST)
+# 애드센스 기준 점검: gongmoju (2026-12-11 23:15 KST)
 
 - 공개 글: 46편
 - 2편 이상에 반복된 문장 비율: 0% (목표 5% 미만)
@@ -32,7 +32,7 @@
 | 90 | [에스에프씨 공모주 1,580억 원, 27곳 중 규모](https://gongmoju-breakdown.blogspot.com/2026/10/sfc-ipo-2026-11.html) `2026-10-30-00299109-ipo.md` | 2749 | 1 | 1 | - |
 | 90 | [에이엔에이치스트럭쳐 공모주, 자금 41.4%를 빚 ](https://gongmoju-breakdown.blogspot.com/2026/11/anh-structure-ipo-2026-11.html) `2026-11-06-01366675-ipo.md` | 2636 | 1 | 1 | - |
 | 90 | [에이엘로봇 공모주 376.8억 원, 설립 3년 차가](https://gongmoju-breakdown.blogspot.com/2026/10/al-robot-ipo-2026-11.html) `2026-10-25-01797635-ipo.md` | 2312 | 1 | 1 | - |
-| 90 | [엔키화이트햇 공모주 221억 원, 신영증권 단독 인](https://gongmoju-breakdown.blogspot.com/2026/11/enki-whitehat-ipo-2026-12.html) `2026-11-01-01795859-ipo.md` | 3002 | 1 | 2 | - |
+| 90 | [엔키화이트햇 공모주 221억 원, 신영증권 단독 인](https://gongmoju-breakdown.blogspot.com/2026/11/enki-whitehat-ipo-2026-12.html) `2026-11-01-01795859-ipo.md` | 2996 | 1 | 2 | - |
 | 90 | [엠비디 공모주 192억 원, 다섯 갈래 자금 중 타](https://gongmoju-breakdown.blogspot.com/2026/10/mbd-ipo-2026-11.html) `2026-10-29-01705740-ipo.md` | 2500 | 1 | 3 | - |
 | 90 | [제논 수요예측: 신고서 공모가 9,700원, 12월](https://gongmoju-breakdown.blogspot.com/2026/12/ipo-week-2026-12-07.html) `2026-12-07-wk1207-weekly.md` | 3642 | 1 | 3 | - |
 | 90 | [태석광학 공모주 433.6억 원, 23곳 중 규모 ](https://gongmoju-breakdown.blogspot.com/2026/11/taeseok-optical-ipo-2026-12.html) `2026-11-13-01912128-ipo.md` | 3130 | 1 | 5 | - |
@@ -53,7 +53,7 @@
 | 100 | [아델 청약일 11월 23~24일, 2주 사이 공모주](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-16.html) `2026-11-16-wk1116-weekly.md` | 3327 | 0 | 4 | - |
 | 100 | [에스에프씨 공모가 31,600원, 11월 9~20일](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-09.html) `2026-11-09-wk1109-weekly.md` | 3052 | 0 | 3 | - |
 | 100 | [엔키화이트햇 수요예측 뒤 공모가 13,000원, 1](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-30.html) `2026-11-30-wk1130-weekly.md` | 3503 | 0 | 2 | - |
-| 100 | [엠디에스코리아 공모주, 자금 91.3%가 시설자금인](https://gongmoju-breakdown.blogspot.com/2026/11/mds-korea-ipo-2026-12.html) `2026-11-18-00566418-ipo.md` | 2715 | 0 | 2 | - |
+| 100 | [엠디에스코리아 공모주, 자금 91.3%가 시설자금인](https://gongmoju-breakdown.blogspot.com/2026/11/mds-korea-ipo-2026-12.html) `2026-11-18-00566418-ipo.md` | 2762 | 0 | 2 | - |
 | 100 | [영광 공모주, 인수수수료율 3.09%로 최근 공모 ](https://gongmoju-breakdown.blogspot.com/2026/10/younggwang-ipo-2026-10.html) `2026-10-16-00579342-ipo.md` | 2153 | 0 | 2 | - |
 | 100 | [영광와이케이엠씨 공모주 수수료율 4.63%, 중앙값](https://gongmoju-breakdown.blogspot.com/2026/10/ykmc-ipo-2026-11.html) `2026-10-22-00960234-ipo.md` | 2844 | 0 | 2 | - |
 | 100 | [옵토닉스 공모주 220억 원, 316.4억 원 영광](https://gongmoju-breakdown.blogspot.com/2026/10/optonics-ipo-2026-11.html) `2026-10-23-01658035-ipo.md` | 2386 | 0 | 1 | - |
@@ -67,7 +67,7 @@
 | 100 | [제이앤티지 공모주 수수료율 2.52%, 대신증권·N](https://gongmoju-breakdown.blogspot.com/2026/10/jntg-ipo-2026-11.html) `2026-10-27-01403198-ipo.md` | 2771 | 0 | 1 | - |
 | 100 | [케이엠에프 공모주 수수료율 3.09%, 같은 300](https://gongmoju-breakdown.blogspot.com/2026/10/kmf-ipo-2026-11.html) `2026-10-31-01880139-ipo.md` | 2501 | 0 | 2 | - |
 | 100 | [크리에이츠 공모가 15,000원, 10월 19~23](https://gongmoju-breakdown.blogspot.com/2026/10/ipo-week-2026-10-19.html) `2026-10-19-wk1019-weekly.md` | 2947 | 0 | 3 | - |
-| 100 | [티앤이코리아 공모주, 302.4억 원 중 운영자금 ](https://gongmoju-breakdown.blogspot.com/2026/10/tnekorea-ipo-2026-10.html) `2026-10-14-01543043-ipo.md` | 2623 | 0 | 2 | - |
+| 100 | [티앤이코리아 공모주, 302.4억 원 중 운영자금 ](https://gongmoju-breakdown.blogspot.com/2026/10/tnekorea-ipo-2026-10.html) `2026-10-14-01543043-ipo.md` | 2639 | 0 | 2 | - |
 | 100 | [피지티 공모주: 12월 17~18일 청약, 신고서 ](https://gongmoju-breakdown.blogspot.com/2026/11/pgt-ipo-2026-12.html) `2026-11-21-01013612-ipo.md` | 3219 | 0 | 3 | - |
 | 100 | [하나에어로다이내믹스 공모주 시설자금 95.2%, 운](https://gongmoju-breakdown.blogspot.com/2026/10/hana-aerodynamics-ipo-2026-11.html) `2026-10-26-01025617-ipo.md` | 2792 | 0 | 1 | - |
 

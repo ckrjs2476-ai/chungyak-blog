@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 19:08",
+ "updated": "2026-12-11 23:16",
  "stage": 2,
  "band": [
   300,
@@ -768,18 +768,6 @@
    "comp": "낮음",
    "entity": "산천리버힐제2",
    "entity_id": "A14076401",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "용산원효루미니관리비",
-   "volume": 15,
-   "comp": "낮음",
-   "entity": "용산원효루미니",
-   "entity_id": "A10023798",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -6677,6 +6665,18 @@
    "why": "",
    "score": 14.0,
    "used": false
+  },
+  {
+   "keyword": "용산원효루미니관리비",
+   "volume": 15,
+   "comp": "낮음",
+   "entity": "용산원효루미니",
+   "entity_id": "A10023798",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
   },
   {
    "keyword": "종로구관리비",

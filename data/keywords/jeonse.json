@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 19:08",
+ "updated": "2026-12-11 23:16",
  "stage": 2,
  "band": [
   300,
@@ -48,18 +48,6 @@
    "comp": "중간",
    "entity": "방화동",
    "entity_id": "11500:방화동",
-   "base_score": 51.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 51.0,
-   "used": false
-  },
-  {
-   "keyword": "고척동아파트전세",
-   "volume": 150,
-   "comp": "중간",
-   "entity": "고척동",
-   "entity_id": "11530:고척동",
    "base_score": 51.0,
    "growth": 1.0,
    "why": "",
@@ -3893,6 +3881,18 @@
    "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
    "score": 15.4,
    "used": false
+  },
+  {
+   "keyword": "고척동아파트전세",
+   "volume": 150,
+   "comp": "중간",
+   "entity": "고척동",
+   "entity_id": "11530:고척동",
+   "base_score": 51.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 15.3,
+   "used": true
   },
   {
    "keyword": "성동구아파트전세",
