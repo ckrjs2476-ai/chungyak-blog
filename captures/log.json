@@ -1,100 +1,5 @@
 [
  {
-  "name": "js-yongin-suji-gu-jeonse-complex-ratio-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "수지구 아파트 전세는 84㎡ 기준 얼마입니까?",
-   "answer": "5억 7,000만 원, 전세가율 60.3%로 178곳 중 135위입니다",
-   "points": [
-    {
-     "label": "84㎡ 매매 중앙값",
-     "value": "9억 4,500만 원"
-    },
-    {
-     "label": "단지 전세가율 80% 넘는 곳",
-     "value": "111곳 중 0곳"
-    },
-    {
-     "label": "70% 넘는 단지",
-     "value": "9곳"
-    },
-    {
-     "label": "가장 높은 단지",
-     "value": "76.1%"
-    }
-   ],
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-06"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 28462,
-  "at": "2026-12-03 23:41"
- },
- {
-  "name": "dr-drone-3class-license-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "compare",
-   "title": "드론 3종 자격증은 4종·2종과 무엇이 다른가요?",
-   "answer": "2kg 초과 7kg 이하 기체용, 만 14세부터, 최소 과정 32시간",
-   "compare": {
-    "head": [
-     "구분",
-     "4종",
-     "3종",
-     "2종"
-    ],
-    "rows": [
-     [
-      "기체 무게",
-      "250g 초과 2kg 이하",
-      "2kg 초과 7kg 이하",
-      "7kg 초과 25kg 이하"
-     ],
-     [
-      "나이",
-      "만 10세",
-      "만 14세",
-      "만 14세"
-     ],
-     [
-      "교육",
-      "이러닝 이수",
-      "학과 20·모의 6·실기 6시간",
-      "학과 20·모의 10·실기 10시간"
-     ]
-    ]
-   },
-   "source": "국토교통부 고시 제2025-185호",
-   "date": "2026-12-04"
-  },
-  "size": [
-   760,
-   481
-  ],
-  "bytes": 32150,
-  "at": "2026-12-04 08:52"
- },
- {
-  "name": "dr-drone-3class-license-2026-easylaw-m",
-  "ok": true,
-  "status": 200,
-  "title": "무인비행장치(드론) > 드론 비행 전 준비절차 > 드론 조종자 증명 > 드론 조종자 증명 시험 < 책자형 생활법령 : 모바일 생활법령",
-  "size": [
-   760,
-   900
-  ],
-  "bytes": 50030,
-  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
-  "at": "2026-12-04 08:52"
- },
- {
   "name": "cy-sosa-humanvill-competition-2026-12-card",
   "ok": true,
   "card": {
@@ -5556,5 +5461,44 @@
   ],
   "bytes": 33698,
   "at": "2026-12-11 23:17"
+ },
+ {
+  "name": "dr-kotsa-procedure-2026-12-12",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격취득 절차안내",
+  "size": [
+   760,
+   1143
+  ],
+  "bytes": 43064,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=91",
+  "at": "2026-12-12 08:44"
+ },
+ {
+  "name": "dr-kotsa-eligibility-2026-12-12",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 응시자격안내",
+  "size": [
+   760,
+   4239
+  ],
+  "bytes": 196114,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=99",
+  "at": "2026-12-12 08:44"
+ },
+ {
+  "name": "dr-kotsa-issue-2026-12-12",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격증 발급",
+  "size": [
+   760,
+   1079
+  ],
+  "bytes": 57488,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=102",
+  "at": "2026-12-12 08:45"
  }
 ]
