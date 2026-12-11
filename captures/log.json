@@ -1,24 +1,5 @@
 [
  {
-  "name": "dr-drone-2class-license-2026-easylaw-m2",
-  "ok": true,
-  "status": 200,
-  "title": "무인비행장치(드론) > 드론 비행 전 준비절차 > 드론 조종자 증명 > 드론 조종자 증명 시험 < 책자형 생활법령 : 모바일 생활법령",
-  "size": [
-   760,
-   900
-  ],
-  "bytes": 50030,
-  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
-  "at": "2026-12-03 09:00"
- },
- {
-  "name": "dr-drone-2class-license-2026-qna",
-  "ok": false,
-  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"장치신고 이외에\").first\n",
-  "url": "https://www.easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=94&onhunqueSeq=6199"
- },
- {
   "name": "dr-drone-2class-license-2026-card",
   "ok": true,
   "card": {
@@ -5662,5 +5643,54 @@
   "bytes": 88740,
   "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
   "at": "2026-12-11 09:08"
+ },
+ {
+  "name": "dr-drone-written-exam-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 필기는 몇 개 맞혀야 붙나요?",
+   "answer": "40문항 50분, 28문항(70%) 넘기면 합격",
+   "points": [
+    {
+     "label": "문항·시간",
+     "value": "40문항 · 50분 CBT"
+    },
+    {
+     "label": "합격선",
+     "value": "28문항 (70점)"
+    },
+    {
+     "label": "응시 수수료",
+     "value": "48,400원"
+    },
+    {
+     "label": "교육기관 수료자",
+     "value": "수료 후 2년 전과목 면제"
+    }
+   ],
+   "source": "한국교통안전공단 TS국가자격시험",
+   "date": "2026-12-11"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 28266,
+  "at": "2026-12-11 09:11"
+ },
+ {
+  "name": "dr-drone-written-exam-2026-exempt",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   270
+  ],
+  "bytes": 10172,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-11 09:11"
  }
 ]
