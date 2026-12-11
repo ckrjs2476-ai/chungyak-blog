@@ -1,37 +1,37 @@
 {
  "lawd": "41830",
  "name": "경기도 양평군",
- "updated": "2026-11-26",
+ "updated": "2026-12-10",
  "months": 12,
- "jeonse_count": 556,
- "wolse_count": 380,
- "wolse_share_pct": 40.6,
- "renew_share_pct": 29.5,
- "jeonse_n84": 267,
+ "jeonse_count": 539,
+ "wolse_count": 353,
+ "wolse_share_pct": 39.6,
+ "renew_share_pct": 30.1,
+ "jeonse_n84": 252,
  "jeonse_median84": 30000,
- "sale_n84": 226,
- "sale_median84": 43625,
- "ratio84": 68.8,
+ "sale_n84": 213,
+ "sale_median84": 43500,
+ "ratio84": 69.0,
  "jeonse_recent3_median84": 30250,
- "jeonse_prev3_median84": 25000,
- "jeonse_change_pct": 21.0,
+ "jeonse_prev3_median84": 29500,
+ "jeonse_change_pct": 2.5,
  "apts_with_both": 21,
- "apts_ratio_80_plus": 5,
+ "apts_ratio_80_plus": 7,
  "apts_ratio_70_plus": 16,
  "umd": {
   "강상면 병산리": {
-   "jeonse_n": 18,
+   "jeonse_n": 17,
    "jeonse_median84": 21000,
    "sale_n": 13,
    "sale_median84": 26300,
    "ratio": 79.8
   },
   "양서면 양수리": {
-   "jeonse_n": 17,
-   "jeonse_median84": 33000,
+   "jeonse_n": 16,
+   "jeonse_median84": 33500,
    "sale_n": 10,
    "sale_median84": 43250,
-   "ratio": 76.3
+   "ratio": 77.5
   },
   "양서면 용담리": {
    "jeonse_n": 3,
@@ -41,42 +41,52 @@
    "ratio": 64.2
   },
   "양평읍 공흥리": {
-   "jeonse_n": 25,
+   "jeonse_n": 21,
    "jeonse_median84": 30000,
-   "sale_n": 25,
+   "sale_n": 23,
    "sale_median84": 45000,
    "ratio": 66.7
   },
   "양평읍 백안리": {
-   "jeonse_n": 15,
-   "jeonse_median84": 20470,
+   "jeonse_n": 14,
+   "jeonse_median84": 20735,
    "sale_n": 10,
    "sale_median84": 26000,
-   "ratio": 78.7
+   "ratio": 79.8
   },
   "양평읍 양근리": {
-   "jeonse_n": 120,
+   "jeonse_n": 115,
    "jeonse_median84": 35700,
-   "sale_n": 120,
-   "sale_median84": 48500,
-   "ratio": 73.6
+   "sale_n": 112,
+   "sale_median84": 48250,
+   "ratio": 74.0
   },
   "양평읍 창대리": {
-   "jeonse_n": 25,
+   "jeonse_n": 23,
    "jeonse_median84": 35000,
-   "sale_n": 11,
-   "sale_median84": 47000,
-   "ratio": 74.5
+   "sale_n": 10,
+   "sale_median84": 45500,
+   "ratio": 76.9
   },
   "용문면 다문리": {
-   "jeonse_n": 44,
-   "jeonse_median84": 23500,
-   "sale_n": 33,
-   "sale_median84": 38000,
-   "ratio": 61.8
+   "jeonse_n": 43,
+   "jeonse_median84": 23000,
+   "sale_n": 31,
+   "sale_median84": 37400,
+   "ratio": 61.5
   }
  },
  "top_ratio_apts": [
+  {
+   "umd": "양평읍 양근리",
+   "apt": "그린맨션1",
+   "built": 1992,
+   "jeonse_n": 3,
+   "jeonse_median84": 18900,
+   "sale_n": 4,
+   "sale_median84": 20950,
+   "ratio": 90.2
+  },
   {
    "umd": "양평읍 백안리",
    "apt": "블루밍2단지",
@@ -88,14 +98,14 @@
    "ratio": 89.0
   },
   {
-   "umd": "양평읍 양근리",
-   "apt": "그린맨션1",
-   "built": 1992,
-   "jeonse_n": 3,
-   "jeonse_median84": 18900,
-   "sale_n": 6,
-   "sale_median84": 21750,
-   "ratio": 86.9
+   "umd": "강상면 병산리",
+   "apt": "양평현대성우(3단지)",
+   "built": 2010,
+   "jeonse_n": 13,
+   "jeonse_median84": 21000,
+   "sale_n": 5,
+   "sale_median84": 25200,
+   "ratio": 83.3
   },
   {
    "umd": "양서면 양수리",
@@ -109,13 +119,23 @@
   },
   {
    "umd": "강상면 병산리",
-   "apt": "양평현대성우(3단지)",
+   "apt": "양평현대성우(2단지)",
    "built": 2010,
-   "jeonse_n": 12,
-   "jeonse_median84": 20500,
+   "jeonse_n": 2,
+   "jeonse_median84": 22000,
+   "sale_n": 3,
+   "sale_median84": 26500,
+   "ratio": 83.0
+  },
+  {
+   "umd": "강상면 병산리",
+   "apt": "양평현대성우(1단지)",
+   "built": 2010,
+   "jeonse_n": 2,
+   "jeonse_median84": 22500,
    "sale_n": 5,
-   "sale_median84": 25200,
-   "ratio": 81.3
+   "sale_median84": 27400,
+   "ratio": 82.1
   },
   {
    "umd": "용문면 다문리",
@@ -128,14 +148,14 @@
    "ratio": 81.0
   },
   {
-   "umd": "강상면 병산리",
-   "apt": "양평현대성우(2단지)",
-   "built": 2010,
-   "jeonse_n": 3,
-   "jeonse_median84": 21000,
-   "sale_n": 3,
-   "sale_median84": 26500,
-   "ratio": 79.2
+   "umd": "양평읍 창대리",
+   "apt": "한화포레나양평",
+   "built": 2023,
+   "jeonse_n": 6,
+   "jeonse_median84": 37000,
+   "sale_n": 2,
+   "sale_median84": 46850,
+   "ratio": 79.0
   },
   {
    "umd": "용문면 다문리",
@@ -156,26 +176,6 @@
    "sale_n": 3,
    "sale_median84": 29000,
    "ratio": 78.1
-  },
-  {
-   "umd": "양평읍 창대리",
-   "apt": "한화포레나양평",
-   "built": 2023,
-   "jeonse_n": 8,
-   "jeonse_median84": 36500,
-   "sale_n": 2,
-   "sale_median84": 46850,
-   "ratio": 77.9
-  },
-  {
-   "umd": "양서면 양수리",
-   "apt": "더리버파크",
-   "built": 2019,
-   "jeonse_n": 5,
-   "jeonse_median84": 34000,
-   "sale_n": 5,
-   "sale_median84": 43750,
-   "ratio": 77.7
   }
  ],
  "low_ratio_apts": [
@@ -193,11 +193,11 @@
    "umd": "용문면 다문리",
    "apt": "용문역반도유보라아이비파크",
    "built": 2023,
-   "jeonse_n": 30,
-   "jeonse_median84": 27300,
-   "sale_n": 19,
+   "jeonse_n": 29,
+   "jeonse_median84": 27000,
+   "sale_n": 17,
    "sale_median84": 41700,
-   "ratio": 65.5
+   "ratio": 64.7
   },
   {
    "umd": "양평읍 양근리",
@@ -205,17 +205,17 @@
    "built": 2009,
    "jeonse_n": 4,
    "jeonse_median84": 24575,
-   "sale_n": 13,
-   "sale_median84": 37500,
-   "ratio": 65.5
+   "sale_n": 14,
+   "sale_median84": 37375,
+   "ratio": 65.8
   },
   {
    "umd": "양평읍 공흥리",
    "apt": "양평공흥3휴먼빌아틀리에",
    "built": 2025,
-   "jeonse_n": 25,
+   "jeonse_n": 21,
    "jeonse_median84": 30000,
-   "sale_n": 25,
+   "sale_n": 23,
    "sale_median84": 45000,
    "ratio": 66.7
   },
@@ -223,25 +223,19 @@
    "umd": "양평읍 양근리",
    "apt": "센트럴파크써밋",
    "built": 2022,
-   "jeonse_n": 30,
+   "jeonse_n": 28,
    "jeonse_median84": 36225,
-   "sale_n": 22,
-   "sale_median84": 52250,
-   "ratio": 69.3
+   "sale_n": 19,
+   "sale_median84": 53000,
+   "ratio": 68.3
   }
  ],
  "monthly": [
   {
-   "month": "2025-12",
-   "jeonse_count": 40,
-   "n84": 22,
-   "jeonse_median84": 30000
-  },
-  {
    "month": "2026-01",
-   "jeonse_count": 72,
-   "n84": 38,
-   "jeonse_median84": 29500
+   "jeonse_count": 73,
+   "n84": 39,
+   "jeonse_median84": 29000
   },
   {
    "month": "2026-02",
@@ -257,7 +251,7 @@
   },
   {
    "month": "2026-04",
-   "jeonse_count": 64,
+   "jeonse_count": 65,
    "n84": 31,
    "jeonse_median84": 30000
   },
@@ -281,41 +275,47 @@
   },
   {
    "month": "2026-08",
-   "jeonse_count": 48,
+   "jeonse_count": 49,
    "n84": 22,
    "jeonse_median84": 34000
   },
   {
    "month": "2026-09",
-   "jeonse_count": 30,
+   "jeonse_count": 31,
    "n84": 15,
    "jeonse_median84": 32000
   },
   {
    "month": "2026-10",
-   "jeonse_count": 24,
+   "jeonse_count": 25,
    "n84": 10,
    "jeonse_median84": 28650
   },
   {
    "month": "2026-11",
-   "jeonse_count": 15,
-   "n84": 9,
-   "jeonse_median84": 30000
+   "jeonse_count": 25,
+   "n84": 13,
+   "jeonse_median84": 37000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 8,
+   "n84": 2,
+   "jeonse_median84": 26200
   }
  ],
- "rank": 54,
+ "rank": 53,
  "rank_of": 117,
- "avg_ratio84_all": 69.0,
- "ratio_vs_avg_pp": -0.2,
+ "avg_ratio84_all": 68.8,
+ "ratio_vs_avg_pp": 0.2,
  "umd_ratio_high": {
   "name": "강상면 병산리",
   "ratio": 79.8
  },
  "umd_ratio_low": {
   "name": "용문면 다문리",
-  "ratio": 61.8
+  "ratio": 61.5
  },
- "umd_spread_pp": 18.0,
- "gap84": 13625
+ "umd_spread_pp": 18.3,
+ "gap84": 13500
 }
