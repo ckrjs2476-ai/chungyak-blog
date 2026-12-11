@@ -1,44 +1,44 @@
 {
  "lawd": "26140",
  "name": "부산광역시 서구",
- "updated": "2026-11-27",
+ "updated": "2026-12-11",
  "months": 12,
- "jeonse_count": 548,
- "wolse_count": 628,
- "wolse_share_pct": 53.4,
- "renew_share_pct": 24.1,
- "jeonse_n84": 217,
+ "jeonse_count": 533,
+ "wolse_count": 588,
+ "wolse_share_pct": 52.5,
+ "renew_share_pct": 26.5,
+ "jeonse_n84": 208,
  "jeonse_median84": 36000,
- "sale_n84": 345,
- "sale_median84": 53000,
- "ratio84": 67.9,
- "jeonse_recent3_median84": 36000,
+ "sale_n84": 326,
+ "sale_median84": 53195,
+ "ratio84": 67.7,
+ "jeonse_recent3_median84": 36500,
  "jeonse_prev3_median84": 38000,
- "jeonse_change_pct": -5.3,
- "apts_with_both": 21,
+ "jeonse_change_pct": -3.9,
+ "apts_with_both": 20,
  "apts_ratio_80_plus": 6,
- "apts_ratio_70_plus": 11,
+ "apts_ratio_70_plus": 9,
  "umd": {
   "남부민동": {
-   "jeonse_n": 8,
-   "jeonse_median84": 23200,
+   "jeonse_n": 7,
+   "jeonse_median84": 23400,
    "sale_n": 13,
-   "sale_median84": 27000,
-   "ratio": 85.9
+   "sale_median84": 27500,
+   "ratio": 85.1
   },
   "동대신동1가": {
    "jeonse_n": 7,
    "jeonse_median84": 36000,
-   "sale_n": 7,
-   "sale_median84": 51000,
-   "ratio": 70.6
+   "sale_n": 8,
+   "sale_median84": 51750,
+   "ratio": 69.6
   },
   "동대신동3가": {
-   "jeonse_n": 18,
+   "jeonse_n": 17,
    "jeonse_median84": 38000,
-   "sale_n": 12,
-   "sale_median84": 51750,
-   "ratio": 73.4
+   "sale_n": 9,
+   "sale_median84": 51500,
+   "ratio": 73.8
   },
   "부민동3가": {
    "jeonse_n": 3,
@@ -48,52 +48,42 @@
    "ratio": 91.7
   },
   "서대신동1가": {
-   "jeonse_n": 24,
-   "jeonse_median84": 37400,
-   "sale_n": 39,
-   "sale_median84": 59000,
-   "ratio": 63.4
+   "jeonse_n": 26,
+   "jeonse_median84": 38850,
+   "sale_n": 33,
+   "sale_median84": 59500,
+   "ratio": 65.3
   },
   "서대신동2가": {
-   "jeonse_n": 33,
+   "jeonse_n": 35,
    "jeonse_median84": 38800,
-   "sale_n": 52,
-   "sale_median84": 59975,
+   "sale_n": 46,
+   "sale_median84": 60000,
    "ratio": 64.7
   },
   "서대신동3가": {
-   "jeonse_n": 19,
-   "jeonse_median84": 27000,
-   "sale_n": 33,
-   "sale_median84": 34000,
-   "ratio": 79.4
+   "jeonse_n": 17,
+   "jeonse_median84": 26500,
+   "sale_n": 30,
+   "sale_median84": 37450,
+   "ratio": 70.8
   },
   "암남동": {
-   "jeonse_n": 91,
-   "jeonse_median84": 35000,
-   "sale_n": 135,
+   "jeonse_n": 85,
+   "jeonse_median84": 30000,
+   "sale_n": 141,
    "sale_median84": 55500,
-   "ratio": 63.1
+   "ratio": 54.1
   },
   "토성동1가": {
    "jeonse_n": 10,
    "jeonse_median84": 40000,
-   "sale_n": 19,
+   "sale_n": 15,
    "sale_median84": 50000,
    "ratio": 80.0
   }
  },
  "top_ratio_apts": [
-  {
-   "umd": "암남동",
-   "apt": "송도현대",
-   "built": 1992,
-   "jeonse_n": 2,
-   "jeonse_median84": 12500,
-   "sale_n": 2,
-   "sale_median84": 13100,
-   "ratio": 95.4
-  },
   {
    "umd": "부민동3가",
    "apt": "부민e편한세상",
@@ -105,14 +95,24 @@
    "ratio": 91.7
   },
   {
+   "umd": "암남동",
+   "apt": "송도현대",
+   "built": 1992,
+   "jeonse_n": 3,
+   "jeonse_median84": 12000,
+   "sale_n": 3,
+   "sale_median84": 13500,
+   "ratio": 88.9
+  },
+  {
    "umd": "남부민동",
    "apt": "대림비치",
    "built": 2003,
-   "jeonse_n": 5,
-   "jeonse_median84": 23400,
+   "jeonse_n": 4,
+   "jeonse_median84": 23700,
    "sale_n": 7,
    "sale_median84": 27000,
-   "ratio": 86.7
+   "ratio": 87.8
   },
   {
    "umd": "암남동",
@@ -145,14 +145,24 @@
    "ratio": 80.4
   },
   {
-   "umd": "부용동1가",
-   "apt": "부용동한웅드리머스",
-   "built": 2015,
-   "jeonse_n": 2,
-   "jeonse_median84": 25000,
-   "sale_n": 2,
-   "sale_median84": 32150,
-   "ratio": 77.8
+   "umd": "동대신동3가",
+   "apt": "브라운스톤하이포레",
+   "built": 2020,
+   "jeonse_n": 14,
+   "jeonse_median84": 38500,
+   "sale_n": 8,
+   "sale_median84": 51750,
+   "ratio": 74.4
+  },
+  {
+   "umd": "토성동1가",
+   "apt": "토성동경동리인타워",
+   "built": 2018,
+   "jeonse_n": 9,
+   "jeonse_median84": 40000,
+   "sale_n": 9,
+   "sale_median84": 54000,
+   "ratio": 74.1
   },
   {
    "umd": "서대신동3가",
@@ -161,89 +171,73 @@
    "jeonse_n": 3,
    "jeonse_median84": 25000,
    "sale_n": 5,
-   "sale_median84": 32300,
-   "ratio": 77.4
+   "sale_median84": 34000,
+   "ratio": 73.5
   },
   {
-   "umd": "토성동1가",
-   "apt": "토성동경동리인타워",
-   "built": 2018,
-   "jeonse_n": 9,
-   "jeonse_median84": 40000,
-   "sale_n": 11,
-   "sale_median84": 54000,
-   "ratio": 74.1
-  },
-  {
-   "umd": "동대신동3가",
-   "apt": "브라운스톤하이포레",
-   "built": 2020,
-   "jeonse_n": 16,
-   "jeonse_median84": 38000,
-   "sale_n": 11,
-   "sale_median84": 52000,
-   "ratio": 73.1
+   "umd": "암남동",
+   "apt": "송도서린엘마르",
+   "built": 2016,
+   "jeonse_n": 3,
+   "jeonse_median84": 30000,
+   "sale_n": 8,
+   "sale_median84": 43000,
+   "ratio": 69.8
   }
  ],
  "low_ratio_apts": [
   {
-   "umd": "암남동",
-   "apt": "힐스테이트이진베이시티아파트",
+   "umd": "서대신동2가",
+   "apt": "대신해모로센트럴아파트",
    "built": 2022,
-   "jeonse_n": 21,
-   "jeonse_median84": 43000,
-   "sale_n": 16,
-   "sale_median84": 70150,
-   "ratio": 61.3
+   "jeonse_n": 13,
+   "jeonse_median84": 39000,
+   "sale_n": 17,
+   "sale_median84": 63000,
+   "ratio": 61.9
   },
   {
    "umd": "암남동",
    "apt": "e편한세상송도더퍼스트비치",
    "built": 2024,
-   "jeonse_n": 24,
+   "jeonse_n": 22,
    "jeonse_median84": 38000,
-   "sale_n": 71,
+   "sale_n": 75,
    "sale_median84": 60990,
    "ratio": 62.3
   },
   {
-   "umd": "서대신동1가",
-   "apt": "대신푸르지오1차",
-   "built": 2018,
-   "jeonse_n": 23,
-   "jeonse_median84": 37800,
-   "sale_n": 33,
-   "sale_median84": 60500,
-   "ratio": 62.5
-  },
-  {
-   "umd": "서대신동2가",
-   "apt": "대신해모로센트럴아파트",
+   "umd": "암남동",
+   "apt": "힐스테이트이진베이시티아파트",
    "built": 2022,
-   "jeonse_n": 10,
-   "jeonse_median84": 39000,
-   "sale_n": 18,
-   "sale_median84": 62000,
+   "jeonse_n": 18,
+   "jeonse_median84": 44000,
+   "sale_n": 16,
+   "sale_median84": 70000,
    "ratio": 62.9
   },
   {
    "umd": "서대신동2가",
    "apt": "대신푸르지오2차",
    "built": 2021,
-   "jeonse_n": 22,
-   "jeonse_median84": 38400,
-   "sale_n": 21,
-   "sale_median84": 60000,
-   "ratio": 64.0
+   "jeonse_n": 21,
+   "jeonse_median84": 38000,
+   "sale_n": 19,
+   "sale_median84": 60300,
+   "ratio": 63.0
+  },
+  {
+   "umd": "암남동",
+   "apt": "송도혜성비치타운",
+   "built": 1993,
+   "jeonse_n": 2,
+   "jeonse_median84": 11750,
+   "sale_n": 3,
+   "sale_median84": 18300,
+   "ratio": 64.2
   }
  ],
  "monthly": [
-  {
-   "month": "2025-12",
-   "jeonse_count": 47,
-   "n84": 25,
-   "jeonse_median84": 36000
-  },
   {
    "month": "2026-01",
    "jeonse_count": 60,
@@ -300,29 +294,35 @@
   },
   {
    "month": "2026-10",
-   "jeonse_count": 51,
-   "n84": 19,
-   "jeonse_median84": 36000
+   "jeonse_count": 53,
+   "n84": 20,
+   "jeonse_median84": 31500
   },
   {
    "month": "2026-11",
-   "jeonse_count": 26,
-   "n84": 8,
+   "jeonse_count": 42,
+   "n84": 17,
    "jeonse_median84": 36750
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 14,
+   "n84": 6,
+   "jeonse_median84": 35500
   }
  ],
  "rank": 57,
  "rank_of": 117,
- "avg_ratio84_all": 68.8,
- "ratio_vs_avg_pp": -0.9,
+ "avg_ratio84_all": 68.9,
+ "ratio_vs_avg_pp": -1.2,
  "umd_ratio_high": {
   "name": "토성동1가",
   "ratio": 80.0
  },
  "umd_ratio_low": {
   "name": "암남동",
-  "ratio": 63.1
+  "ratio": 54.1
  },
- "umd_spread_pp": 16.9,
- "gap84": 17000
+ "umd_spread_pp": 25.9,
+ "gap84": 17195
 }

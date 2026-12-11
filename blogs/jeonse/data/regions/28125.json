@@ -1,37 +1,30 @@
 {
  "lawd": "28125",
  "name": "인천광역시 제물포구",
- "updated": "2026-11-27",
+ "updated": "2026-12-11",
  "months": 12,
- "jeonse_count": 455,
- "wolse_count": 888,
- "wolse_share_pct": 66.1,
- "renew_share_pct": 24.0,
- "jeonse_n84": 60,
- "jeonse_median84": 21000,
- "sale_n84": 134,
+ "jeonse_count": 426,
+ "wolse_count": 873,
+ "wolse_share_pct": 67.2,
+ "renew_share_pct": 25.1,
+ "jeonse_n84": 53,
+ "jeonse_median84": 20500,
+ "sale_n84": 132,
  "sale_median84": 28080,
- "ratio84": 74.8,
- "jeonse_recent3_median84": 14650,
- "jeonse_prev3_median84": 24750,
- "jeonse_change_pct": -40.8,
+ "ratio84": 73.0,
+ "jeonse_recent3_median84": 15150,
+ "jeonse_prev3_median84": 19000,
+ "jeonse_change_pct": -20.3,
  "apts_with_both": 7,
- "apts_ratio_80_plus": 2,
+ "apts_ratio_80_plus": 3,
  "apts_ratio_70_plus": 7,
  "umd": {
   "송림동": {
-   "jeonse_n": 21,
+   "jeonse_n": 18,
    "jeonse_median84": 25000,
    "sale_n": 47,
-   "sale_median84": 32000,
-   "ratio": 78.1
-  },
-  "송현동": {
-   "jeonse_n": 3,
-   "jeonse_median84": 16500,
-   "sale_n": 8,
-   "sale_median84": 24250,
-   "ratio": 68.0
+   "sale_median84": 31700,
+   "ratio": 78.9
   },
   "신흥동1가": {
    "jeonse_n": 4,
@@ -41,11 +34,11 @@
    "ratio": 88.8
   },
   "신흥동3가": {
-   "jeonse_n": 13,
+   "jeonse_n": 11,
    "jeonse_median84": 21000,
-   "sale_n": 27,
-   "sale_median84": 26500,
-   "ratio": 79.2
+   "sale_n": 28,
+   "sale_median84": 26450,
+   "ratio": 79.4
   },
   "항동7가": {
    "jeonse_n": 16,
@@ -62,9 +55,9 @@
    "built": 2005,
    "jeonse_n": 2,
    "jeonse_median84": 25100,
-   "sale_n": 5,
-   "sale_median84": 29700,
-   "ratio": 84.5
+   "sale_n": 6,
+   "sale_median84": 29350,
+   "ratio": 85.5
   },
   {
    "umd": "항동7가",
@@ -80,11 +73,11 @@
    "umd": "신흥동3가",
    "apt": "신흥아이파크",
    "built": 2002,
-   "jeonse_n": 12,
+   "jeonse_n": 10,
    "jeonse_median84": 21500,
-   "sale_n": 23,
-   "sale_median84": 27000,
-   "ratio": 79.6
+   "sale_n": 24,
+   "sale_median84": 26500,
+   "ratio": 81.1
   },
   {
    "umd": "항동7가",
@@ -100,21 +93,21 @@
    "umd": "송림동",
    "apt": "풍림아이원",
    "built": 2009,
-   "jeonse_n": 12,
+   "jeonse_n": 11,
    "jeonse_median84": 25000,
-   "sale_n": 17,
-   "sale_median84": 32500,
-   "ratio": 76.9
+   "sale_n": 18,
+   "sale_median84": 32400,
+   "ratio": 77.2
   },
   {
    "umd": "송림동",
    "apt": "송림휴먼시아1단지",
    "built": 2009,
-   "jeonse_n": 5,
+   "jeonse_n": 3,
    "jeonse_median84": 23000,
-   "sale_n": 13,
-   "sale_median84": 31000,
-   "ratio": 74.2
+   "sale_n": 12,
+   "sale_median84": 31250,
+   "ratio": 73.6
   },
   {
    "umd": "송림동",
@@ -129,12 +122,6 @@
  ],
  "low_ratio_apts": [],
  "monthly": [
-  {
-   "month": "2025-12",
-   "jeonse_count": 47,
-   "n84": 10,
-   "jeonse_median84": 22000
-  },
   {
    "month": "2026-01",
    "jeonse_count": 51,
@@ -185,35 +172,41 @@
   },
   {
    "month": "2026-09",
-   "jeonse_count": 33,
+   "jeonse_count": 34,
    "n84": 3,
    "jeonse_median84": 13000
   },
   {
    "month": "2026-10",
-   "jeonse_count": 32,
-   "n84": 5,
-   "jeonse_median84": 13000
+   "jeonse_count": 33,
+   "n84": 6,
+   "jeonse_median84": 14150
   },
   {
    "month": "2026-11",
-   "jeonse_count": 24,
+   "jeonse_count": 36,
+   "n84": 2,
+   "jeonse_median84": 24175
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 4,
    "n84": 1,
-   "jeonse_median84": 33350
+   "jeonse_median84": 24000
   }
  ],
- "rank": 35,
+ "rank": 40,
  "rank_of": 117,
- "avg_ratio84_all": 68.8,
- "ratio_vs_avg_pp": 6.0,
+ "avg_ratio84_all": 68.9,
+ "ratio_vs_avg_pp": 4.1,
  "umd_ratio_high": {
   "name": "신흥동3가",
-  "ratio": 79.2
+  "ratio": 79.4
  },
  "umd_ratio_low": {
-  "name": "송림동",
-  "ratio": 78.1
+  "name": "항동7가",
+  "ratio": 78.8
  },
- "umd_spread_pp": 1.1,
- "gap84": 7080
+ "umd_spread_pp": 0.6,
+ "gap84": 7580
 }
