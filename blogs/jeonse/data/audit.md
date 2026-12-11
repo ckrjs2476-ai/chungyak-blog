@@ -1,4 +1,4 @@
-# 애드센스 기준 점검: jeonse (2026-12-11 23:14 KST)
+# 애드센스 기준 점검: jeonse (2026-12-12 01:10 KST)
 
 - 공개 글: 90편
 - 2편 이상에 반복된 문장 비율: 0% (목표 5% 미만)
@@ -28,18 +28,18 @@
 | 70 | [염창동 아파트 전세 6억 원, 신월동은 5억 8,0](https://jeonse-ondogye.blogspot.com/2026/11/seoul-gangseo-yeomchang-dong-jeonse.html) `2026-11-29-11500-topic.md` | 3733 | 0 | 2 | 데이터에 없는 숫자: 180곳; 데이터에 없는 숫자: 180개 |
 | 75 | [중랑구 아파트 전세 56.8%가 갱신 계약, 음성군](https://jeonse-ondogye.blogspot.com/2026/10/jungnang-gu-jeonse-renewal-share-2026-10.html) `2026-10-28-renew-share-topic.md` | 3629 | 0 | 0 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
 | 85 | [거제시 아파트 전세가율 105.6%, 2023년 준](https://jeonse-ondogye.blogspot.com/2026/10/geoje-masan-pocheon-new-complex-jeonse.html) `2026-10-31-new-complex-topic.md` | 4051 | 0 | 1 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
-| 85 | [남양주시 아파트 전세, 묵현리 97.2% 대 다산동](https://jeonse-ondogye.blogspot.com/2026/10/namyangju-si-jeonse-flow-2026-10.html) `2026-10-15-41360-region.md` | 2977 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N만 원N 매매 N억 N만 / N㎡ 보증금 중앙값은 N억 N만 / N억 N만 원N |
+| 85 | [남양주시 아파트 전세, 묵현리 97.2% 대 다산동](https://jeonse-ondogye.blogspot.com/2026/10/namyangju-si-jeonse-flow-2026-10.html) `2026-10-15-41360-region.md` | 2977 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N㎡ 보증금 중앙값은 N억 N만 / 전세 N㎡ 보증금은 얼마입니까? AN / 아파 |
 | 85 | [대전 동구 아파트 전세 2억 8,000만 원, 매매](https://jeonse-ondogye.blogspot.com/2026/11/daejeon-dong-gu-jeonse-gap-2026-11.html) `2026-11-22-30110-topic.md` | 2951 | 0 | 3 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
 | 85 | [송파구 전세가율 4주 변화, 보증금 그대로인데 39](https://jeonse-ondogye.blogspot.com/2026/11/songpa-gu-jeonse-ratio-4weeks-2026-11.html) `2026-11-11-11710-topic.md` | 3035 | 0 | 3 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
-| 85 | [신정동 아파트 전세 5억 1,500만 원, 울산에서](https://jeonse-ondogye.blogspot.com/2026/10/ulsan-nam-gu-sinjeong-dong-jeonse-flow.html) `2026-10-27-31140-region.md` | 3126 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원N N월 N억 / N월 N억 N만 원N N월 / AN N월 N일 계산 |
+| 85 | [신정동 아파트 전세 5억 1,500만 원, 울산에서](https://jeonse-ondogye.blogspot.com/2026/10/ulsan-nam-gu-sinjeong-dong-jeonse-flow.html) `2026-10-27-31140-region.md` | 3126 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N㎡ 전세 중앙값 N억 N만 / N월 N억 N만 원N N월 / AN N월 N일 계 |
 | 85 | [안성시 아파트 전세, 월세 비중 74.2%인데 전세](https://jeonse-ondogye.blogspot.com/2026/10/anseong-jeju-seosan-wolse-share-jeonse.html) `2026-10-24-wolse-share-topic.md` | 3445 | 0 | 1 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
-| 85 | [연수구 아파트 전세 3억 9,375만 원, 3.6%](https://jeonse-ondogye.blogspot.com/2026/10/yeonsu-gu-jeonse-flow-2026-10.html) `2026-10-21-28185-region.md` | 2962 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원에서 N억 N만 / N억 N만 원과 견주면 N / 매매 가운데 값 N |
+| 85 | [연수구 아파트 전세 3억 9,375만 원, 3.6%](https://jeonse-ondogye.blogspot.com/2026/10/yeonsu-gu-jeonse-flow-2026-10.html) `2026-10-21-28185-region.md` | 2962 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: 가운데 값 N억 N만 원이 / N억 N만 원에 보증금 N억 / N억 N만 원에서  |
 | 85 | [영종구 아파트 전세 2억 8,000만 원, 7곳 전](https://jeonse-ondogye.blogspot.com/2026/11/yeongjong-gu-same-deposit-jeonse-ratio.html) `2026-11-03-same-deposit-topic.md` | 2970 | 0 | 2 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
 | 85 | [온천동 아파트 전세가율 128.3%, 아산 단지 중](https://jeonse-ondogye.blogspot.com/2026/10/oncheon-dong-asan-dong-vs-complex.html) `2026-10-25-dong-vs-complex-topic.md` | 3620 | 0 | 1 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
-| 85 | [원주시 아파트 전세가율 76.4%, 80% 넘는 단](https://jeonse-ondogye.blogspot.com/2026/10/wonju-si-jeonse-complex-ratio-2026-10.html) `2026-10-28-51130-region.md` | 3326 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N만 원에서 N억 N만 원으로 / N억 N만 원에서 N억 N만 / N월 N일 N  |
+| 85 | [원주시 아파트 전세가율 76.4%, 80% 넘는 단](https://jeonse-ondogye.blogspot.com/2026/10/wonju-si-jeonse-complex-ratio-2026-10.html) `2026-10-28-51130-region.md` | 3326 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N월 N일 N N월 N일 / N개월 N억 N만 원보다 N / 전세가율이 가장 높게 |
 | 85 | [원주시 전세가율 변화, 보증금만 올라 76.4%가 ](https://jeonse-ondogye.blogspot.com/2026/11/wonju-si-jeonse-ratio-4weeks-2026-11.html) `2026-11-19-51130-topic.md` | 3634 | 0 | 3 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
 | 85 | [전세가율 낮은 지역 4곳, 전세 계약이 한 동에 몰](https://jeonse-ondogye.blogspot.com/2026/10/low-jeonse-ratio-regions-complex-gap.html) `2026-10-19-low-ratio-topic.md` | 3098 | 0 | 1 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
-| 85 | [전주 중동 아파트 전세 4억 3,500만 원, 전세](https://jeonse-ondogye.blogspot.com/2026/12/jeonju-deokjin-gu-jungdong-jeonse-2026.html) `2026-12-06-52113-region.md` | 3857 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N만 원에서 N억 N만 원으로 / N억 N만 원에서 N억 N만 / N월 N일 N  |
+| 85 | [전주 중동 아파트 전세 4억 3,500만 원, 전세](https://jeonse-ondogye.blogspot.com/2026/12/jeonju-deokjin-gu-jungdong-jeonse-2026.html) `2026-12-06-52113-region.md` | 3857 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N월 N일 N N월 N일 / N건 기준 N억 N만 원으로 / N억 N만 원에서 N |
 | 85 | [청원구 아파트 전세 3개월 새 33.3% 상승, 같](https://jeonse-ondogye.blogspot.com/2026/10/cheongwon-sujeong-hongseong-jeonse.html) `2026-10-25-change-rate-topic.md` | 3550 | 0 | 1 | 주제 글은 예시로 쓸 시군구 코드 목록(lawds, 3곳 이상)이 필요하고, 모두 데이터가 있어야 합니다. |
 | 90 | [노원구 아파트 전세 5억 2,500만 원, 11월 ](https://jeonse-ondogye.blogspot.com/2026/11/seoul-nowon-gu-jeonse-monthly-2026-11.html) `2026-11-25-11350-region.md` | 3952 | 1 | 2 | - |
 | 90 | [성북구 아파트 전세, 전세가율 61.7%와 새 단지](https://jeonse-ondogye.blogspot.com/2026/11/seongbuk-gu-jeonse-built-year-ratio.html) `2026-11-27-11290-topic.md` | 4138 | 1 | 2 | - |

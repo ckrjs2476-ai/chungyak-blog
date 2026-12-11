@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "candidates": [
   {
    "id": "jeonse:41465:2026-11-06",
    "kind": "post_change",
    "entity": "41465",
-   "days_since": 35,
+   "days_since": 36,
    "post": {
     "title": "수지구 아파트 전세 5억 7,000만 원, 111개 단지 중 80% 넘는 곳 0곳",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/yongin-suji-gu-jeonse-complex-ratio.html",
@@ -57,7 +57,7 @@
    "id": "jeonse:41597:2026-10-16",
    "kind": "post_change",
    "entity": "41597",
-   "days_since": 56,
+   "days_since": 57,
    "post": {
     "title": "동탄구 아파트 전세 4억 2,000만 원, 동별 전세가율은 21.7%p 차이",
     "url": "https://jeonse-ondogye.blogspot.com/2026/10/dongtan-gu-jeonse-dong-gap-2026-10.html",
@@ -109,7 +109,7 @@
    "id": "jeonse:41450:2026-11-19",
    "kind": "post_change",
    "entity": "41450",
-   "days_since": 22,
+   "days_since": 23,
    "post": {
     "title": "하남시 아파트 전세, 덕풍동 66.0%와 학암동 42.4%로 갈린 전세가율",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/hanam-si-jeonse-deokpung-dong-2026-11.html",
@@ -161,7 +161,7 @@
    "id": "jeonse:41135:2026-11-01",
    "kind": "post_change",
    "entity": "41135",
-   "days_since": 40,
+   "days_since": 41,
    "post": {
     "title": "분당구 아파트 전세, 같은 7억 원에 대장동 54.7%·서현동 34.7%",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/seongnam-bundang-gu-jeonse-dong-gap.html",
@@ -213,7 +213,7 @@
    "id": "jeonse:41463:2026-10-18",
    "kind": "post_change",
    "entity": "41463",
-   "days_since": 54,
+   "days_since": 55,
    "post": {
     "title": "기흥구 아파트 전세, 마북동 한 동에서 전세가율 81.9%·40.5% 갈려",
     "url": "https://jeonse-ondogye.blogspot.com/2026/10/giheung-gu-jeonse-apt-ratio-2026-10.html",
@@ -265,7 +265,7 @@
    "id": "jeonse:11380:2026-11-11",
    "kind": "post_change",
    "entity": "11380",
-   "days_since": 30,
+   "days_since": 31,
    "post": {
     "title": "은평구 아파트 전세, 진관동 961건이 끌어내린 전세가율 54.1%",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/seoul-eunpyeong-gu-jeonse-jingwan-dong.html",
@@ -317,7 +317,7 @@
    "id": "jeonse:52111:2026-11-08",
    "kind": "post_change",
    "entity": "52111",
-   "days_since": 33,
+   "days_since": 34,
    "post": {
     "title": "완산구 아파트 전세 3억 5,000만 원, 덕진구와 갈린 전세가율 102.1%",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/jeonju-wansan-gu-jeonse-ratio-2026-11.html",
@@ -357,7 +357,7 @@
    "id": "jeonse:41480:2026-10-22",
    "kind": "post_change",
    "entity": "41480",
-   "days_since": 50,
+   "days_since": 51,
    "post": {
     "title": "파주시 아파트 전세, 98개 단지 중 70곳이 전세가율 70% 넘어",
     "url": "https://jeonse-ondogye.blogspot.com/2026/10/paju-si-jeonse-apt-ratio-2026-10.html",
@@ -409,7 +409,7 @@
    "id": "jeonse:48250:2026-10-31",
    "kind": "post_change",
    "entity": "48250",
-   "days_since": 41,
+   "days_since": 42,
    "post": {
     "title": "김해 구산동 아파트 전세 2억 1,000만 원, 동별 전세가율 70.5%p 차",
     "url": "https://jeonse-ondogye.blogspot.com/2026/10/gimhae-gusan-dong-jeonse-dong-gap-2026.html",
@@ -458,10 +458,62 @@
    }
   },
   {
+   "id": "jeonse:51150:2026-11-21",
+   "kind": "post_change",
+   "entity": "51150",
+   "days_since": 21,
+   "post": {
+    "title": "강릉시 아파트 전세 89.9%, 내곡동 147.1%와 단지 숫자의 간격",
+    "url": "https://jeonse-ondogye.blogspot.com/2026/11/gangneung-si-jeonse-complex-ratio-2026.html",
+    "file": "2026-11-21-51150-region.md",
+    "keyword": "강릉시 아파트 전세",
+    "type": "region",
+    "published_at": "2026-11-21"
+   },
+   "metrics": {
+    "ratio84": {
+     "label": "84㎡ 전세가율",
+     "unit": "%",
+     "from": 89.9,
+     "from_date": "2026-11-19",
+     "to": 90.9,
+     "to_date": "2026-12-05",
+     "diff": 1.0,
+     "abs_diff": 1.0,
+     "pct": 1.1,
+     "baseline_after_post": false
+    },
+    "jeonse_median84": {
+     "label": "84㎡ 전세 중앙값",
+     "unit": "만 원",
+     "from": 26150.0,
+     "from_date": "2026-11-19",
+     "to": 26000.0,
+     "to_date": "2026-12-05",
+     "diff": -150.0,
+     "abs_diff": 150.0,
+     "pct": -0.6,
+     "baseline_after_post": false
+    },
+    "sale_median84": {
+     "label": "84㎡ 매매 중앙값",
+     "unit": "만 원",
+     "from": 29100.0,
+     "from_date": "2026-11-19",
+     "to": 28600.0,
+     "to_date": "2026-12-05",
+     "diff": -500.0,
+     "abs_diff": 500.0,
+     "pct": -1.7,
+     "baseline_after_post": false
+    }
+   }
+  },
+  {
    "id": "jeonse:27260:2026-11-06",
    "kind": "post_change",
    "entity": "27260",
-   "days_since": 35,
+   "days_since": 36,
    "post": {
     "title": "수성구 아파트 전세, 보증금 비슷한 만촌동·범어동 전세가율 38.6%p 차",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/daegu-suseong-gu-jeonse-beomeo-manchon.html",
@@ -501,7 +553,7 @@
    "id": "jeonse:28290:2026-11-05",
    "kind": "post_change",
    "entity": "28290",
-   "days_since": 36,
+   "days_since": 37,
    "post": {
     "title": "검단구 아파트 전세, 마전동 81.4%와 원당동 55.9%로 갈린 동네 차이",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/incheon-geomdan-gu-jeonse-dong-gap-2026.html",
@@ -541,7 +593,7 @@
    "id": "jeonse:41570:2026-10-24",
    "kind": "post_change",
    "entity": "41570",
-   "days_since": 48,
+   "days_since": 49,
    "post": {
     "title": "장기동 아파트 전세 3억 2,000만 원, 김포시 전세가율 70.8%와 같은 동",
     "url": "https://jeonse-ondogye.blogspot.com/2026/10/gimpo-janggi-dong-jeonse-ratio-2026-10.html",
@@ -581,7 +633,7 @@
    "id": "jeonse:41220:2026-10-23",
    "kind": "post_change",
    "entity": "41220",
-   "days_since": 49,
+   "days_since": 50,
    "post": {
     "title": "평택 고덕동 아파트 전세 3억 원, 전세가율 53.0%로 비전동·장당동과 갈려",
     "url": "https://jeonse-ondogye.blogspot.com/2026/10/pyeongtaek-godeok-dong-jeonse-gap-2026.html",
@@ -621,7 +673,7 @@
    "id": "jeonse:36110:2026-10-17",
    "kind": "post_change",
    "entity": "36110",
-   "days_since": 55,
+   "days_since": 56,
    "post": {
     "title": "세종시 아파트 전세 2억 6,675만 원, 전세가율 44.5%",
     "url": "https://jeonse-ondogye.blogspot.com/2026/10/sejong-si-jeonse-ratio-2026-10.html",
@@ -661,7 +713,7 @@
    "id": "jeonse:41281:2026-11-09",
    "kind": "post_change",
    "entity": "41281",
-   "days_since": 32,
+   "days_since": 33,
    "post": {
     "title": "덕양구 아파트 전세, 고양동 87.7%·덕은동 53.0%로 갈린 동네",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/goyang-deogyang-gu-jeonse-dong-gap-2026.html",
@@ -713,7 +765,7 @@
    "id": "jeonse:44200:2026-11-13",
    "kind": "post_change",
    "entity": "44200",
-   "days_since": 28,
+   "days_since": 29,
    "post": {
     "title": "아산시 아파트 전세 10월 3억 1,500만 원(10월 31일 계산)",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/asan-si-jeonse-flow-2026-11.html",
@@ -753,7 +805,7 @@
    "id": "jeonse:11500:2026-11-01",
    "kind": "post_change",
    "entity": "11500",
-   "days_since": 40,
+   "days_since": 41,
    "post": {
     "title": "마곡동 아파트 전세 5억 7,096만 원, 강서구 8월 중앙값은 2억대",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/seoul-gangseo-gu-magok-dong-jeonse-flow.html",
@@ -805,7 +857,7 @@
    "id": "jeonse:27710:2026-11-04",
    "kind": "post_change",
    "entity": "27710",
-   "days_since": 37,
+   "days_since": 38,
    "post": {
     "title": "달성군 아파트 전세 2억 1,000만 원, 유가읍 봉리 단지는 80% 안팎",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/daegu-dalseong-gun-jeonse-complex-ratio.html",
@@ -845,7 +897,7 @@
    "id": "jeonse:11590:2026-11-14",
    "kind": "post_change",
    "entity": "11590",
-   "days_since": 27,
+   "days_since": 28,
    "post": {
     "title": "동작구 아파트 전세 7억 5,000만 원, 흑석동 전세가율 39.6%",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/seoul-dongjak-gu-jeonse-heukseok-dong.html",
@@ -885,7 +937,7 @@
    "id": "jeonse:48170:2026-11-03",
    "kind": "post_change",
    "entity": "48170",
-   "days_since": 38,
+   "days_since": 39,
    "post": {
     "title": "진주시 아파트 전세 3개월 8.9% 상승, 전세가율 94.0%의 월별 속사정",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/jinju-si-jeonse-flow-2026-11.html",
@@ -937,7 +989,7 @@
    "id": "jeonse:41591:2026-10-30",
    "kind": "post_change",
    "entity": "41591",
-   "days_since": 42,
+   "days_since": 43,
    "post": {
     "title": "만세구 아파트 전세 2,465건 중 1,279건이 하길리, 전세가율 53.5%",
     "url": "https://jeonse-ondogye.blogspot.com/2026/10/hwaseong-manse-gu-jeonse-hagil-ri-2026.html",
@@ -977,7 +1029,7 @@
    "id": "jeonse:28185:2026-10-21",
    "kind": "post_change",
    "entity": "28185",
-   "days_since": 51,
+   "days_since": 52,
    "post": {
     "title": "연수구 아파트 전세 3억 9,375만 원, 3.6% 올라도 전세가율 58.3%",
     "url": "https://jeonse-ondogye.blogspot.com/2026/10/yeonsu-gu-jeonse-flow-2026-10.html",
@@ -1029,7 +1081,7 @@
    "id": "jeonse:43113:2026-11-12",
    "kind": "post_change",
    "entity": "43113",
-   "days_since": 29,
+   "days_since": 30,
    "post": {
     "title": "흥덕구 아파트 전세 석 달 30.4%(10월 31일 계산)와 봉산리 1,056건",
     "url": "https://jeonse-ondogye.blogspot.com/2026/11/cheongju-heungdeok-gu-jeonse-flow-2026.html",
