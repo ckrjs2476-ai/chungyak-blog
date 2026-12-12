@@ -1,115 +1,5 @@
 [
  {
-  "name": "js-chungnam-jeonse-ratio-ranking-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "compare",
-   "title": "충남 아파트 전세가율은 시군구마다 어떻게 다릅니까?",
-   "answer": "11곳 중 10곳이 178곳 평균 72.3% 위이고, 계룡시만 그 아래입니다",
-   "compare": {
-    "head": [
-     "시군구",
-     "84㎡ 전세가율",
-     "순위(178곳)"
-    ],
-    "rows": [
-     [
-      "홍성군",
-      "93.0%",
-      "20위"
-     ],
-     [
-      "당진시",
-      "74.8%",
-      "72위"
-     ],
-     [
-      "계룡시",
-      "70.4%",
-      "91위"
-     ]
-    ]
-   },
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-06"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 26962,
-  "at": "2026-12-04 22:49"
- },
- {
-  "name": "js-jeonju-wansan-gu-jeonse-ratio-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "전주 완산구 아파트 전세가율은 몇 %입니까?",
-   "answer": "84㎡ 보증금 3억 5,000만 원이 매매보다 높아 102.1%입니다",
-   "points": [
-    {
-     "label": "84㎡ 매매 가운데값",
-     "value": "3억 4,275만 원"
-    },
-    {
-     "label": "순위표 178곳 기준",
-     "value": "12위"
-    },
-    {
-     "label": "덕진구 전세가율",
-     "value": "82.5% (44위)"
-    },
-    {
-     "label": "단지 전세가율 맨 위",
-     "value": "92.9%"
-    }
-   ],
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-07"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 29408,
-  "at": "2026-12-04 22:49"
- },
- {
-  "name": "gw-arte-xi-anyang-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "아르테자이 관리비는 한 달에 얼마인가요?",
-   "answer": "2026년 8월 세대 평균 25만 4,463원이었어요",
-   "points": [
-    {
-     "label": "㎡당 합계",
-     "value": "2,908원 (38곳 중 8위)"
-    },
-    {
-     "label": "만안구 합계 중앙값",
-     "value": "2,507원"
-    },
-    {
-     "label": "공용관리비",
-     "value": "㎡당 1,245원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-29"
-  },
-  "size": [
-   760,
-   375
-  ],
-  "bytes": 25962,
-  "at": "2026-12-04 22:49"
- },
- {
   "name": "gw-misa-gangbyeon-riche-nhf-management-fee-2026-08-card",
   "ok": true,
   "card": {
@@ -5422,5 +5312,78 @@
   "bytes": 138318,
   "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
   "at": "2026-12-12 14:17"
+ },
+ {
+  "name": "dr-drone-license-total-period-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론 자격증 취득 기간은 종마다 얼마나 달라요?",
+   "answer": "교육원 최소 교육은 1종 60시간, 2종 40시간, 3종 32시간이에요",
+   "compare": {
+    "head": [
+     "종류",
+     "교육원 최소 시간",
+     "개인 응시 비행시간"
+    ],
+    "rows": [
+     [
+      "1종",
+      "60시간",
+      "20시간"
+     ],
+     [
+      "2종",
+      "40시간",
+      "10시간"
+     ],
+     [
+      "3종",
+      "32시간",
+      "6시간"
+     ],
+     [
+      "4종",
+      "온라인 교육",
+      "비행시간 없음"
+     ]
+    ]
+   },
+   "source": "국토교통부 고시 제2025-185호 별표2, 한국교통안전공단 응시자격안내",
+   "date": "2026년 12월 12일 기준"
+  },
+  "size": [
+   760,
+   496
+  ],
+  "bytes": 30860,
+  "at": "2026-12-12 14:20"
+ },
+ {
+  "name": "dr-kotsa-written-1413",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   4072
+  ],
+  "bytes": 189084,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-12 14:20"
+ },
+ {
+  "name": "dr-kotsa-issue-1413",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격증 발급",
+  "size": [
+   760,
+   1079
+  ],
+  "bytes": 57488,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=102",
+  "at": "2026-12-12 14:20"
  }
 ]
