@@ -1,10 +1,342 @@
 {
  "lawd": "44133",
  "name": "충청남도 천안시 서북구",
- "updated": "2026-11-28",
- "empty": true,
- "rank": null,
- "rank_of": 134,
- "avg_ratio84_all": 68.7,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-12",
+ "months": 12,
+ "jeonse_count": 3573,
+ "wolse_count": 6312,
+ "wolse_share_pct": 63.9,
+ "renew_share_pct": 26.6,
+ "jeonse_n84": 1160,
+ "jeonse_median84": 28000,
+ "sale_n84": 1801,
+ "sale_median84": 31500,
+ "ratio84": 88.9,
+ "jeonse_recent3_median84": 30000,
+ "jeonse_prev3_median84": 28000,
+ "jeonse_change_pct": 7.1,
+ "apts_with_both": 93,
+ "apts_ratio_80_plus": 52,
+ "apts_ratio_70_plus": 77,
+ "umd": {
+  "두정동": {
+   "jeonse_n": 239,
+   "jeonse_median84": 25000,
+   "sale_n": 477,
+   "sale_median84": 27000,
+   "ratio": 92.6
+  },
+  "백석동": {
+   "jeonse_n": 168,
+   "jeonse_median84": 26000,
+   "sale_n": 304,
+   "sale_median84": 29700,
+   "ratio": 87.5
+  },
+  "부대동": {
+   "jeonse_n": 41,
+   "jeonse_median84": 28000,
+   "sale_n": 56,
+   "sale_median84": 37052,
+   "ratio": 75.6
+  },
+  "불당동": {
+   "jeonse_n": 288,
+   "jeonse_median84": 35700,
+   "sale_n": 309,
+   "sale_median84": 53000,
+   "ratio": 67.4
+  },
+  "성거읍 신월리": {
+   "jeonse_n": 25,
+   "jeonse_median84": 18500,
+   "sale_n": 35,
+   "sale_median84": 20000,
+   "ratio": 92.5
+  },
+  "성성동": {
+   "jeonse_n": 151,
+   "jeonse_median84": 35000,
+   "sale_n": 220,
+   "sale_median84": 48000,
+   "ratio": 72.9
+  },
+  "성정동": {
+   "jeonse_n": 21,
+   "jeonse_median84": 23000,
+   "sale_n": 27,
+   "sale_median84": 15500,
+   "ratio": 148.4
+  },
+  "성환읍 매주리": {
+   "jeonse_n": 10,
+   "jeonse_median84": 15000,
+   "sale_n": 31,
+   "sale_median84": 18500,
+   "ratio": 81.1
+  },
+  "쌍용동": {
+   "jeonse_n": 97,
+   "jeonse_median84": 16800,
+   "sale_n": 206,
+   "sale_median84": 19550,
+   "ratio": 85.9
+  },
+  "와촌동": {
+   "jeonse_n": 67,
+   "jeonse_median84": 27000,
+   "sale_n": 52,
+   "sale_median84": 37650,
+   "ratio": 71.7
+  },
+  "차암동": {
+   "jeonse_n": 48,
+   "jeonse_median84": 22000,
+   "sale_n": 46,
+   "sale_median84": 25350,
+   "ratio": 86.8
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "백석동",
+   "apt": "현대",
+   "built": 1992,
+   "jeonse_n": 12,
+   "jeonse_median84": 13200,
+   "sale_n": 12,
+   "sale_median84": 12650,
+   "ratio": 104.3
+  },
+  {
+   "umd": "쌍용동",
+   "apt": "월봉일성5",
+   "built": 1999,
+   "jeonse_n": 2,
+   "jeonse_median84": 19500,
+   "sale_n": 6,
+   "sale_median84": 19250,
+   "ratio": 101.3
+  },
+  {
+   "umd": "쌍용동",
+   "apt": "쌍용마을뜨란채,주공아파트",
+   "built": 1999,
+   "jeonse_n": 10,
+   "jeonse_median84": 19900,
+   "sale_n": 12,
+   "sale_median84": 19800,
+   "ratio": 100.5
+  },
+  {
+   "umd": "쌍용동",
+   "apt": "현대6차2단지",
+   "built": 2004,
+   "jeonse_n": 5,
+   "jeonse_median84": 22000,
+   "sale_n": 2,
+   "sale_median84": 22700,
+   "ratio": 96.9
+  },
+  {
+   "umd": "두정동",
+   "apt": "우성",
+   "built": 1996,
+   "jeonse_n": 10,
+   "jeonse_median84": 15000,
+   "sale_n": 11,
+   "sale_median84": 15500,
+   "ratio": 96.8
+  },
+  {
+   "umd": "두정동",
+   "apt": "대우그린",
+   "built": 1996,
+   "jeonse_n": 8,
+   "jeonse_median84": 19100,
+   "sale_n": 19,
+   "sale_median84": 20000,
+   "ratio": 95.5
+  },
+  {
+   "umd": "백석동",
+   "apt": "브라운스톤",
+   "built": 2006,
+   "jeonse_n": 7,
+   "jeonse_median84": 20000,
+   "sale_n": 20,
+   "sale_median84": 21000,
+   "ratio": 95.2
+  },
+  {
+   "umd": "쌍용동",
+   "apt": "일성3차(능수)",
+   "built": 1994,
+   "jeonse_n": 12,
+   "jeonse_median84": 16250,
+   "sale_n": 8,
+   "sale_median84": 17150,
+   "ratio": 94.8
+  },
+  {
+   "umd": "두정동",
+   "apt": "부경파크빌",
+   "built": 2003,
+   "jeonse_n": 17,
+   "jeonse_median84": 18600,
+   "sale_n": 19,
+   "sale_median84": 19800,
+   "ratio": 93.9
+  },
+  {
+   "umd": "백석동",
+   "apt": "그린빌1차",
+   "built": 2002,
+   "jeonse_n": 10,
+   "jeonse_median84": 20000,
+   "sale_n": 22,
+   "sale_median84": 21300,
+   "ratio": 93.9
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "성성동",
+   "apt": "천안성성비스타동원",
+   "built": 2024,
+   "jeonse_n": 39,
+   "jeonse_median84": 33600,
+   "sale_n": 6,
+   "sale_median84": 55625,
+   "ratio": 60.4
+  },
+  {
+   "umd": "불당동",
+   "apt": "천안불당지웰더샵",
+   "built": 2016,
+   "jeonse_n": 18,
+   "jeonse_median84": 54600,
+   "sale_n": 26,
+   "sale_median84": 88250,
+   "ratio": 61.9
+  },
+  {
+   "umd": "불당동",
+   "apt": "천안불당호반써밋플레이스",
+   "built": 2017,
+   "jeonse_n": 15,
+   "jeonse_median84": 50000,
+   "sale_n": 16,
+   "sale_median84": 79650,
+   "ratio": 62.8
+  },
+  {
+   "umd": "부대동",
+   "apt": "천안부성한라비발디",
+   "built": 2024,
+   "jeonse_n": 14,
+   "jeonse_median84": 29250,
+   "sale_n": 6,
+   "sale_median84": 44950,
+   "ratio": 65.1
+  },
+  {
+   "umd": "불당동",
+   "apt": "천안불당린스트라우스1단지",
+   "built": 2017,
+   "jeonse_n": 12,
+   "jeonse_median84": 46000,
+   "sale_n": 11,
+   "sale_median84": 70400,
+   "ratio": 65.3
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 446,
+   "n84": 161,
+   "jeonse_median84": 28000
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 357,
+   "n84": 126,
+   "jeonse_median84": 27150
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 379,
+   "n84": 106,
+   "jeonse_median84": 25950
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 300,
+   "n84": 102,
+   "jeonse_median84": 28000
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 325,
+   "n84": 103,
+   "jeonse_median84": 28500
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 298,
+   "n84": 81,
+   "jeonse_median84": 30000
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 275,
+   "n84": 91,
+   "jeonse_median84": 27000
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 274,
+   "n84": 91,
+   "jeonse_median84": 27300
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 274,
+   "n84": 87,
+   "jeonse_median84": 26000
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 308,
+   "n84": 99,
+   "jeonse_median84": 31500
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 257,
+   "n84": 87,
+   "jeonse_median84": 30000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 80,
+   "n84": 26,
+   "jeonse_median84": 29500
+  }
+ ],
+ "rank": 16,
+ "rank_of": 152,
+ "avg_ratio84_all": 70.4,
+ "ratio_vs_avg_pp": 18.5,
+ "umd_ratio_high": {
+  "name": "성정동",
+  "ratio": 148.4
+ },
+ "umd_ratio_low": {
+  "name": "불당동",
+  "ratio": 67.4
+ },
+ "umd_spread_pp": 81.0,
+ "gap84": 3500
 }

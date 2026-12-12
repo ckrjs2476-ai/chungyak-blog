@@ -1,10 +1,321 @@
 {
  "lawd": "31140",
  "name": "울산광역시 남구",
- "updated": "2026-11-28",
- "empty": true,
- "rank": null,
- "rank_of": 134,
- "avg_ratio84_all": 68.7,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-12",
+ "months": 12,
+ "jeonse_count": 1863,
+ "wolse_count": 1605,
+ "wolse_share_pct": 46.3,
+ "renew_share_pct": 23.5,
+ "jeonse_n84": 812,
+ "jeonse_median84": 42000,
+ "sale_n84": 1558,
+ "sale_median84": 48500,
+ "ratio84": 86.6,
+ "jeonse_recent3_median84": 43500,
+ "jeonse_prev3_median84": 41000,
+ "jeonse_change_pct": 6.1,
+ "apts_with_both": 80,
+ "apts_ratio_80_plus": 21,
+ "apts_ratio_70_plus": 41,
+ "umd": {
+  "달동": {
+   "jeonse_n": 53,
+   "jeonse_median84": 29000,
+   "sale_n": 122,
+   "sale_median84": 37800,
+   "ratio": 76.7
+  },
+  "두왕동": {
+   "jeonse_n": 22,
+   "jeonse_median84": 38500,
+   "sale_n": 47,
+   "sale_median84": 49500,
+   "ratio": 77.8
+  },
+  "무거동": {
+   "jeonse_n": 84,
+   "jeonse_median84": 36875,
+   "sale_n": 153,
+   "sale_median84": 34500,
+   "ratio": 106.9
+  },
+  "삼산동": {
+   "jeonse_n": 47,
+   "jeonse_median84": 28000,
+   "sale_n": 153,
+   "sale_median84": 41000,
+   "ratio": 68.3
+  },
+  "선암동": {
+   "jeonse_n": 10,
+   "jeonse_median84": 22000,
+   "sale_n": 40,
+   "sale_median84": 24150,
+   "ratio": 91.1
+  },
+  "신정동": {
+   "jeonse_n": 326,
+   "jeonse_median84": 51000,
+   "sale_n": 462,
+   "sale_median84": 56500,
+   "ratio": 90.3
+  },
+  "야음동": {
+   "jeonse_n": 157,
+   "jeonse_median84": 45150,
+   "sale_n": 439,
+   "sale_median84": 70000,
+   "ratio": 64.5
+  },
+  "옥동": {
+   "jeonse_n": 112,
+   "jeonse_median84": 28425,
+   "sale_n": 138,
+   "sale_median84": 42000,
+   "ratio": 67.7
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "옥동",
+   "apt": "옥동현대아파트1단지",
+   "built": 1997,
+   "jeonse_n": 4,
+   "jeonse_median84": 29000,
+   "sale_n": 5,
+   "sale_median84": 30300,
+   "ratio": 95.7
+  },
+  {
+   "umd": "신정동",
+   "apt": "양우내안애팰리스",
+   "built": 2016,
+   "jeonse_n": 7,
+   "jeonse_median84": 32000,
+   "sale_n": 11,
+   "sale_median84": 34000,
+   "ratio": 94.1
+  },
+  {
+   "umd": "삼산동",
+   "apt": "우성",
+   "built": 1991,
+   "jeonse_n": 6,
+   "jeonse_median84": 28700,
+   "sale_n": 9,
+   "sale_median84": 32000,
+   "ratio": 89.7
+  },
+  {
+   "umd": "무거동",
+   "apt": "삼익",
+   "built": 1996,
+   "jeonse_n": 2,
+   "jeonse_median84": 22000,
+   "sale_n": 3,
+   "sale_median84": 25300,
+   "ratio": 87.0
+  },
+  {
+   "umd": "무거동",
+   "apt": "무거현대",
+   "built": 1995,
+   "jeonse_n": 4,
+   "jeonse_median84": 19250,
+   "sale_n": 8,
+   "sale_median84": 22500,
+   "ratio": 85.6
+  },
+  {
+   "umd": "옥동",
+   "apt": "고려청구",
+   "built": 1991,
+   "jeonse_n": 4,
+   "jeonse_median84": 20500,
+   "sale_n": 6,
+   "sale_median84": 24000,
+   "ratio": 85.4
+  },
+  {
+   "umd": "달동",
+   "apt": "현대하이얏트",
+   "built": 1994,
+   "jeonse_n": 2,
+   "jeonse_median84": 28500,
+   "sale_n": 2,
+   "sale_median84": 33500,
+   "ratio": 85.1
+  },
+  {
+   "umd": "신정동",
+   "apt": "신정현대홈타운3",
+   "built": 2001,
+   "jeonse_n": 3,
+   "jeonse_median84": 37500,
+   "sale_n": 26,
+   "sale_median84": 44150,
+   "ratio": 84.9
+  },
+  {
+   "umd": "달동",
+   "apt": "삼산선경",
+   "built": 1991,
+   "jeonse_n": 7,
+   "jeonse_median84": 28000,
+   "sale_n": 23,
+   "sale_median84": 33000,
+   "ratio": 84.8
+  },
+  {
+   "umd": "무거동",
+   "apt": "협성현대",
+   "built": 1989,
+   "jeonse_n": 2,
+   "jeonse_median84": 14750,
+   "sale_n": 7,
+   "sale_median84": 17500,
+   "ratio": 84.3
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "삼산동",
+   "apt": "삼산현대",
+   "built": 1990,
+   "jeonse_n": 12,
+   "jeonse_median84": 23750,
+   "sale_n": 12,
+   "sale_median84": 48150,
+   "ratio": 49.3
+  },
+  {
+   "umd": "신정동",
+   "apt": "청오하이빌",
+   "built": 2004,
+   "jeonse_n": 2,
+   "jeonse_median84": 30000,
+   "sale_n": 3,
+   "sale_median84": 59900,
+   "ratio": 50.1
+  },
+  {
+   "umd": "신정동",
+   "apt": "문수로2차IPARK1단지",
+   "built": 2013,
+   "jeonse_n": 18,
+   "jeonse_median84": 58000,
+   "sale_n": 12,
+   "sale_median84": 111500,
+   "ratio": 52.0
+  },
+  {
+   "umd": "신정동",
+   "apt": "문수로아르티스",
+   "built": 2024,
+   "jeonse_n": 8,
+   "jeonse_median84": 70500,
+   "sale_n": 6,
+   "sale_median84": 135000,
+   "ratio": 52.2
+  },
+  {
+   "umd": "신정동",
+   "apt": "문수로2차IPARK2단지",
+   "built": 2013,
+   "jeonse_n": 14,
+   "jeonse_median84": 56375,
+   "sale_n": 12,
+   "sale_median84": 107250,
+   "ratio": 52.6
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 221,
+   "n84": 101,
+   "jeonse_median84": 47000
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 217,
+   "n84": 90,
+   "jeonse_median84": 40000
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 200,
+   "n84": 77,
+   "jeonse_median84": 39000
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 150,
+   "n84": 65,
+   "jeonse_median84": 39000
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 173,
+   "n84": 80,
+   "jeonse_median84": 38250
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 172,
+   "n84": 68,
+   "jeonse_median84": 39250
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 150,
+   "n84": 76,
+   "jeonse_median84": 44000
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 119,
+   "n84": 55,
+   "jeonse_median84": 40000
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 118,
+   "n84": 54,
+   "jeonse_median84": 41500
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 187,
+   "n84": 81,
+   "jeonse_median84": 40400
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 119,
+   "n84": 51,
+   "jeonse_median84": 46000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 37,
+   "n84": 14,
+   "jeonse_median84": 49500
+  }
+ ],
+ "rank": 21,
+ "rank_of": 152,
+ "avg_ratio84_all": 70.4,
+ "ratio_vs_avg_pp": 16.2,
+ "umd_ratio_high": {
+  "name": "무거동",
+  "ratio": 106.9
+ },
+ "umd_ratio_low": {
+  "name": "야음동",
+  "ratio": 64.5
+ },
+ "umd_spread_pp": 42.4,
+ "gap84": 6500
 }

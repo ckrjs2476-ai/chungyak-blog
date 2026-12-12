@@ -1,10 +1,426 @@
 {
  "lawd": "44200",
  "name": "충청남도 아산시",
- "updated": "2026-11-28",
- "empty": true,
- "rank": null,
- "rank_of": 134,
- "avg_ratio84_all": 68.7,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-12",
+ "months": 12,
+ "jeonse_count": 3763,
+ "wolse_count": 7279,
+ "wolse_share_pct": 65.9,
+ "renew_share_pct": 23.1,
+ "jeonse_n84": 1320,
+ "jeonse_median84": 25000,
+ "sale_n84": 1593,
+ "sale_median84": 28500,
+ "ratio84": 87.7,
+ "jeonse_recent3_median84": 27000,
+ "jeonse_prev3_median84": 25000,
+ "jeonse_change_pct": 8.0,
+ "apts_with_both": 81,
+ "apts_ratio_80_plus": 39,
+ "apts_ratio_70_plus": 69,
+ "umd": {
+  "권곡동": {
+   "jeonse_n": 86,
+   "jeonse_median84": 21000,
+   "sale_n": 52,
+   "sale_median84": 20700,
+   "ratio": 101.4
+  },
+  "둔포면 석곡리": {
+   "jeonse_n": 40,
+   "jeonse_median84": 24000,
+   "sale_n": 48,
+   "sale_median84": 32500,
+   "ratio": 73.8
+  },
+  "모종동": {
+   "jeonse_n": 161,
+   "jeonse_median84": 24000,
+   "sale_n": 167,
+   "sale_median84": 30700,
+   "ratio": 78.2
+  },
+  "방축동": {
+   "jeonse_n": 11,
+   "jeonse_median84": 10000,
+   "sale_n": 25,
+   "sale_median84": 12350,
+   "ratio": 81.0
+  },
+  "배방읍 갈매리": {
+   "jeonse_n": 40,
+   "jeonse_median84": 18000,
+   "sale_n": 60,
+   "sale_median84": 20100,
+   "ratio": 89.6
+  },
+  "배방읍 공수리": {
+   "jeonse_n": 96,
+   "jeonse_median84": 19000,
+   "sale_n": 117,
+   "sale_median84": 22500,
+   "ratio": 84.4
+  },
+  "배방읍 북수리": {
+   "jeonse_n": 77,
+   "jeonse_median84": 19000,
+   "sale_n": 95,
+   "sale_median84": 21000,
+   "ratio": 90.5
+  },
+  "배방읍 세교리": {
+   "jeonse_n": 71,
+   "jeonse_median84": 35000,
+   "sale_n": 32,
+   "sale_median84": 49850,
+   "ratio": 70.2
+  },
+  "배방읍 장재리": {
+   "jeonse_n": 89,
+   "jeonse_median84": 25000,
+   "sale_n": 90,
+   "sale_median84": 30000,
+   "ratio": 83.3
+  },
+  "신인동": {
+   "jeonse_n": 6,
+   "jeonse_median84": 12970,
+   "sale_n": 42,
+   "sale_median84": 13095,
+   "ratio": 99.0
+  },
+  "신창면 남성리": {
+   "jeonse_n": 23,
+   "jeonse_median84": 14700,
+   "sale_n": 49,
+   "sale_median84": 15900,
+   "ratio": 92.5
+  },
+  "신창면 행목리": {
+   "jeonse_n": 5,
+   "jeonse_median84": 13000,
+   "sale_n": 25,
+   "sale_median84": 9300,
+   "ratio": 139.8
+  },
+  "실옥동": {
+   "jeonse_n": 5,
+   "jeonse_median84": 12000,
+   "sale_n": 34,
+   "sale_median84": 17000,
+   "ratio": 70.6
+  },
+  "온천동": {
+   "jeonse_n": 10,
+   "jeonse_median84": 18000,
+   "sale_n": 43,
+   "sale_median84": 23000,
+   "ratio": 78.3
+  },
+  "용화동": {
+   "jeonse_n": 97,
+   "jeonse_median84": 23000,
+   "sale_n": 125,
+   "sale_median84": 24500,
+   "ratio": 93.9
+  },
+  "음봉면 덕지리": {
+   "jeonse_n": 9,
+   "jeonse_median84": 15000,
+   "sale_n": 21,
+   "sale_median84": 18000,
+   "ratio": 83.3
+  },
+  "음봉면 동암리": {
+   "jeonse_n": 19,
+   "jeonse_median84": 18900,
+   "sale_n": 26,
+   "sale_median84": 22000,
+   "ratio": 85.9
+  },
+  "음봉면 산동리": {
+   "jeonse_n": 49,
+   "jeonse_median84": 25000,
+   "sale_n": 16,
+   "sale_median84": 36100,
+   "ratio": 69.3
+  },
+  "음봉면 월랑리": {
+   "jeonse_n": 14,
+   "jeonse_median84": 18500,
+   "sale_n": 23,
+   "sale_median84": 23000,
+   "ratio": 80.4
+  },
+  "탕정면 갈산리": {
+   "jeonse_n": 108,
+   "jeonse_median84": 34000,
+   "sale_n": 90,
+   "sale_median84": 46500,
+   "ratio": 73.1
+  },
+  "탕정면 매곡리": {
+   "jeonse_n": 161,
+   "jeonse_median84": 44000,
+   "sale_n": 280,
+   "sale_median84": 65000,
+   "ratio": 67.7
+  },
+  "탕정면 명암리": {
+   "jeonse_n": 94,
+   "jeonse_median84": 33000,
+   "sale_n": 70,
+   "sale_median84": 39000,
+   "ratio": 84.6
+  },
+  "풍기동": {
+   "jeonse_n": 49,
+   "jeonse_median84": 19000,
+   "sale_n": 53,
+   "sale_median84": 23500,
+   "ratio": 80.9
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "신인동",
+   "apt": "아산엘크루",
+   "built": 2010,
+   "jeonse_n": 6,
+   "jeonse_median84": 12970,
+   "sale_n": 42,
+   "sale_median84": 13095,
+   "ratio": 99.0
+  },
+  {
+   "umd": "용화동",
+   "apt": "모아미래도",
+   "built": 2005,
+   "jeonse_n": 4,
+   "jeonse_median84": 16500,
+   "sale_n": 18,
+   "sale_median84": 17000,
+   "ratio": 97.1
+  },
+  {
+   "umd": "실옥동",
+   "apt": "벽산",
+   "built": 1996,
+   "jeonse_n": 3,
+   "jeonse_median84": 11500,
+   "sale_n": 11,
+   "sale_median84": 12000,
+   "ratio": 95.8
+  },
+  {
+   "umd": "배방읍 공수리",
+   "apt": "중앙하이츠오르젠2단지",
+   "built": 2006,
+   "jeonse_n": 13,
+   "jeonse_median84": 18000,
+   "sale_n": 9,
+   "sale_median84": 19000,
+   "ratio": 94.7
+  },
+  {
+   "umd": "신창면 행목리",
+   "apt": "아산대주",
+   "built": 1994,
+   "jeonse_n": 2,
+   "jeonse_median84": 8000,
+   "sale_n": 17,
+   "sale_median84": 8500,
+   "ratio": 94.1
+  },
+  {
+   "umd": "용화동",
+   "apt": "온천마을아파트",
+   "built": 1998,
+   "jeonse_n": 3,
+   "jeonse_median84": 14000,
+   "sale_n": 13,
+   "sale_median84": 15000,
+   "ratio": 93.3
+  },
+  {
+   "umd": "배방읍 공수리",
+   "apt": "한라비발디",
+   "built": 2006,
+   "jeonse_n": 17,
+   "jeonse_median84": 18000,
+   "sale_n": 17,
+   "sale_median84": 19900,
+   "ratio": 90.5
+  },
+  {
+   "umd": "배방읍 북수리",
+   "apt": "새솔마을중앙하이츠3차",
+   "built": 2008,
+   "jeonse_n": 19,
+   "jeonse_median84": 17850,
+   "sale_n": 14,
+   "sale_median84": 19775,
+   "ratio": 90.3
+  },
+  {
+   "umd": "배방읍 북수리",
+   "apt": "자이2차",
+   "built": 2007,
+   "jeonse_n": 14,
+   "jeonse_median84": 18250,
+   "sale_n": 26,
+   "sale_median84": 20200,
+   "ratio": 90.3
+  },
+  {
+   "umd": "방축동",
+   "apt": "현대",
+   "built": 1991,
+   "jeonse_n": 5,
+   "jeonse_median84": 8500,
+   "sale_n": 6,
+   "sale_median84": 9475,
+   "ratio": 89.7
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "모종동",
+   "apt": "힐스테이트모종블랑루체",
+   "built": 2026,
+   "jeonse_n": 66,
+   "jeonse_median84": 25000,
+   "sale_n": 9,
+   "sale_median84": 41792,
+   "ratio": 59.8
+  },
+  {
+   "umd": "신창면 남성리",
+   "apt": "아산삼부르네상스더힐",
+   "built": 2024,
+   "jeonse_n": 14,
+   "jeonse_median84": 17400,
+   "sale_n": 6,
+   "sale_median84": 28150,
+   "ratio": 61.8
+  },
+  {
+   "umd": "음봉면 산동리",
+   "apt": "아산한라비발디스마트밸리",
+   "built": 2023,
+   "jeonse_n": 21,
+   "jeonse_median84": 24150,
+   "sale_n": 7,
+   "sale_median84": 38500,
+   "ratio": 62.7
+  },
+  {
+   "umd": "모종동",
+   "apt": "힐스테이트모종네오루체",
+   "built": 2023,
+   "jeonse_n": 15,
+   "jeonse_median84": 27000,
+   "sale_n": 15,
+   "sale_median84": 42500,
+   "ratio": 63.5
+  },
+  {
+   "umd": "탕정면 매곡리",
+   "apt": "신영한들물빛도시지웰시티센트럴푸르지오2단지",
+   "built": 2022,
+   "jeonse_n": 39,
+   "jeonse_median84": 46000,
+   "sale_n": 44,
+   "sale_median84": 71500,
+   "ratio": 64.3
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 425,
+   "n84": 174,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 539,
+   "n84": 135,
+   "jeonse_median84": 24500
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 345,
+   "n84": 129,
+   "jeonse_median84": 24000
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 321,
+   "n84": 121,
+   "jeonse_median84": 24000
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 260,
+   "n84": 93,
+   "jeonse_median84": 24500
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 268,
+   "n84": 107,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 295,
+   "n84": 119,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 238,
+   "n84": 85,
+   "jeonse_median84": 26000
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 372,
+   "n84": 77,
+   "jeonse_median84": 28000
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 372,
+   "n84": 131,
+   "jeonse_median84": 31000
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 260,
+   "n84": 125,
+   "jeonse_median84": 24000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 68,
+   "n84": 24,
+   "jeonse_median84": 23000
+  }
+ ],
+ "rank": 17,
+ "rank_of": 152,
+ "avg_ratio84_all": 70.4,
+ "ratio_vs_avg_pp": 17.3,
+ "umd_ratio_high": {
+  "name": "권곡동",
+  "ratio": 101.4
+ },
+ "umd_ratio_low": {
+  "name": "탕정면 매곡리",
+  "ratio": 67.7
+ },
+ "umd_spread_pp": 33.7,
+ "gap84": 3500
 }

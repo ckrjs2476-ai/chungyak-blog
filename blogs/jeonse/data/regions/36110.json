@@ -1,10 +1,433 @@
 {
  "lawd": "36110",
  "name": "세종특별자치시",
- "updated": "2026-11-28",
- "empty": true,
- "rank": null,
- "rank_of": 134,
- "avg_ratio84_all": 68.7,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-12",
+ "months": 12,
+ "jeonse_count": 8097,
+ "wolse_count": 8217,
+ "wolse_share_pct": 50.4,
+ "renew_share_pct": 38.5,
+ "jeonse_n84": 3010,
+ "jeonse_median84": 27000,
+ "sale_n84": 1850,
+ "sale_median84": 60000,
+ "ratio84": 45.0,
+ "jeonse_recent3_median84": 28000,
+ "jeonse_prev3_median84": 26250,
+ "jeonse_change_pct": 6.7,
+ "apts_with_both": 132,
+ "apts_ratio_80_plus": 4,
+ "apts_ratio_70_plus": 5,
+ "umd": {
+  "고운동": {
+   "jeonse_n": 234,
+   "jeonse_median84": 24000,
+   "sale_n": 140,
+   "sale_median84": 45300,
+   "ratio": 53.0
+  },
+  "금남면 용포리": {
+   "jeonse_n": 8,
+   "jeonse_median84": 19500,
+   "sale_n": 4,
+   "sale_median84": 30200,
+   "ratio": 64.6
+  },
+  "나성동": {
+   "jeonse_n": 98,
+   "jeonse_median84": 38000,
+   "sale_n": 94,
+   "sale_median84": 93500,
+   "ratio": 40.6
+  },
+  "다정동": {
+   "jeonse_n": 233,
+   "jeonse_median84": 30000,
+   "sale_n": 176,
+   "sale_median84": 69350,
+   "ratio": 43.3
+  },
+  "대평동": {
+   "jeonse_n": 77,
+   "jeonse_median84": 27000,
+   "sale_n": 34,
+   "sale_median84": 61000,
+   "ratio": 44.3
+  },
+  "도담동": {
+   "jeonse_n": 307,
+   "jeonse_median84": 27000,
+   "sale_n": 150,
+   "sale_median84": 59200,
+   "ratio": 45.6
+  },
+  "반곡동": {
+   "jeonse_n": 105,
+   "jeonse_median84": 30000,
+   "sale_n": 64,
+   "sale_median84": 69000,
+   "ratio": 43.5
+  },
+  "보람동": {
+   "jeonse_n": 159,
+   "jeonse_median84": 30000,
+   "sale_n": 84,
+   "sale_median84": 67150,
+   "ratio": 44.7
+  },
+  "산울동": {
+   "jeonse_n": 90,
+   "jeonse_median84": 27150,
+   "sale_n": 39,
+   "sale_median84": 70000,
+   "ratio": 38.8
+  },
+  "새롬동": {
+   "jeonse_n": 231,
+   "jeonse_median84": 32000,
+   "sale_n": 144,
+   "sale_median84": 73250,
+   "ratio": 43.7
+  },
+  "소담동": {
+   "jeonse_n": 214,
+   "jeonse_median84": 29000,
+   "sale_n": 114,
+   "sale_median84": 63500,
+   "ratio": 45.7
+  },
+  "아름동": {
+   "jeonse_n": 325,
+   "jeonse_median84": 23100,
+   "sale_n": 176,
+   "sale_median84": 51025,
+   "ratio": 45.3
+  },
+  "어진동": {
+   "jeonse_n": 119,
+   "jeonse_median84": 30000,
+   "sale_n": 67,
+   "sale_median84": 76000,
+   "ratio": 39.5
+  },
+  "조치원읍 교리": {
+   "jeonse_n": 5,
+   "jeonse_median84": 12000,
+   "sale_n": 7,
+   "sale_median84": 17000,
+   "ratio": 70.6
+  },
+  "조치원읍 남리": {
+   "jeonse_n": 3,
+   "jeonse_median84": 16000,
+   "sale_n": 8,
+   "sale_median84": 17500,
+   "ratio": 91.4
+  },
+  "조치원읍 봉산리": {
+   "jeonse_n": 6,
+   "jeonse_median84": 20975,
+   "sale_n": 7,
+   "sale_median84": 39600,
+   "ratio": 53.0
+  },
+  "조치원읍 신안리": {
+   "jeonse_n": 10,
+   "jeonse_median84": 20000,
+   "sale_n": 11,
+   "sale_median84": 28500,
+   "ratio": 70.2
+  },
+  "조치원읍 신흥리": {
+   "jeonse_n": 26,
+   "jeonse_median84": 19500,
+   "sale_n": 33,
+   "sale_median84": 31000,
+   "ratio": 62.9
+  },
+  "조치원읍 죽림리": {
+   "jeonse_n": 77,
+   "jeonse_median84": 18000,
+   "sale_n": 67,
+   "sale_median84": 26000,
+   "ratio": 69.2
+  },
+  "조치원읍 침산리": {
+   "jeonse_n": 6,
+   "jeonse_median84": 14500,
+   "sale_n": 18,
+   "sale_median84": 21025,
+   "ratio": 69.0
+  },
+  "종촌동": {
+   "jeonse_n": 337,
+   "jeonse_median84": 25000,
+   "sale_n": 188,
+   "sale_median84": 54650,
+   "ratio": 45.7
+  },
+  "집현동": {
+   "jeonse_n": 85,
+   "jeonse_median84": 29000,
+   "sale_n": 64,
+   "sale_median84": 59000,
+   "ratio": 49.2
+  },
+  "한솔동": {
+   "jeonse_n": 181,
+   "jeonse_median84": 24000,
+   "sale_n": 108,
+   "sale_median84": 51175,
+   "ratio": 46.9
+  },
+  "해밀동": {
+   "jeonse_n": 74,
+   "jeonse_median84": 32000,
+   "sale_n": 50,
+   "sale_median84": 69250,
+   "ratio": 46.2
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "조치원읍 죽림리",
+   "apt": "삼정하이츠",
+   "built": 1991,
+   "jeonse_n": 2,
+   "jeonse_median84": 14000,
+   "sale_n": 2,
+   "sale_median84": 15150,
+   "ratio": 92.4
+  },
+  {
+   "umd": "조치원읍 남리",
+   "apt": "다원파크리안",
+   "built": 2003,
+   "jeonse_n": 3,
+   "jeonse_median84": 16000,
+   "sale_n": 8,
+   "sale_median84": 17500,
+   "ratio": 91.4
+  },
+  {
+   "umd": "조치원읍 죽림리",
+   "apt": "신동아",
+   "built": 1996,
+   "jeonse_n": 3,
+   "jeonse_median84": 13000,
+   "sale_n": 2,
+   "sale_median84": 15250,
+   "ratio": 85.2
+  },
+  {
+   "umd": "조치원읍 신흥리",
+   "apt": "신흥주공",
+   "built": 1999,
+   "jeonse_n": 5,
+   "jeonse_median84": 17000,
+   "sale_n": 8,
+   "sale_median84": 21200,
+   "ratio": 80.2
+  },
+  {
+   "umd": "조치원읍 신안리",
+   "apt": "세종e편한세상",
+   "built": 2013,
+   "jeonse_n": 10,
+   "jeonse_median84": 20000,
+   "sale_n": 11,
+   "sale_median84": 28500,
+   "ratio": 70.2
+  },
+  {
+   "umd": "조치원읍 죽림리",
+   "apt": "죽림우방유셀",
+   "built": 2008,
+   "jeonse_n": 3,
+   "jeonse_median84": 18000,
+   "sale_n": 11,
+   "sale_median84": 25750,
+   "ratio": 69.9
+  },
+  {
+   "umd": "조치원읍 침산리",
+   "apt": "욱일아파트",
+   "built": 1996,
+   "jeonse_n": 6,
+   "jeonse_median84": 14500,
+   "sale_n": 18,
+   "sale_median84": 21025,
+   "ratio": 69.0
+  },
+  {
+   "umd": "조치원읍 교리",
+   "apt": "현대",
+   "built": 1992,
+   "jeonse_n": 5,
+   "jeonse_median84": 12000,
+   "sale_n": 6,
+   "sale_median84": 17500,
+   "ratio": 68.6
+  },
+  {
+   "umd": "조치원읍 죽림리",
+   "apt": "조치원죽림자이",
+   "built": 2008,
+   "jeonse_n": 55,
+   "jeonse_median84": 18900,
+   "sale_n": 41,
+   "sale_median84": 27800,
+   "ratio": 68.0
+  },
+  {
+   "umd": "조치원읍 신흥리",
+   "apt": "신흥대우푸르지오",
+   "built": 2006,
+   "jeonse_n": 6,
+   "jeonse_median84": 20000,
+   "sale_n": 10,
+   "sale_median84": 30250,
+   "ratio": 66.1
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "나성동",
+   "apt": "나릿재마을3단지",
+   "built": 2021,
+   "jeonse_n": 25,
+   "jeonse_median84": 38000,
+   "sale_n": 25,
+   "sale_median84": 107000,
+   "ratio": 35.5
+  },
+  {
+   "umd": "산울동",
+   "apt": "세종리첸시아파밀리에H3블록(산울마을6단지)",
+   "built": 2024,
+   "jeonse_n": 35,
+   "jeonse_median84": 26250,
+   "sale_n": 9,
+   "sale_median84": 71500,
+   "ratio": 36.7
+  },
+  {
+   "umd": "나성동",
+   "apt": "나릿재마을2단지",
+   "built": 2021,
+   "jeonse_n": 23,
+   "jeonse_median84": 38000,
+   "sale_n": 17,
+   "sale_median84": 101000,
+   "ratio": 37.6
+  },
+  {
+   "umd": "새롬동",
+   "apt": "새뜸마을10단지(더샵힐스테이트)",
+   "built": 2017,
+   "jeonse_n": 20,
+   "jeonse_median84": 35500,
+   "sale_n": 11,
+   "sale_median84": 94000,
+   "ratio": 37.8
+  },
+  {
+   "umd": "보람동",
+   "apt": "호려울마을3단지",
+   "built": 2019,
+   "jeonse_n": 24,
+   "jeonse_median84": 30000,
+   "sale_n": 4,
+   "sale_median84": 79450,
+   "ratio": 37.8
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 947,
+   "n84": 355,
+   "jeonse_median84": 27000
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 729,
+   "n84": 259,
+   "jeonse_median84": 27000
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 780,
+   "n84": 267,
+   "jeonse_median84": 26350
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 643,
+   "n84": 208,
+   "jeonse_median84": 26000
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 616,
+   "n84": 243,
+   "jeonse_median84": 27000
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 697,
+   "n84": 246,
+   "jeonse_median84": 26000
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 619,
+   "n84": 245,
+   "jeonse_median84": 26500
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 643,
+   "n84": 248,
+   "jeonse_median84": 26250
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 623,
+   "n84": 232,
+   "jeonse_median84": 27150
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 841,
+   "n84": 330,
+   "jeonse_median84": 27300
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 757,
+   "n84": 286,
+   "jeonse_median84": 28325
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 202,
+   "n84": 91,
+   "jeonse_median84": 28000
+  }
+ ],
+ "rank": 142,
+ "rank_of": 152,
+ "avg_ratio84_all": 70.4,
+ "ratio_vs_avg_pp": -25.4,
+ "umd_ratio_high": {
+  "name": "조치원읍 신안리",
+  "ratio": 70.2
+ },
+ "umd_ratio_low": {
+  "name": "산울동",
+  "ratio": 38.8
+ },
+ "umd_spread_pp": 31.4,
+ "gap84": 33000
 }

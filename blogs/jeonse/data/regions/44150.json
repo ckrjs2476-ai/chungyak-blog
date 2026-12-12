@@ -1,10 +1,293 @@
 {
  "lawd": "44150",
  "name": "충청남도 공주시",
- "updated": "2026-11-28",
- "empty": true,
- "rank": null,
- "rank_of": 134,
- "avg_ratio84_all": 68.7,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-12",
+ "months": 12,
+ "jeonse_count": 222,
+ "wolse_count": 727,
+ "wolse_share_pct": 76.6,
+ "renew_share_pct": 8.1,
+ "jeonse_n84": 67,
+ "jeonse_median84": 21000,
+ "sale_n84": 184,
+ "sale_median84": 24200,
+ "ratio84": 86.8,
+ "jeonse_recent3_median84": 25000,
+ "jeonse_prev3_median84": 20000,
+ "jeonse_change_pct": 25.0,
+ "apts_with_both": 11,
+ "apts_ratio_80_plus": 3,
+ "apts_ratio_70_plus": 5,
+ "umd": {
+  "금흥동": {
+   "jeonse_n": 25,
+   "jeonse_median84": 26000,
+   "sale_n": 49,
+   "sale_median84": 36500,
+   "ratio": 71.2
+  },
+  "신관동": {
+   "jeonse_n": 24,
+   "jeonse_median84": 17000,
+   "sale_n": 86,
+   "sale_median84": 23050,
+   "ratio": 73.8
+  },
+  "월송동": {
+   "jeonse_n": 11,
+   "jeonse_median84": 33000,
+   "sale_n": 6,
+   "sale_median84": 47650,
+   "ratio": 69.3
+  },
+  "유구읍 석남리": {
+   "jeonse_n": 5,
+   "jeonse_median84": 12000,
+   "sale_n": 9,
+   "sale_median84": 21000,
+   "ratio": 57.1
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "소학동",
+   "apt": "아이젠아파트",
+   "built": 2019,
+   "jeonse_n": 2,
+   "jeonse_median84": 18500,
+   "sale_n": 3,
+   "sale_median84": 21000,
+   "ratio": 88.1
+  },
+  {
+   "umd": "신관동",
+   "apt": "새뜸현대3차",
+   "built": 1996,
+   "jeonse_n": 3,
+   "jeonse_median84": 16000,
+   "sale_n": 13,
+   "sale_median84": 18400,
+   "ratio": 87.0
+  },
+  {
+   "umd": "신관동",
+   "apt": "한빛",
+   "built": 1994,
+   "jeonse_n": 2,
+   "jeonse_median84": 16000,
+   "sale_n": 5,
+   "sale_median84": 19000,
+   "ratio": 84.2
+  },
+  {
+   "umd": "금흥동",
+   "apt": "공주신금우남퍼스트빌",
+   "built": 2010,
+   "jeonse_n": 7,
+   "jeonse_median84": 25000,
+   "sale_n": 8,
+   "sale_median84": 32500,
+   "ratio": 76.9
+  },
+  {
+   "umd": "신관동",
+   "apt": "대아아이투빌",
+   "built": 2002,
+   "jeonse_n": 13,
+   "jeonse_median84": 17000,
+   "sale_n": 24,
+   "sale_median84": 22500,
+   "ratio": 75.6
+  },
+  {
+   "umd": "금흥동",
+   "apt": "공주월송흥화하브",
+   "built": 2018,
+   "jeonse_n": 8,
+   "jeonse_median84": 27500,
+   "sale_n": 14,
+   "sale_median84": 39650,
+   "ratio": 69.4
+  },
+  {
+   "umd": "월송동",
+   "apt": "화성파크드림공주월송",
+   "built": 2023,
+   "jeonse_n": 4,
+   "jeonse_median84": 32500,
+   "sale_n": 4,
+   "sale_median84": 48350,
+   "ratio": 67.2
+  },
+  {
+   "umd": "금흥동",
+   "apt": "공주월송지평더웰",
+   "built": 2022,
+   "jeonse_n": 8,
+   "jeonse_median84": 28500,
+   "sale_n": 10,
+   "sale_median84": 43000,
+   "ratio": 66.3
+  },
+  {
+   "umd": "신관동",
+   "apt": "공주신관코아루센트럴파크",
+   "built": 2018,
+   "jeonse_n": 2,
+   "jeonse_median84": 22500,
+   "sale_n": 10,
+   "sale_median84": 38125,
+   "ratio": 59.0
+  },
+  {
+   "umd": "유구읍 석남리",
+   "apt": "유구CITY아파트",
+   "built": 2024,
+   "jeonse_n": 4,
+   "jeonse_median84": 12250,
+   "sale_n": 9,
+   "sale_median84": 21000,
+   "ratio": 58.3
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "금흥동",
+   "apt": "새뜸현대4",
+   "built": 1999,
+   "jeonse_n": 2,
+   "jeonse_median84": 10000,
+   "sale_n": 17,
+   "sale_median84": 25000,
+   "ratio": 40.0
+  },
+  {
+   "umd": "유구읍 석남리",
+   "apt": "유구CITY아파트",
+   "built": 2024,
+   "jeonse_n": 4,
+   "jeonse_median84": 12250,
+   "sale_n": 9,
+   "sale_median84": 21000,
+   "ratio": 58.3
+  },
+  {
+   "umd": "신관동",
+   "apt": "공주신관코아루센트럴파크",
+   "built": 2018,
+   "jeonse_n": 2,
+   "jeonse_median84": 22500,
+   "sale_n": 10,
+   "sale_median84": 38125,
+   "ratio": 59.0
+  },
+  {
+   "umd": "금흥동",
+   "apt": "공주월송지평더웰",
+   "built": 2022,
+   "jeonse_n": 8,
+   "jeonse_median84": 28500,
+   "sale_n": 10,
+   "sale_median84": 43000,
+   "ratio": 66.3
+  },
+  {
+   "umd": "월송동",
+   "apt": "화성파크드림공주월송",
+   "built": 2023,
+   "jeonse_n": 4,
+   "jeonse_median84": 32500,
+   "sale_n": 4,
+   "sale_median84": 48350,
+   "ratio": 67.2
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 32,
+   "n84": 9,
+   "jeonse_median84": 19000
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 33,
+   "n84": 5,
+   "jeonse_median84": 15000
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 22,
+   "n84": 6,
+   "jeonse_median84": 21000
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 12,
+   "n84": 4,
+   "jeonse_median84": 23000
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 11,
+   "n84": 1,
+   "jeonse_median84": 18000
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 11,
+   "n84": 3,
+   "jeonse_median84": 20000
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 7,
+   "n84": 3,
+   "jeonse_median84": 16000
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 11,
+   "n84": 5,
+   "jeonse_median84": 30000
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 24,
+   "n84": 7,
+   "jeonse_median84": 20000
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 25,
+   "n84": 11,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 32,
+   "n84": 12,
+   "jeonse_median84": 27750
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 2,
+   "n84": 1,
+   "jeonse_median84": 12500
+  }
+ ],
+ "rank": 20,
+ "rank_of": 152,
+ "avg_ratio84_all": 70.4,
+ "ratio_vs_avg_pp": 16.4,
+ "umd_ratio_high": {
+  "name": "신관동",
+  "ratio": 73.8
+ },
+ "umd_ratio_low": {
+  "name": "금흥동",
+  "ratio": 71.2
+ },
+ "umd_spread_pp": 2.6,
+ "gap84": 3200
 }
