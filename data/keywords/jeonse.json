@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 19:30",
+ "updated": "2026-12-13 00:22",
  "stage": 2,
  "band": [
   300,
@@ -396,18 +396,6 @@
    "comp": "낮음",
    "entity": "노원구",
    "entity_id": "11350",
-   "base_score": 20.0,
-   "growth": 1.1,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
-   "score": 22.0,
-   "used": false
-  },
-  {
-   "keyword": "은평구전세시세",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "은평구",
-   "entity_id": "11380",
    "base_score": 20.0,
    "growth": 1.1,
    "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
@@ -6425,6 +6413,18 @@
    "why": "",
    "score": 7.0,
    "used": false
+  },
+  {
+   "keyword": "은평구전세시세",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "은평구",
+   "entity_id": "11380",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
   },
   {
    "keyword": "성동구전세시세",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 19:30",
+ "updated": "2026-12-13 00:22",
  "stage": 2,
  "band": [
   300,
@@ -2604,18 +2604,6 @@
    "comp": "낮음",
    "entity": "면목 라온 프라이빗",
    "entity_id": "A10024703",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "신내우디안1단지관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "신내우디안1단지",
-   "entity_id": "A13113008",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -6665,6 +6653,18 @@
    "why": "",
    "score": 14.0,
    "used": false
+  },
+  {
+   "keyword": "신내우디안1단지관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "신내우디안1단지",
+   "entity_id": "A13113008",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
   },
   {
    "keyword": "종로구관리비",
