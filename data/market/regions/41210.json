@@ -2,15 +2,15 @@
  "lawd": "41210",
  "name": "경기도 광명시",
  "months": 12,
- "updated": "2026-12-11",
- "trade_count": 336,
+ "updated": "2026-12-12",
+ "trade_count": 343,
  "cancel_count": 4,
- "n84": 96,
- "median84": 99250,
- "p25_84": 82175,
- "p75_84": 144100,
- "median84_pyeong_excl": 3870,
- "new_n84": 4,
+ "n84": 98,
+ "median84": 99750,
+ "p25_84": 82525,
+ "p75_84": 144850,
+ "median84_pyeong_excl": 3881,
+ "new_n84": 6,
  "new_median84": 145500,
  "new_build_years": 5,
  "umd84": {
@@ -31,8 +31,8 @@
    "median": 126000
   },
   "광명동": {
-   "n": 15,
-   "median": 91000
+   "n": 17,
+   "median": 99000
   }
  },
  "monthly": [
@@ -44,13 +44,13 @@
   },
   {
    "month": "2026-11",
-   "count": 160,
-   "n84": 50,
-   "median84": 105150
+   "count": 165,
+   "n84": 52,
+   "median84": 112325
   },
   {
    "month": "2026-12",
-   "count": 9,
+   "count": 11,
    "n84": 4,
    "median84": 111000
   }
@@ -93,6 +93,12 @@
    "built": 1992
   },
   {
+   "name": "하안동 주공8(고층)",
+   "count": 9,
+   "median84": null,
+   "built": 1990
+  },
+  {
    "name": "철산동 철산역롯데캐슬&SKVIEW클래스티지",
    "count": 9,
    "median84": 173500,
@@ -109,12 +115,6 @@
    "count": 9,
    "median84": 126850,
    "built": 2010
-  },
-  {
-   "name": "광명동 광명아크포레자이위브",
-   "count": 9,
-   "median84": null,
-   "built": 2021
   }
  ]
 }
