@@ -1,0 +1,120 @@
+{
+ "no": "2026000644",
+ "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+ "kind": "apt",
+ "region": "경기",
+ "notice_date": "2026-12-11",
+ "rank1_date": "2026-12-21",
+ "city": "시흥시",
+ "supply_kind": "국민",
+ "winner_date": "2027-01-15",
+ "price_cap": true,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+ "households": 301,
+ "types": [
+  {
+   "ty": "51A",
+   "size": 51,
+   "price": 40534,
+   "area_m2": 73.3102,
+   "general": 3,
+   "special": 14,
+   "pyeong_price": 1828,
+   "special_share_pct": 82
+  },
+  {
+   "ty": "59A",
+   "size": 59,
+   "price": 46665,
+   "area_m2": 84.313,
+   "general": 12,
+   "special": 36,
+   "pyeong_price": 1830,
+   "special_share_pct": 75
+  },
+  {
+   "ty": "59B",
+   "size": 59,
+   "price": 47048,
+   "area_m2": 83.5936,
+   "general": 12,
+   "special": 33,
+   "pyeong_price": 1861,
+   "special_share_pct": 73
+  }
+ ],
+ "general_total": 27,
+ "special_total": 83,
+ "special_share_pct": 75,
+ "pyeong_min": 1828,
+ "pyeong_max": 1861,
+ "pyeong_avg": 1842,
+ "special_kinds": {
+  "신혼부부": 11,
+  "생애최초": 16,
+  "신생아": 22,
+  "다자녀": 11,
+  "노부모 부양": 3,
+  "기관추천": 16
+ },
+ "region_price": {
+  "scope": "시흥시",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 5,
+  "peers": [
+   "시흥거모지구 S-1블록 공공분양(본청약)",
+   "시흥거모 A-5블록 신혼희망타운(공공분양)(본청약)",
+   "시흥하중지구 A-4블록 신혼희망타운(공공분양) 추가입주자모집",
+   "시흥하중지구 A1블록 신혼희망타운(공공분양) 추가입주자모집공고",
+   "시흥 거모 아테라(시흥거모 A-6BL) 신혼희망타운(공공분양)(본청약)"
+  ],
+  "peer_avg_pyeong": 1713,
+  "diff": 129,
+  "diff_pct": 8,
+  "rank": 1,
+  "of": 6
+ },
+ "region_price_wide": {
+  "scope": "경기",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 24,
+  "peers": [
+   "고양창릉지구 S-3블록 이익공유형 분양주택(본청약)",
+   "고양창릉 S-4블록 공공분양주택(본청약)",
+   "의정부우정 A2블록 공공분양주택(본청약)",
+   "양주회천지구 A-26블록 공공분양주택",
+   "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+   "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+   "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+   "광교 자연앤 센트레빌(A17BL) 지분적립형 분양주택"
+  ],
+  "peer_avg_pyeong": 1995,
+  "diff": -153,
+  "diff_pct": -8,
+  "rank": 11,
+  "of": 25
+ },
+ "area_competition": {
+  "scope": "경기",
+  "peer_count": 6,
+  "peer_avg_rate": 82.05,
+  "peer_max_rate": 184.3
+ },
+ "market": {
+  "region": "경기도 시흥시",
+  "lawd": "41390",
+  "months": 12,
+  "updated": "2026-12-12",
+  "n84": 2123,
+  "median84": 54000,
+  "p25_84": 39700,
+  "p75_84": 60500,
+  "new_n84": 248,
+  "new_median84": 66000,
+  "new_build_years": 5
+ }
+}

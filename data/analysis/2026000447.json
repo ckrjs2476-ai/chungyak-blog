@@ -1,0 +1,117 @@
+{
+ "no": "2026000447",
+ "name": "더루나스535",
+ "kind": "apt",
+ "region": "광주",
+ "notice_date": "2026-12-11",
+ "rank1_date": "2026-12-22",
+ "city": "북구",
+ "supply_kind": "민영",
+ "winner_date": "2026-12-30",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+ "households": 173,
+ "types": [
+  {
+   "ty": "59.779",
+   "size": 59,
+   "price": 52080,
+   "area_m2": 84.3755,
+   "general": 7,
+   "special": 7,
+   "pyeong_price": 2040,
+   "special_share_pct": 50
+  },
+  {
+   "ty": "74.9536",
+   "size": 74,
+   "price": 64570,
+   "area_m2": 103.7773,
+   "general": 34,
+   "special": 42,
+   "pyeong_price": 2057,
+   "special_share_pct": 55
+  },
+  {
+   "ty": "84.6824A",
+   "size": 84,
+   "price": 72310,
+   "area_m2": 116.4577,
+   "general": 32,
+   "special": 39,
+   "pyeong_price": 2053,
+   "special_share_pct": 55
+  },
+  {
+   "ty": "84.5556B",
+   "size": 84,
+   "price": 72030,
+   "area_m2": 116.5586,
+   "general": 6,
+   "special": 6,
+   "pyeong_price": 2043,
+   "special_share_pct": 50
+  }
+ ],
+ "general_total": 79,
+ "special_total": 94,
+ "special_share_pct": 54,
+ "pyeong_min": 2040,
+ "pyeong_max": 2057,
+ "pyeong_avg": 2053,
+ "price_84_min": 72030,
+ "price_84_max": 72310,
+ "special_kinds": {
+  "신혼부부": 26,
+  "생애최초": 12,
+  "신생아": 17,
+  "다자녀": 17,
+  "노부모 부양": 5,
+  "기관추천": 17
+ },
+ "region_price": {
+  "scope": "광주",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 2,
+  "peers": [
+   "제일풍경채 첨단3지구(A6BL)",
+   "올 뉴 챔피언스시티 1차"
+  ],
+  "peer_avg_pyeong": 2026,
+  "diff": 27,
+  "diff_pct": 1,
+  "rank": 2,
+  "of": 3
+ },
+ "area_competition": {
+  "scope": "광주",
+  "peer_count": 2,
+  "peer_avg_rate": 0.89,
+  "peer_max_rate": 1.01
+ },
+ "market": {
+  "region": "전남광주통합특별시 북구",
+  "lawd": "12300",
+  "months": 12,
+  "updated": "2026-12-11",
+  "n84": 1917,
+  "median84": 35900,
+  "p25_84": 22000,
+  "p75_84": 45000,
+  "new_n84": 464,
+  "new_median84": 56250,
+  "new_build_years": 5,
+  "umd": "용두동",
+  "umd_n84": 80,
+  "umd_median84": 41750,
+  "diff_vs_median84": 36410,
+  "diff_pct_vs_median84": 101,
+  "diff_vs_new_median84": 16060,
+  "diff_pct_vs_new_median84": 29,
+  "diff_vs_umd_median84": 30560,
+  "diff_pct_vs_umd_median84": 73
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "no": "2026000629",
+ "name": "힐스테이트 울산역리버포레",
+ "kind": "apt",
+ "region": "울산",
+ "notice_date": "2026-12-11",
+ "rank1_date": "2026-12-22",
+ "city": "울주군",
+ "supply_kind": "민영",
+ "winner_date": "2026-12-30",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+ "households": 436,
+ "types": [
+  {
+   "ty": "84.3514A",
+   "size": 84,
+   "price": 71400,
+   "area_m2": 113.8812,
+   "general": 60,
+   "special": 88,
+   "pyeong_price": 2073,
+   "special_share_pct": 59
+  },
+  {
+   "ty": "84.4135B",
+   "size": 84,
+   "price": 70600,
+   "area_m2": 113.8417,
+   "general": 29,
+   "special": 45,
+   "pyeong_price": 2050,
+   "special_share_pct": 61
+  },
+  {
+   "ty": "84.556C",
+   "size": 84,
+   "price": 70900,
+   "area_m2": 114.2002,
+   "general": 60,
+   "special": 88,
+   "pyeong_price": 2052,
+   "special_share_pct": 59
+  },
+  {
+   "ty": "84.2762D",
+   "size": 84,
+   "price": 70600,
+   "area_m2": 116.6304,
+   "general": 26,
+   "special": 40,
+   "pyeong_price": 2001,
+   "special_share_pct": 61
+  }
+ ],
+ "general_total": 175,
+ "special_total": 261,
+ "special_share_pct": 60,
+ "pyeong_min": 2001,
+ "pyeong_max": 2073,
+ "pyeong_avg": 2051,
+ "price_84_min": 70600,
+ "price_84_max": 71400,
+ "special_kinds": {
+  "신혼부부": 65,
+  "생애최초": 29,
+  "신생아": 45,
+  "다자녀": 65,
+  "노부모 부양": 12,
+  "기관추천": 45
+ },
+ "region_price": {
+  "scope": "울산",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 4,
+  "peers": [
+   "센텀 엘카사",
+   "그랑라크 에일린의 뜰",
+   "문수로 비스타 더파크",
+   "화정1지구 아르엘"
+  ],
+  "peer_avg_pyeong": 1876,
+  "diff": 175,
+  "diff_pct": 9,
+  "rank": 3,
+  "of": 5
+ },
+ "area_competition": {
+  "scope": "울산",
+  "peer_count": 4,
+  "peer_avg_rate": 0.98,
+  "peer_max_rate": 1.88
+ },
+ "market": {
+  "region": "울산광역시 울주군",
+  "lawd": "31710",
+  "months": 12,
+  "updated": "2026-12-11",
+  "n84": 704,
+  "median84": 38000,
+  "p25_84": 21500,
+  "p75_84": 47500,
+  "new_n84": 68,
+  "new_median84": 50350,
+  "new_build_years": 5,
+  "umd": "삼남읍",
+  "umd_n84": 73,
+  "umd_median84": 36800,
+  "diff_vs_median84": 33400,
+  "diff_pct_vs_median84": 88,
+  "diff_vs_new_median84": 21050,
+  "diff_pct_vs_new_median84": 42,
+  "diff_vs_umd_median84": 34600,
+  "diff_pct_vs_umd_median84": 94
+ }
+}

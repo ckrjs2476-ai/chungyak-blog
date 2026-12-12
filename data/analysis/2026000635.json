@@ -1,0 +1,97 @@
+{
+ "no": "2026000635",
+ "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+ "kind": "apt",
+ "region": "경기",
+ "notice_date": "2026-12-11",
+ "rank1_date": "2026-12-21",
+ "city": "시흥시",
+ "supply_kind": "민영",
+ "winner_date": "2026-12-29",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
+ "households": 3,
+ "types": [
+  {
+   "ty": "39.157",
+   "size": 39,
+   "price": 30977,
+   "area_m2": 54.899,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 1865,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "48.819",
+   "size": 48,
+   "price": 36500,
+   "area_m2": 68.714,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 1756,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "59.005B",
+   "size": 59,
+   "price": 44600,
+   "area_m2": 83.546,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 1765,
+   "special_share_pct": 0
+  }
+ ],
+ "general_total": 3,
+ "special_total": 0,
+ "special_share_pct": 0,
+ "pyeong_min": 1756,
+ "pyeong_max": 1865,
+ "pyeong_avg": 1795,
+ "region_price": {
+  "scope": "경기",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 39,
+  "peers": [
+   "더샵 분당하이스트",
+   "양주 회천지구 A-8BL 로제비앙 엘가",
+   "이천 휴먼빌 클래스원",
+   "의왕역 SK VIEW",
+   "남양주 진접 서한이다음(S1BL)",
+   "중동역 다채로움 더원",
+   "오산헤리티지자이 1단지",
+   "오산헤리티지자이 2단지"
+  ],
+  "peer_avg_pyeong": 2600,
+  "diff": -805,
+  "diff_pct": -31,
+  "rank": 30,
+  "of": 40
+ },
+ "area_competition": {
+  "scope": "경기",
+  "peer_count": 37,
+  "peer_avg_rate": 4.95,
+  "peer_max_rate": 51.75
+ },
+ "market": {
+  "region": "경기도 시흥시",
+  "lawd": "41390",
+  "months": 12,
+  "updated": "2026-12-12",
+  "n84": 2123,
+  "median84": 54000,
+  "p25_84": 39700,
+  "p75_84": 60500,
+  "new_n84": 248,
+  "new_median84": 66000,
+  "new_build_years": 5,
+  "umd": "은행동",
+  "umd_n84": 274,
+  "umd_median84": 57850
+ }
+}

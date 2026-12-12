@@ -133,6 +133,22 @@
    "stage": "1순위 해당지역"
   }
  },
+ "score": {
+  "min": {
+   "score": 0,
+   "ty": "84.8909C",
+   "reside": "기타지역"
+  },
+  "type_min": {
+   "84.9772A": 0,
+   "84.8909C": 0
+  },
+  "avg_min": 15.0,
+  "max": {
+   "score": 68,
+   "ty": "84.9772A"
+  }
+ },
  "region_price": {
   "scope": "경북",
   "supply_kind": "민영",
@@ -170,5 +186,15 @@
   "peer_avg_rate": 2.42,
   "rank": 3,
   "of": 6
+ },
+ "region_score": {
+  "scope": "경북",
+  "peer_count": 2,
+  "peers": [
+   "펜타힐즈 더블유 1단지",
+   "형곡 센트럴 아테라"
+  ],
+  "peer_avg_min": 0.0,
+  "diff": 0.0
  }
 }
