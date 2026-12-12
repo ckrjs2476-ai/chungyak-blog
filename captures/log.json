@@ -1,69 +1,5 @@
 [
  {
-  "name": "cy-2026000591-special-1204",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   372
-  ],
-  "bytes": 16406,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
-  "at": "2026-12-04 09:57"
- },
- {
-  "name": "gw-management-fee-bill-lines-giheung-gu-2026-09-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "관리비 고지서 합계, 기흥구 1위와 115위는 어느 칸에서 갈렸나요?",
-   "answer": "㎡당 3,915원과 1,323원, 차이는 전기료 칸에서 가장 컸어요",
-   "points": [
-    {
-     "label": "1위 신동백롯데캐슬에코1단지 합계",
-     "value": "㎡당 3,915원"
-    },
-    {
-     "label": "115위 구갈한성2차 합계",
-     "value": "㎡당 1,323원"
-    },
-    {
-     "label": "전기료 칸(1위 / 115위)",
-     "value": "1,525원 / 39원"
-    },
-    {
-     "label": "기흥구 세대당 가운데 값",
-     "value": "28만 2,582원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 9월 부과분",
-   "date": "2026-11-09"
-  },
-  "size": [
-   760,
-   490
-  ],
-  "bytes": 36158,
-  "at": "2026-12-04 11:43"
- },
- {
-  "name": "js-41150-dong-1204",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "41150",
-   "highlight": "호원동"
-  },
-  "size": [
-   760,
-   524
-  ],
-  "bytes": 16904,
-  "at": "2026-12-04 12:45"
- },
- {
   "name": "js-howon-dong-jeonse-1204-card",
   "ok": true,
   "card": {
@@ -5512,5 +5448,71 @@
   ],
   "bytes": 31660,
   "at": "2026-12-12 08:49"
+ },
+ {
+  "name": "cy-the-sharp-cheonan-lakeone-score-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "더샵 천안라크원 당첨 가점은?",
+   "answer": "천안 거주자 커트라인은 84A 46점, 84B 32점이었어요",
+   "compare": {
+    "head": [
+     "타입",
+     "최저",
+     "평균",
+     "최고"
+    ],
+    "rows": [
+     [
+      "84A",
+      "46점",
+      "53.07점",
+      "72점"
+     ],
+     [
+      "84B",
+      "32점",
+      "36.97점",
+      "59점"
+     ]
+    ]
+   },
+   "source": "청약홈 당첨 가점 자료",
+   "date": "2026-12-09"
+  },
+  "size": [
+   760,
+   382
+  ],
+  "bytes": 19734,
+  "at": "2026-12-12 09:52"
+ },
+ {
+  "name": "the-sharp-cheonan-lakeone-score-2026-12-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 19252,
+  "url": "pages/calculator.md",
+  "at": "2026-12-12 09:52"
+ },
+ {
+  "name": "the-sharp-cheonan-lakeone-score-2026-12-calc-2",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 19204,
+  "url": "pages/calculator.md",
+  "at": "2026-12-12 09:52"
  }
 ]
