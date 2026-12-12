@@ -1,41 +1,5 @@
 [
  {
-  "name": "js-gangwon-jeonse-change-ranking-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "강원도 아파트 전세는 석 달 새 얼마나 바뀌었습니까?",
-   "answer": "동해시 84㎡ 전세 중앙값이 1억 4,661만 원에서 1억 9,800만 원으로 35.1% 올랐습니다",
-   "points": [
-    {
-     "label": "동해시",
-     "value": "35.1%"
-    },
-    {
-     "label": "강릉시",
-     "value": "20.1%"
-    },
-    {
-     "label": "삼척시",
-     "value": "17.4%"
-    },
-    {
-     "label": "원주시",
-     "value": "9.5%"
-    }
-   ],
-   "source": "국토교통부 실거래가 공개시스템",
-   "date": "2026-11-09"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 27520,
-  "at": "2026-12-05 22:45"
- },
- {
   "name": "js-siheung-si-jeonse-complex-spread-2026-11-card",
   "ok": true,
   "card": {
@@ -5326,5 +5290,41 @@
   ],
   "bytes": 30724,
   "at": "2026-12-12 20:26"
+ },
+ {
+  "name": "gw-sinnae-udian-1-management-fee-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "신내우디안1단지 관리비는 세대당 얼마였나요?",
+   "answer": "8월 세대당 21만 2,792원, 개별사용료 ㎡당 1,837원은 중랑구 3위였어요",
+   "points": [
+    {
+     "label": "㎡당 합계",
+     "value": "3,215원 (중랑구 37곳 중 5위)"
+    },
+    {
+     "label": "개별사용료 ㎡당",
+     "value": "1,837원 (개별난방 중앙값 1,252원)"
+    },
+    {
+     "label": "전기료 ㎡당",
+     "value": "1,482원 (중랑구 중앙값 850원)"
+    },
+    {
+     "label": "장기수선충당금 ㎡당",
+     "value": "145원 (37곳 중 33위)"
+    }
+   ],
+   "source": "K-apt 2026년 8월 부과분",
+   "date": "2026-10-21"
+  },
+  "size": [
+   760,
+   521
+  ],
+  "bytes": 41558,
+  "at": "2026-12-12 21:18"
  }
 ]
