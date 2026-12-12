@@ -239,3 +239,12 @@
   - 전세 2: suwon-gwonseon-gu-gwonseon-dong-jeonse, seocho-gu-jeonse-sise-followup-2026-12
   - 리디렉션 오류 확인: drone-3class 최근 크롤링은 아직 12/6(실패: 리디렉션 오류). 오늘 실시간 테스트는 정상 → 재크롤링 결과 며칠 뒤 확인
   - 다음 실행 12-12 20:25: 공모주 → 청약 → 관리비 → 전세 → 드론(gwangalli 먼저, 리디렉션 오류 글 실시간 테스트 후 재요청 1~2건 포함)
+
+- 12-12 밤(20:25~) 11건 요청 → 12번째(드론 drone-safety-education-law-2026)에서 할당량 초과로 중단
+  - 드론 4: drone-license-total-period-2026(교육), drone-license-issue-period-2026(교육), drone-filming-license-2026(리디렉션 오류 글, 실시간 테스트 '등록할 수 있음' 후 재요청), drone-gwangalli-drone-show-schedule-2026
+  - 공모주 1: optonics-ipo-2026-11
+  - 청약 2: ulsan-bunyang-ulju-silgeorae-2026-12, the-sharp-cheonan-lakeone-score-2026-12
+  - 관리비 2: paldal-gu-apartment-management-fee-gap, yongsan-wonhyo-lumini-management-fee
+  - 전세 2: incheon-seohae-gu-jeonse-complex-ratio, seoul-guro-gu-gocheok-dong-jeonse-2026
+  - 리디렉션 오류 추적: drone-3class-license-2026 12/11 21:48 재크롤링 → 페이지 가져오기 '성공', 상태가 '크롤링됨 - 현재 색인이 생성되지 않음'으로 바뀜(리디렉션 오류 해소). drone-filming-license-2026은 마지막 크롤링 12/7 20:38 리디렉션 오류였음(12/6·12/7 저녁 크롤링 때만 실패)
+  - 다음 실행 12-13 20:25: 청약 → 관리비 → 전세 → 드론(safety-education 먼저, 리디렉션 오류 글 1건 재요청) → 공모주
