@@ -1,83 +1,5 @@
 [
  {
-  "name": "gw-misa-gangbyeon-riche-nhf-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "미사강변리슈빌NHF 관리비는 하남시에서 어디쯤인가요?",
-   "answer": "세대 평균 22만 9,099원, ㎡당 합계로는 82곳 중 82위예요",
-   "compare": {
-    "head": [
-     "구분",
-     "미사강변리슈빌NHF",
-     "하남시 중앙값"
-    ],
-    "rows": [
-     [
-      "세대 평균",
-      "22만 9,099원",
-      "28만 5,284원"
-     ],
-     [
-      "㎡당 합계",
-      "1,710원",
-      "2,634원"
-     ],
-     [
-      "공용관리비",
-      "㎡당 560원",
-      "97곳 중 가장 낮음"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-31"
-  },
-  "size": [
-   760,
-   470
-  ],
-  "bytes": 31392,
-  "at": "2026-12-04 22:49"
- },
- {
-  "name": "gw-gwanggyo-hoban-verdium-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "광교호반베르디움 관리비는 한 달에 얼마인가요?",
-   "answer": "2026년 8월 세대 평균 36만 8,124원, 영통구 91곳 중 1위예요",
-   "points": [
-    {
-     "label": "㎡당 합계",
-     "value": "5,648원"
-    },
-    {
-     "label": "영통구 중앙값",
-     "value": "2,803원"
-    },
-    {
-     "label": "전기료",
-     "value": "㎡당 1,901원"
-    },
-    {
-     "label": "수선비",
-     "value": "692원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-25"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 27432,
-  "at": "2026-12-04 22:49"
- },
- {
   "name": "cy-siheung-apartment-bunyang-2025-09-2026-09-card",
   "ok": true,
   "card": {
@@ -5385,5 +5307,54 @@
   "bytes": 57488,
   "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=102",
   "at": "2026-12-12 14:20"
+ },
+ {
+  "name": "cy-ulsan-bunyang-ulju-silgeorae-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "울산 분양 리버포레 84㎡, 울주군 거래와 견주면?",
+   "answer": "84A 최고가 7억 1,400만 원, 울주군 신축 84㎡ 중앙값보다 42% 높아요",
+   "points": [
+    {
+     "label": "1순위 접수",
+     "value": "12월 22일"
+    },
+    {
+     "label": "울주군 84㎡ 중앙값(704건)",
+     "value": "3억 8,000만 원"
+    },
+    {
+     "label": "울주군 신축 84㎡ 중앙값(68건)",
+     "value": "5억 350만 원"
+    },
+    {
+     "label": "같은 신화리 폴리시아 84A(2025년 9월)",
+     "value": "4억 7,830만 원"
+    }
+   ],
+   "source": "청약홈 입주자모집공고 · 국토교통부 실거래가",
+   "date": "2026-12-11"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 34190,
+  "at": "2026-12-12 18:41"
+ },
+ {
+  "name": "cy-31710-rt-1212",
+  "ok": true,
+  "status": 200,
+  "title": "국토교통부 실거래가공개시스템 자료제공",
+  "size": [
+   760,
+   387
+  ],
+  "bytes": 7400,
+  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
+  "at": "2026-12-12 18:41"
  }
 ]
