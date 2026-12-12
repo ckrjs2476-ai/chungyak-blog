@@ -1,10 +1,349 @@
 {
  "lawd": "26710",
  "name": "부산광역시 기장군",
- "updated": "2026-11-27",
- "empty": true,
- "rank": null,
- "rank_of": 117,
- "avg_ratio84_all": 68.9,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-11",
+ "months": 12,
+ "jeonse_count": 1136,
+ "wolse_count": 1981,
+ "wolse_share_pct": 63.6,
+ "renew_share_pct": 27.5,
+ "jeonse_n84": 429,
+ "jeonse_median84": 25500,
+ "sale_n84": 525,
+ "sale_median84": 32000,
+ "ratio84": 79.7,
+ "jeonse_recent3_median84": 25000,
+ "jeonse_prev3_median84": 25100,
+ "jeonse_change_pct": -0.4,
+ "apts_with_both": 34,
+ "apts_ratio_80_plus": 17,
+ "apts_ratio_70_plus": 27,
+ "umd": {
+  "기장읍 교리": {
+   "jeonse_n": 21,
+   "jeonse_median84": 24000,
+   "sale_n": 36,
+   "sale_median84": 31050,
+   "ratio": 77.3
+  },
+  "기장읍 내리": {
+   "jeonse_n": 24,
+   "jeonse_median84": 26000,
+   "sale_n": 14,
+   "sale_median84": 37750,
+   "ratio": 68.9
+  },
+  "기장읍 대라리": {
+   "jeonse_n": 3,
+   "jeonse_median84": 7000,
+   "sale_n": 15,
+   "sale_median84": 15500,
+   "ratio": 45.2
+  },
+  "기장읍 동부리": {
+   "jeonse_n": 13,
+   "jeonse_median84": 17000,
+   "sale_n": 22,
+   "sale_median84": 22100,
+   "ratio": 76.9
+  },
+  "기장읍 청강리": {
+   "jeonse_n": 31,
+   "jeonse_median84": 19200,
+   "sale_n": 15,
+   "sale_median84": 23000,
+   "ratio": 83.5
+  },
+  "일광읍 삼성리": {
+   "jeonse_n": 133,
+   "jeonse_median84": 33000,
+   "sale_n": 152,
+   "sale_median84": 50800,
+   "ratio": 65.0
+  },
+  "정관읍 달산리": {
+   "jeonse_n": 19,
+   "jeonse_median84": 25000,
+   "sale_n": 17,
+   "sale_median84": 29500,
+   "ratio": 84.7
+  },
+  "정관읍 매학리": {
+   "jeonse_n": 13,
+   "jeonse_median84": 30000,
+   "sale_n": 34,
+   "sale_median84": 35900,
+   "ratio": 83.6
+  },
+  "정관읍 모전리": {
+   "jeonse_n": 78,
+   "jeonse_median84": 23250,
+   "sale_n": 109,
+   "sale_median84": 27500,
+   "ratio": 84.5
+  },
+  "정관읍 방곡리": {
+   "jeonse_n": 14,
+   "jeonse_median84": 32500,
+   "sale_n": 15,
+   "sale_median84": 35500,
+   "ratio": 91.5
+  },
+  "정관읍 용수리": {
+   "jeonse_n": 65,
+   "jeonse_median84": 26000,
+   "sale_n": 78,
+   "sale_median84": 31000,
+   "ratio": 83.9
+  },
+  "철마면 고촌리": {
+   "jeonse_n": 8,
+   "jeonse_median84": 21000,
+   "sale_n": 11,
+   "sale_median84": 30300,
+   "ratio": 69.3
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "기장읍 교리",
+   "apt": "문화그린맨션",
+   "built": 1993,
+   "jeonse_n": 2,
+   "jeonse_median84": 14000,
+   "sale_n": 3,
+   "sale_median84": 14000,
+   "ratio": 100.0
+  },
+  {
+   "umd": "정관읍 방곡리",
+   "apt": "정관가화만사성더테라스1차",
+   "built": 2017,
+   "jeonse_n": 4,
+   "jeonse_median84": 34000,
+   "sale_n": 5,
+   "sale_median84": 35800,
+   "ratio": 95.0
+  },
+  {
+   "umd": "정관읍 모전리",
+   "apt": "이지더원",
+   "built": 2011,
+   "jeonse_n": 11,
+   "jeonse_median84": 21000,
+   "sale_n": 21,
+   "sale_median84": 23500,
+   "ratio": 89.4
+  },
+  {
+   "umd": "정관읍 달산리",
+   "apt": "정관센트럴파크",
+   "built": 2009,
+   "jeonse_n": 9,
+   "jeonse_median84": 24000,
+   "sale_n": 7,
+   "sale_median84": 27500,
+   "ratio": 87.3
+  },
+  {
+   "umd": "정관읍 방곡리",
+   "apt": "서희스타힐스",
+   "built": 2011,
+   "jeonse_n": 3,
+   "jeonse_median84": 20000,
+   "sale_n": 4,
+   "sale_median84": 22900,
+   "ratio": 87.3
+  },
+  {
+   "umd": "정관읍 모전리",
+   "apt": "정관동일스위트2차",
+   "built": 2013,
+   "jeonse_n": 26,
+   "jeonse_median84": 23000,
+   "sale_n": 22,
+   "sale_median84": 26475,
+   "ratio": 86.9
+  },
+  {
+   "umd": "기장읍 교리",
+   "apt": "태영",
+   "built": 1995,
+   "jeonse_n": 2,
+   "jeonse_median84": 17500,
+   "sale_n": 4,
+   "sale_median84": 20250,
+   "ratio": 86.4
+  },
+  {
+   "umd": "정관읍 모전리",
+   "apt": "동일스위트3차",
+   "built": 2014,
+   "jeonse_n": 16,
+   "jeonse_median84": 25000,
+   "sale_n": 23,
+   "sale_median84": 29300,
+   "ratio": 85.3
+  },
+  {
+   "umd": "정관읍 모전리",
+   "apt": "이지더원2차",
+   "built": 2012,
+   "jeonse_n": 10,
+   "jeonse_median84": 23000,
+   "sale_n": 14,
+   "sale_median84": 26950,
+   "ratio": 85.3
+  },
+  {
+   "umd": "정관읍 용수리",
+   "apt": "정관동일스위트1차",
+   "built": 2012,
+   "jeonse_n": 31,
+   "jeonse_median84": 26000,
+   "sale_n": 36,
+   "sale_median84": 30500,
+   "ratio": 85.2
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "일광읍 삼성리",
+   "apt": "일광자이푸르지오2단지",
+   "built": 2020,
+   "jeonse_n": 43,
+   "jeonse_median84": 33000,
+   "sale_n": 60,
+   "sale_median84": 54450,
+   "ratio": 60.6
+  },
+  {
+   "umd": "일광읍 삼성리",
+   "apt": "일광자이푸르지오1단지",
+   "built": 2020,
+   "jeonse_n": 33,
+   "jeonse_median84": 33000,
+   "sale_n": 17,
+   "sale_median84": 51300,
+   "ratio": 64.3
+  },
+  {
+   "umd": "기장읍 내리",
+   "apt": "동부산관광단지삼정그린코아더베스트",
+   "built": 2017,
+   "jeonse_n": 15,
+   "jeonse_median84": 28000,
+   "sale_n": 7,
+   "sale_median84": 43500,
+   "ratio": 64.4
+  },
+  {
+   "umd": "일광읍 삼성리",
+   "apt": "e편한세상일광",
+   "built": 2020,
+   "jeonse_n": 16,
+   "jeonse_median84": 33000,
+   "sale_n": 27,
+   "sale_median84": 50500,
+   "ratio": 65.3
+  },
+  {
+   "umd": "일광읍 삼성리",
+   "apt": "일광한신더휴센트럴포레2단지",
+   "built": 2020,
+   "jeonse_n": 12,
+   "jeonse_median84": 30750,
+   "sale_n": 11,
+   "sale_median84": 45900,
+   "ratio": 67.0
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 135,
+   "n84": 54,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 105,
+   "n84": 43,
+   "jeonse_median84": 25200
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 137,
+   "n84": 50,
+   "jeonse_median84": 28500
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 109,
+   "n84": 44,
+   "jeonse_median84": 24075
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 94,
+   "n84": 33,
+   "jeonse_median84": 28000
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 100,
+   "n84": 34,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 100,
+   "n84": 31,
+   "jeonse_median84": 26000
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 83,
+   "n84": 25,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 70,
+   "n84": 27,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 88,
+   "n84": 43,
+   "jeonse_median84": 26000
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 84,
+   "n84": 32,
+   "jeonse_median84": 30000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 31,
+   "n84": 13,
+   "jeonse_median84": 25000
+  }
+ ],
+ "rank": 27,
+ "rank_of": 134,
+ "avg_ratio84_all": 68.7,
+ "ratio_vs_avg_pp": 11.0,
+ "umd_ratio_high": {
+  "name": "정관읍 방곡리",
+  "ratio": 91.5
+ },
+ "umd_ratio_low": {
+  "name": "일광읍 삼성리",
+  "ratio": 65.0
+ },
+ "umd_spread_pp": 26.5,
+ "gap84": 6500
 }
