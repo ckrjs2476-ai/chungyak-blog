@@ -1,115 +1,5 @@
 [
  {
-  "name": "cy-elif-siheung-the-prime-bunyangga-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "엘리프 시흥 더프라임 분양가, 거모지구와 경기 안에서 어디쯤인가요?",
-   "answer": "3.3㎡당 1,814만 원, 거모지구 범위 안이고 경기 평균보다 29% 낮아요",
-   "compare": {
-    "head": [
-     "비교 범위",
-     "3.3㎡당",
-     "이 단지 위치"
-    ],
-    "rows": [
-     [
-      "거모지구 민영 4곳",
-      "1,756만~1,954만 원",
-      "가운데쯤"
-     ],
-     [
-      "경기 민영 37곳 평균",
-      "2,568만 원",
-      "29% 낮음"
-     ],
-     [
-      "경기 38곳 줄 세우기",
-      "-",
-      "29위"
-     ]
-    ]
-   },
-   "source": "청약홈 입주자모집공고",
-   "date": "2026-10-29"
-  },
-  "size": [
-   760,
-   470
-  ],
-  "bytes": 31580,
-  "at": "2026-12-04 22:49"
- },
- {
-  "name": "cy-pyeongtaek-apartment-silgeorae-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "평택 아파트 실거래가, 84㎡는 얼마에 거래됐나요?",
-   "answer": "84㎡ 3,061건의 한가운데 값은 3억 6,500만 원이에요",
-   "points": [
-    {
-     "label": "지제동 84㎡ 중앙값",
-     "value": "8억 원"
-    },
-    {
-     "label": "고덕동 84㎡ 중앙값",
-     "value": "5억 6,700만 원"
-    },
-    {
-     "label": "안중읍 84㎡ 중앙값",
-     "value": "1억 8,500만 원"
-    },
-    {
-     "label": "준공 5년 이내 811건",
-     "value": "5억 6,800만 원"
-    }
-   ],
-   "source": "국토교통부 아파트 매매 실거래가",
-   "date": "2026-10-31"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 29792,
-  "at": "2026-12-04 22:49"
- },
- {
-  "name": "js-jinju-si-jeonse-flow-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "진주시 아파트 전세는 84㎡ 기준 얼마입니까?",
-   "answer": "최근 3개월 중앙값 3억 9,950만 원, 그 앞 3개월보다 8.9% 높습니다",
-   "points": [
-    {
-     "label": "5~7월 중앙값",
-     "value": "3억 6,700만 원"
-    },
-    {
-     "label": "12개월 전세가율",
-     "value": "94.0% (178곳 가운데 18위)"
-    },
-    {
-     "label": "순위표 평균",
-     "value": "72.3%"
-    }
-   ],
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-01"
-  },
-  "size": [
-   760,
-   375
-  ],
-  "bytes": 29678,
-  "at": "2026-12-04 22:49"
- },
- {
   "name": "js-chungnam-jeonse-ratio-ranking-2026-11-card",
   "ok": true,
   "card": {
@@ -5493,5 +5383,44 @@
   "bytes": 15024,
   "url": "blogs/jeonse/pages/calculator.md",
   "at": "2026-12-12 12:44"
+ },
+ {
+  "name": "dr-kotsa-procedure-1413",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격취득 절차안내",
+  "size": [
+   760,
+   1143
+  ],
+  "bytes": 43064,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=91",
+  "at": "2026-12-12 14:17"
+ },
+ {
+  "name": "dr-kotsa-eligibility-1413",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 응시자격안내",
+  "size": [
+   760,
+   4239
+  ],
+  "bytes": 196114,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=99",
+  "at": "2026-12-12 14:17"
+ },
+ {
+  "name": "dr-kotsa-practical-1413",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   2972
+  ],
+  "bytes": 138318,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-12 14:17"
  }
 ]
