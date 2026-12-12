@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 01:11",
+ "updated": "2026-12-12 19:30",
  "stage": 2,
  "band": [
   300,
@@ -8,7 +8,7 @@
  "keywords": [
   {
    "keyword": "아파트장기수선충당금",
-   "volume": 1190,
+   "volume": 1180,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -32,7 +32,7 @@
   },
   {
    "keyword": "관리비고지서",
-   "volume": 770,
+   "volume": 760,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -104,7 +104,7 @@
   },
   {
    "keyword": "관리비항목",
-   "volume": 40,
+   "volume": 30,
    "comp": "낮음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6272,7 +6272,7 @@
   },
   {
    "keyword": "장기수선",
-   "volume": 120,
+   "volume": 130,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6356,7 +6356,7 @@
   },
   {
    "keyword": "아파트관리비",
-   "volume": 3080,
+   "volume": 3050,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6380,7 +6380,7 @@
   },
   {
    "keyword": "아파트관리사무소",
-   "volume": 1100,
+   "volume": 1090,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6392,7 +6392,7 @@
   },
   {
    "keyword": "관리사무소",
-   "volume": 2960,
+   "volume": 2950,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6667,18 +6667,6 @@
    "used": false
   },
   {
-   "keyword": "용산원효루미니관리비",
-   "volume": 15,
-   "comp": "낮음",
-   "entity": "용산원효루미니",
-   "entity_id": "A10023798",
-   "base_score": 20.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 6.0,
-   "used": true
-  },
-  {
    "keyword": "종로구관리비",
    "volume": 10,
    "comp": "낮음",
@@ -6707,7 +6695,7 @@
    "volume": 10,
    "comp": "낮음",
    "entity": "중구",
-   "entity_id": "region:26110",
+   "entity_id": "region:27110",
    "base_score": 20.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -6731,7 +6719,7 @@
    "volume": 10,
    "comp": "낮음",
    "entity": "중구",
-   "entity_id": "region:26110",
+   "entity_id": "region:27110",
    "base_score": 20.0,
    "growth": 0.3,
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
@@ -6773,6 +6761,18 @@
    "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
    "score": 6.0,
    "used": false
+  },
+  {
+   "keyword": "용산원효루미니관리비",
+   "volume": 15,
+   "comp": "낮음",
+   "entity": "용산원효루미니",
+   "entity_id": "A10023798",
+   "base_score": 20.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 6.0,
+   "used": true
   },
   {
    "keyword": "성동구아파트관리비",
@@ -7304,7 +7304,7 @@
   },
   {
    "keyword": "아파트관리비명세서",
-   "volume": 35,
+   "volume": 40,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -7496,7 +7496,7 @@
   },
   {
    "keyword": "건물관리비용",
-   "volume": 40,
+   "volume": 50,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7520,7 +7520,7 @@
   },
   {
    "keyword": "한남더힐관리비",
-   "volume": 120,
+   "volume": 110,
    "comp": "높음",
    "entity": "한남더힐",
    "entity_id": "A14077902",
@@ -7568,7 +7568,7 @@
   },
   {
    "keyword": "관리비프로그램",
-   "volume": 40,
+   "volume": 50,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
