@@ -2,33 +2,29 @@
  "date": "2026-12-12",
  "blogs": {
   "cheongyak": {
-   "posts": 111,
+   "posts": 113,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "score": 2,
     "competition": 4,
     "remainder": 1,
-    "region": 1
+    "region": 1,
+    "score": 1,
+    "market": 1
    },
    "format_concentrated": false,
-   "stale": {
-    "2026-12-03-remainder-1207-remainder.md": [
-     "지난 날짜를 앞으로의 일처럼 씀: '12월 10일, 12월 8일 접수하는 향남 롯데캐슬 시그니처는 12월 1'"
-    ]
-   },
+   "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 1
+   "to_fix": 0
   },
   "jeonse": {
-   "posts": 91,
+   "posts": 93,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "ranking": 1,
     "region": 5,
-    "topic": 2
+    "topic": 3
    },
    "format_concentrated": false,
    "stale": {},
@@ -52,12 +48,13 @@
    "to_fix": 0
   },
   "gwanribi": {
-   "posts": 97,
+   "posts": 99,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "complex": 5,
-    "topic": 3
+    "complex": 4,
+    "topic": 3,
+    "region": 1
    },
    "format_concentrated": false,
    "stale": {},
@@ -66,13 +63,13 @@
    "to_fix": 0
   },
   "drone": {
-   "posts": 79,
+   "posts": 82,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
+    "rule": 2,
     "edu": 5,
-    "job": 1,
-    "rule": 2
+    "basic": 1
    },
    "format_concentrated": false,
    "stale": {},
