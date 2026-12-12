@@ -1,54 +1,5 @@
 [
  {
-  "name": "js-howon-dong-jeonse-1204-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "호원동 아파트 전세는 84㎡ 기준 얼마입니까?",
-   "answer": "3억 원이고, 매매 4억 원 대비 전세가율은 75.0%입니다",
-   "points": [
-    {
-     "label": "의정부시 전체 전세가율",
-     "value": "73.7% (117곳 중 37위)"
-    },
-    {
-     "label": "신곡동 84㎡ 전세 / 전세가율",
-     "value": "2억 6,250만 원 / 78.9%"
-    },
-    {
-     "label": "민락동 84㎡ 전세 / 전세가율",
-     "value": "2억 9,125만 원 / 65.0%"
-    },
-    {
-     "label": "80% 이상 단지",
-     "value": "130곳 중 24곳"
-    }
-   ],
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-24"
-  },
-  "size": [
-   760,
-   521
-  ],
-  "bytes": 37256,
-  "at": "2026-12-04 12:45"
- },
- {
-  "name": "js-41150-rt-form-1204",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7342,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-12-04 12:45"
- },
- {
   "name": "dr-drone-fixed-wing-unmanned-airplane-2026-card",
   "ok": true,
   "card": {
@@ -5514,5 +5465,67 @@
   "bytes": 19204,
   "url": "pages/calculator.md",
   "at": "2026-12-12 09:52"
+ },
+ {
+  "name": "gw-paldal-gu-apartment-management-fee-gap-2026-08-chart",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "41115",
+   "code": "A44281604"
+  },
+  "size": [
+   760,
+   420
+  ],
+  "bytes": 15358,
+  "at": "2026-12-12 11:28"
+ },
+ {
+  "name": "gw-paldal-gu-apartment-management-fee-gap-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "팔달구 아파트 관리비, 1위와 28위는 어느 칸에서 갈렸나요?",
+   "answer": "합계는 2.04배였지만 공용관리비는 1,573원과 1,125원, 크게 갈린 칸은 전기료였어요",
+   "compare": {
+    "head": [
+     "㎡당",
+     "인계파밀리에",
+     "우만주공1단지"
+    ],
+    "rows": [
+     [
+      "공용관리비",
+      "1,573원",
+      "1,125원"
+     ],
+     [
+      "개별사용료",
+      "1,464원",
+      "393원"
+     ],
+     [
+      "그중 전기료",
+      "1,125원",
+      "25원"
+     ],
+     [
+      "합계",
+      "3,379원",
+      "1,657원"
+     ]
+    ]
+   },
+   "source": "K-apt 2026년 8월 부과분",
+   "date": "2026-10-27"
+  },
+  "size": [
+   760,
+   547
+  ],
+  "bytes": 31722,
+  "at": "2026-12-12 11:28"
  }
 ]
