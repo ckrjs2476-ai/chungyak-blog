@@ -1,14 +1,1 @@
-[
- {"name": "js-seohae-gu-jeonse-1212-card",
-  "card": {"blog": "jeonse", "layout": "points",
-   "title": "서해구 아파트 전세는 얼마입니까?",
-   "answer": "84㎡ 중앙값 3억 6,000만 원, 구 전세가율은 60.1%지만 단지 66곳 중 29곳은 70% 이상",
-   "points": [{"label": "84㎡ 전세 중앙값", "value": "3억 6,000만 원"}, {"label": "84㎡ 매매 중앙값", "value": "5억 9,900만 원"}, {"label": "청라동 전세가율", "value": "56.0%"}, {"label": "70% 이상 단지", "value": "66곳 중 29곳"}],
-   "source": "국토교통부 실거래가", "date": "2026-12-11"}},
- {"name": "js-28275-rt-1212", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20,
-  "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "인천"], "wait": 2}, {"pick": ["#srhSggCd", "서해"], "wait": 2}],
-  "crop": {"from": "연립/다세대"}, "height": 560},
- {"name": "js-28275-calc-1212", "page": "blogs/jeonse/pages/calculator.md", "width": 760,
-  "steps": [{"fill": ["#sale", "27100"]}, {"fill": ["#dep", "25000"]}, {"pick": ["#reg", "서해구"]}],
-  "crop": {"from": "매매가(만 원)", "to": "전세가율은 이렇게"}, "pad": 16}
-]
+[]

@@ -1,101 +1,5 @@
 [
  {
-  "name": "dr-drone-fixed-wing-unmanned-airplane-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "compare",
-   "title": "고정익드론은 멀티콥터와 무엇이 다른가요?",
-   "answer": "법 이름은 무인비행기, 1종 실기는 똑같이 20시간이지만 과목이 달라요",
-   "compare": {
-    "head": [
-     "1종 실기",
-     "고정익(별표1)",
-     "멀티콥터(별표2)"
-    ],
-    "rows": [
-     [
-      "이착륙",
-      "장주 이착륙 8시간",
-      "이착륙 5시간"
-     ],
-     [
-      "지표부근 조작",
-      "과목 없음",
-      "9시간"
-     ],
-     [
-      "비상절차",
-      "4시간",
-      "1시간"
-     ],
-     [
-      "교관동반 / 단독",
-      "10 / 10시간",
-      "8 / 12시간"
-     ]
-    ]
-   },
-   "source": "국토교통부 고시 제2025-185호",
-   "date": "2026-12-04"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 31506,
-  "at": "2026-12-04 14:26"
- },
- {
-  "name": "dr-drone-fixed-wing-unmanned-airplane-2026-easylaw-m",
-  "ok": true,
-  "status": 200,
-  "title": "무인비행장치(드론) > 드론 비행하기 > 드론 비행승인 > 비행승인 신청 < 책자형 생활법령 : 모바일 생활법령",
-  "size": [
-   760,
-   900
-  ],
-  "bytes": 65732,
-  "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1814&ccfNo=3&cciNo=1&cnpClsNo=1",
-  "at": "2026-12-04 14:27"
- },
- {
-  "name": "cy-hanwha-forena-jijeyeok-bunyangga-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "한화포레나 지제역 분양가는 평택·경기 안에서 어디쯤인가요?",
-   "answer": "3.3㎡당 2,145만 원, 평택 민영 4곳 가운데 가장 비싸요",
-   "points": [
-    {
-     "label": "평택 민영 3곳 평균",
-     "value": "1,663만 원 (29% 웃돎)"
-    },
-    {
-     "label": "경기 민영 순위",
-     "value": "38곳 중 21위"
-    },
-    {
-     "label": "84C 최고가",
-     "value": "7억 2,450만 원"
-    },
-    {
-     "label": "평택 준공 5년 이내 84㎡ 가운데값",
-     "value": "5억 7,000만 원"
-    }
-   ],
-   "source": "청약홈 입주자모집공고 · 국토교통부 실거래가",
-   "date": "2026-11-01"
-  },
-  "size": [
-   760,
-   490
-  ],
-  "bytes": 34312,
-  "at": "2026-12-04 22:49"
- },
- {
   "name": "cy-elif-siheung-the-prime-bunyangga-2026-10-card",
   "ok": true,
   "card": {
@@ -5527,5 +5431,67 @@
   ],
   "bytes": 31722,
   "at": "2026-12-12 11:28"
+ },
+ {
+  "name": "js-seohae-gu-jeonse-1212-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "서해구 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 중앙값 3억 6,000만 원, 구 전세가율은 60.1%지만 단지 66곳 중 29곳은 70% 이상",
+   "points": [
+    {
+     "label": "84㎡ 전세 중앙값",
+     "value": "3억 6,000만 원"
+    },
+    {
+     "label": "84㎡ 매매 중앙값",
+     "value": "5억 9,900만 원"
+    },
+    {
+     "label": "청라동 전세가율",
+     "value": "56.0%"
+    },
+    {
+     "label": "70% 이상 단지",
+     "value": "66곳 중 29곳"
+    }
+   ],
+   "source": "국토교통부 실거래가",
+   "date": "2026-12-11"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 32186,
+  "at": "2026-12-12 12:44"
+ },
+ {
+  "name": "js-28275-rt-1212",
+  "ok": true,
+  "status": 200,
+  "title": "국토교통부 실거래가공개시스템 자료제공",
+  "size": [
+   760,
+   387
+  ],
+  "bytes": 7382,
+  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
+  "at": "2026-12-12 12:44"
+ },
+ {
+  "name": "js-28275-calc-1212",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 15024,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-12 12:44"
  }
 ]
