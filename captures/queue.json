@@ -1,5 +1,1 @@
-[
- {"name": "js-geumcheon-gu-jeonse-1213-card", "card": {"blog": "jeonse", "layout": "points", "title": "금천구 아파트 전세는 얼마입니까?", "answer": "84㎡ 최근 석 달 가운데 금액 5억 5,000만 원, 그 앞 석 달보다 13.4% 높습니다", "points": [{"label": "12개월 84㎡ 가운데 금액", "value": "4억 7,900만 원"}, {"label": "독산동 84㎡", "value": "5억 5,000만 원"}, {"label": "시흥동 84㎡", "value": "4억 2,000만 원"}, {"label": "금천구 전세가율", "value": "67.2%"}], "source": "국토교통부 실거래가", "date": "2026-12-08"}},
- {"name": "js-11545-history-1213", "chart": {"type": "history", "blog": "jeonse", "entity": "11545", "metric": "jeonse_median84", "title": "금천구 84㎡ 전세 12개월 가운데 금액 기록", "unit": "만 원"}},
- {"name": "js-11545-rt-1213", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "서울"], "wait": 2}, {"pick": ["#srhSggCd", "금천구"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
-]
+[]
