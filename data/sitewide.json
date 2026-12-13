@@ -2,14 +2,14 @@
  "date": "2026-12-13",
  "blogs": {
   "cheongyak": {
-   "posts": 113,
+   "posts": 114,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "competition": 4,
+    "competition": 3,
     "remainder": 1,
     "region": 1,
-    "score": 1,
+    "score": 2,
     "market": 1
    },
    "format_concentrated": false,
@@ -19,12 +19,12 @@
    "to_fix": 0
   },
   "jeonse": {
-   "posts": 93,
+   "posts": 94,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "region": 5,
-    "topic": 3
+    "topic": 3,
+    "region": 5
    },
    "format_concentrated": false,
    "stale": {},
@@ -42,22 +42,18 @@
     "topic": 1
    },
    "format_concentrated": false,
-   "stale": {
-    "2026-12-07-wk1207-weekly.md": [
-     "지난 날짜를 앞으로의 일처럼 씀: '12월 11일 금요일 시작해 12월 14일 월요일에 끝나고, 배정·납입은'"
-    ]
-   },
+   "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 1
+   "to_fix": 0
   },
   "gwanribi": {
-   "posts": 99,
+   "posts": 100,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "complex": 4,
-    "topic": 3,
+    "topic": 4,
+    "complex": 3,
     "region": 1
    },
    "format_concentrated": false,
@@ -67,15 +63,15 @@
    "to_fix": 0
   },
   "drone": {
-   "posts": 82,
+   "posts": 84,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "rule": 2,
-    "edu": 5,
+    "edu": 6,
+    "rule": 1,
     "basic": 1
    },
-   "format_concentrated": false,
+   "format_concentrated": true,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
