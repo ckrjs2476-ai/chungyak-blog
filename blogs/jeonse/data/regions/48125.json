@@ -1,10 +1,370 @@
 {
  "lawd": "48125",
  "name": "경상남도 창원시 마산합포구",
- "updated": "2026-11-29",
- "empty": true,
- "rank": null,
- "rank_of": 164,
- "avg_ratio84_all": 71.0,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-13",
+ "months": 12,
+ "jeonse_count": 1284,
+ "wolse_count": 978,
+ "wolse_share_pct": 43.2,
+ "renew_share_pct": 38.9,
+ "jeonse_n84": 681,
+ "jeonse_median84": 23000,
+ "sale_n84": 898,
+ "sale_median84": 34000,
+ "ratio84": 67.6,
+ "jeonse_recent3_median84": 26000,
+ "jeonse_prev3_median84": 23400,
+ "jeonse_change_pct": 11.1,
+ "apts_with_both": 35,
+ "apts_ratio_80_plus": 22,
+ "apts_ratio_70_plus": 34,
+ "umd": {
+  "가포동": {
+   "jeonse_n": 38,
+   "jeonse_median84": 23400,
+   "sale_n": 29,
+   "sale_median84": 31300,
+   "ratio": 74.8
+  },
+  "교방동": {
+   "jeonse_n": 100,
+   "jeonse_median84": 34000,
+   "sale_n": 155,
+   "sale_median84": 45500,
+   "ratio": 74.7
+  },
+  "교원동": {
+   "jeonse_n": 5,
+   "jeonse_median84": 29000,
+   "sale_n": 19,
+   "sale_median84": 35500,
+   "ratio": 81.7
+  },
+  "산호동": {
+   "jeonse_n": 15,
+   "jeonse_median84": 29000,
+   "sale_n": 33,
+   "sale_median84": 30000,
+   "ratio": 96.7
+  },
+  "신포동1가": {
+   "jeonse_n": 17,
+   "jeonse_median84": 35000,
+   "sale_n": 39,
+   "sale_median84": 43000,
+   "ratio": 81.4
+  },
+  "신포동2가": {
+   "jeonse_n": 8,
+   "jeonse_median84": 13000,
+   "sale_n": 14,
+   "sale_median84": 14275,
+   "ratio": 91.1
+  },
+  "오동동": {
+   "jeonse_n": 6,
+   "jeonse_median84": 26250,
+   "sale_n": 30,
+   "sale_median84": 31950,
+   "ratio": 82.2
+  },
+  "완월동": {
+   "jeonse_n": 3,
+   "jeonse_median84": 10000,
+   "sale_n": 20,
+   "sale_median84": 12350,
+   "ratio": 81.0
+  },
+  "월영동": {
+   "jeonse_n": 394,
+   "jeonse_median84": 17557,
+   "sale_n": 335,
+   "sale_median84": 39000,
+   "ratio": 45.0
+  },
+  "월포동": {
+   "jeonse_n": 15,
+   "jeonse_median84": 24000,
+   "sale_n": 32,
+   "sale_median84": 31350,
+   "ratio": 76.6
+  },
+  "자산동": {
+   "jeonse_n": 7,
+   "jeonse_median84": 9500,
+   "sale_n": 16,
+   "sale_median84": 11000,
+   "ratio": 86.4
+  },
+  "중앙동2가": {
+   "jeonse_n": 9,
+   "jeonse_median84": 19000,
+   "sale_n": 14,
+   "sale_median84": 21875,
+   "ratio": 86.9
+  },
+  "진동면 진동리": {
+   "jeonse_n": 5,
+   "jeonse_median84": 16000,
+   "sale_n": 28,
+   "sale_median84": 20100,
+   "ratio": 79.6
+  },
+  "해운동": {
+   "jeonse_n": 14,
+   "jeonse_median84": 18000,
+   "sale_n": 47,
+   "sale_median84": 18500,
+   "ratio": 97.3
+  },
+  "현동": {
+   "jeonse_n": 41,
+   "jeonse_median84": 23000,
+   "sale_n": 55,
+   "sale_median84": 26300,
+   "ratio": 87.5
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "월영동",
+   "apt": "현대건설1차",
+   "built": 1998,
+   "jeonse_n": 3,
+   "jeonse_median84": 16650,
+   "sale_n": 9,
+   "sale_median84": 17000,
+   "ratio": 97.9
+  },
+  {
+   "umd": "월영동",
+   "apt": "월영동아2",
+   "built": 1998,
+   "jeonse_n": 14,
+   "jeonse_median84": 17000,
+   "sale_n": 12,
+   "sale_median84": 17725,
+   "ratio": 95.9
+  },
+  {
+   "umd": "교방동",
+   "apt": "무학산벽산블루밍1단지",
+   "built": 2009,
+   "jeonse_n": 10,
+   "jeonse_median84": 25000,
+   "sale_n": 5,
+   "sale_median84": 26500,
+   "ratio": 94.3
+  },
+  {
+   "umd": "월영동",
+   "apt": "화인아트빌라2",
+   "built": 1992,
+   "jeonse_n": 4,
+   "jeonse_median84": 10850,
+   "sale_n": 9,
+   "sale_median84": 11500,
+   "ratio": 94.3
+  },
+  {
+   "umd": "월영동",
+   "apt": "월영동아",
+   "built": 1998,
+   "jeonse_n": 11,
+   "jeonse_median84": 17000,
+   "sale_n": 18,
+   "sale_median84": 18300,
+   "ratio": 92.9
+  },
+  {
+   "umd": "현동",
+   "apt": "엘에이치그린품애",
+   "built": 2015,
+   "jeonse_n": 2,
+   "jeonse_median84": 20575,
+   "sale_n": 3,
+   "sale_median84": 22200,
+   "ratio": 92.7
+  },
+  {
+   "umd": "신포동1가",
+   "apt": "센트럴",
+   "built": 2001,
+   "jeonse_n": 4,
+   "jeonse_median84": 23250,
+   "sale_n": 6,
+   "sale_median84": 25250,
+   "ratio": 92.1
+  },
+  {
+   "umd": "신포동2가",
+   "apt": "삼익",
+   "built": 1979,
+   "jeonse_n": 8,
+   "jeonse_median84": 13000,
+   "sale_n": 10,
+   "sale_median84": 14275,
+   "ratio": 91.1
+  },
+  {
+   "umd": "월영동",
+   "apt": "현대2",
+   "built": 1998,
+   "jeonse_n": 4,
+   "jeonse_median84": 16000,
+   "sale_n": 6,
+   "sale_median84": 17700,
+   "ratio": 90.4
+  },
+  {
+   "umd": "해운동",
+   "apt": "두산3",
+   "built": 1995,
+   "jeonse_n": 7,
+   "jeonse_median84": 17000,
+   "sale_n": 15,
+   "sale_median84": 18900,
+   "ratio": 89.9
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "가포동",
+   "apt": "건화그린맨션",
+   "built": 1992,
+   "jeonse_n": 2,
+   "jeonse_median84": 7000,
+   "sale_n": 4,
+   "sale_median84": 10150,
+   "ratio": 69.0
+  },
+  {
+   "umd": "진동면 진동리",
+   "apt": "마산신화하니엘더마린",
+   "built": 2016,
+   "jeonse_n": 3,
+   "jeonse_median84": 16000,
+   "sale_n": 2,
+   "sale_median84": 21650,
+   "ratio": 73.9
+  },
+  {
+   "umd": "교방동",
+   "apt": "창원푸르지오더플래티넘1단지",
+   "built": 2024,
+   "jeonse_n": 10,
+   "jeonse_median84": 35000,
+   "sale_n": 26,
+   "sale_median84": 47000,
+   "ratio": 74.5
+  },
+  {
+   "umd": "월영동",
+   "apt": "월영동SK오션뷰",
+   "built": 2017,
+   "jeonse_n": 11,
+   "jeonse_median84": 30000,
+   "sale_n": 28,
+   "sale_median84": 39500,
+   "ratio": 75.9
+  },
+  {
+   "umd": "가포동",
+   "apt": "마창대교반도유보라아이비파크",
+   "built": 2024,
+   "jeonse_n": 36,
+   "jeonse_median84": 23900,
+   "sale_n": 25,
+   "sale_median84": 31500,
+   "ratio": 75.9
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 181,
+   "n84": 92,
+   "jeonse_median84": 17557
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 124,
+   "n84": 78,
+   "jeonse_median84": 25500
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 157,
+   "n84": 76,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 129,
+   "n84": 63,
+   "jeonse_median84": 20000
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 121,
+   "n84": 69,
+   "jeonse_median84": 17557
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 109,
+   "n84": 57,
+   "jeonse_median84": 21000
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 115,
+   "n84": 63,
+   "jeonse_median84": 26250
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 94,
+   "n84": 49,
+   "jeonse_median84": 23800
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 86,
+   "n84": 52,
+   "jeonse_median84": 21500
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 95,
+   "n84": 43,
+   "jeonse_median84": 29400
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 58,
+   "n84": 29,
+   "jeonse_median84": 23000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 15,
+   "n84": 10,
+   "jeonse_median84": 28675
+  }
+ ],
+ "rank": 105,
+ "rank_of": 178,
+ "avg_ratio84_all": 72.4,
+ "ratio_vs_avg_pp": -4.8,
+ "umd_ratio_high": {
+  "name": "해운동",
+  "ratio": 97.3
+ },
+ "umd_ratio_low": {
+  "name": "월영동",
+  "ratio": 45.0
+ },
+ "umd_spread_pp": 52.3,
+ "gap84": 11000
 }
