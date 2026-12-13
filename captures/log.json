@@ -1,18 +1,5 @@
 [
  {
-  "name": "dr-drone-1class-license-2026-easylaw-pc",
-  "ok": true,
-  "status": 200,
-  "title": "생활법령 포털 | 찾기 쉬운 생활법령",
-  "size": [
-   760,
-   900
-  ],
-  "bytes": 41776,
-  "url": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?csmSeq=1814&ccfNo=2&cciNo=3&cnpClsNo=1",
-  "at": "2026-12-06 12:35"
- },
- {
   "name": "js-52113-dong-1206",
   "ok": true,
   "chart": {
@@ -5275,5 +5262,52 @@
   "bytes": 19092,
   "url": "pages/calculator.md",
   "at": "2026-12-13 09:55"
+ },
+ {
+  "name": "gw-management-fee-details-jungwon-gu-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "중원구 2023년 단지와 1991년 단지, 관리비 내역 어디서 갈렸나요?",
+   "answer": "공용관리비는 1,538원과 1,488원으로 붙었고, 전기료 칸이 1,690원과 88원으로 갈렸어요",
+   "compare": {
+    "head": [
+     "㎡당",
+     "금빛그랑메종2단지",
+     "금광삼익1차"
+    ],
+    "rows": [
+     [
+      "공용관리비",
+      "1,538원",
+      "1,488원"
+     ],
+     [
+      "개별사용료",
+      "2,141원",
+      "373원"
+     ],
+     [
+      "그중 전기료",
+      "1,690원",
+      "88원"
+     ],
+     [
+      "합계",
+      "3,853원",
+      "2,061원"
+     ]
+    ]
+   },
+   "source": "K-apt 2026년 8월 부과분",
+   "date": "2026-10-28"
+  },
+  "size": [
+   760,
+   547
+  ],
+  "bytes": 34540,
+  "at": "2026-12-13 11:30"
  }
 ]
