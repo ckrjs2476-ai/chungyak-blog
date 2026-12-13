@@ -1,1 +1,5 @@
-[]
+[
+ {"name": "js-hwamyeong-dong-jeonse-1213-card", "card": {"blog": "jeonse", "layout": "compare", "title": "화명동 아파트 전세는 얼마입니까?", "answer": "84㎡ 중앙값 2억 9,000만 원, 북구 다섯 동 가운데 전세가율은 가장 낮은 66.7%", "compare": {"head": ["84㎡ 기준", "화명동", "부산 북구 전체", "덕천동"], "rows": [["전세 중앙값", "2억 9,000만 원", "2억 8,000만 원", "3억 4,900만 원"], ["매매 중앙값", "4억 3,500만 원", "3억 4,500만 원", "2억 2,650만 원"], ["전세가율", "66.7%", "81.2%", "154.1%"]]}, "source": "국토교통부 실거래가", "date": "2026-12-11"}},
+ {"name": "js-26320-busan-sido-1213", "chart": {"type": "jeonse_sido", "lawd": "26320"}},
+ {"name": "js-26320-rt-1213", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "부산"], "wait": 2}, {"pick": ["#srhSggCd", "북구"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
+]
