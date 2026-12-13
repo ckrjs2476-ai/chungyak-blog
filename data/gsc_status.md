@@ -257,3 +257,13 @@
   - gwanribi common-management-fee-labor-security(12/11 발행): 12/11 21:47 '가져오기 성공'
 - 확인한 것: 테마에 JS 리디렉션 없음(데스크톱·모바일 ?m=1 모두), 없는 주소는 404(리디렉션 아님), 실시간 테스트는 정상. 정확한 원인은 미확인
 - 다음 할 일: 매일 색인 요청에 관리비·공모주 리디렉션 오류 글 2~3건 섞기(애드센스 블로그 우선), 유효성 검사 결과 매일 확인(실패 시 실패 URL의 크롤링 시각 기록)
+
+- 12-13 밤(20:25~) 11건 요청 → 12번째(드론 drone-battery-disposal-2026)에서 할당량 초과로 중단
+  - 드론 3: drone-license-needed-2026(교육), drone-license-cost-2026(교육), drone-safety-education-law-2026
+  - 청약 2: yeonsu-gu-bunyang-2025-12-2026-11, sosa-humanvill-dangcheom-gajeom-2026-12
+  - 관리비 3: management-fee-details-jungwon-gu-2026, sinnae-udian-1-management-fee-2026-08, seongdong-gu-apartment-management-fee(리디렉션 오류 글 재요청)
+  - 전세 2: busan-buk-gu-hwamyeong-dong-jeonse-2026, eunpyeong-gu-jeonse-sise-followup-2026
+  - 공모주 1: genon-ipo-2026-11(상태: 발견됨-현재 색인 안 됨)
+  - 리디렉션 오류 추적: drone-filming-license-2026 12/12 22:14 재크롤링 '가져오기 성공'(→ 크롤링됨-미색인). 3class에 이어 2건째 해소 확인
+  - 사이트맵: 관리비·공모주 '마지막으로 읽은 날짜 12/13, 성공'(매일 읽힘) → 다시 제출 불필요
+  - 다음 실행 12-14 20:25: 관리비(리디렉션 오류 글 2건 포함) → 공모주(리디렉션 오류 글 1건) → 전세 → 드론(battery-disposal 먼저) → 청약
