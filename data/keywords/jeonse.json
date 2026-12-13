@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 17:29",
+ "updated": "2026-12-13 23:46",
  "stage": 2,
  "band": [
   300,
@@ -204,18 +204,6 @@
    "comp": "높음",
    "entity": "서대문구",
    "entity_id": "11410",
-   "base_score": 42.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 42.0,
-   "used": false
-  },
-  {
-   "keyword": "금천구아파트전세",
-   "volume": 230,
-   "comp": "높음",
-   "entity": "금천구",
-   "entity_id": "11545",
    "base_score": 42.0,
    "growth": 1.0,
    "why": "",
@@ -768,6 +756,18 @@
    "comp": "낮음",
    "entity": "계양구",
    "entity_id": "28245",
+   "base_score": 20.0,
+   "growth": 1.1,
+   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
+   "score": 22.0,
+   "used": false
+  },
+  {
+   "keyword": "금천구전세시세",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "금천구",
+   "entity_id": "11545",
    "base_score": 20.0,
    "growth": 1.1,
    "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
@@ -1632,18 +1632,6 @@
    "comp": "낮음",
    "entity": "천왕동",
    "entity_id": "11530:천왕동",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "금천구전세시세",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "금천구",
-   "entity_id": "11545",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -3295,6 +3283,18 @@
    "used": false
   },
   {
+   "keyword": "금천구전세가율",
+   "volume": 10,
+   "comp": "중간",
+   "entity": "금천구",
+   "entity_id": "11545",
+   "base_score": 17.0,
+   "growth": 1.1,
+   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
+   "score": 18.7,
+   "used": false
+  },
+  {
    "keyword": "인천아파트전세",
    "volume": 1170,
    "comp": "높음",
@@ -3420,18 +3420,6 @@
    "comp": "중간",
    "entity": "항동",
    "entity_id": "11530:항동",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "금천구전세가율",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "금천구",
-   "entity_id": "11545",
    "base_score": 17.0,
    "growth": 1.0,
    "why": "",
@@ -6233,6 +6221,18 @@
    "why": "",
    "score": 14.0,
    "used": false
+  },
+  {
+   "keyword": "금천구아파트전세",
+   "volume": 230,
+   "comp": "높음",
+   "entity": "금천구",
+   "entity_id": "11545",
+   "base_score": 42.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 12.6,
+   "used": true
   },
   {
    "keyword": "자양동아파트전세",
