@@ -1,0 +1,2574 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8">  
+  <script type="text/javascript">
+        /* 화면 디스플레이 설정 코드 전역변수 선언
+        * - 브라우저 JS는 서버 세션을 직접 읽을 수 없으므로 JSP에서 세션값을 렌더링해서 winodw 전역변수로 내려준다.
+        * - 이 코드는 common.js 보다 먼저 선언되어야 한다.
+        * */
+        window.APP_THEME_INFO = {
+            // 로그인 여부
+            isLogin : false,
+            // 사용자 화면 디스플레이 설정 코드 (300001:라이트모드, 300002:다크모드, 300003:시스템모드)
+            scrnStngCd : ''
+        };
+        var kakaoKey = '7d9effab87b9126df39695ca304bba41';
+    </script>        
+  <script type="text/javascript" src="/LSW/assets/js/jquery-3.7.1.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery-ui.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/swiper.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/common.js?Time=1797161427788"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/CookieUtil.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/jquery-custom.js?Time=1797161427788"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery/jquery-ui_2017.js"></script>  
+  <script type="text/javascript">
+    //링크 체크
+    var webRoot = '/LSW';
+    var isAsGubun = "IS";
+    var layerDiv = ".layerPop > .inner .cont .bodySideContent";
+
+    function isOutUrl(url){
+        if(!url) return false;
+        url = url.trim();
+        if(url.indexOf('/LSW') === 0) return false;
+        if(url.indexOf('blob')>-1) return false;
+        if(url.charAt(0) === '/') return false;
+        if(/^https?:\/\//i.test(url)) return false;
+        if(url.indexOf('www.') === 0) return false;
+        if(/^(javascript|#)/i.test(url)) return false;
+        return true;
+    }
+
+    function resolveUrl(url){
+        return isOutUrl(url) ? webRoot + '/' + url : url;
+    }
+
+    function checkP(url){
+        if(!url) return false;
+        return /Info|Proc/i.test(url);
+    }
+    
+    (function (){
+        let originalOpen = window.open;
+
+        //window.open
+        window.open = function(url,name,specs){
+            let resolved = resolveUrl(url);
+
+            if(checkP(resolved) && !specs){
+                specs ='width=1000px,height=800px';
+            }else if(checkP(resolved)){
+            }
+            if(url.includes('listShowYn=Y')){
+                resolved = resolved.replace('listShowYn=Y','listShowYn=N')
+            }
+            return originalOpen.call(window,resolved , name, specs);
+        };
+
+        let originalSubmit = HTMLFormElement.prototype.submit;
+
+        HTMLFormElement.prototype.submit = function(){
+
+            let action = this.getAttribute('action');
+            if(action && isOutUrl(action)){
+                this.setAttribute('action',resolveUrl(action))
+            }
+            return originalSubmit.call(this);
+        }
+
+        let originalXhrOpen = XMLHttpRequest.prototype.open;
+        XMLHttpRequest.prototype.open = function(method,url){
+            arguments[1] = resolveUrl(url);
+            return originalXhrOpen.apply(this,arguments);
+        }
+
+    })();
+
+    //ajax
+    $.ajaxPrefilter(function (options){
+        options.url = resolveUrl(options.url);
+    });
+
+    //a태그 herf
+    $(document).on('click','a[href]',function(e){
+        let href = $(this).attr('href');
+
+/*
+        //view가 infoP호출이면 가로챔
+        if(checkP(href)){
+            e.preventDefault();
+            window.open(setListShowYn(resolveUrl(href)),'_blank','width=1000px,height=800px');
+        }
+*/
+
+        if(isOutUrl(href)){
+            e.preventDefault();
+            let newHref = resolveUrl(href);
+            let target = $(this).attr('target');
+
+            if(target === '_blank'){
+                window.open(newHref,'_blank','width=1000px,height=800px');
+            }else{
+                window.location.href = newHref;
+            }
+        }
+    })
+
+    $(document).on('submit','form',function(e){
+       let $form = $(this);
+       let action  = $form.attr('action');
+
+       if(checkP(action) && $form.attr('target') ==='_blank'){
+           e.preventDefault();
+           let popupName = 'popup_'+Date.now();
+           window.open('',popupName,'width=1000px,height=800px');
+           $form.attr('action',resolveUrl(action));
+           $form.attr('target',popupName);
+
+           let $listShowYn = $('<input>', {type : 'hidden', name:'listShowYn',value:'N'});
+           $form.append($listShowYn);
+           $form[0].submit();
+           $listShowYn.remove();
+           return;
+       }
+
+       if(isOutUrl(action)){
+           $form.attr('action',resolveUrl(action));
+       }
+    })
+
+</script>
+  <link rel="shortcut icon" type="text/css" href="/LSW/assets/images/ico_favorites.ico">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/common.css?Time=1797161427788">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/swiper.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/jquery-ui.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/jquery.mCustomScrollbar.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/layout.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/contents.css?Time=1797161427788">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/dark.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/js/jquery/jquery.fancybox-2.1.5.css">
+  <style type="text/css">
+        form { display:contents }
+    </style>
+  <title>무인비행장치 조종자의 자격 및 전문교육기관 지정기준 &gt; 행정규칙 | 국가법령정보센터</title>
+ </head>  
+ <body> 
+  <!-- loading --> 
+  <div class="loading" role="status" aria-label="로딩 중" style="display: none;"> 
+   <span aria-hidden="true"></span> 
+   <span aria-hidden="true"></span> 
+   <span aria-hidden="true"></span> 
+  </div> 
+  <!-- // loading --> 
+  <!-- 2026-09-23 --> 
+  <!-- skipNav --> 
+  <dl id="skipNav"> 
+   <dt>
+    바로가기 메뉴
+   </dt> 
+   <dd>
+    <a href="javascript:void(0)" onclick="fn_skipToViewCont()">본문 바로가기</a>
+   </dd> 
+   <dd>
+    <a href="javascript:void(0)" onclick="fn_skipToViewAside()">목록 바로가기</a>
+   </dd> 
+  </dl> 
+  <!-- //skipNav -->   
+  <input id="netPrivateYn" type="hidden" value="N">    
+  <script type="text/javascript" src="/LSW/assets/js/common/commPop.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/common-ex.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/xmlHttpUtil.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/admrul/admrul.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/admrul/admrulJo.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/admrul/admrulPopLayer.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/admrul/admrulOutPutJoNew.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/admrul/admrulLink.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/autocom.js"></script> 
+  <script defer="defer" type="text/javascript" src="/LSW/assets/js/common/lawNavigation.js"></script> 
+  <script type="text/javascript" src="/LSW/EDotXPressHtml/js/edotxpress-html.min.js"></script> 
+  <script type="text/javascript" src="/LSW/EDotXPressHtml/js/edotxpress-common.js"></script> 
+  <script type="text/javascript" src="/LSW/EDotXPressHtml/js/edotxpress-config-law.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/infoHistory.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/speechUtil.js"></script> 
+  <script type="text/javascript">
+		var csmJoNo = "";
+		var param = {admRulSeq:"2100000259052",admRulId:"77849", joTpYn:"Y", languageType:"KO", chrClsCd:"010201", preview:"", urlMode:""
+			, prmlNo:"2025-185", prmlYd:"20250514", efYd:"20250514", tabMenuIdx:"", query:""};
+
+		
+		false//
+		var admRulVO = new AdmRulValueObj();
+
+		$(document).ready(function(){
+			if(false){
+				searchList('','');
+			}
+
+
+			if(true){
+				setDetailSelectCookie('010102',el('admRulSeq').value);
+
+				if(param.urlMode == "admRulRvsInfoR"){
+					sideInfo('admRulRvsInfoR');
+				}else if(param.urlMode == "admRulOldAndNew"){ // 행정규칙 신구법 비교
+					sideInfoOan('admRulOldAndNew', param);
+					fn_layer('layer_compareNewOldNotice', this, 360);
+				} else{
+					if (param.preview === "Y") {
+						fUpdate("bodyContent","ileAdmRulLsInfoR.do",param,'lsBdy');
+					} else {
+						fUpdate("bodyContent","admRulLsInfoR.do",param,'lsBdy');
+					}
+				}
+			}
+			//모달창 open 여부 결정
+			 checkReferrer();
+
+			//전자점자 버튼 세팅
+			
+
+		});
+
+		/* 조단위 본문조회  */
+		function fJoView(docCls, chkId, datSeq, seq, joNo, dashNo, joBrNo){
+
+			let admRulInfoUrl =  "/admRulLsInfoP.do?admRulSeq=" + seq
+					+ "&subMenuId=" + ''
+					+ "&tabMenuIdx=" + ''
+					+ "&tabMenuId="  + ''
+					+ "&query=" + $("#frm_query").val()
+					+ "&query2=" + $("#frm_query2").val()
+					+ "&pg="  + $("#frm_pg").val()
+					+ "&urlMode=admRulScJoRltInfoR"
+					+ "&joNo=" + joNo
+					+ "&joBrNo=" + joBrNo
+					+ "&dashNo=" + dashNo
+					+ "&listShowYn=Y";
+
+			var openPop = $("#openPopYn").is(":checked") ? 'Y' : 'N';
+
+			if(openPop === "Y") {
+				window.open(webRoot + admRulInfoUrl, "_blank");
+			} else {
+				location.href = webRoot + admRulInfoUrl;
+			}
+		}
+
+		//모달창 open 여부 결정
+		function checkReferrer(){
+			try{
+				var referrer = window.parent.document.referrer;
+				var domain = "law.go.kr".toUpperCase();
+				var nwYn = 'Y';
+				var rrClsCd = '200403';
+				var apiGubun = '';
+				var existLsIdCnt = $('input[id=existLsIdCnt]').val();
+
+				if(apiGubun == 'api'){
+					referrer = window.location.href;
+				}
+				if( !referrer ){
+				} else {
+					var hostName = referrer.split('/')[2];
+					var viewCls = getViewClsFromUrl(referrer);
+					if( hostName.toUpperCase().indexOf(domain) > -1 && apiGubun != 'api'){
+					} else {
+						if( nwYn == "Y" ){
+						} else if ( rrClsCd == "200404" || rrClsCd == "200406" || rrClsCd == "200410" ) { //폐지여부체크
+						} else {
+							$("#infoP_tit").text('행정규칙');
+							if( !viewCls || viewCls == "admRulLsInfoP"  ){
+								viewCls = getViewClsFromUrl(location.href);
+								if( !viewCls || viewCls == "admRulLsInfoP"  ){
+									modal('admRulInfoPModal', '이 행정규칙은 현행이 아닙니다.', 'AmdRulCurMove' , '현행행정규칙이동', existLsIdCnt);
+								} else {
+								}
+							} else {
+							}
+						}
+					}
+				}
+			}catch(e){
+				console.log(e);
+			}
+		}
+
+		function getViewClsFromUrl(url){
+			var parser = document.createElement("a");
+			parser.href = url;
+			var search = parser.search.substring(1);
+			var viewCls = "";
+			if(search){
+				viewCls = getUrlParam(search, "viewCls");
+			}
+			return viewCls;
+		}
+
+		function getUrlParam(search, paramName){
+			var paramValue = "";
+			var params = search.split("&");
+			var searchParams = {};
+
+			for(var i=0; i < params.length; i++){
+				var searchParam =  params[i].split("=");
+				searchParams[searchParam[0]] = searchParam[1];
+			}
+			if( searchParams[paramName] ){
+				paramValue = searchParams[paramName];
+			}
+			return paramValue;
+		}
+
+		/* 본문 이외의 정보 조회 */
+		function sideInfo(url, openPop){
+			var seq      = "";
+			var efYd     = "";
+			var prmlYd   = "";
+			var prmlNo   = "";
+			var admRulId = "";
+
+			try{
+				seq      = el("admRulSeq").value;
+				efYd     = el("efYd").value;
+				prmlYd   = el("prmlYd").value;
+				prmlNo   = el("prmlNo").value;
+				admRulId = el("admRulId").value;
+
+			}catch(e){
+				seq      = "";
+				efYd     = "";
+				prmlYd   = "";
+				prmlNo   = "";
+				admRulId = "";
+
+				alert(admRulVO.msg);
+			}
+
+			if (openPop) {
+				fPopContent(url);
+				return "";
+			}
+
+			if(seq != ""){
+				admRulVO.bdyUpdValue.updateContentNm = url // 인쇄 저장시 출력 구분하기 위한
+
+				// '팝업창'에서 [신구법비교]버튼클릭 시 기존 생성xml 부재하면 조회되지않는 문제, 팝업내에서 버튼간 이동시 param 재설정 필요
+				admRulVO.admRulValue.admRulSeq = seq;
+				admRulVO.admRulValue.efYd      = efYd;
+				admRulVO.admRulValue.prmlYd    = prmlYd;
+				admRulVO.admRulValue.prmlNo    = prmlNo;
+				admRulVO.admRulValue.admRulId  = admRulId;
+
+				admRulVO.conValue.sideMode = true;
+				el("bodyContent").style.display = "none";
+				el("bodySideContent").style.display = "";
+				admRulVO.conValue.bdyMode = false;
+				admRulVO.updateValue.updateDiv = "bodySideContent";
+				admRulVO.updateValue.actionUrl = url + ".do";
+				admRulVO.updateValue.updateMode = "sideContent";
+
+				fUpdate(admRulVO.updateValue.updateDiv, admRulVO.updateValue.actionUrl, makeParam(admRulVO.admRulValue), admRulVO.updateValue.updateMode);
+
+			}
+		}
+
+		/* 법령 update   */
+		function fUpdate(divLayId,urlName,parameter,mode){
+
+			if(divLayId != 'admRulOutPutLayer'){
+				layoutLoadMask();
+			}
+			$.ajax({
+				url:		urlName
+				,timeout:	240000 // 240 seconds
+				,data:		parameter
+				,dataType:	"html"
+				,method:	"POST"
+				,success: function(responseText){
+
+					if(mode == "lsBdy"){		// 본문 이외의 컨텐츠
+						try{
+							el(divLayId).style.display = "";
+							el("bodySideContent").style.display = "none";
+							$(".viewerNodata").css("display", "none");
+						}catch(e){}
+					}else if(mode == "sideContent"){
+						try{
+							el("bodyContent").style.display = "none";
+							el(divLayId).style.display = "";
+
+							$("#bodyContentTOP").css('display', 'none');
+							/* 본문 외 화면 조회시 */
+							$("#viewAside").css('display', 'none');
+							$("#viewWrap").toggleClass('contOff', true);
+							$(".viewTop").css('display', 'none');
+							$("#bodySideContent").css('display', 'block');
+						}catch(e){}
+					}
+					$('#'+divLayId).html(responseText);
+
+					if (param.urlMode == "admRulScJoRltXmlInfoR" || param.urlMode == "admRulScJoRltInfoR") {
+						scrollToJo(``);
+					}
+
+					//IE 일때 음성지원 X IE가 아닐때는 버튼 보여주기
+					var isIE = navigator.userAgent.indexOf("Trident") > -1 || navigator.userAgent.indexOf("MSIE") > -1;
+					if(!isIE){
+						$("#admRulTtsBtn").show();
+					}
+
+					// 별표/서식 아이콘 바꾸기 2010 10 15
+					var bylBtns = document.getElementsByName("bylBtns");
+					for(var i=0;i<bylBtns.length;i++) { // bylBtns.length
+						bylBtns[i].src = "/LSW/images/button/btn_coop.gif";
+					}
+
+					// 24.05.23 시각장애인협회 웹접근성 검토의견 조치 - 범위설정,용지/폰트설정 상위탭 선택 정보 인식
+					if(divLayId == 'admRulOutPutLayer') {
+						el("maClsBtn").focus();
+					}
+
+					if(mode == "output"){
+						getJoOutPutList('outPutJoListDiv','99', '1',el('admRulSeq').value);
+						fn_layer('admRulOutPutDivWrite',this,'450');
+					}
+
+					if (mode == "tts") {
+						makeTtsLayer();
+						fn_layer("admRulTtsLayer", this, '400');
+					}
+
+					var rrClsCd = '200403';
+					// 행정규칙 신구법
+					if (urlName.indexOf("admRulOldAndNew") > -1) {
+						//-- 사이드 메뉴가 열려있으면 content네임을 신구법으로 변경해준다.
+						admRulVO.bdyUpdValue.updateContentNm = "admRulOldAndNew";
+
+						// 신조문의 글씨색을 파란색으로 변경해준다.
+						var agent = navigator.userAgent.toLowerCase();
+						if ( (navigator.appName == 'Netscape' && navigator.userAgent.search('Trident') != -1) || (agent.indexOf("msie") != -1) ) {
+							$('[style="padding: 0px; border-right-color: currentColor; border-right-width: 0px; border-right-style: none;"] span[style="color: rgb(255, 0, 0);').css('color','rgb(0, 0, 205)');
+						}else {
+							$('[style="border-right:0;padding:0 0 0 0;"] span[style="color:#ff0000;"]').css('color','#0000cd');
+						}
+						$("#admRulOldAndNew").css("display", "");
+
+						// 행정규칙 신구법 말풍선 처리
+						/* 이미지 배치 협의 후 진행 예정
+                        var oldAndNewImg = document.getElementById("oldAndNewImg");
+                        if (oldAndNewImg) {
+                            oldAndNewImg.style.left = 240 + "px";
+                            oldAndNewImg.style.top = 65 + "px";
+                            oldAndNewImg.style.display = "block";
+
+                            setTimeout("oldAndNewImgHide()",6000);
+                        }*/
+						// 전자 점자 버튼 비활성화
+						$("#eDotViewr").css("display", "none");
+					} else if( param.joTpYn == 'Y' && !(rrClsCd == '200401' || rrClsCd == '200402' || rrClsCd == '200404' || rrClsCd == '200407' || rrClsCd == '2004010') ){
+						$('#admRulOldAndNew').css("display", "");
+					} else {
+						$("#admRulOldAndNew").css("display", "none");
+						imgDisplay();
+					}
+
+					layoutUnMask();
+
+					//#29961 일감 관련 스크립트 admrul.js 로 이동
+					admRulJoMoveContent();
+
+					// 상단 버튼 view 여부
+					isBtnView(urlName);
+
+				}
+				,error: function(e) {
+					layoutUnMask();
+				}
+				,complete(){
+					bdyHighlight('conScroll');
+				}
+			});
+		}
+
+		function chrChange(){
+			const theme = document.body.className;
+
+			admRulVO.admRulValue.admRulSeq = el('admRulSeq').value;
+			admRulVO.updateValue.updateDiv = "bodyContent";
+			admRulVO.updateValue.updateMode = "lsBdy";
+			//logger.def('admRulVO.admRulValue.chrClsCd : '+admRulVO.admRulValue.chrClsCd,1);
+			if(admRulVO.admRulValue.chrClsCd == "010202"){
+				admRulVO.admRulValue.chrClsCd = "010201";
+				admRulVO.admRulValue.langType = "Origin";
+			}else{
+				admRulVO.admRulValue.chrClsCd = "010202";
+				admRulVO.admRulValue.langType = "Ko";
+			}
+			var param = {admRulSeq:el('admRulSeq').value, joTpYn:"Y", languageType:admRulVO.admRulValue.langType, chrClsCd:admRulVO.admRulValue.chrClsCd};
+
+			if(admRulVO.conValue.bdyMode){
+				el('lsBdyChrCls').value = admRulVO.admRulValue.chrClsCd;
+				fUpdate("bodyContent","admRulLsInfoR.do",param);
+			}else{
+				fUpdate("bodySideContent","admRulRvsInfoR.do",param);
+			}
+
+			el('chrImg').alt = admRulVO.admRulValue.langType === "Origin" ? "한자" : "한글";
+			el('chrImg').src = theme === "dark"
+								// 다크모드
+								? (admRulVO.admRulValue.langType === "Origin" ? "/LSW/assets/images/dark/viewer/ico0103.svg" : "/LSW/assets/images/dark/viewer/ico0110.svg")
+								: (admRulVO.admRulValue.langType === "Origin" ? "/LSW/assets/images/viewer/ico0103.svg" : "/LSW/assets/images/viewer/ico0110.svg");
+		}
+
+		/* 신구법비교 말풍선 */
+		function imgDisplay(){
+			var img = document.getElementById("oldAndNewImg");
+			if(img){
+				img.style.display = "none";
+			}
+		}
+
+		/* 신구법비교 말풍선 숨김 처리 */
+		function oldAndNewImgHide(){
+			document.getElementById("oldAndNewImg").style.display = 'none';
+		}
+
+		/*'부가정보 버튼*/
+		function f_openSideContents(url){
+			sideInfo(url);
+		}
+
+		//조문스타일(법령형식일때)
+		function f_LsInfoPrint(mode,obj,xValue){
+			admRulVO.admRulValue.admRulSeq = el('admRulSeq').value;
+
+			var bdyContentNm = admRulVO.bdyUpdValue.updateContentNm;
+			if(admRulVO.admRulValue.admRulSeq != ""){
+
+				if(bdyContentNm == 'admRulRvsInfoR'){
+					obj.setAttribute("data-save-type","infoSaveLayer");
+					var contentNm = "제정·개정문";
+					if(mode =="1"){
+						openScrollPop("admRulSideInfoPrint.do?contentNm=" + encodeURIComponent(contentNm));
+					}else{
+						f_LsInfoSave(obj);
+					}
+				}else if(bdyContentNm.indexOf('admRulOldAndNew') > -1){
+					obj.setAttribute("data-save-type","admRulOANSaveLayer");
+					var contentNm = "신구법비교";
+					titleNm1 = $("#tmpWidth2").html();
+					titleNm2 = $("#tmpWidth3").html();
+
+					if(mode =="1"){
+						contentNm = "신구조문대비표";
+						openScrollPop("admRulSideInfoPrint.do?contentNm=" + encodeURIComponent(contentNm) + "&titleNm1=" + encodeURIComponent(titleNm1) + "&titleNm2=" + encodeURIComponent(titleNm2));
+					}else{
+						f_LsInfoSave(obj);
+					}
+					obj.setAttribute("data-save-type","infoSaveLayer");
+				}else{
+					el('outChrClsCd').value=admRulVO.admRulValue.chrClsCd;
+					if(bdyContentNm == 'admRulChgJoInfoR'){ // 변경조문일때
+						admRulVO.admRulValue.joChgYn = 'Y';
+					}
+
+					if(mode == 0){
+						$('#saveTit').text('저장');
+						$('#aBtnOutPutPrint').attr('id','aBtnOutPutSave').text('저장');
+					} else {
+						$('#saveTit').text('인쇄');
+						$('#aBtnOutPutSave').attr('id','aBtnOutPutPrint').text('인쇄');
+					}
+
+					fUpdate("admRulOutPutLayer","admRulOutPutLayer.do",makeParam(admRulVO.admRulValue) + "&mode=" + mode,'output');
+				}
+			}
+		}
+
+		//본문 저장
+		function f_LsInfoSave(obj){
+			if(admRulVO.bdyUpdValue.updateContentNm.indexOf('admRulOldAndNew') > -1){
+				// 행정규칙 신구법 저장
+				admRulOldAndNewSave( "admRulOldAndNewSave.do", obj, admRulVO.admRulValue);
+			}else if(admRulVO.conValue.sideMode){
+				var url = el('sideType').value;
+				var form = el('infoSaveForm');
+				form.action = url+".do";
+				appendInputEl(form, "hidden", "admRulSeq", el('admRulSeq').value);
+				appendInputEl(form, "hidden", "save", 'save');
+				// SaveWindow.showInfoSave(obj,0,0);
+				fn_layer('infoSaveLayer',obj,200);
+			}else{
+				alert("준비중입니다..");
+			}
+		}
+
+		/*'본문' 버튼클릭시 */
+		function f_openPopAdmRul(){
+			var vAdmRulSeq = $("#admRulSeqA").val();
+			bdyChange(true, 'P');
+			//왼쪽본문목록 자동으로 펼쳐지게
+			if($("#west-toggler").attr('title') == 'Open'){
+				$('#west-toggler').click();
+				//fSelectJoList('SpanJo','99',$("#nwYn").val(), $("#admRulSeq").val());
+				fSelectJoListTree('SpanJo','99',$("#nwYn").val(), $("#admRulSeq").val());
+			}
+			if(param.preview === "Y"){
+				fUpdate("bodySideContent","ileAdmRulLsInfoR.do",param,'sideContent');
+			}else{
+				fUpdate("bodySideContent","admRulLsInfoR.do",param,'sideContent');
+			}
+		}
+
+		/*'부가정보 버튼 - 제정·개정문,변경조문 클릭시 */
+		function f_openSideContentsPop(url){
+			if(el('openPopYn')!=null && el('openPopYn').checked){
+				fPopContent(url); // 팝업으로 띄우기
+			}else{
+				sideInfo(url); // 본문에 나타내기
+			}
+		}
+
+		function bookmark() {
+			var title = el("admNm").value;
+
+			var gourl = location.href;
+
+			lawBookmark(title, gourl);
+		}
+
+		function interestLaw(){
+			var pDivision = 'II';
+			var pApplicationId = 1;
+			var pListName = 'interest';
+			var pTitle    = el("admNm").value;
+			var pLsId     = '77849';
+			var pAncNo    = '2025-185';
+			var pLsiSeq   = el('admRulSeq').value;
+			var pEfYd     = '20250514';
+			var pKndClsCd = '010102';
+			var pGourl = "http://" + location.host + "/행정규칙/"+ Space_All(pTitle)+"/("+Space_All(pAncNo)+")";;;
+			var pFolderName = "행정규칙";
+
+			if(false){
+				interestLawSave(pDivision, pApplicationId, pListName, pTitle, pLsId, pAncNo, pLsiSeq, pEfYd, pKndClsCd, pGourl, pFolderName);
+			} else {
+				if(confirm("로그인이 필요한 서비스입니다.\n로그인 하시겠습니까?")){
+					document.location.href = "/LSW/login.do?menuId=6";
+				}
+			}
+		}
+
+		// 법령 본문비교 팝업
+		function lawComparePop(){
+			var lsNm = $("#lsNm").val();
+
+			var popUrl = "lawBodyCompareInfoP.do?lsNm="+lsNm+"&gubun=AdmRul";
+			var width = "1300px";
+			height = "800px";
+			window.open(popUrl,"_blank", "width="+ width +", height="+ height +", toolbar=no, resizable=no, scrollbars=no, location=no");
+		}
+
+		//목록검색
+		function searchList(pg, query2, cb, showImmYn, clearQuery) {
+			$("#frm_pg").val(pg);
+			$("#frm_query2").val(query2);
+
+			//검색 버튼으로 호출한 경우에만 query초기화
+			if (clearQuery === true){
+				$("#frm_query").val("");
+			}
+
+			//일치검색시 바로 본문띄우기 여부
+			$("#frm_showImmYn").val(showImmYn);
+
+			// layoutLoadMask();
+
+			hNavigating = false;
+
+			$.ajax({
+				url: false ? 'dtlSch.do': 'admRulSc.do',
+				type:'POST',
+				async:true,
+				data: $.param($("#infoFrm").serializeArray().filter(function(ele){ return ele.value !== ''})) ,
+				success : function(responseData) {
+					$("#admRulSearchResult").html(responseData);
+
+					//일치하는 검색결과가 없을때
+					setTimeout(function (){
+						if(!hNavigating && cb) cb();
+					},0);
+
+					// requestAnimationFrame(function(){
+					// 	requestAnimationFrame(function(){
+					// 		layoutUnMask();
+					// 	});
+					// });
+				}
+			})
+		}
+
+
+		// 목록에서 현재 조회중인 행정규칙의 조문을 클릭시 스크롤
+		function scrollToJoFromList(el,docType,joNo,dashNo,joBrNo){
+			$(".listBox ul li ul  .curr").removeClass("curr");
+			$(el).addClass("curr");
+			if(docType == '조문'){
+				let joId= 'J'+joNo.replace(/^0+/, '')+'-'+(dashNo.replace(/^0+/, '') ? dashNo.replace(/^0+/, '') :'0')+':'+(joBrNo.replace(/^0+/, '') ? joBrNo.replace(/^0+/, '') :'0');
+				scrollToJo(joId);
+				//부칙,별표,서식
+			}else{
+				scrollToJo('J'+joNo);
+			}
+		}
+
+	</script>   
+  <script type="text/javascript">
+//<![CDATA[
+	
+	// admrulLink.js 에서 이사옴 2010 10 26
+	
+	function lsJoLayView(linkParam, lsType) {
+
+		try {
+			
+			if (linkParam.mode == '2' || linkParam.mode == '100') {
+				
+				linkParam.lsiSeq = el('admRulSeq').value;
+				
+				if (linkParam.mode == '100') {
+					linkParam.lsiSeq = '';
+				}
+				
+				linkParam.lsClsCd = el('lsBdyChrCls').value;
+				fSlimUpdate("lsLinkLayer", "admRulLinkProc.do", makeParam(linkParam));
+// 				logger.def('admRulLinkProc.do 로 들어감', 1);
+			}else if(linkParam.mode == '4') {
+				fSlimUpdate("lsLinkLayer", "ordinLinkProc.do", makeParam(linkParam));
+			}
+			
+		} catch (e) {
+			logger.err("오류:조문링크 update중..." + e);
+		}
+
+		if (linkParam.mode == '2' || linkParam.mode == '4' || linkParam.mode == '100') {
+			linkParam.admRulNm = decodeURIComponent(linkParam.admRulNm);
+			var title = "<div class=\"towp2\" id=\"towp2Link\"";
+					if(linkParam.mode == '4') {
+						title += " style=\"margin-top: -30px;\"";
+					}
+			title	+= "><DIV class=	ltit2 id=\"ltit2Link\">조문정보 </DIV>"
+					+ "<DIV class=btn11 style=\"padding-left:70px;\"><A href=\"#AJAX\" onclick=\"javascript:fJoHstAll();return false;\" title=\"팝업으로 이동\"><IMG alt=전체보기 src=\"/LSW/images/button/btn_view1.gif\"></A>"
+					+ "&nbsp;<A href=\"#AJAX\" onclick=\"javascript:fJoLnkInfoPrint('"
+					+ makeParam(linkParam)
+					+ "','"
+					+ linkParam.mode
+					+ "');return false;\" title=\"팝업으로 이동\"><IMG alt=인쇄 src=\"/LSW/images/button/btn_print3.gif\"></A>"
+					+ "</DIV><div class=\"btn22\" style=\"float:right;\">"
+					+ "<A href=\"#AJAX\" onclick=\"javascript:LsLinkLayer.hiddenLsLinkLayer();return false;\"><IMG class=maJoHst alt=닫기 src=\"/LSW/images/button/btn_close8.gif\">"
+					+ "</A></DIV></div>";
+
+			/* LsLinkLayer.showLsLinkLayer(0, title); */
+			
+		} else {
+			/* 법령 조문 링크 클릭시 팝업창 실행 및 크기 조절 */
+			var url = "lsLinkProc.do?" + makeParam(linkParam);
+			
+			if($openPopWidth == null || $openPopWidth == "" && $openPopHeight == null || $openPopHeight == ""){
+				var popupX = (window.screen.width / 2) - (800 / 2);
+				var popupY = (window.screen.height / 2) - (270 / 2);
+				var win = window.open(url, '조문정보', 'scrollbars=yes,toolbar=no,resizable=yes,status=no,menubar=no,width=800px,height=600px,left=' + popupX + ',top=' + popupY);
+				return false;
+			}else{
+				var popupX = (window.screen.width / 2) - ($openPopWidth / 2);
+				var popupY = (window.screen.height / 2) - ($openPopHeight / 2);
+				var win = window.open(url, '조문정보', 'scrollbars=yes,toolbar=no,resizable=yes,status=no,menubar=no,width=800px,height=600px,left=' + popupX + ',top=' + popupY);
+				return false;
+			}
+		}
+	}
+
+	//]]>
+</script> 
+  <script type="text/javascript">
+//<![CDATA[
+	
+	function setHeadTitle(str) {
+		document.title = str + " | 국가법령정보센터";
+	}
+	
+	// 화면내 검색 글자 처리
+	function setTRangeSelectOn(){
+		TRange.execCommand("RemoveFormat");
+		TRange.execCommand("ForeColor", false, "#FFFFFF");
+		TRange.execCommand("BackColor", false, "#FF0000");
+	}
+
+	function setTRangeSelectOff(){
+		TRange.execCommand("RemoveFormat");
+		TRange.execCommand("ForeColor", false, "#FF0000");
+	} 
+
+	function setTRangeSelectOffUp(){
+		TRangeCopy.execCommand("RemoveFormat");
+		TRangeCopy.execCommand("ForeColor", false, "#a30200");
+	}
+
+	function setTRangeOn(){
+		TRange.execCommand("ForeColor", false, "#FF0000");
+	}
+	
+	// 화면내검색시 "|" 문자열를 활용해 찾은 검색어 글자 BackColor처리
+	function setTRangeOnAddColor(obj,setColorValue){
+		if(setColorValue == 0){
+			TRange.execCommand("BackColor", false, "#FF0000");
+		}else if(setColorValue == 1){
+			TRange.execCommand("BackColor", false, "#FF8C00");
+		}else if(setColorValue == 2){
+			TRange.execCommand("BackColor", false, "#FFD700");
+		}else if(setColorValue == 3){
+			TRange.execCommand("BackColor", false, "#33CC33");
+		}else if(setColorValue == 4){
+			TRange.execCommand("BackColor", false, "#33CCFF");
+		}
+	}
+
+    // 화면내검색시 "|" 다중 검색어 하이라이트 (IE 이외 브라우저용)
+    function bodyAddSearchHighlight(targetEl, keyword, setColorValue){
+        var color = getBodyAddSearchColor(setColorValue);
+        if (color == null || keyword == null || keyword == "") {
+            return; // 6번째 검색어부터는 IE와 동일하게 색상 처리 안 함
+        }
+
+        // targetEl 안의 글자 추출하여 textNodes에 set
+        var textNodes = [];
+        var treeWalker = document.createTreeWalker(targetEl, NodeFilter.SHOW_TEXT, null, false);
+        while (treeWalker.nextNode()) {
+            textNodes.push(treeWalker.currentNode);
+        }
+
+        //textNodes안에 입력한 검색어가 있는지 확인
+        for (var i=0; i<textNodes.length; i++) {
+            var textNode = textNodes[i];
+            var parentTag = textNode.parentNode.nodeName;
+
+            //스크립트는 제외
+            if (parentTag == "SCRIPT" || parentTag == "STYLE" || parentTag == "TEXTAREA") {
+                continue;
+            }
+
+            //keyword 기준으로 split처리
+            var text = textNode.nodeValue.split(keyword);
+            if (text.length == 1) {
+                continue;
+            }
+
+            var frag = document.createDocumentFragment();
+            for (var j = 0; j < text.length; j++) {
+                if (j > 0) {
+                    var span = document.createElement("span");
+                    span.className = "bdyAddSearchHl";
+                    span.style.backgroundColor = color;
+                    span.appendChild(document.createTextNode(keyword));
+                    frag.appendChild(span);
+                }
+                if (text[j] != "") {
+                    frag.appendChild(document.createTextNode((text[j])));
+                }
+            }
+
+            textNode.parentNode.replaceChild(frag, textNode);
+        }
+    }
+
+    // 화면내검색시 "|" 다중 검색어 하이라이트 제거 (IE 이외 브라우저용)
+    function bodyAddSearchClear(targetEl){
+        var hlList = targetEl.querySelectorAll("span.bdyAddSearchHl");
+        if (hlList.length == 0) {
+            return;
+        }
+        // 중첩 하이라이트 대비 뒤에서부터 제거
+        for (var i=hlList.length-1; i>=0; i--) {
+            var hl = hlList[i];
+            var parent = hl.parentNode;
+            if (parent == null) {
+                continue;
+            }
+            while (hl.firstChild) {
+                parent.insertBefore(hl.firstChild, hl);
+            }
+            parent.removeChild(hl);
+        }
+        // 분리된 텍스트 노드 병합 (재검색 시 단어가 쪼개져 못 찾는 현상 방지)
+        targetEl.normalize();
+    }
+
+    // IE 브라우저 에서만 사용되었던 기존함수인 setTRangeOnAddColor 를 대체
+    function getBodyAddSearchColor(setColorValue){
+        if (setColorValue == 0) {
+            return "#FF0000";
+        } else if (setColorValue == 1) {
+            return "#FF8C00";
+        } else if (setColorValue == 2) {
+            return "#FFD700";
+        } else if (setColorValue == 3) {
+            return "#33CC33";
+        } else if (setColorValue == 4) {
+            return "#33CCFF";
+        }
+
+        return null;
+    }
+
+    function initEDotXPress(name) {
+        $("#eDotViewr").css("display", "");
+        $("#eDotViewr").removeAttr("onclick");
+        $("#eDotViewr").attr("onclick", "openBrlViewer('"+name+"', null, brlConfArray);return false;");
+
+    }
+
+    function setLayerTitle(title) {
+        var $layerTitle = $("#layerPop > .inner > .tit");
+        if (title && $layerTitle) {
+            $layerTitle.text(title);
+        } else {
+            return false;
+        }
+    }
+//]]>
+</script> 
+  <input type="hidden" name="preview" id="preview" value=""> 
+  <input type="hidden" name="admRulSeq" id="admRulSeq" value="2100000259052"> 
+  <input type="hidden" name="admRulId" id="admRulId" value="77849"> 
+  <input type="hidden" name="prmlNo" id="prmlNo" value="2025-185"> 
+  <input type="hidden" name="prmlYd" id="prmlYd" value="20250514"> 
+  <input type="hidden" name="efYd" id="efYd" value="20250514"> 
+  <input type="hidden" name="admNm" id="admNm" value="무인비행장치 조종자의 자격 및 전문교육기관 지정기준"> 
+  <input type="hidden" name="nwYn" id="nwYn" value="Y"> 
+  <input type="hidden" id="joTpYn" name="joTpYn"> 
+  <input type="hidden" id="outChrClsCd" name="outChrClsCd" value=""> 
+  <input type="hidden" id="existLsIdCnt" value="1"> 
+  <form id="infoFrm" name="infoFrm" method="get" action="admRulLsInfoP.do" onsubmit="removeEmptyParams(this);"> 
+   <input type="hidden" id="frm_query" name="query" value=""> 
+   <input type="hidden" id="frm_query2" name="query2" value=""> 
+   <input type="hidden" id="frm_bdyQuery" name="bdyQuery" value=""> 
+   <input type="hidden" id="frm_pg" name="pg" value=""> 
+   <input type="hidden" id="frm_tabMenuIdx" name="tabMenuIdx" value=""> 
+   <input type="hidden" id="frm_subMenuId" name="subMenuId" value=""> 
+   <input type="hidden" id="frm_admRulSeq" name="admRulSeq" value="2100000259052"> 
+   <input type="hidden" name="popYn" value="Y"> 
+   <input type="hidden" id="frm_listShowYn" name="listShowYn" value="N"> 
+   <input type="hidden" id="frm_showImmYn" name="showImmYn"> 
+   <!--조문 조회용 --> 
+   <input type="hidden" id="frm_urlMode" name="urlMode" value=""> 
+   <input type="hidden" id="frm_joNo" name="joNo" value=""> 
+   <input type="hidden" id="frm_dashNo" name="dashNo" value=""> 
+   <input type="hidden" id="frm_joBrNo" name="joBrNo" value=""> 
+   <!-- 부칙 조회용 --> 
+   <input type="hidden" id="frm_arSeq" name="arSeq" value=""> 
+   <!-- 목록 상세 조회용 --> 
+   <input class="setDefault" type="hidden" id="frm_outmax" name="outmax" value="15"> 
+   <input class="setDefault" type="hidden" id="frm_selSort" name="selSort" value=""> 
+   <input class="setDefault" type="hidden" id="frm_lsCls" name="lsCls" value=""> 
+   <input class="setDefault" type="hidden" id="frm_lsBasicDts" name="lsBasicDts" value=""> 
+   <input class="setDefault" type="hidden" id="frm_cptOfis" name="cptOfis" value=""> 
+   <input class="setDefault" type="hidden" id="frm_rrClsCd" name="rrClsCd" value=""> 
+   <input class="setDefault" type="hidden" id="frm_lsCoDbY" name="lsCoDbY" value=""> 
+   <input class="setDefault" type="hidden" id="frm_lsNwY" name="lsNwY" value=""> 
+   <input class="setDefault" type="hidden" id="frm_lsNwN" name="lsNwN" value=""> 
+  </form> 
+  <!-- viewWrap --> 
+  <div id="viewWrap" class=""> 
+   <!-- viewContainer --> 
+   <div id="viewContainer"> 
+    <!-- viewHeader --> 
+    <div class="viewHeader"> 
+     <button type="button" class="btnBack">이전 페이지</button> 
+     <h2 id="viewerTitle"></h2> 
+    </div> 
+    <!--/ viewHeader --> 
+    <!-- 2026-06-23 뷰어 레이아웃 변경 --> 
+    <!-- viewTop --> 
+    <div class="viewTop"> 
+     <!-- dropDown (태블릿 ~ 모바일) --> 
+     <div class="dropDown tView"> 
+      <button type="button" id="hstView" class="btnBotPop" onclick="f_showAdmHst(this);return false;" data-id="history1"> 무인비행장치 조종자의 자격 및 전문교육기관 지정기준 [시행 2025. 5. 14.] [국토교통부고시 제2025-185호, 2025. 5. 14., 일부개정] </button> 
+      <div class="mPop" pop-title="연혁" data-id="history1" id="mPopHst"> 
+       <div class="inner"> 
+        <div class="admRulHstLayer"></div> 
+       </div> 
+      </div> 
+     </div> 
+     <!--/ dropDown --> 
+     <!-- tabWrap --> 
+     <div class="tabWrap sub"> 
+      <!-- tabBtn --> 
+      <button type="button" class="tabSwiperBtn prev swiper-button-disabled swiper-button-lock" disabled="" tabindex="-1" aria-label="Previous slide" aria-disabled="true">이전</button><div class="tabBtn swiper swiper-initialized swiper-horizontal swiper-backface-hidden"> 
+       <div class="swiper-wrapper" id="swiper-wrapper-7bafecb8aaf8bc42" aria-live="polite"> 
+        <a href="javascript:void(0)" onclick="sideInfo('admRulRvsInfoR', 'Y');return false;" class="swiper-slide swiper-slide-active" role="group" aria-label="1 / 1">제정·개정이유</a> 
+        <a id="attFlListView" class="btn type8" href="javascript:void(0);" data-save-type="AttFlList" onclick="attFlListView(this,'');return false;">첨부파일</a> 
+        <a id="admRulStmdInfoP" class="btn type8" href="javascript:void(0);" onclick="admRulStmdPop();return false;">법령체계도</a> 
+        <a id="admRulOldAndNew" class="btn type8" style="" href="javascript:void(0);" title="신구법비교 새 창 열림" target="_blank" onclick="sideInfo('admRulOldAndNew','Y');return false;">신구법비교</a> 
+        <a id="fconDt" class="btn type8" href="javascript:void(0);" onclick="fconAdmRulListView(this);return false;">관련법령</a> 
+        <a id="lawCompare" class="btn type8" href="javascript:void(0);" onclick="lawComparePop();return false;">법령비교</a> 
+       </div> 
+      <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div><button type="button" class="tabSwiperBtn next swiper-button-disabled swiper-button-lock" disabled="" tabindex="-1" aria-label="Next slide" aria-disabled="true">다음</button> 
+      <!--/ tabBtn --> 
+     </div> 
+     <!--/ tabWrap --> 
+     <!-- right --> 
+     <div class="right"> 
+      <span class="tNone">연혁</span> 
+      <!-- dropDown (PC) --> 
+      <div class="dropDown tNone"> 
+       <button type="button" id="hstView" class="btnBotPop" onclick="f_showAdmHst(this);return false;" data-id="history2"> 무인비행장치 조종자의 자격 및 전문교육기관 지정기준 [시행 2025. 5. 14.] [국토교통부고시 제2025-185호, 2025. 5. 14., 일부개정] </button> 
+       <div class="mPop" pop-title="연혁" data-id="history2" id="mPopHst"> 
+        <div class="inner"> 
+         <div class="admRulHstLayer"></div> 
+        </div> 
+       </div> 
+      </div> 
+      <!--/ dropDown --> 
+      <!-- 2026-06-29 mTopFix로 변경 (레이아웃 변경) --> 
+      <!--/ mTopFix --> 
+      <div class="mTopFix"> 
+       <!-- screenControls --> 
+       <div class="screenControls"> 
+        <button type="button" class="btnMinus">글자 축소</button> 
+        <span>100%</span> 
+        <button type="button" class="btnPlus">글자 확대</button> 
+       </div> 
+       <!--/ screenControls --> 
+      </div> 
+      <!--/ mTopFix --> 
+      <!-- // 2026-06-29 mTopFix로 변경 (레이아웃 변경) --> 
+     </div> 
+     <!--/ right --> 
+    </div> 
+    <!-- viewTop --> 
+    <!-- topArea --> 
+    <button type="button" class="btnBotPop case" data-id="select">선택</button> 
+    <div class="topArea mPop" pop-title="선택하세요" data-id="select"> 
+     <!-- 2026-06-23 뷰어 레이아웃 변경 --> 
+     <!-- inner --> 
+     <div class="inner"> 
+      <!-- searchArea (PC ~ 태블릿) --> 
+      <button type="button" class="btn btnSm btnSearch" onclick="setBdyKeyVal(); fn_layer('bdySearchLayer',this,'450')"><span>화면내 검색</span></button> 
+      <!--/ searchArea --> 
+      <!-- btnArea --> 
+      <div class="btnArea"> 
+       <a id="btnEnlargeJo" class="btn btnSm btnWhite mNone" data-viewer-check="false" title="돋보기"><img alt="돋보기" src="/LSW/assets/images/viewer/ico0100.svg"><span class="blind">돋보기</span></a> 
+       <a class="btn btnSm btnWhite" id="btnCopyJo" title="복사" data-viewer-check="false"><img alt="" src="/LSW/assets/images/viewer/ico0109.svg"><span class="blind">복사</span></a> 
+       <a type="button" class="btn btnSm btnWhite" id="lsTtsBtn" onclick="bdyTtsLayer(0, this);return false;" title="음성지원"><img alt="음성지원" src="/LSW/assets/images/ico-voice.svg"><span class="blind">음성지원</span></a> 
+       <a type="button" class="btn btnSm btnWhite" id="eDotViewr" title="점자뷰어" onclick="openBrlViewer('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', null, brlConfArray);return false;"><img alt="점자뷰어" src="/LSW/assets/images/ico-braille.svg"><span class="blind">점자뷰어</span></a> 
+       <div class="share"> 
+        <a href="javascript:;void(0);" class="btn btnSm btnWhite" id="share" onclick="snsShareLayer(2); return false;" title="공유하기"> <img src="/LSW/assets/images/viewer/ico0106.svg" alt="공유하기"> <span class="blind">공유</span> </a> 
+        <div class="shareBox"> 
+         <script src="/LSW/assets/js/oneview/kakao.js"></script> 
+         <input type="hidden" class="snsAddress" value=""> 
+         <div class="inBox"> 
+          <ul> 
+           <li><a href="javascript:shareOnKakao();" title="카카오톡 새 창 열림"><img src="/LSW/assets/images/ico-sns01.svg" alt="카카오톡">카카오톡</a></li> 
+           <li><a title="페이스북 새 창 열림" href="javascript:shareOnFacebook();"><img src="/LSW/assets/images/ico-sns02.svg" alt="페이스북">페이스북</a></li> 
+           <li><a title="트위터 새 창 열림" href="javascript:shareOnTwitter();"><img src="/LSW/assets/images/ico-sns03.svg" alt="트위터">트위터</a></li> 
+           <li><a title="라인 새 창 열림" href="javascript:shareOnLine();"><img src="/LSW/assets/images/ico-sns04.svg" alt="라인">라인</a></li> 
+           <li><a href="javascript: shareUrl();"><img src="/LSW/assets/images/ico-sns05.svg" alt="주소링크">주소복사</a></li> 
+          </ul> 
+          <button type="button" class="btnSnsClose">닫기</button> 
+         </div> 
+        </div> 
+       </div> 
+       <!--// 2026-06-11 --> 
+       <a type="button" class="btn btnSm btnWhite" id="interestLaw" onclick="interestLaw();" title="관심법령추가"><img alt="관심법령추가" src="/LSW/assets/images/viewer/ico0107.svg"><span class="blind">관심법령</span></a> 
+       <a type="button" class="btn btnSm btnWhite" id="langType" onclick="chrChange(this);return false;" title="한자변환"><img alt="한자변환" id="chrImg" src="/LSW/assets/images/viewer/ico0103.svg"><span class="blind">한자변환</span></a> 
+       <a type="button" class="btn btnSm btnWhite" id="bdySaveBtn" onclick="f_LsInfoPrint(0, this ,0, '');return false;" data-save-type="infoSaveLayer" title="내려받기"><img alt="내려받기" src="/LSW/assets/images/viewer/ico0104.svg"><span class="blind">내려받기</span></a> 
+       <a type="button" class="btn btnSm btnWhite" id="bdyPrintBtn" onclick="f_LsInfoPrint(1, this ,20, '');return false;" title="프린트"><img alt="프린트" src="/LSW/assets/images/viewer/ico0105.svg"><span class="blind">프린트</span></a> 
+       <!-- // 2026-06-30 버튼 title 추가 --> 
+      </div> 
+      <!--/ btnArea --> 
+     </div> 
+     <!--/ inner --> 
+     <!-- // 2026-06-23 뷰어 레이아웃 변경 --> 
+    </div> 
+    <!--/ topArea --> 
+    <!-- // 2026-06-23 뷰어 레이아웃 변경 --> 
+    <!-- viewContents --> 
+    <div class="viewContents off" id="bodyContentTOP" data-brl-use="PH"> 
+     <!-- aside --> 
+     <div class="aside mPop" data-id="aside"> 
+      <div class="inner"> 
+       <!-- 2026-06-24 aside 타이틀 변경 --> 
+       <h3 data-brl-use="PH/H2">무인비행장치 조종자의 자격 및 전문교육기관 지정기준</h3> 
+       <p class="subTit">[시행 2025. 5. 14.] [국토교통부고시 제2025-185호, 2025. 5. 14., 일부개정]</p> 
+       <!-- // 2026-06-24 aside 타이틀 변경 --> 
+       <div class="inBox"> 
+        <!-- 2026-07-08 AS-IS 형태로 수정 --> 
+        <a href="javascript:;" class="btn btnWhite2 btnXs inBoxTreeBtn btnJoTreeToggle" onclick="toggleJoTree('liBgcolorSpanJo');return false;">본문 전체 열기</a> 
+        <div class="list_bx_in"> 
+         <ul class="inner"> 
+          <li class="on"> <a href="javascript:void(0);" onclick="fSelectJoListTree('liBgcolorSpanJo','1','Y','2100000259052');return false;"> <span class="ico">본문목록열림</span>본문 </a> 
+           <div id="liBgcolorSpanJo" class="depth_bx" style="padding: 0;"><ul class="depth_bx type" style="display: block;"><li data-chap-type="jang" data-jo-no="0001"><a href="#AJAX" style="background: none; padding-left: 0px;"><span class="ico">하위메뉴열기</span>제1장 총 칙</a><ul class="depth_bx type"><li><a href="javascript:void(0);" onclick="scrollToJo(`J1-0:0`); return false;">제1조 목적</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J2-0:0`); return false;">제2조 정의</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J3-0:0`); return false;">제3조 적용범위</a></li></ul></li><li data-chap-type="jang" data-jo-no="0004"><a href="#AJAX" style="background: none; padding-left: 0px;"><span class="ico">하위메뉴열기</span>제2장 무인비행장치 조종자의 자격기준 등</a><ul class="depth_bx type"><li><a href="javascript:void(0);" onclick="scrollToJo(`J4-0:0`); return false;">제4조 무인비행장치 조종자의 자격</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J5-0:0`); return false;">제5조 무인비행장치 조종자 증명의 종류 등</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J6-0:0`); return false;">제6조 무인비행장치 조종자 증명의 업무범위</a></li></ul></li><li data-chap-type="jang" data-jo-no="0007"><a href="#AJAX" style="background: none; padding-left: 0px;"><span class="ico">하위메뉴열기</span>제3장 무인비행장치 조종자의 전문교육기관</a><ul class="depth_bx type"><li data-chap-type="jul" data-jo-no="0007"><a href="#AJAX" style="background: none; padding-left: 0px;"><span class="ico">하위메뉴열기</span>제1절 전문교육기관 지정</a><ul class="depth_bx type"><li><a href="javascript:void(0);" onclick="scrollToJo(`J7-0:0`); return false;">제7조 지정신청 및 심사방법</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J8-0:0`); return false;">제8조 지정심사</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J9-0:0`); return false;">제9조 전문교육기관의 지정</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J10-0:0`); return false;">제10조 전문교육기관 지정 변경심사</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J11-0:0`); return false;">제11조 전문교육기관의 재심사</a></li></ul></li><li data-chap-type="jul" data-jo-no="0012"><a href="#AJAX" style="background: none; padding-left: 0px;"><span class="ico">하위메뉴열기</span>제2절 전문교육기관의 운영ㆍ관리 등</a><ul class="depth_bx type"><li><a href="javascript:void(0);" onclick="scrollToJo(`J12-0:0`); return false;">제12조 교육과목 및 교육방법 등</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J13-0:0`); return false;">제13조 교육훈련규정</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J14-0:0`); return false;">제14조 지정신청 및 심사방법</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J15-0:0`); return false;">제15조 훈련기준</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J16-0:0`); return false;">제16조 훈련지침</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J17-0:0`); return false;">제17조 보고</a></li></ul></li></ul></li><li data-chap-type="jang" data-jo-no="0018"><a href="#AJAX" style="background: none; padding-left: 0px;"><span class="ico">하위메뉴열기</span>제4장 무인비행장치 전문교육기관 등의 출결관리</a><ul class="depth_bx type"><li><a href="javascript:void(0);" onclick="scrollToJo(`J18-0:0`); return false;">제18조 전자출결시스템 구축 등</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J19-0:0`); return false;">제19조 출결관리 방법 등</a></li><li><a href="javascript:void(0);" onclick="scrollToJo(`J20-0:0`); return false;">제20조 재검토기한</a></li></ul></li></ul></div> </li> 
+          <li> <a href="javascript:void(0);" onclick="fSelectJoListTree('liBgcolorSpanAr','2','Y','2100000259052');return false;"> <span class="ico">부칙목록열림</span>부칙 </a> 
+           <div id="liBgcolorSpanAr" class="depth_bx" style="padding: 0;"></div> </li> 
+          <li> <a href="javascript:void(0);" onclick="fSelectJoListTree('liBgcolorSpanBy','3','Y','2100000259052');return false;"> <span class="ico">별표/서식목록열림</span>별표/서식 </a> 
+           <div id="liBgcolorSpanBy" class="depth_bx" style="padding: 0;"></div> </li> 
+         </ul> 
+        </div> 
+       </div> 
+      </div> 
+     </div> 
+     <!--/ aside --> 
+     <button type="button" class="btnToggleAside btnBotPop" data-id="aside">목록 닫기</button> 
+     <!-- cont --> 
+     <div class="cont"> 
+      <div id="contentBody" class="scr_ctrl contentBody" data-brl-use="PH"> 
+       <div id="sideCenter" class="cont_area sideCenter" style="width: 1635px; opacity: 1;"> 
+        <div class="viewerNodata" style="display: none;"> 
+         <div class="menuGuidePage"> 
+          <strong class="title" role="heading">행정규칙</strong> 
+          <b>이 곳에서는 대통령훈령, 국무총리훈령, 각 부·처·청·위원회의 훈령 및 예규, 고시를 찾아볼 수 있습니다.</b> 
+          <p>훈령·예규와 제명에 포함된 용어를 입력하거나, 발령번호 및 발령일자를 입력하십시오.</p> 
+          <div class="keywords"> 
+           <span># 훈령·예규</span> 
+           <span># 제명</span> 
+           <span># 용어</span> 
+           <span># 발령번호</span> 
+           <span># 발령일자</span> 
+          </div> 
+         </div> 
+        </div> 
+        <div id="bodyContent" data-brl-use="PH">
+
+ 
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+  <script type="text/javascript">
+    $(document).ready(function(){
+        // 조 트리 1depth 호출
+        fSelectJoListTree('liBgcolorSpanJo', '999', "Y", '2100000259052');
+
+        fn_darkImage(document.body.classList.contains('dark'));
+    });
+
+    new MutationObserver(function(){
+        if (document.body.classList.contains('dark')) return;
+        $('iframe[src*="viewer/skin/"]').each(function (){
+            this.src = this.src.replace('viewer/skin/', 'viewer/skin_light/');
+        });
+    }).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['src']});
+</script>  
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/lsw/commonForAdmrul.css">
+ 
+ 
+  <input type="hidden" id="admRulSeq" name="admRulSeq" value="2100000259052"> 
+  <input type="hidden" id="lsiSeq" name="lsiSeq" value="2100000259052"> 
+  <input type="hidden" id="sideAdmRulSeq" value="2100000259052"> 
+  <input type="hidden" id="admRulId" name="admRulId" value="77849"> 
+  <input type="hidden" id="admNm" value="무인비행장치 조종자의 자격 및 전문교육기관 지정기준"> 
+  <input type="hidden" id="addressNm" value="무인비행장치 조종자의 자격 및 전문교육기관 지정기준"> 
+  <input type="hidden" id="prmlYd" name="prmlYd" value="20250514"> 
+  <input type="hidden" id="prmlNo" name="prmlNo" value="2025-185"> 
+  <input type="hidden" name="admRulJoTpYn" id="admRulJoTpYn" value="Y"> 
+  <input type="hidden" id="lsNm" value="무인비행장치 조종자의 자격 및 전문교육기관 지정기준"> 
+  <input type="hidden" id="rrClsCd" value="200403"> 
+  <input type="hidden" id="admRulKndCd" value="B0003"> 
+  <input type="hidden" id="lsBdyChrCls" value="010201"> 
+  <input type="hidden" id="isExistAdmrulLnkFlCvtYn" value="N"> 
+  <div id="conTop" class="conTop"> 
+   <a id="top"></a> 
+   <!-- 조제목 영역 --> 
+   <h2>무인비행장치 조종자의 자격 및 전문교육기관 지정기준</h2> 
+   <!-- 요약정보 영역 --> 
+   <div class="ct_sub"> 
+    <span> [시행 2025. 5. 14.] [국토교통부고시 제2025-185호, 2025. 5. 14., 일부개정] </span> 
+   </div> 
+  </div> 
+  <div id="conScroll" style="overflow-y:auto;" class="conScroll"> 
+   <!-- 소관부처 영역 --> 
+   <div class="cont_subtit"> 
+    <p> <span> 국토교통부(첨단항공과), 044-201-4315 <br><br> </span> </p> 
+   </div> 
+   <!-- 조 표시 영역 --> 
+   <!-- 편장절관 --> 
+   <a name="JP1-0:0" id="JP1-0:0"></a> 
+   <div class="pgroup"> 
+    <p class="gtit" data-joidfull="0001000000" data-joseq="17391057" id="17391057"> 제1장 총 칙 </p> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J1-0:0" id="J1-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0001000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="1-0:0::0001000000:17391059"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0001000000">제1조(목적)</label> </span> 이 고시는 항공안전법 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0125000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제125조제1항</a>, <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0126000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제126조제1항</a>, 제3항 및 같은 법 시행규칙 제306조제1항제4호, 제306조제4항, 제307조제2항에 따른 초경량비행장치(무인비행장치에 한정한다) 조종자의 자격기준 및 전문교육기관 지정에 필요한 세부사항 및 절차 등을 규정함을 목적으로 한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J2-0:0" id="J2-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0002000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="2-0:0::0002000000:17391061"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0002000000">제2조(정의)</label> </span> 이 고시에서 사용하는 용어는 법, 동법시행령 및 규칙에서 규정하는 용어를 사용함을 원칙으로 하며, 이 규정에서 사용하는 용어의 뜻은 다음과 같다 . <span class="sfon2"></span> &nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> </p>
+     <p class="pty1_de2h">1. "전자출결시스템"이란 객관적인 출결관리를 위하여 출결정보의 수집ㆍ저장ㆍ검색 등을 처리하는데 필요한 제반 시스템을 말한다.&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">2. "단말기"란 근거리 무선통신기술을 기반으로 전자출결 이용자의 스마트폰과 통신하는 장치를 말한다.&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">3. "이러닝교육"이란 항공안전법 시행규칙(이하 "규칙"이라 한다) <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0306000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제306조제4항제4호</a>에 따라 한국교통안전공단에서 운영하는 4종 무인동력비행장치 온라인 교육과정을 말한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J3-0:0" id="J3-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0003000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="3-0:0::0003000000:17391063"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0003000000">제3조(적용범위)</label> </span> 이 고시는 초경량비행장치(무인비행장치) 조종자(이하 "무인비행장치 조종자"이라 한다)의 자격기준의 적합증명 및 전문교육기관으로 지정을 받고자 하는 자에 대하여 적용한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 편장절관 --> 
+   <a name="JP4-0:0" id="JP4-0:0"></a> 
+   <div class="pgroup"> 
+    <p class="gtit" data-joidfull="0004000000" data-joseq="17391065" id="17391065"> 제2장 무인비행장치 조종자의 자격기준 등 </p> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J4-0:0" id="J4-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0004000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="4-0:0::0004000000:17391067"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0004000000">제4조(무인비행장치 조종자의 자격)</label> </span> 항공안전법(이하 "법"이라 한다) <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0125000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제125조제1항</a> 및 규칙 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0306000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제306조제1항제4호</a>의 규정에 의한 무인비행장치 조종자 자격기준은 연령이 만 14세 이상인 자로서, 한국교통안전공단이사장(이하 "공단이사장"이라 한다)이 발급한 무인비행장치 조종자 증명을 소지한 자를 말한다. 다만, 규칙 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0306000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제306조제4항제4호</a> 4종 무인동력비행장치(무인비행기, 무인헬리콥터, 무인멀티콥터 또는 무인수직이착륙기를 말한다) 자격기준은 연령이 만 10세 이상인 자로서, 공단이사장이 운영하는 이러닝교육을 이수한 사람을 말한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J5-0:0" id="J5-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0005000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="5-0:0::0005000000:17391069"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0005000000">제5조(무인비행장치 조종자 증명의 종류 등)</label> </span> 무인비행장치 조종자 증명의 종류는 규칙 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '000500,030600', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제5조5호 및 제306조제1항제4호 및 제4항</a>에 따라 다음과 같이 구분된다. <span class="sfon2"></span> &nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> </p>
+     <p class="pty1_de2h">1. 1종 무인동력비행장치: 최대이륙중량이 25킬로그램을 초과하고 연료의 중량을 제외한 자체중량이 150킬로그램 이하인 무인동력비행장치&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">2. 2종 무인동력비행장치: 최대이륙중량이 7킬로그램을 초과하고 25킬로그램 이하인 무인동력비행장치&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">3. 3종 무인동력비행장치: 최대이륙중량이 2킬로그램을 초과하고 7킬로그램 이하인 무인동력비행장치&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">4. 4종 무인동력비행장치: 최대이륙중량이 250그램을 초과하고 2킬로그램 이하인 무인동력비행장치&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">5. 무인비행선: 연료의 중량을 제외한 자체중량이 12킬로그램을 초과하고 180킬로그램 이하이고 길이가 20미터 이하인 무인비행선&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J6-0:0" id="J6-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0006000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="6-0:0::0006000000:17391071"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0006000000">제6조(무인비행장치 조종자 증명의 업무범위)</label> </span> <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0005000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제5조</a>에 따른 무인비행장치 조종자 증명의 업무범위는 다음과 같다. <span class="sfon2"></span> &nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> </p>
+     <p class="pty1_de2h">1. 1종 무인동력비행장치의 업무범위는 해당 비행장치의 1종부터 4종까지 조종하는 행위&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">2. 2종 무인동력비행장치의 업무범위는 해당 비행장치의 2종부터 4종까지 조종하는 행위&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">3. 3종 무인동력비행장치의 업무범위는 해당 비행장치의 3종부터 4종까지 조종하는 행위&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">4. 4종 무인동력비행장치의 업무범위는 해당 비행장치의 4종을 조종하는 행위&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">5. 무인비행선의 업무범위는 해당 무인비행선을 조종하는 행위&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 편장절관 --> 
+   <a name="JP7-0:0" id="JP7-0:0"></a> 
+   <div class="pgroup"> 
+    <p class="gtit" data-joidfull="0007000000" data-joseq="17391073" id="17391073"> 제3장 무인비행장치 조종자의 전문교육기관 </p> 
+   </div> 
+   <!-- 편장절관 --> 
+   <a name="JP7-0:0" id="JP7-0:0"></a> 
+   <div class="pgroup"> 
+    <p class="gtit" data-joidfull="0007000000" data-joseq="17391075" id="17391075"> 제1절 전문교육기관 지정 </p> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J7-0:0" id="J7-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0007000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="7-0:0::0007000000:17391077"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0007000000">제7조(지정신청 및 심사방법)</label> </span> <span class="sfon2"></span> ① 법 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '012600,013500', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제126조제1항 및 제135조제5항제12호</a>에 따라 전문교육기관으로 지정을 받고자하는 자는 규칙<a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BF', '012000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200203');" href="#AJAX"> 별지 제120호서식</a>을 공단이사장에게 제출하여야 한다.&nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> 
+      <!-- 호 표시 end --> </p>
+     <p class="pty1_de2_1"> ② 공단이사장은 심사방법의 세부사항을 수립하여 국토교통부장관의 승인을 받아야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J8-0:0" id="J8-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0008000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="8-0:0::0008000000:17391079"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0008000000">제8조(지정심사)</label> </span> 전문교육기관 지정을 위한 심사는 서류심사와 현장심사로 구분하여 실시한다. <span class="sfon2"></span> &nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> </p>
+     <p class="pty1_de2h">1. 서류심사는 지정신청서에 첨부된 사항의 적정성을 심사한다.&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">2. 현장심사는 실기교육에 필요한 시설 및 장비의 확보상태 및 활용가능상태 등을 심사한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J9-0:0" id="J9-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0009000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="9-0:0::0009000000:17391081"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0009000000">제9조(전문교육기관의 지정)</label> </span> <span class="sfon2"></span> ① <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0008000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제8조</a>에 따른 지정심사의 결과가 합격으로 판정되었을 경우에는 법 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0126000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제126조제3항</a>의 규정에 의하여 전문교육기관으로 지정한다.&nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> 
+      <!-- 호 표시 end --> </p>
+     <p class="pty1_de2_1"> ② 제1항에 따라 전문교육기관으로 지정된 자에게 공단이사장은 규칙<a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BF', '012100', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200203');" href="#AJAX"> 별지 제121호서식</a>의 초경량비행장치 조종자 전문교육기관 지정서를 교부하여야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <p class="pty1_de2_1"> ③ 공단이사장은 제1항 및 제2항에 따른 지정 결과를 국토교통부장관에게 보고하여야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J10-0:0" id="J10-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0010000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="10-0:0::0010000000:17391083"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0010000000">제10조(전문교육기관 지정 변경심사)</label> </span> <span class="sfon2"></span> ① 전문교육기관의장은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0009000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제9조</a>의 지정사항에 다음 각 호의 변경사항이 발생한 경우, 90일 이내 변경 승인을 요청하여야 한다.&nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> </p>
+     <p class="pty1_de2h">1. 설치자의 성명ㆍ주소의 변경&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">2. 전문교육기관의 명칭 변경&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">3. 전문교육기관의 주소&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">4. 교육과정명의 변경&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 end --> 
+     <p class="pty1_de2_1"> ② 공단이사장은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0008000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제8조</a>를 준용하여 변경승인을 하여야 한다. 다만, 현장 확인이 필요하지 않는 경우에는 현장심사는 생략 할 수 있다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <p class="pty1_de2_1"> ③ 공단이사장은 제1항 및 제2항에 따른 승인 결과를 국토교통부장관에게 보고하여야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J11-0:0" id="J11-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0011000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="11-0:0::0011000000:17391085"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0011000000">제11조(전문교육기관의 재심사)</label> </span> <span class="sfon2"></span> ① 지정 전문교육기관이 규칙 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0307000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제307조제2항</a> 및 이 고시에서 정한 기준에 적합하게 운영하지 않을 우려가 있다고 판단되는 경우에 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0008000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제8조</a>의 규정을 준용하여 재심사하여야한다.&nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> 
+      <!-- 호 표시 end --> </p>
+     <p class="pty1_de2_1"> ② 공단이사장은 제1항에 따른 재심사결과를 국토교통부장관에게 보고하여야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <p class="pty1_de2_1"> ③ 국토교통부장관은 제1항의 규정에 의한 재심사결과 전문교육기관 지정기준에 부적합하다고 판단될 경우에 전문교육기관 지정을 취소하여야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 편장절관 --> 
+   <a name="JP12-0:0" id="JP12-0:0"></a> 
+   <div class="pgroup"> 
+    <p class="gtit" data-joidfull="0012000000" data-joseq="17391087" id="17391087"> 제2절 전문교육기관의 운영ㆍ관리 등 </p> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J12-0:0" id="J12-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0012000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="12-0:0::0012000000:17391089"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0012000000">제12조(교육과목 및 교육방법 등)</label> </span> 규칙 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0307000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제307조제2항</a>에 따른 전문교관, 시설 및 장비, 교육과목 등은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000100', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표1</a>에서 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000400', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표4</a>까지의 규정에 따른다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J13-0:0" id="J13-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0013000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="13-0:0::0013000000:17391091"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0013000000">제13조(교육훈련규정)</label> </span> 규칙 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0307000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제307조제1항제3호</a>에 따른 교육훈련규정에는 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000500', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표5</a>에서 정한 내용을 포함하여야 한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J14-0:0" id="J14-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0014000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="14-0:0::0014000000:17391093"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0014000000">제14조(지정신청 및 심사방법)</label> </span> 지정 전문교육기관을 운영하고자 하는 자는 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000600', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표6</a>에서 정한 자격요건을 갖추어야 한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J15-0:0" id="J15-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0015000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="15-0:0::0015000000:17391095"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0015000000">제15조(훈련기준)</label> </span> <span class="sfon2"></span> ① 전문교육기관은 규칙 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0307000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제307조제3항</a>에 따라 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000100', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표1</a>에서 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000300', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표3</a>까지 정한 교육과정을 운영하는 경우 해당 교육과정의 훈련기준을 준수하여야 한다.&nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> 
+      <!-- 호 표시 end --> </p>
+     <p class="pty1_de2_1"> ② 전문교육기관의 교육과정별 훈련기준은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000100', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표1</a>에서 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000300', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표3</a>까지와 같다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J16-0:0" id="J16-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0016000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="16-0:0::0016000000:17391097"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0016000000">제16조(훈련지침)</label> </span> 전문교육기관은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000100', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표1</a>에서 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000300', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표3</a>까지의 기준에 의한 과정을 운영할 경우 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BE', '000700', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표7</a>에서 정한 훈련지침을 준수하여야 한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J17-0:0" id="J17-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0017000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="17-0:0::0017000000:17391099"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0017000000">제17조(보고)</label> </span> <span class="sfon2"></span> ① 전문교육기관의 장은 조종자 교육계획을 매년 연말까지 다음 각 호의 사항을 포함하여 수립하여야 한다.&nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> </p>
+     <p class="pty1_de2h">1. 전문교육기관 시설 및 장비 현황&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">2. 전문교육기관 교관의 현황&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">3. 교육과정별 교육 일정&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">4. 교육과정별 교육비(교육비 반환 포함)에 관한 사항&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 end --> 
+     <p class="pty1_de2_1"> ② 제1항에 의한 교육계획은 다음년도 1월 15일까지 당해 기관 홈페이지 등에 게재하여야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 편장절관 --> 
+   <a name="JP18-0:0" id="JP18-0:0"></a> 
+   <div class="pgroup"> 
+    <p class="gtit" data-joidfull="0018000000" data-joseq="17391101" id="17391101"> 제4장 무인비행장치 전문교육기관 등의 출결관리 </p> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J18-0:0" id="J18-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0018000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="18-0:0::0018000000:17391103"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0018000000">제18조(전자출결시스템 구축 등)</label> </span> 법 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0126000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제126조제1항</a> 및 규칙 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0306000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제306조제1항제4호</a>에 해당하는 초경량비행장치 전문교육기관 및 항공사업법 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0048000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제48조제1항</a>에 따라 등록된 사업체로서 같은 법 시행규칙 제6조제2항제4호의 사업을 하는 자는 교관 및 교육생의 출결관리를 위하여 단말기를 이용한 전자출결시스템을 구축하여야 한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J19-0:0" id="J19-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0019000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="19-0:0::0019000000:17391105"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0019000000">제19조(출결관리 방법 등)</label> </span> <span class="sfon2"></span> ① <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0018000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제18조</a>에 따라 교관 및 교육생은 모바일 앱 등을 이용하여 교육 시작과 종료 시에 출결관리를 하여야 한다.&nbsp; <span class="sfon2"></span> 
+      <!-- 호 표시 start --> 
+      <!-- 호 표시 end --> </p>
+     <p class="pty1_de2_1"> ② <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'JO', '0018000000', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제18조</a>에 따라 사업을 하는 자는 다음 각 호의 사유로 인하여 제1항에 따른 방식으로 출결관리를 할 수 없는 경우, 그 사유가 발생한 날의 다음 날까지 전자출결시스템 등을 이용하여 해당 사유에 대한 증빙자료를 첨부하여 출결 요청을 하여야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <p class="pty1_de2h">1. 단말기가 고장 또는 파손된 경우&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">2. 통신장애, 시스템 장애 등으로 인하여 전자출결시스템을 사용할 수 없는 경우&nbsp; <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">3. 그 밖에 공단이사장이 인정하는 사유가 발생한 경우&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 end --> 
+     <p class="pty1_de2_1"> ③ 제2항에 따라 공단이사장에게 출결 요청을 하는 때에는<a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('무인비행장치 조종자의 자격 및 전문교육기관 지정기준', 'BF', '000300', '77849', 'true', '', '', 'Admrul', '', '', '', '', '200203');" href="#AJAX"> 별지 제3호 서식</a>의 출결관리대장을 작성ㆍ관리하여야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <p class="pty1_de2_1"> ④ 출결관리 방법 등에 관한 세부사항은 공단이사장이 별도로 정하여 운영하여야 한다.&nbsp; <span class="sfon2"></span> </p> 
+     <!-- 호 표시 start --> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J20-0:0" id="J20-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0020000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="20-0:0::0020000000:17391107"><span class="checkbox"></span> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0020000000">제20조(재검토기한)</label> </span> 국토교통부장관은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('훈령ㆍ예규 등의 발령 및 관리에 관한 규정', 'LN', '', '77849', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」</a>에 따라 이 고시에 대하여 2025년 7월1일 기준으로 매 3년이 되는 시점(매 3년째의 6월 30일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 하여야 한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조 표시 영역 --> 
+   <!-- 행정규칙 첨부파일 사이냅뷰어  --> 
+   <!-- 행정규칙 첨부파일 사이냅뷰어  --> 
+   <!-- 부칙 영역 --> 
+   <br> 
+   <div id="arDivArea"> 
+    <a name="arArea"></a> 
+    <a name="ar"></a> 
+    <a id="J2497709"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2497709', '&lt;제2021-868호, 2021.06.14.&gt;');return false;" href="#AJAX"> <img id="ar2497709btn" style="vertical-align: middle;" alt="부칙&lt;제2021-868호, 2021.06.14.&gt;조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg"> </a> <input type="checkbox" name="arInf" id="chk2497709" style="vertical-align: middle;" alt="부칙&lt;제2021-868호, 2021.06.14.&gt;체크박스" value="2497709"><span class="checkbox"></span> <a class="nun" onclick="arView('ar2497709', '&lt;제2021-868호, 2021.06.14.&gt;');return false;" href="#AJAX"> <label for="chk2497709"> <span class="bl">부&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;칙</span> </label> <span class="sfon">&lt;제2021-868호, 2021. 6. 14.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조(시행일)</span> 이 고시는 고시한 날부터 시행한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제2조(초경량비행장치 전문교육기관에 관한 경과조치)</span> ① 부칙 제1조 본문에 따른 시행일 이전 규칙 제307조(초경량비행장치 조종자 전문교육기관의 지정 등)에 따라 다음 교육과정 중 어느 하나를 지정 받은 전문교육기관은 해당 무인비행장치 종류별 1종, 2종, 3종 교육과정 모두를 지정 받은 것으로 본다.</p>
+     <p class="pty3_dep2"><img alt="img103389193" src="/LSW/flDownload.do?flSeq=103389193"></p>
+     <p class="pty3_dep2">② 제1항에 해당하는 전문교육기관은 이 고시 시행 전일까지 인가 받은 교육과정에 해당하는 무인비행장치 1ㆍ2ㆍ3종을 각 1대 이상 보유하여야 한다. 다만, 이 고시 시행 전일까지 규칙 제305조제2항에 따른 "초경량비행장치 안전성 인증기관"에 1종 무인비행장치 안전성인증 검사를 신청하고, 검사신청서 신청일 기준 해당 신청 건에 한하여 2021년 8월31일까지 1종 무인비행장치 안정성인증을 받은 전문교육기관은 1종 무인비행장치를 보유한 것으로 본다.</p>
+     <p class="pty3_dep2">③ 제1항에 해당하는 전문교육기관은 2022년 6월 30일까지 별표4 전문교육기관 실기교육 훈련시설 규격 및 안전펜스 규격을 충족하여야 한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제3조(초경량비행장치 전문교육기관 수료증명서에 관한 경과조치)</span> 부칙 제1조 본문에 따른 시행일 이전 규칙 제307조(초경량비행장치 조종자 전문교육기관의 지정 등)에 따라 지정을 받은 전문교육기관에서 발급된 수료증명서는 교육과정(무인비행기, 무인헬리콥터, 무인멀티콥터)에 따라 해당 무인비행장치 1종을 수료한 것으로 본다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제4조(무인비행장치 전문교관에 관한 경과조치)</span> 종전의 항공법 시행규칙 제66조의4제2항제1항 개정(2016.10.6.) 전 초경량비행장치 조종자 전문교육기관 지정신청서를 제출하여 해당 비행장치의 전문교관으로 인정 받은 지도조종자 및 실기평가조종자는 규칙 제307조제2항제1호에 따라 지도조종자는 조종교육교관과정, 실기평가조종자는 실기평가과정을 이수한 것으로 본다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2497711"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <img id="ar2497711btn" style="vertical-align: middle;" alt="부칙&lt;제2025-185호, 2025.05.14.&gt;조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg"> <input type="checkbox" name="arInf" id="chk2497711" style="vertical-align: middle;" alt="부칙&lt;제2025-185호, 2025.05.14.&gt;체크박스" value="2497711"><span class="checkbox"></span> <a class="nun" onclick="arView('ar2497711', '&lt;제2025-185호, 2025.05.14.&gt;');return false;" href="#AJAX"> <label for="chk2497711"> <span class="bl">부&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;칙</span> </label> <span class="sfon">&lt;제2025-185호, 2025. 5. 14.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> 이 고시는 고시한 날부터 시행한다. </p> 
+     <!-- 부칙 조번호 --> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+   </div> 
+   <!-- 부칙 영역 끝 --> 
+   <!-- 별표 영역 --> 
+   <input type="hidden" id="bylLnkDpYn" value="0"> 
+   <br> 
+   <a name="byl"></a> 
+   <ul class="pconfile pb30 pcf_sec01" style="padding: 0px 0px 0px 23px;"> 
+    <li style="position: relative;"> <a id="J3028735"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000100"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028735');" href="#AJAX"> <img name="bylbtns" id="by3028735btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별표 1] 무인비행장치 조종자(무인비행기 또는 무인수직이착륙기) 과정 훈련기준 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152695409&amp;flNm=%5B%EB%B3%84%ED%91%9C+1%5D+%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98+%EC%A1%B0%EC%A2%85%EC%9E%90%28%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EA%B8%B0+%EB%98%90%EB%8A%94+%EB%AC%B4%EC%9D%B8%EC%88%98%EC%A7%81%EC%9D%B4%EC%B0%A9%EB%A5%99%EA%B8%B0%29+%EA%B3%BC%EC%A0%95+%ED%9B%88%EB%A0%A8%EA%B8%B0%EC%A4%80&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696019&amp;flNm=%5B%EB%B3%84%ED%91%9C+1%5D+%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98+%EC%A1%B0%EC%A2%85%EC%9E%90%28%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EA%B8%B0+%EB%98%90%EB%8A%94+%EB%AC%B4%EC%9D%B8%EC%88%98%EC%A7%81%EC%9D%B4%EC%B0%A9%EB%A5%99%EA%B8%B0%29+%EA%B3%BC%EC%A0%95+%ED%9B%88%EB%A0%A8%EA%B8%B0%EC%A4%80&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028735&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028735" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028735" name="152696019" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J3028737"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000200"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028737');" href="#AJAX"> <img name="bylbtns" id="by3028737btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별표 2] 무인비행장치 조종자(무인헬리콥터 또는 무인멀티콥터) 과정 훈련기준 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696021&amp;flNm=%5B%EB%B3%84%ED%91%9C+2%5D+%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98+%EC%A1%B0%EC%A2%85%EC%9E%90%28%EB%AC%B4%EC%9D%B8%ED%97%AC%EB%A6%AC%EC%BD%A5%ED%84%B0+%EB%98%90%EB%8A%94+%EB%AC%B4%EC%9D%B8%EB%A9%80%ED%8B%B0%EC%BD%A5%ED%84%B0%29+%EA%B3%BC%EC%A0%95+%ED%9B%88%EB%A0%A8%EA%B8%B0%EC%A4%80&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696029&amp;flNm=%5B%EB%B3%84%ED%91%9C+2%5D+%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98+%EC%A1%B0%EC%A2%85%EC%9E%90%28%EB%AC%B4%EC%9D%B8%ED%97%AC%EB%A6%AC%EC%BD%A5%ED%84%B0+%EB%98%90%EB%8A%94+%EB%AC%B4%EC%9D%B8%EB%A9%80%ED%8B%B0%EC%BD%A5%ED%84%B0%29+%EA%B3%BC%EC%A0%95+%ED%9B%88%EB%A0%A8%EA%B8%B0%EC%A4%80&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028737&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028737" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028737" name="152696029" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J3028739"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000300"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028739');" href="#AJAX"> <img name="bylbtns" id="by3028739btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별표 3] 무인비행장치 조종자(무인비행선 과정) 훈련기준 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696031&amp;flNm=%5B%EB%B3%84%ED%91%9C+3%5D+%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98+%EC%A1%B0%EC%A2%85%EC%9E%90%28%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%84%A0+%EA%B3%BC%EC%A0%95%29+%ED%9B%88%EB%A0%A8%EA%B8%B0%EC%A4%80&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696039&amp;flNm=%5B%EB%B3%84%ED%91%9C+3%5D+%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98+%EC%A1%B0%EC%A2%85%EC%9E%90%28%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%84%A0+%EA%B3%BC%EC%A0%95%29+%ED%9B%88%EB%A0%A8%EA%B8%B0%EC%A4%80&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028739&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028739" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028739" name="152696039" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J3028741"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000400"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028741');" href="#AJAX"> <img name="bylbtns" id="by3028741btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별표 4] 전문교육기관 실기교육 훈련시설 규격 및 안전펜스 설치 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696041&amp;flNm=%5B%EB%B3%84%ED%91%9C+4%5D+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80+%EC%8B%A4%EA%B8%B0%EA%B5%90%EC%9C%A1+%ED%9B%88%EB%A0%A8%EC%8B%9C%EC%84%A4+%EA%B7%9C%EA%B2%A9+%EB%B0%8F+%EC%95%88%EC%A0%84%ED%8E%9C%EC%8A%A4+%EC%84%A4%EC%B9%98&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696047&amp;flNm=%5B%EB%B3%84%ED%91%9C+4%5D+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80+%EC%8B%A4%EA%B8%B0%EA%B5%90%EC%9C%A1+%ED%9B%88%EB%A0%A8%EC%8B%9C%EC%84%A4+%EA%B7%9C%EA%B2%A9+%EB%B0%8F+%EC%95%88%EC%A0%84%ED%8E%9C%EC%8A%A4+%EC%84%A4%EC%B9%98&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028741&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028741" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028741" name="152696047" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J3028743"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000500"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028743');" href="#AJAX"> <img name="bylbtns" id="by3028743btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별표 5] 전문교육기관의 교육훈련규정 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696049&amp;flNm=%5B%EB%B3%84%ED%91%9C+5%5D+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%EC%9D%98+%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EA%B7%9C%EC%A0%95&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696057&amp;flNm=%5B%EB%B3%84%ED%91%9C+5%5D+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%EC%9D%98+%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EA%B7%9C%EC%A0%95&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028743&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028743" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028743" name="152696057" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J3028745"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000600"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028745');" href="#AJAX"> <img name="bylbtns" id="by3028745btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별표 6] 전문교육기관의 설치자 자격요건 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696059&amp;flNm=%5B%EB%B3%84%ED%91%9C+6%5D+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%EC%9D%98+%EC%84%A4%EC%B9%98%EC%9E%90+%EC%9E%90%EA%B2%A9%EC%9A%94%EA%B1%B4&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696063&amp;flNm=%5B%EB%B3%84%ED%91%9C+6%5D+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%EC%9D%98+%EC%84%A4%EC%B9%98%EC%9E%90+%EC%9E%90%EA%B2%A9%EC%9A%94%EA%B1%B4&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028745&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028745" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028745" name="152696063" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J3028747"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000700"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028747');" href="#AJAX"> <img name="bylbtns" id="by3028747btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별표 7] 전문교육기관의 교육훈련지침 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696065&amp;flNm=%5B%EB%B3%84%ED%91%9C+7%5D+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%EC%9D%98+%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%A7%80%EC%B9%A8&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696069&amp;flNm=%5B%EB%B3%84%ED%91%9C+7%5D+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%EC%9D%98+%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%A7%80%EC%B9%A8&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028747&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028747" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028747" name="152696069" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J3028749"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000100"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028749');" href="#AJAX"> <img name="bylbtns" id="by3028749btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별지 1] 초경량비행장치(무인비행장치) 조종자 전문교육기관 심사보고서 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696071&amp;flNm=%5B%EB%B3%84%EC%A7%80+1%5D+%EC%B4%88%EA%B2%BD%EB%9F%89%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98%28%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98%29+%EC%A1%B0%EC%A2%85%EC%9E%90+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80+%EC%8B%AC%EC%82%AC%EB%B3%B4%EA%B3%A0%EC%84%9C&amp;bylClsCd=200203"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696079&amp;flNm=%5B%EB%B3%84%EC%A7%80+1%5D+%EC%B4%88%EA%B2%BD%EB%9F%89%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98%28%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98%29+%EC%A1%B0%EC%A2%85%EC%9E%90+%EC%A0%84%EB%AC%B8%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80+%EC%8B%AC%EC%82%AC%EB%B3%B4%EA%B3%A0%EC%84%9C&amp;bylClsCd=200203"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028749&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028749" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028749" name="152696079" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J3028751"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000200"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028751');" href="#AJAX"> <img name="bylbtns" id="by3028751btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별지 2] 수료증명서 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696081&amp;flNm=%5B%EB%B3%84%EC%A7%80+2%5D+%EC%88%98%EB%A3%8C%EC%A6%9D%EB%AA%85%EC%84%9C&amp;bylClsCd=200203"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696085&amp;flNm=%5B%EB%B3%84%EC%A7%80+2%5D+%EC%88%98%EB%A3%8C%EC%A6%9D%EB%AA%85%EC%84%9C&amp;bylClsCd=200203"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028751&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028751" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028751" name="152696085" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J3028753"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000300"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('3028753');" href="#AJAX"> <img name="bylbtns" id="by3028753btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg"> [별지 3] 출결관리대장 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696087&amp;flNm=%5B%EB%B3%84%EC%A7%80+3%5D+%EC%B6%9C%EA%B2%B0%EA%B4%80%EB%A6%AC%EB%8C%80%EC%9E%A5&amp;bylClsCd=200203"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg"> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=152696093&amp;flNm=%5B%EB%B3%84%EC%A7%80+3%5D+%EC%B6%9C%EA%B2%B0%EA%B4%80%EB%A6%AC%EB%8C%80%EC%9E%A5&amp;bylClsCd=200203"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg"> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=3028753&amp;admRulSeq=2100000259052&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos"> </a> 
+     <div class="d_cont_bx" id="byl3028753" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl3028753" name="152696093" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+   </ul> 
+   <!-- 별표 영역 끝 --> 
+  </div> 
+  <script type="text/javascript">
+    (function () {
+        initEDotXPress('\uBB34\uC778\uBE44\uD589\uC7A5\uCE58 \uC870\uC885\uC790\uC758 \uC790\uACA9 \uBC0F \uC804\uBB38\uAD50\uC721\uAE30\uAD00 \uC9C0\uC815\uAE30\uC900');
+    })();
+</script> 
+ 
+</div> 
+       </div> 
+      </div> 
+     <div class="pageTop"><button type="button" class="btnTop">상단으로 이동</button></div></div> 
+     <!--/ viewContents --> 
+    </div> 
+    <!-- 본문  영역  --> 
+    <div id="bodySideContent" style="display: none; opacity: 1;" data-brl-use="PH" class="bodySideContent"></div> 
+    <!-- 연혁법령 안내문구 --> 
+    <div id="bodyContentTOP" style="margin-left: 10px;" data-brl-use="PH"></div> 
+    <div class="ui-layout-south" style="display: none;"></div> 
+    <!--/ viewContainer --> 
+   </div> 
+   <!--/ viewWrap --> 
+   <!-- 법령체계도 layer --> 
+   <div class="vwrap5" id="div_lsSystem" style="left:10px;top:80px;display:none"> 
+   </div> 
+   <!-- 법령체계도 layer //--> 
+   <div id="admRulOutPutDivWrite" class="layerPop"> 
+    <div class="inner"> 
+     <strong class="tit" id="saveTit"></strong> 
+     <div id="admRulOutPutLayer" class="cont"></div> 
+     <div class="btnBottom right"> 
+      <button class="btn btnWhite btnSm" type="button" onclick="fn_layer_close(this)">취소</button> 
+      <button class="btn btnInBlue btnSm" type="button" id="aBtnOutPutSave" onclick="beforeSavePrint(); fn_layer_close(this); return false;">저장</button> 
+     </div> 
+     <a id="maClsBtn" href="javascript:void(0)" onclick="fn_layer_close(this)">닫기</a> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 관련정보(관련법령) 레이어 //--> 
+  <div id="fconLayer" class="layerPop"> 
+   <div class="inner"> 
+    <strong class="tit">관련법령 목록</strong> 
+    <!-- cont --> 
+    <div class="cont"> 
+     <!-- listTable --> 
+     <div class="listTable responsive"> 
+      <table> 
+       <caption>목록 항목으로 구성된 관련법령 리스트 표</caption> 
+       <colgroup> 
+        <col style="width: auto"> 
+       </colgroup> 
+       <thead> 
+        <tr> 
+         <th colspan="2" scope="col" class="is-bottom">목록</th> 
+        </tr> 
+       </thead> 
+       <tbody> 
+       </tbody> 
+      </table> 
+     </div> 
+     <!--// listTable --> 
+    </div> 
+    <!-- // cont --> 
+    <div class="btnBottom right"> 
+     <button class="btn btnInBlue btnSm" type="button" onclick="fn_layer_close(this)">닫기</button> 
+    </div> 
+    <a href="javascript:void(0)" onclick="fn_layer_close(this)">닫기</a> 
+   </div> 
+  </div> 
+  <!-- 관련정보(관련법령) 레이어 //--> 
+  <!-- 첨부파일 레이어 //--> 
+  <div id="attFlListLayer" class="layerPop"> 
+   <div class="inner"> 
+    <strong class="tit">첨부 파일 다운로드</strong> 
+    <!-- cont --> 
+    <div class="cont"> 
+     <!-- listTable --> 
+     <div class="listTable responsive"> 
+      <table> 
+       <caption>목록 항목으로 구성된 첨부파일 다운로드 리스트 표</caption> 
+       <colgroup> 
+        <col style="width: auto"> 
+       </colgroup> 
+       <thead> 
+        <tr> 
+         <th scope="col" class="is-bottom">목록</th> 
+        </tr> 
+       </thead> 
+       <tbody> 
+        <tr> 
+         <td>첨부파일이 존재하지 않습니다.</td> 
+        </tr> 
+       </tbody> 
+      </table> 
+     </div> 
+    </div> 
+    <!--// listTable --> 
+    <div class="btnBottom right"> 
+     <button class="btn btnInBlue btnSm" type="button" onclick="fn_layer_close(this)">닫기</button> 
+    </div> 
+    <a href="javascript:void(0)" onclick="fn_layer_close(this)">닫기</a> 
+   </div> 
+  </div> 
+  <!-- 첨부파일 레이어 //--> 
+  <!-- 음성지원 레이어 //--> 
+  <div id="admRulTtsLayer" class="layerPop"> 
+   <div class="inner"> 
+    <strong class="tit">음성지원</strong> 
+    <div class="cont"> 
+     <div style="display: block; opacity: 1;" data-brl-use="PH" class="bodySideContent"> 
+     </div> 
+    </div> 
+    <a href="javascript:void(0)" class="btnView" onclick="window.open('')">새창열기</a> 
+    <a href="javascript:void(0)" onclick="AdmRulPopLayer.closeAdmRulTtsLayer(this)">닫기</a> 
+   </div> 
+  </div> 
+  <!-- 음성지원 레이어 //--> 
+  <!-- 저장 레이어 //--> 
+  <!-- 인쇄 layer --> 
+  <!-- 화면내 검색 layer --> 
+  <script type="text/javaScript" language="javascript" defer="defer">
+<!--
+$(document).ready(function()
+{
+    // 화면내 검색 Layer의 별표본문내용 체크박스 Click Event
+    $("#bdySearchLayer").delegate("input:checkbox[id=selectSearchByl]", "click", function(e) {
+        isBylChkChg = true;
+    });
+});
+//-->
+</script> 
+  <div id="bdySearchLayer" class="layerPop on" style="display: none;"> 
+   <div class="inner" style="width: 450px;"> 
+    <strong class="tit">화면 내 검색</strong> 
+    <!-- cont --> 
+    <div class="cont" tabindex="0" style="max-height: 185.5px;"> 
+     <!-- lsBodySearch --> 
+     <div class="lsBodySearch"> 
+      <!-- listTop --> 
+      <div class="listTop"> 
+       <!-- left --> 
+       <div class="left"> 
+        <!-- checkboxWrap --> 
+        <div class="checkboxWrap"> 
+         <div class="checkbox"> 
+          <input type="radio" id="preBtn" name="srcBtn" class="radio" value="1"> 
+          <label for="preBtn">위로</label> 
+         </div> 
+         <div class="checkbox"> 
+          <input type="radio" id="nextBtn" name="srcBtn" class="radio" value="2" checked="checked"> 
+          <label for="nextBtn">아래로</label> 
+         </div> 
+        </div> 
+        <!-- // checkboxWrap --> 
+       </div> 
+       <!--// left --> 
+       <!-- right --> 
+       <!--// right --> 
+      </div> 
+      <!--// listTop --> 
+      <div class="formItem"> 
+       <!-- formItem --> 
+       <div class="withBtn"> 
+        <input type="text" title="검색어" placeholder="화면 내 검색어를 입력하세요" id="bdySearch" name="bdySearch" onkeypress="if(event.keyCode==13){enterBdySearch(event,document.getElementsByName('srcBtn'));return false;}"> 
+        <button type="button" class="btn" href="javascript:void(0);" onclick="window.bdySearch(document.getElementsByName('srcBtn'));return false;">검색</button> 
+       </div> 
+      </div> 
+      <!-- // formItem --> 
+      <!-- btnLabel --> 
+      <ul class="btnLabel noLink" id="bdyKeyVal"> 
+      </ul> 
+      <!--// btnLabel --> 
+     </div> 
+     <!-- // lsBodySearch --> 
+    </div> 
+    <!-- // cont --> 
+    <a class="clsBtn" href="javascript:void(0)" onclick="fn_layer_close(this)">닫기</a> 
+   </div> 
+  </div> 
+  <!-- 화면내 layer //--> 
+  <!-- 본문 검색 후 조문 출력 layer --> 
+  <div id="divSearchLayer" class="layerPop"> 
+   <div class="inner"> 
+    <strong class="tit">화면 내 검색결과</strong> 
+    <div class="cont"> 
+     <div class="listTable responsive" id="searchList"></div> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button class="btn btnInBlue btnSm clsBtn" type="button" onclick="fn_layer_close(this)">닫기</button> 
+    </div> 
+    <a href="javascript:void(0)" onclick="fn_layer_close(this)">닫기</a> 
+   </div> 
+  </div> 
+  <!-- 본문 검색 후 조문 출력 layer //--> 
+  <!-- Wide 목록저장 layer --> 
+  <div class="layerPop layerType" id="listSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="saveForm" name="saveForm" target="_self" action="#"> 
+      <input type="image" title="전송" style="display:none;" alt="전송"> 
+      <input type="hidden" name="save" value="save"> 
+      <input type="hidden" id="saveTabMenuId" name="tabMenuId"> 
+      <input type="hidden" id="saveQuery" name="query"> 
+      <input type="hidden" id="savePg" name="pg"> 
+      <input type="hidden" id="saveOutmax" name="outmax"> 
+      <input type="hidden" id="saveSelSort" name="selSort"> 
+      <input type="hidden" id="saveTabMenuIdx" name="tabMenuIdx"> 
+      <input type="hidden" id="saveSubMenuId" name="subMenuId"> 
+      <input type="hidden" id="lsAstMode2" name="lsAstMode" value="1">
+      <label for="lsAstMode2" class="blind">모드</label> 
+      <input type="hidden" id="saveWhole" name="saveTarget" value="whole">
+      <label for="saveWhole" class="blind">전체저장</label> 
+      <input type="hidden" id="saveSection" name="section"> 
+      <input type="hidden" id="saveCmt" name="cmt"> 
+      <input type="hidden" id="saveDeccType" name="deccType"> 
+      <div class="typeBox"> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" id="saveListXLS" name="saveExt" value="xls" checked="checked"> 
+         <label for="saveListXLS">XLS(엑셀)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" id="saveListTXT" name="saveExt" value="txt"> 
+         <label for="saveListTXT">TXT(텍스트)</label> 
+        </div> 
+       </div> 
+       <!-- // checkboxWrap --> 
+      </div> 
+      <div id="inputContainer" style="display:none;"></div> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this);">취소</button> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitListSave();return false;">저장</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- Wide 목록저장 layer //--> 
+  <!-- 법령 조문 목록저장 layer --> 
+  <div class="layerPop layerType" id="joListSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="joSaveForm" name="joSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" style="display:none;" alt="전송"> 
+      <input type="hidden" name="save" value="save"> 
+      <input type="hidden" id="lsAstMode3" name="lsAstMode" value="1"> 
+      <input type="hidden" id="saveWhole2" name="saveTarget" value="whole"> 
+      <div class="typeBox"> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" id="saveJoListXLS" name="saveExt" value="xls" checked="checked"> 
+         <label for="saveJoListXLS">XLS(엑셀)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" id="saveJoListTXT" name="saveExt" value="txt"> 
+         <label for="saveJoListTXT">TXT(텍스트)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" id="saveHWPList" name="saveExt" value="hwp"> 
+         <label for="saveHWPList">한글(본문)</label> 
+        </div> 
+       </div> 
+      </div> 
+     </form> 
+    </div> 
+    <!-- // checkboxWrap --> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this)">취소</button> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitJoListSave();return false;">저장</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 법령 조문 목록저장 layer //--> 
+  <!-- 법령 조문 본문 저장 layer --> 
+  <div class="layerPop layerType" id="joInfoSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="joInfoSaveForm" name="joInfoSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <div class="typeBox"> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" name="saveExt" id="joDocSelectIdHWP" value="hwp" checked=""> 
+         <label for="joDocSelectIdHWP">HWP(한글)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="saveExt" id="joDocSelectIdPDF" value="pdf"> 
+         <label for="joDocSelectIdPDF">PDF</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="saveExt" id="joDocSelectIdDOC" value="doc"> 
+         <label for="joDocSelectIdDOC">오피스(DOC)</label> 
+        </div> 
+       </div> 
+       <!-- // checkboxWrap --> 
+      </div> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this)">취소</button> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="joBeforeSavePrint();return false;">저장</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 법령 조문 본문 저장 layer //--> 
+  <div class="layerPop layerType" id="htmlSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="htmlsaveForm" name="htmlsaveForm" target="_self" action="#"> 
+      <fieldset> 
+       <legend>파일형식 선택</legend> 
+       <input type="image" title="전송" alt="전송" style="display:none;"> 
+       <input type="hidden" name="save" value="save"> 
+       <!-- id="save" --> 
+       <div class="contwrap" style="margin:1px 0;"> 
+        <div class="viewla"> 
+         <div class="ins"> 
+          <div class="inctn"> 
+           <ul> 
+            <li class="itit">파일형식</li> 
+            <li class="rdi"> <input type="radio" id="saveHtmlHTML" name="saveExt" class="radio" value="html" checked="checked"><label for="saveHtmlHTML">HTML</label> <input type="radio" id="saveHtmlXLSb" name="saveExt" class="radio" value="xls"><label for="saveHtmlXLSb">XLS(엑셀)</label> </li> 
+           </ul> 
+          </div> 
+         </div> 
+        </div> 
+       </div> 
+      </fieldset> 
+     </form> 
+    </div> 
+    <!-- button --> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this);">취소</button> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitHtmlContent();return false;">저장</button> 
+    </div> 
+    <!-- button //--> 
+   </div> 
+  </div> 
+  <!-- 목록저장 layer //--> 
+  <!-- 신구조문 저장 layer --> 
+  <div class="layerPop layerType" id="newSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="newSaveForm" name="newSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <div class="typeBox"> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" name="newSaveExt" id="newSaveHTML" value="html" checked=""> 
+         <label for="newSaveHTML">HTML</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="newSaveExt" id="newSaveHWP" value="hwp"> 
+         <label for="newSaveHWP">HWP(한글)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="newSaveExt" id="newSaveXLS" value="xls"> 
+         <label for="newSaveXLS">XLS(엑셀)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="newSaveExt" id="newSavePDF" value="pdf"> 
+         <label for="newSavePDF">PDF</label> 
+        </div> 
+       </div> 
+       <!-- // checkboxWrap --> 
+      </div> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this);">취소</button> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitNewContent();return false;">저장</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 신구조문저장 layer //--> 
+  <!-- 법령비교 저장 layer --> 
+  <div class="layerPop layerType" id="lawCompareSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="lawCompareSaveForm" name="lawCompareSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <div class="typeBox"> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" name="lawCmpSaveExt" id="lawCmpSaveHWP" class="lawCmpSaveExt" value="hwp" checked=""> 
+         <label for="lawCmpSaveHWP">HWP(한글)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="lawCmpSaveExt" id="lawCmpSavePDF" class="lawCmpSaveExt" value="pdf"> 
+         <label for="lawCmpSavePDF">PDF</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="lawCmpSaveExt" id="lawCmpSaveDOC" class="lawCmpSaveExt" value="doc"> 
+         <label for="lawCmpSaveDOC">오피스(DOC)</label> 
+        </div> 
+       </div> 
+       <!-- // checkboxWrap --> 
+      </div> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this);">취소</button> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitLawCompareContent();return false;">저장</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 법령비교저장 layer //--> 
+  <!-- 본문 저장 layer --> 
+  <div class="layerPop layerType" id="infoSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="infoSaveForm" name="infoSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <!-- checkboxWrap --> 
+      <div class="checkboxWrap caseCol"> 
+       <div class="checkbox"> 
+        <input type="radio" name="saveExt" id="saveHWP" value="hwp" checked=""> 
+        <label for="saveHWP">HWP(한글)</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" name="saveExt" id="saveTXTb" value="txt"> 
+        <label for="saveTXTb">TXT(텍스트)</label> 
+       </div> 
+      </div> 
+      <!-- // checkboxWrap --> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this);">취소</button> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitContent();return false;">저장</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 본문 저장 layer //--> 
+  <!-- 전체 제개정이유 저장 layer --> 
+  <div class="layerPop layerType" id="lsRvsRsnInfoSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="lsRvsRsnInfoSaveForm" name="lsRvsRsnInfoSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <input type="hidden" name="lsRvsGubun" value=""> 
+      <!-- checkboxWrap --> 
+      <div class="checkboxWrap caseCol"> 
+       <div class="checkbox"> 
+        <input type="radio" id="saveRvsRsnHWP" name="saveExt" value="hwp" checked="checked"> 
+        <label for="saveRvsRsnHWP">HWP(한글)</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="saveRvsRsnTXTb" name="saveExt" value="txt"> 
+        <label for="saveRvsRsnTXTb">TXT(텍스트)</label> 
+       </div> 
+      </div> 
+      <!-- // checkboxWrap --> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitRvsRsnContent();">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideLsRvsRsnSave();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 전체 제개정이유 저장 layer --> 
+  <!-- 학칙공단 제개정문 저장 layer --> 
+  <div class="layerPop layerType" id="schlRvsRsnSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="schlPubRulSaveForm" name="schlPubRulSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <input type="hidden" id="seq" name="schlPubRulSeq" value=""> 
+      <!-- checkboxWrap --> 
+      <div class="checkboxWrap caseCol"> 
+       <div class="checkbox"> 
+        <input type="radio" id="saveSchlHWP" name="saveExt" value="hwp" checked="checked"> 
+        <label for="saveSchlHWP">HWP(한글)</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="saveSchlTXTb" name="saveExt" value="txt"> 
+        <label for="saveSchlTXTb">TXT(텍스트)</label> 
+       </div> 
+      </div> 
+      <!-- // checkboxWrap --> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitSchlPubRulContent();">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideSchlPubRulRvsRsnSave();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 학칙공단 제개정문 저장 layer //--> 
+  <!-- 영문 본문 저장 layer --> 
+  <div class="layerPop layerType" id="engInfoSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="engInfoSaveForm" name="engInfoSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <!-- checkboxWrap --> 
+      <div class="checkboxWrap caseCol"> 
+       <div class="checkbox"> 
+        <input type="radio" id="docSelectIdHWP" name="docSelectId" class="radio" value="hwp" checked="checked"> 
+        <label for="docSelectIdHWP">한글(HWP)</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="docSelectIdPDF" name="docSelectId" class="radio" value="pdf"> 
+        <label for="docSelectIdPDF">PDF</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="docSelectIdDOC" name="docSelectId" class="radio" value="doc"> 
+        <label for="docSelectIdDOC">오피스(DOC)</label> 
+       </div> 
+      </div> 
+      <!-- // checkboxWrap --> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="engLsBeforeSavePrint();">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideEngInfoSave();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 영문 본문 저장 layer //--> 
+  <!-- 다국어 본문 저장 layer --> 
+  <div class="layerPop layerType" id="multiLingualActInfoSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="multiLingualActInfoSaveForm" name="multiLingualActInfoSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <!-- checkboxWrap --> 
+      <div class="checkboxWrap caseCol"> 
+       <div class="checkbox"> 
+        <input type="radio" id="multiLsHwp" name="docSelectId" class="radio" value="hwp" checked="checked"> 
+        <label for="multiLsHwp">한글(HWP)</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="multiLsPdf" name="docSelectId" class="radio" value="pdf"> 
+        <label for="multiLsPdf">PDF</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="multiLsDoc" name="docSelectId" class="radio" value="doc"> 
+        <label for="multiLsDoc">오피스(DOC)</label> 
+       </div> 
+      </div> 
+      <!-- // checkboxWrap --> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="multiLingualActSavePrint();">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideMultiLingualActInfoSave();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 다국어 본문 저장 layer //--> 
+  <!-- 법령용어 저장 layer --> 
+  <div class="layerPop layerType" id="lsTrmInfoSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="lsTrmInfoSaveForm" name="lsTrmInfoSaveForm" target="_self" action="#" onsubmit="return lsTrmBeforeSavePrint()"> 
+      <fieldset> 
+       <legend>파일형식 선택</legend> 
+       <input type="image" title="전송" alt="전송" style="display:none;"> 
+       <input type="hidden" id="saveQuery" name="lsTrm">
+       <label for="saveQuery" style="display:none">법령용어명</label> 
+       <input type="hidden" name="save" value="save"> 
+       <!--  id="save" --> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" id="lsTrmDocSelectIdHWP" name="lsTrmDocSelectId" class="radio" value="hwp" checked="checked"> 
+         <label for="lsTrmDocSelectIdHWP">한글(HWP)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" id="lsTrmDocSelectIdPDF" name="lsTrmDocSelectId" class="radio" value="pdf"> 
+         <label for="lsTrmDocSelectIdPDF">PDF</label> 
+        </div> 
+       </div> 
+       <!-- // checkboxWrap --> 
+      </fieldset> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="lsTrmBeforeSavePrint();">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideInfoSaveNew();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 법령용어 저장 layer TXT(텍스트) 저장 추가 //--> 
+  <!-- 법령용어 저장 layer --> 
+  <div class="layerPop layerType" id="lsTrmInfoSaveLayer2"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="lsTrmInfoSaveForm2" name="lsTrmInfoSaveForm2" target="_self" action="#" onsubmit="return lsTrmBeforeSavePrint2()"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" id="saveQuery1" name="lsTrm">
+      <label for="saveQuery1" style="display:none">법령용어명</label> 
+      <input type="hidden" name="save" value="save"> 
+      <!-- checkboxWrap --> 
+      <div class="checkboxWrap caseCol"> 
+       <div class="checkbox"> 
+        <input type="radio" id="lsTrmDocSelectIdHWP1" name="saveExt" class="radio" value="hwp" checked="checked"> 
+        <label for="lsTrmDocSelectIdHWP1">한글(HWP)</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="lsTrmDocSelectIdTXT1" name="saveExt" class="radio" value="txt"> 
+        <label for="lsTrmDocSelectIdTXT1">TXT(텍스트)</label> 
+       </div> 
+      </div> 
+      <!-- // checkboxWrap --> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="lsTrmBeforeSavePrint2();">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideInfoSaveNew();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 법령용어 저장 layer layer TXT(텍스트) 저장 추가 //--> 
+  <!-- 3단비교  저장 layer --> 
+  <div class="layerPop layerType" id="thdCmpSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="thdCmpSaveForm" name="thdCmpSaveForm" target="_self" action="#"> 
+      <fieldset> 
+       <legend>파일형식 선택</legend> 
+       <input type="image" title="전송" alt="전송" style="display:none;"> 
+       <input type="hidden" name="save" value="save"> 
+       <!-- id="save" --> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" id="saveThdCmpHTML" name="saveExt" class="radio" value="html" checked="checked">
+         <label for="saveThdCmpHTML">HTML</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" id="saveThdCmpHWP" name="saveExt" class="radio" value="hwp">
+         <label for="saveThdCmpHWP">HWP(한글)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" id="saveThdCmpXLSb" name="saveExt" class="radio" value="xls">
+         <label for="saveThdCmpXLSb">XLS(엑셀)</label> 
+        </div> 
+       </div> 
+       <!-- // checkboxWrap --> 
+      </fieldset> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitListSaveThdCmpPrc();return false;">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideThdCmpSave();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- LUM 3단비교, 법령단위비교 저장 Layer --> 
+  <div class="layerPop layerType" id="thdCmpNewSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="thdCmpNewSaveForm" name="thdCmpNewSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <input type="hidden" name="chrClsCd" value="010202"> 
+      <!-- checkboxWrap --> 
+      <div class="checkboxWrap caseCol"> 
+       <div class="checkbox"> 
+        <input type="radio" id="saveThdCmpNewHTML" name="saveExt" value="html" checked="checked"> 
+        <label for="saveThdCmpNewHTML">HTML</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="saveThdCmpNewHWP" name="saveExt" value="hwp"> 
+        <label for="saveThdCmpNewHWP">HWP(한글)</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="saveThdCmpNewXLSb" name="saveExt" value="xls"> 
+        <label for="saveThdCmpNewXLSb">XLS(엑셀)</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="saveThdCmpNewPDF" name="saveExt" value="pdf"> 
+        <label for="saveThdCmpNewPDF">PDF</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="saveThdCmpDOC" name="saveExt" value="doc"> 
+        <label for="saveThdCmpDOC">DOC</label> 
+       </div> 
+      </div> 
+      <!-- // checkboxWrap --> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitListSaveLumThdCmpPrc();return false;">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideThdCmpNewSave();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 3단비교 임시 저장 layer --> 
+  <div class="layerPop layerType" id="thdCmpTmpSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="thdCmpTmpSaveForm" name="thdCmpTmpSaveForm" target="_self" action="#"> 
+      <fieldset> 
+       <legend>파일형식 선택</legend> 
+       <input type="image" title="전송" alt="전송" style="display:none;"> 
+       <input type="hidden" name="save" value="save"> 
+       <!-- id="save" --> 
+       <div class="typeBox"> 
+        <!-- checkboxWrap --> 
+        <div class="checkboxWrap caseCol"> 
+         <div class="checkbox"> 
+          <input type="radio" name="saveExt" id="saveThdCmpTmpSaveHTML" checked="" value="html"> 
+          <label for="fileRadio01">HTML</label> 
+         </div> 
+         <div class="checkbox"> 
+          <input type="radio" name="saveExt" id="saveThdCmpTmpSaveXLSb" value="xls"> 
+          <label for="fileRadio02">XLS</label> 
+         </div> 
+         <div class="checkbox"> 
+          <input type="radio" name="saveExt" id="saveThdCmpTmpSaveHWP" value="hwp"> 
+          <label for="fileRadio03">HWP</label> 
+         </div> 
+        </div> 
+        <!-- // checkboxWrap --> 
+        <div class="buttons"> 
+         <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this);">취소</button> 
+         <button type="button" class="btn btnSm btnInBlue" onclick="submitListSaveThdCmpTmpPrc();return false;">저장</button> 
+        </div> 
+       </div> 
+      </fieldset> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitListSaveThdCmpTmpPrc();return false;">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this)">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 행정규칙 신구조문 저장 layer --> 
+  <div class="layerPop layerType" id="admRulOANSaveLayer" style="display:none"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="admRulOANSaveForm" name="admRulOANSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <div class="typeBox"> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" name="admRulOANSaveExt" id="admRulOANSaveHTML" checked="" value="html"> 
+         <label for="admRulOANSaveHTML">HTML</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="admRulOANSaveExt" id="admRulOANSaveHWP" value="hwp"> 
+         <label for="admRulOANSaveHWP">HWP(한글)</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="admRulOANSaveExt" id="admRulOANSaveXLS" value="xls"> 
+         <label for="admRulOANSaveXLS">XLS(엑셀)</label> 
+        </div> 
+       </div> 
+       <!-- // checkboxWrap --> 
+      </div> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitAdmRulOAN();return false;">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideAdmRulOANSave();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 행정규칙 신구조문저장 layer //--> 
+  <!-- 학칙규정 신구조문 저장 layer --> 
+  <div class="layerPop layerType" id="schlPubRulOANSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="schlPubRulOANSaveForm" name="schlPubRulOANSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <!-- checkboxWrap --> 
+      <div class="checkboxWrap caseCol"> 
+       <div class="checkbox"> 
+        <input type="radio" id="schlPubRulOANSaveHTML" name="schlPubRulOANSaveExt" value="html" checked=""> 
+        <label for="schlPubRulOANSaveHTML">HTML</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="schlPubRulOANSaveHWP" name="schlPubRulOANSaveExt" value="hwp"> 
+        <label for="schlPubRulOANSaveHWP">HWP(한글)</label> 
+       </div> 
+       <div class="checkbox"> 
+        <input type="radio" id="schlPubRulOANSaveXLS" name="schlPubRulOANSaveExt" value="xls"> 
+        <label for="schlPubRulOANSaveXLS">XLS(엑셀)</label> 
+       </div> 
+      </div> 
+      <!-- // checkboxWrap --> 
+     </form> 
+    </div> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitSchlPubRulOAN(); return false;">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="SaveWindow.hideSchlPubRulOANSave();">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 학칙규정 신구조문저장 layer //--> 
+  <!-- 일괄 저장 layer --> 
+  <div class="layerPop layerType" id="bulkSaveLayer"> 
+   <div class="inner"> 
+    <div class="cont"> 
+     <form id="bulkSaveForm" name="bulkSaveForm" target="_self" action="#"> 
+      <input type="image" title="전송" alt="전송" style="display:none;"> 
+      <input type="hidden" name="save" value="save"> 
+      <div class="typeBox"> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" name="newBulkSaveExt" id="newBulkSaveHWP" checked="" value="hwp"> 
+         <label for="newBulkSaveHWP">HWP</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="newBulkSaveExt" id="newBulkSaveHWPX" value="hwpx"> 
+         <label for="newBulkSaveHWPX">HWPX</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="newBulkSaveExt" id="newBulkSavePDF" value="pdf"> 
+         <label for="newBulkSavePDF">PDF</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" name="newBulkSaveExt" id="newBulkSaveDOC" value="doc"> 
+         <label for="newBulkSaveDOC">DOC</label> 
+        </div> 
+       </div> 
+      </div> 
+     </form> 
+    </div> 
+    <!-- // checkboxWrap --> 
+    <div class="btnBottom right"> 
+     <button type="button" class="btn btnSm btnInBlue" onclick="submitBulkSave();">저장</button> 
+     <button type="button" class="btn btnSm btnWhite clsBtn" onclick="fn_layer_close(this);">닫기</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- 저장 레이어 //--> 
+  <!-- 신구법비교 안내 팝업 --> 
+  <div id="layer_compareNewOldNotice" class="layerPop"> 
+   <div class="inner"> 
+    <strong class="tit">신구법비교</strong> 
+    <!-- cont --> 
+    <div class="cont"> 
+     <p>국가법령정보센터에서 제공하는 신구법 비교는 시스템으로 자동 생성한 것으로 참고용으로만 이용하시기 바라며, 정확한 개정내용의 확인은 제·개정이유(제·개정문) 또는 관보를 확인해 주세요.</p> 
+    </div> 
+    <!-- // cont --> 
+    <a href="javascript:void(0)" onclick="fn_layer_close(this)">닫기</a> 
+   </div> 
+  </div> 
+  <!-- // 신구법비교 안내 팝업 --> 
+  <!--안내 레이어--> 
+  <div id="layer_infoP" class="layerPop on" style="display: none;"> 
+   <div class="inner" style="width: 450px;"> 
+    <strong class="tit" id="infoP_tit"></strong> 
+    <!-- cont --> 
+    <div class="cont" tabindex="0" style="max-height: 100px;"> 
+     <!-- noResult --> 
+     <div class="noResult" style="max-height: 50px;"> 
+      <p id="infoP_msg"></p> 
+     </div> 
+     <!-- // noResult --> 
+    </div> 
+    <!-- // cont --> 
+    <div class="btnBottom right"> 
+     <button class="btn btnWhite btnSm" type="button" id="infoP_leftBtn"></button> 
+     <button class="btn btnInBlue btnSm" type="button" onclick="fn_layer_close(this)">닫기</button> 
+    </div> 
+    <a href="javascript:void(0)" onclick="fn_layer_close(this)">닫기</a> 
+   </div> 
+  </div> 
+  <script type="text/javascript">
+    function modal(id, msg, leftBtnType, leftBtnTitle, existLsIdCnt) {
+        fn_layer('layer_infoP',this,'450')
+        $("#infoP_msg").text(msg);
+        //현행법령이동
+        if( leftBtnType == "LsCurMove" ){
+            $('#infoP_leftBtn').html(leftBtnTitle);
+            document.querySelector('#infoP_leftBtn').addEventListener('click', function() {
+                // 해당 법령의 현행이 있다면
+                if (existLsIdCnt > 0){
+                    fLsCurMovePop(lsVO.lsValue.lsId);
+                }else{
+                    alert("해당 법령은 현행인 법령이 존재하지 않습니다.");
+                }
+            });
+            //현행행정규칙이동
+        } else if( leftBtnType == "AmdRulCurMove" ){
+            $('#infoP_leftBtn').html(leftBtnTitle);
+            document.querySelector('#infoP_leftBtn').addEventListener('click', function() {
+                // 해당 법령의 현행이 있다면
+                if (existLsIdCnt > 0){
+                    lawInfPopById(param.admRulId,'0');
+                }else{
+                    alert("해당 행정규칙은 현행인 행정규칙이 존재하지 않습니다.");
+                }
+            });
+            //현행자치법규이동
+        }else if( leftBtnType == "OrdinCurMove" ){
+            $('#infoP_leftBtn').html(leftBtnTitle);
+            document.querySelector('#infoP_leftBtn').addEventListener('click', function() {
+                // 해당 법령의 현행이 있다면
+                if (existLsIdCnt > 0){
+                    fOrdinPopById(ordinVO.ordinValue.ordinId);
+                }else{
+                    alert("해당 자치법규는 현행인 자치법규가 존재하지 않습니다.");
+                }
+            });
+        }else{
+            $('#infoP_leftBtn').css("display", "none");
+        }
+    }
+
+</script>   
+  <script type="text/javascript" src="/LSW/assets/js/common/hrefRemove.js"></script>  
+ 
+<a href="javascript:;" onclick="" title="법령용어 새 창 열림" class="glossaryDrag">법령용어</a></body></html>

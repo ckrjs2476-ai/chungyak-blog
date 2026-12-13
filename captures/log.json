@@ -1,60 +1,5 @@
 [
  {
-  "name": "cy-seocho-lotte-castle-art-palace-bunyangga-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "서초 롯데캐슬 아트팰리스 분양가는 서울에서 어디쯤인가요?",
-   "answer": "3.3㎡당 5,063만 원, 최근 6개월 서울 민영 12곳 중 8위예요",
-   "compare": {
-    "head": [
-     "구분",
-     "3.3㎡당",
-     "자리"
-    ],
-    "rows": [
-     [
-      "서초 롯데캐슬 아트팰리스",
-      "5,063만 원",
-      "12곳 중 8위"
-     ],
-     [
-      "서울 민영 11곳 평균",
-      "5,724만 원",
-      "이보다 12% 낮음"
-     ],
-     [
-      "경희궁 에피트",
-      "7,663만 원",
-      "12곳 중 1위"
-     ]
-    ]
-   },
-   "source": "청약홈 입주자모집공고",
-   "date": "2026-12-06"
-  },
-  "size": [
-   760,
-   470
-  ],
-  "bytes": 30144,
-  "at": "2026-12-06 18:39"
- },
- {
-  "name": "cy-2026000547-price-1206",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   293
-  ],
-  "bytes": 10174,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
-  "at": "2026-12-06 18:40"
- },
- {
   "name": "cy-uijeongbu-apartment-bunyangga-2026-03-2026-12-card",
   "ok": true,
   "card": {
@@ -5282,5 +5227,54 @@
   "bytes": 7354,
   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
   "at": "2026-12-13 19:48"
+ },
+ {
+  "name": "dr-drone-simulator-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 시뮬레이터, 교육원에서는 몇 시간?",
+   "answer": "실기 비행 전에 모의비행을 1종 20시간, 2종 10시간, 3종 6시간 채워요",
+   "points": [
+    {
+     "label": "1종 모의비행",
+     "value": "20시간"
+    },
+    {
+     "label": "2종 모의비행",
+     "value": "10시간"
+    },
+    {
+     "label": "3종 모의비행",
+     "value": "6시간"
+    },
+    {
+     "label": "4종·무인비행선",
+     "value": "모의비행 과정 없음"
+    }
+   ],
+   "source": "국토교통부 고시 제2025-185호",
+   "date": "2026년 12월 13일 기준"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 28356,
+  "at": "2026-12-13 20:30"
+ },
+ {
+  "name": "dr-law-simulator-notice-1213",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치 조종자의 자격 및 전문교육기관 지정기준 > 행정규칙 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 37996,
+  "url": "https://www.law.go.kr/행정규칙/무인비행장치조종자의자격및전문교육기관지정기준",
+  "at": "2026-12-13 20:30"
  }
 ]
