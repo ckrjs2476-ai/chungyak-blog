@@ -1,171 +1,5 @@
 [
  {
-  "name": "cy-cheongju-gagyeong-ipark-competition-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "청주 가경 아이파크 경쟁률은 얼마였나요?",
-   "answer": "1순위 평균 7단지 194.59대 1, 8단지 89.38대 1로 10월 15~21일 1순위 7곳 중 1·2위였어요",
-   "compare": {
-    "head": [
-     "구분",
-     "7단지",
-     "8단지"
-    ],
-    "rows": [
-     [
-      "1순위 평균 경쟁률",
-      "194.59대 1",
-      "89.38대 1"
-     ],
-     [
-      "1순위 신청",
-      "72,777건",
-      "76,953건"
-     ],
-     [
-      "1순위 일반공급",
-      "374세대",
-      "861세대"
-     ],
-     [
-      "당첨자 발표",
-      "10월 28일",
-      "10월 27일"
-     ]
-    ]
-   },
-   "source": "청약홈 경쟁률 자료",
-   "date": "2026-10-22"
-  },
-  "size": [
-   760,
-   507
-  ],
-  "bytes": 31458,
-  "at": "2026-12-06 22:43"
- },
- {
-  "name": "cy-weekly-competition-ranking-2026-10-3w-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "10월 3주 청약 경쟁률 1위는 어디였나요?",
-   "answer": "평균 경쟁률 1위는 청주 가경 아이파크 7단지 194.59대 1, 8곳 중 1순위 전 타입 마감은 3곳이었어요",
-   "points": [
-    {
-     "label": "평균 경쟁률 1위",
-     "value": "가경 아이파크 7단지 194.59대 1"
-    },
-    {
-     "label": "신청 최다",
-     "value": "가경 아이파크 8단지 76,953건"
-    },
-    {
-     "label": "1순위 전 타입 마감",
-     "value": "8곳 중 3곳"
-    },
-    {
-     "label": "산곡역자이힐스테이트앤하늘채",
-     "value": "0.94대 1 (인천 13곳 중 10위)"
-    }
-   ],
-   "source": "청약홈 경쟁률 자료",
-   "date": "2026-10-26"
-  },
-  "size": [
-   760,
-   552
-  ],
-  "bytes": 38588,
-  "at": "2026-12-06 22:43"
- },
- {
-  "name": "cy-trivn-centum-1-2-competition-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "트리븐센텀 1·2단지 경쟁률은 얼마였나요?",
-   "answer": "1순위 1단지 0.19대 1, 2단지 0.2대 1로 다섯 타입 모두 미달이었어요",
-   "compare": {
-    "head": [
-     "구분",
-     "1단지",
-     "2단지"
-    ],
-    "rows": [
-     [
-      "1순위 공급",
-      "827세대",
-      "774세대"
-     ],
-     [
-      "1순위 신청",
-      "153건",
-      "153건"
-     ],
-     [
-      "1순위 경쟁률",
-      "0.19대 1",
-      "0.2대 1"
-     ],
-     [
-      "2순위 뒤 남은 세대",
-      "598세대",
-      "548세대"
-     ]
-    ]
-   },
-   "source": "청약홈 경쟁률 자료",
-   "date": "2026-10-29"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 26812,
-  "at": "2026-12-06 22:43"
- },
- {
-  "name": "js-changwon-jinhae-gu-jeonse-complex-ratio-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "진해구 아파트 전세는 얼마이고 전세가율은 몇 %입니까?",
-   "answer": "84㎡ 전세 가운데 값 1억 3,987만 원, 구 전체 전세가율은 54.9%이지만 단지 32곳 중 22곳은 80% 이상입니다",
-   "points": [
-    {
-     "label": "84㎡ 전세 가운데 값",
-     "value": "1억 3,987만 원 (2,089건)"
-    },
-    {
-     "label": "구 전체 84㎡ 전세가율",
-     "value": "54.9%"
-    },
-    {
-     "label": "80% 이상 단지",
-     "value": "32곳 중 22곳"
-    },
-    {
-     "label": "가장 낮은 동",
-     "value": "용원동 63.9%"
-    }
-   ],
-   "source": "국토교통부 실거래가",
-   "date": "2026-11-15"
-  },
-  "size": [
-   760,
-   556
-  ],
-  "bytes": 38754,
-  "at": "2026-12-06 22:43"
- },
- {
   "name": "js-asan-si-jeonse-flow-2026-11-card",
   "ok": true,
   "card": {
@@ -5287,5 +5121,57 @@
   "bytes": 40680,
   "url": "https://lic.kotsa.or.kr/tsportal/board/index.do?menu_idx=18&manage_idx=33",
   "at": "2026-12-14 08:53"
+ },
+ {
+  "name": "dr-kotsa-faq-drone-1214",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 > 자주하는질문 > 항공자격",
+  "size": [
+   760,
+   1703
+  ],
+  "bytes": 82298,
+  "url": "https://lic.kotsa.or.kr/tsportal/board/index.do?menu_idx=18&manage_idx=33&category1=0002&rowCount=50&viewPage=1",
+  "at": "2026-12-14 08:56"
+ },
+ {
+  "name": "dr-kotsa-faq-drone-p2-1214",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 > 자주하는질문 > 항공자격",
+  "size": [
+   760,
+   790
+  ],
+  "bytes": 17294,
+  "url": "https://lic.kotsa.or.kr/tsportal/board/index.do?menu_idx=18&manage_idx=33&category1=0002&rowCount=50&viewPage=2",
+  "at": "2026-12-14 08:56"
+ },
+ {
+  "name": "dr-kotsa-written-1214",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
+  "size": [
+   760,
+   4072
+  ],
+  "bytes": 189084,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
+  "at": "2026-12-14 08:56"
+ },
+ {
+  "name": "dr-kotsa-practical-1214",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
+  "size": [
+   760,
+   2972
+  ],
+  "bytes": 138318,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
+  "at": "2026-12-14 08:56"
  }
 ]
