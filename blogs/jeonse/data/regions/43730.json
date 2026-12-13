@@ -1,10 +1,160 @@
 {
  "lawd": "43730",
  "name": "충청북도 옥천군",
- "updated": "2026-11-28",
- "empty": true,
- "rank": null,
- "rank_of": 152,
- "avg_ratio84_all": 70.4,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-13",
+ "months": 12,
+ "jeonse_count": 59,
+ "wolse_count": 63,
+ "wolse_share_pct": 51.6,
+ "renew_share_pct": 13.6,
+ "jeonse_n84": 20,
+ "jeonse_median84": 23250,
+ "sale_n84": 66,
+ "sale_median84": 26525,
+ "ratio84": 87.7,
+ "jeonse_recent3_median84": 21500,
+ "jeonse_prev3_median84": 23500,
+ "jeonse_change_pct": -8.5,
+ "apts_with_both": 4,
+ "apts_ratio_80_plus": 1,
+ "apts_ratio_70_plus": 3,
+ "umd": {
+  "옥천읍 금구리": {
+   "jeonse_n": 3,
+   "jeonse_median84": 11000,
+   "sale_n": 11,
+   "sale_median84": 16000,
+   "ratio": 68.8
+  },
+  "옥천읍 동안리": {
+   "jeonse_n": 3,
+   "jeonse_median84": 26000,
+   "sale_n": 5,
+   "sale_median84": 35000,
+   "ratio": 74.3
+  },
+  "옥천읍 마암리": {
+   "jeonse_n": 11,
+   "jeonse_median84": 23500,
+   "sale_n": 13,
+   "sale_median84": 26000,
+   "ratio": 90.4
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "옥천읍 마암리",
+   "apt": "옥천역금호어울림더퍼스트",
+   "built": 2025,
+   "jeonse_n": 8,
+   "jeonse_median84": 24500,
+   "sale_n": 3,
+   "sale_median84": 30500,
+   "ratio": 80.3
+  },
+  {
+   "umd": "옥천읍 동안리",
+   "apt": "e편한세상옥천퍼스트원",
+   "built": 2025,
+   "jeonse_n": 3,
+   "jeonse_median84": 26000,
+   "sale_n": 5,
+   "sale_median84": 35000,
+   "ratio": 74.3
+  },
+  {
+   "umd": "옥천읍 마암리",
+   "apt": "옥천마암리양우내안애아파트",
+   "built": 2017,
+   "jeonse_n": 3,
+   "jeonse_median84": 19000,
+   "sale_n": 5,
+   "sale_median84": 26300,
+   "ratio": 72.2
+  },
+  {
+   "umd": "옥천읍 금구리",
+   "apt": "옥천가화현대아파트",
+   "built": 1995,
+   "jeonse_n": 3,
+   "jeonse_median84": 11000,
+   "sale_n": 6,
+   "sale_median84": 15750,
+   "ratio": 69.8
+  }
+ ],
+ "low_ratio_apts": [],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 8,
+   "n84": 3,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 9,
+   "n84": 3,
+   "jeonse_median84": 12000
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 8,
+   "n84": 2,
+   "jeonse_median84": 26000
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 7,
+   "n84": 1,
+   "jeonse_median84": 26000
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 5,
+   "n84": 1,
+   "jeonse_median84": 11000
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 6,
+   "n84": 2,
+   "jeonse_median84": 25000
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 5,
+   "n84": 4,
+   "jeonse_median84": 23500
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 2,
+   "n84": 0,
+   "jeonse_median84": null
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 6,
+   "n84": 2,
+   "jeonse_median84": 21000
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 1,
+   "n84": 1,
+   "jeonse_median84": 20000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 2,
+   "n84": 1,
+   "jeonse_median84": 23500
+  }
+ ],
+ "rank": 19,
+ "rank_of": 164,
+ "avg_ratio84_all": 71.0,
+ "ratio_vs_avg_pp": 16.7,
+ "gap84": 3275
 }

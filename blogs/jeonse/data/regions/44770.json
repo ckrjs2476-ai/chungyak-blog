@@ -1,10 +1,110 @@
 {
  "lawd": "44770",
  "name": "충청남도 서천군",
- "updated": "2026-11-28",
- "empty": true,
+ "updated": "2026-12-13",
+ "months": 12,
+ "jeonse_count": 20,
+ "wolse_count": 65,
+ "wolse_share_pct": 76.5,
+ "renew_share_pct": 15.0,
+ "jeonse_n84": 18,
+ "jeonse_median84": 19000,
+ "sale_n84": 51,
+ "sale_median84": 24000,
+ "ratio84": 79.2,
+ "jeonse_recent3_median84": 18500,
+ "jeonse_prev3_median84": 19000,
+ "jeonse_change_pct": -2.6,
+ "apts_with_both": 1,
+ "apts_ratio_80_plus": 0,
+ "apts_ratio_70_plus": 1,
+ "umd": {
+  "장항읍 창선2리": {
+   "jeonse_n": 7,
+   "jeonse_median84": 19000,
+   "sale_n": 17,
+   "sale_median84": 23500,
+   "ratio": 80.9
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "장항읍 창선2리",
+   "apt": "장항이테크더리브아파트",
+   "built": 2020,
+   "jeonse_n": 7,
+   "jeonse_median84": 19000,
+   "sale_n": 11,
+   "sale_median84": 24500,
+   "ratio": 77.6
+  }
+ ],
+ "low_ratio_apts": [],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 2,
+   "n84": 1,
+   "jeonse_median84": 18000
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 2,
+   "n84": 2,
+   "jeonse_median84": 18500
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 1,
+   "n84": 1,
+   "jeonse_median84": 18000
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 3,
+   "n84": 3,
+   "jeonse_median84": 18500
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 3,
+   "n84": 3,
+   "jeonse_median84": 19000
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 4,
+   "n84": 4,
+   "jeonse_median84": 19000
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 1,
+   "n84": 1,
+   "jeonse_median84": 19000
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 1,
+   "n84": 1,
+   "jeonse_median84": 18500
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 2,
+   "n84": 1,
+   "jeonse_median84": 10000
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 1,
+   "n84": 1,
+   "jeonse_median84": 20000
+  }
+ ],
  "rank": null,
- "rank_of": 152,
- "avg_ratio84_all": 70.4,
- "ratio_vs_avg_pp": null
+ "rank_of": 164,
+ "avg_ratio84_all": 71.0,
+ "ratio_vs_avg_pp": 8.2,
+ "gap84": 5000
 }

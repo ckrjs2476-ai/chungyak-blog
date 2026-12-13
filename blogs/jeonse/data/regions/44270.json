@@ -1,10 +1,349 @@
 {
  "lawd": "44270",
  "name": "충청남도 당진시",
- "updated": "2026-11-28",
- "empty": true,
- "rank": null,
- "rank_of": 152,
- "avg_ratio84_all": 70.4,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-13",
+ "months": 12,
+ "jeonse_count": 1124,
+ "wolse_count": 2741,
+ "wolse_share_pct": 70.9,
+ "renew_share_pct": 31.0,
+ "jeonse_n84": 699,
+ "jeonse_median84": 18700,
+ "sale_n84": 913,
+ "sale_median84": 25500,
+ "ratio84": 73.3,
+ "jeonse_recent3_median84": 21000,
+ "jeonse_prev3_median84": 21000,
+ "jeonse_change_pct": 0.0,
+ "apts_with_both": 40,
+ "apts_ratio_80_plus": 27,
+ "apts_ratio_70_plus": 36,
+ "umd": {
+  "대덕동": {
+   "jeonse_n": 224,
+   "jeonse_median84": 18700,
+   "sale_n": 114,
+   "sale_median84": 28300,
+   "ratio": 66.1
+  },
+  "송산면 유곡리": {
+   "jeonse_n": 30,
+   "jeonse_median84": 12600,
+   "sale_n": 48,
+   "sale_median84": 15000,
+   "ratio": 84.0
+  },
+  "송악읍 가학리": {
+   "jeonse_n": 11,
+   "jeonse_median84": 16500,
+   "sale_n": 28,
+   "sale_median84": 18775,
+   "ratio": 87.9
+  },
+  "송악읍 기지시리": {
+   "jeonse_n": 40,
+   "jeonse_median84": 22000,
+   "sale_n": 78,
+   "sale_median84": 26600,
+   "ratio": 82.7
+  },
+  "송악읍 반촌리": {
+   "jeonse_n": 12,
+   "jeonse_median84": 15000,
+   "sale_n": 28,
+   "sale_median84": 19225,
+   "ratio": 78.0
+  },
+  "송악읍 복운리": {
+   "jeonse_n": 10,
+   "jeonse_median84": 12250,
+   "sale_n": 23,
+   "sale_median84": 14200,
+   "ratio": 86.3
+  },
+  "수청동": {
+   "jeonse_n": 218,
+   "jeonse_median84": 26225,
+   "sale_n": 247,
+   "sale_median84": 43000,
+   "ratio": 61.0
+  },
+  "신평면 거산리": {
+   "jeonse_n": 12,
+   "jeonse_median84": 14500,
+   "sale_n": 25,
+   "sale_median84": 17000,
+   "ratio": 85.3
+  },
+  "신평면 금천리": {
+   "jeonse_n": 4,
+   "jeonse_median84": 12000,
+   "sale_n": 21,
+   "sale_median84": 13600,
+   "ratio": 88.2
+  },
+  "원당동": {
+   "jeonse_n": 54,
+   "jeonse_median84": 16800,
+   "sale_n": 80,
+   "sale_median84": 20000,
+   "ratio": 84.0
+  },
+  "읍내동": {
+   "jeonse_n": 57,
+   "jeonse_median84": 20000,
+   "sale_n": 116,
+   "sale_median84": 23700,
+   "ratio": 84.4
+  },
+  "채운동": {
+   "jeonse_n": 21,
+   "jeonse_median84": 14000,
+   "sale_n": 64,
+   "sale_median84": 16650,
+   "ratio": 84.1
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "채운동",
+   "apt": "한성",
+   "built": 1992,
+   "jeonse_n": 4,
+   "jeonse_median84": 8000,
+   "sale_n": 9,
+   "sale_median84": 8000,
+   "ratio": 100.0
+  },
+  {
+   "umd": "원당동",
+   "apt": "당진청구",
+   "built": 1997,
+   "jeonse_n": 9,
+   "jeonse_median84": 9900,
+   "sale_n": 8,
+   "sale_median84": 10200,
+   "ratio": 97.1
+  },
+  {
+   "umd": "읍내동",
+   "apt": "이안",
+   "built": 2005,
+   "jeonse_n": 6,
+   "jeonse_median84": 16000,
+   "sale_n": 6,
+   "sale_median84": 16600,
+   "ratio": 96.4
+  },
+  {
+   "umd": "읍내동",
+   "apt": "남산공원휴먼빌",
+   "built": 2010,
+   "jeonse_n": 7,
+   "jeonse_median84": 18500,
+   "sale_n": 10,
+   "sale_median84": 19600,
+   "ratio": 94.4
+  },
+  {
+   "umd": "송악읍 반촌리",
+   "apt": "HB한빛102동",
+   "built": 2007,
+   "jeonse_n": 5,
+   "jeonse_median84": 12200,
+   "sale_n": 5,
+   "sale_median84": 13000,
+   "ratio": 93.8
+  },
+  {
+   "umd": "채운동",
+   "apt": "쉐르빌",
+   "built": 2007,
+   "jeonse_n": 5,
+   "jeonse_median84": 14400,
+   "sale_n": 9,
+   "sale_median84": 15500,
+   "ratio": 92.9
+  },
+  {
+   "umd": "원당동",
+   "apt": "파크빌2차",
+   "built": 2005,
+   "jeonse_n": 12,
+   "jeonse_median84": 16900,
+   "sale_n": 14,
+   "sale_median84": 18250,
+   "ratio": 92.6
+  },
+  {
+   "umd": "신평면 거산리",
+   "apt": "당진신평코아루",
+   "built": 2009,
+   "jeonse_n": 3,
+   "jeonse_median84": 16000,
+   "sale_n": 7,
+   "sale_median84": 17500,
+   "ratio": 91.4
+  },
+  {
+   "umd": "읍내동",
+   "apt": "신성",
+   "built": 1990,
+   "jeonse_n": 2,
+   "jeonse_median84": 9850,
+   "sale_n": 6,
+   "sale_median84": 10950,
+   "ratio": 90.0
+  },
+  {
+   "umd": "채운동",
+   "apt": "당진채운코아루1차",
+   "built": 2010,
+   "jeonse_n": 5,
+   "jeonse_median84": 15000,
+   "sale_n": 5,
+   "sale_median84": 16800,
+   "ratio": 89.3
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "수청동",
+   "apt": "당진센트레빌르네블루2차",
+   "built": 2024,
+   "jeonse_n": 78,
+   "jeonse_median84": 21000,
+   "sale_n": 51,
+   "sale_median84": 43500,
+   "ratio": 48.3
+  },
+  {
+   "umd": "수청동",
+   "apt": "당진센트레빌르네블루1차",
+   "built": 2023,
+   "jeonse_n": 39,
+   "jeonse_median84": 26250,
+   "sale_n": 48,
+   "sale_median84": 42000,
+   "ratio": 62.5
+  },
+  {
+   "umd": "대덕동",
+   "apt": "당진대덕수청시티프라디움2차",
+   "built": 2021,
+   "jeonse_n": 157,
+   "jeonse_median84": 18700,
+   "sale_n": 34,
+   "sale_median84": 28300,
+   "ratio": 66.1
+  },
+  {
+   "umd": "수청동",
+   "apt": "호반써밋시그니처3차",
+   "built": 2024,
+   "jeonse_n": 17,
+   "jeonse_median84": 30000,
+   "sale_n": 11,
+   "sale_median84": 44500,
+   "ratio": 67.4
+  },
+  {
+   "umd": "읍내동",
+   "apt": "당진2차푸르지오",
+   "built": 2016,
+   "jeonse_n": 5,
+   "jeonse_median84": 21000,
+   "sale_n": 18,
+   "sale_median84": 29900,
+   "ratio": 70.2
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 154,
+   "n84": 106,
+   "jeonse_median84": 18700
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 122,
+   "n84": 80,
+   "jeonse_median84": 18700
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 119,
+   "n84": 84,
+   "jeonse_median84": 18700
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 90,
+   "n84": 55,
+   "jeonse_median84": 18700
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 94,
+   "n84": 63,
+   "jeonse_median84": 18700
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 102,
+   "n84": 58,
+   "jeonse_median84": 18700
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 101,
+   "n84": 62,
+   "jeonse_median84": 21500
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 88,
+   "n84": 46,
+   "jeonse_median84": 20737
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 75,
+   "n84": 41,
+   "jeonse_median84": 20500
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 97,
+   "n84": 50,
+   "jeonse_median84": 18900
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 65,
+   "n84": 40,
+   "jeonse_median84": 24500
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 17,
+   "n84": 14,
+   "jeonse_median84": 22800
+  }
+ ],
+ "rank": 67,
+ "rank_of": 164,
+ "avg_ratio84_all": 71.0,
+ "ratio_vs_avg_pp": 2.3,
+ "umd_ratio_high": {
+  "name": "송악읍 가학리",
+  "ratio": 87.9
+ },
+ "umd_ratio_low": {
+  "name": "수청동",
+  "ratio": 61.0
+ },
+ "umd_spread_pp": 26.9,
+ "gap84": 6800
 }

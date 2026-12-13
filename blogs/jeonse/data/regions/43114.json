@@ -1,10 +1,328 @@
 {
  "lawd": "43114",
  "name": "충청북도 청주시 청원구",
- "updated": "2026-11-28",
- "empty": true,
- "rank": null,
- "rank_of": 152,
- "avg_ratio84_all": 70.4,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-13",
+ "months": 12,
+ "jeonse_count": 1736,
+ "wolse_count": 1818,
+ "wolse_share_pct": 51.2,
+ "renew_share_pct": 56.6,
+ "jeonse_n84": 601,
+ "jeonse_median84": 20500,
+ "sale_n84": 761,
+ "sale_median84": 33500,
+ "ratio84": 61.2,
+ "jeonse_recent3_median84": 24500,
+ "jeonse_prev3_median84": 22000,
+ "jeonse_change_pct": 11.4,
+ "apts_with_both": 31,
+ "apts_ratio_80_plus": 19,
+ "apts_ratio_70_plus": 30,
+ "umd": {
+  "내덕동": {
+   "jeonse_n": 9,
+   "jeonse_median84": 13000,
+   "sale_n": 63,
+   "sale_median84": 29500,
+   "ratio": 44.1
+  },
+  "사천동": {
+   "jeonse_n": 15,
+   "jeonse_median84": 16000,
+   "sale_n": 57,
+   "sale_median84": 18900,
+   "ratio": 84.7
+  },
+  "오창읍 각리": {
+   "jeonse_n": 179,
+   "jeonse_median84": 24700,
+   "sale_n": 237,
+   "sale_median84": 28000,
+   "ratio": 88.2
+  },
+  "오창읍 양청리": {
+   "jeonse_n": 23,
+   "jeonse_median84": 35000,
+   "sale_n": 63,
+   "sale_median84": 43500,
+   "ratio": 80.5
+  },
+  "오창읍 주성리": {
+   "jeonse_n": 279,
+   "jeonse_median84": 16542,
+   "sale_n": 37,
+   "sale_median84": 32700,
+   "ratio": 50.6
+  },
+  "오창읍 창리": {
+   "jeonse_n": 10,
+   "jeonse_median84": 27500,
+   "sale_n": 33,
+   "sale_median84": 33500,
+   "ratio": 82.1
+  },
+  "율량동": {
+   "jeonse_n": 37,
+   "jeonse_median84": 28000,
+   "sale_n": 141,
+   "sale_median84": 31000,
+   "ratio": 90.3
+  },
+  "주성동": {
+   "jeonse_n": 34,
+   "jeonse_median84": 35000,
+   "sale_n": 76,
+   "sale_median84": 43150,
+   "ratio": 81.1
+  },
+  "주중동": {
+   "jeonse_n": 15,
+   "jeonse_median84": 37000,
+   "sale_n": 34,
+   "sale_median84": 44750,
+   "ratio": 82.7
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "오창읍 각리",
+   "apt": "한라비발디",
+   "built": 2006,
+   "jeonse_n": 17,
+   "jeonse_median84": 23850,
+   "sale_n": 30,
+   "sale_median84": 25500,
+   "ratio": 93.5
+  },
+  {
+   "umd": "오창읍 각리",
+   "apt": "쌍용스윗닷홈오창예가",
+   "built": 2006,
+   "jeonse_n": 3,
+   "jeonse_median84": 23000,
+   "sale_n": 10,
+   "sale_median84": 25150,
+   "ratio": 91.5
+  },
+  {
+   "umd": "오창읍 각리",
+   "apt": "우림필유2차",
+   "built": 2006,
+   "jeonse_n": 12,
+   "jeonse_median84": 24250,
+   "sale_n": 28,
+   "sale_median84": 27225,
+   "ratio": 89.1
+  },
+  {
+   "umd": "오창읍 각리",
+   "apt": "우림필유1차",
+   "built": 2006,
+   "jeonse_n": 26,
+   "jeonse_median84": 24000,
+   "sale_n": 29,
+   "sale_median84": 27000,
+   "ratio": 88.9
+  },
+  {
+   "umd": "오창읍 각리",
+   "apt": "대원칸타빌",
+   "built": 2006,
+   "jeonse_n": 5,
+   "jeonse_median84": 24500,
+   "sale_n": 5,
+   "sale_median84": 27900,
+   "ratio": 87.8
+  },
+  {
+   "umd": "오창읍 각리",
+   "apt": "코아루",
+   "built": 2006,
+   "jeonse_n": 10,
+   "jeonse_median84": 24000,
+   "sale_n": 23,
+   "sale_median84": 27600,
+   "ratio": 87.0
+  },
+  {
+   "umd": "오창읍 각리",
+   "apt": "이안오창",
+   "built": 2006,
+   "jeonse_n": 13,
+   "jeonse_median84": 21000,
+   "sale_n": 16,
+   "sale_median84": 24250,
+   "ratio": 86.6
+  },
+  {
+   "umd": "오창읍 각리",
+   "apt": "중앙하이츠빌",
+   "built": 2006,
+   "jeonse_n": 24,
+   "jeonse_median84": 23500,
+   "sale_n": 15,
+   "sale_median84": 27200,
+   "ratio": 86.4
+  },
+  {
+   "umd": "주성동",
+   "apt": "율량5단지선광로즈웰2차",
+   "built": 2014,
+   "jeonse_n": 7,
+   "jeonse_median84": 34650,
+   "sale_n": 21,
+   "sale_median84": 40800,
+   "ratio": 84.9
+  },
+  {
+   "umd": "오창읍 주성리",
+   "apt": "오창대성베르힐",
+   "built": 2015,
+   "jeonse_n": 8,
+   "jeonse_median84": 27000,
+   "sale_n": 24,
+   "sale_median84": 32000,
+   "ratio": 84.4
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "내덕동",
+   "apt": "삼일",
+   "built": 1989,
+   "jeonse_n": 2,
+   "jeonse_median84": 7000,
+   "sale_n": 6,
+   "sale_median84": 12775,
+   "ratio": 54.8
+  },
+  {
+   "umd": "오창읍 각리",
+   "apt": "오창반도유보라퍼스티지",
+   "built": 2024,
+   "jeonse_n": 19,
+   "jeonse_median84": 34000,
+   "sale_n": 15,
+   "sale_median84": 48500,
+   "ratio": 70.1
+  },
+  {
+   "umd": "사천동",
+   "apt": "사천동아아파트",
+   "built": 1994,
+   "jeonse_n": 4,
+   "jeonse_median84": 13500,
+   "sale_n": 6,
+   "sale_median84": 17900,
+   "ratio": 75.4
+  },
+  {
+   "umd": "내덕동",
+   "apt": "청주힐즈파크푸르지오",
+   "built": 2020,
+   "jeonse_n": 2,
+   "jeonse_median84": 34750,
+   "sale_n": 25,
+   "sale_median84": 46000,
+   "ratio": 75.5
+  },
+  {
+   "umd": "내덕동",
+   "apt": "신화",
+   "built": 1990,
+   "jeonse_n": 2,
+   "jeonse_median84": 12500,
+   "sale_n": 13,
+   "sale_median84": 16500,
+   "ratio": 75.8
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 156,
+   "n84": 58,
+   "jeonse_median84": 22250
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 190,
+   "n84": 76,
+   "jeonse_median84": 16542
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 207,
+   "n84": 63,
+   "jeonse_median84": 16542
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 191,
+   "n84": 63,
+   "jeonse_median84": 16542
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 157,
+   "n84": 49,
+   "jeonse_median84": 16542
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 208,
+   "n84": 74,
+   "jeonse_median84": 23750
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 154,
+   "n84": 50,
+   "jeonse_median84": 22050
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 128,
+   "n84": 47,
+   "jeonse_median84": 16542
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 132,
+   "n84": 52,
+   "jeonse_median84": 21250
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 92,
+   "n84": 27,
+   "jeonse_median84": 28000
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 89,
+   "n84": 33,
+   "jeonse_median84": 29400
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 32,
+   "n84": 9,
+   "jeonse_median84": 24000
+  }
+ ],
+ "rank": 123,
+ "rank_of": 164,
+ "avg_ratio84_all": 71.0,
+ "ratio_vs_avg_pp": -9.8,
+ "umd_ratio_high": {
+  "name": "율량동",
+  "ratio": 90.3
+ },
+ "umd_ratio_low": {
+  "name": "오창읍 주성리",
+  "ratio": 50.6
+ },
+ "umd_spread_pp": 39.7,
+ "gap84": 13000
 }

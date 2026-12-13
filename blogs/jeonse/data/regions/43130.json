@@ -1,10 +1,335 @@
 {
  "lawd": "43130",
  "name": "충청북도 충주시",
- "updated": "2026-11-28",
- "empty": true,
- "rank": null,
- "rank_of": 152,
- "avg_ratio84_all": 70.4,
- "ratio_vs_avg_pp": null
+ "updated": "2026-12-13",
+ "months": 12,
+ "jeonse_count": 1091,
+ "wolse_count": 1924,
+ "wolse_share_pct": 63.8,
+ "renew_share_pct": 25.6,
+ "jeonse_n84": 277,
+ "jeonse_median84": 24000,
+ "sale_n84": 723,
+ "sale_median84": 29000,
+ "ratio84": 82.8,
+ "jeonse_recent3_median84": 21000,
+ "jeonse_prev3_median84": 24300,
+ "jeonse_change_pct": -13.6,
+ "apts_with_both": 28,
+ "apts_ratio_80_plus": 11,
+ "apts_ratio_70_plus": 21,
+ "umd": {
+  "대소원면 본리": {
+   "jeonse_n": 23,
+   "jeonse_median84": 18000,
+   "sale_n": 74,
+   "sale_median84": 22900,
+   "ratio": 78.6
+  },
+  "목행동": {
+   "jeonse_n": 42,
+   "jeonse_median84": 18762,
+   "sale_n": 38,
+   "sale_median84": 22500,
+   "ratio": 83.4
+  },
+  "봉방동": {
+   "jeonse_n": 43,
+   "jeonse_median84": 29000,
+   "sale_n": 62,
+   "sale_median84": 37250,
+   "ratio": 77.9
+  },
+  "안림동": {
+   "jeonse_n": 14,
+   "jeonse_median84": 30500,
+   "sale_n": 54,
+   "sale_median84": 29050,
+   "ratio": 105.0
+  },
+  "연수동": {
+   "jeonse_n": 30,
+   "jeonse_median84": 26500,
+   "sale_n": 158,
+   "sale_median84": 30800,
+   "ratio": 86.0
+  },
+  "용산동": {
+   "jeonse_n": 6,
+   "jeonse_median84": 27450,
+   "sale_n": 34,
+   "sale_median84": 37950,
+   "ratio": 72.3
+  },
+  "주덕읍 화곡리": {
+   "jeonse_n": 22,
+   "jeonse_median84": 27500,
+   "sale_n": 6,
+   "sale_median84": 40750,
+   "ratio": 67.5
+  },
+  "중앙탑면 용전리": {
+   "jeonse_n": 68,
+   "jeonse_median84": 22275,
+   "sale_n": 114,
+   "sale_median84": 28800,
+   "ratio": 77.3
+  },
+  "칠금동": {
+   "jeonse_n": 4,
+   "jeonse_median84": 20000,
+   "sale_n": 18,
+   "sale_median84": 25000,
+   "ratio": 80.0
+  },
+  "호암동": {
+   "jeonse_n": 22,
+   "jeonse_median84": 35000,
+   "sale_n": 98,
+   "sale_median84": 44850,
+   "ratio": 78.0
+  }
+ },
+ "top_ratio_apts": [
+  {
+   "umd": "안림동",
+   "apt": "엘리시아",
+   "built": 2007,
+   "jeonse_n": 4,
+   "jeonse_median84": 24450,
+   "sale_n": 14,
+   "sale_median84": 26750,
+   "ratio": 91.4
+  },
+  {
+   "umd": "연수동",
+   "apt": "연수세영리첼1단지",
+   "built": 2014,
+   "jeonse_n": 4,
+   "jeonse_median84": 27662,
+   "sale_n": 19,
+   "sale_median84": 30300,
+   "ratio": 91.3
+  },
+  {
+   "umd": "연수동",
+   "apt": "연수세영리첼2단지",
+   "built": 2014,
+   "jeonse_n": 3,
+   "jeonse_median84": 27000,
+   "sale_n": 14,
+   "sale_median84": 31150,
+   "ratio": 86.7
+  },
+  {
+   "umd": "연수동",
+   "apt": "충주센트럴푸르지오",
+   "built": 2018,
+   "jeonse_n": 10,
+   "jeonse_median84": 37500,
+   "sale_n": 37,
+   "sale_median84": 44000,
+   "ratio": 85.2
+  },
+  {
+   "umd": "칠금동",
+   "apt": "코오롱동신",
+   "built": 1997,
+   "jeonse_n": 2,
+   "jeonse_median84": 20000,
+   "sale_n": 9,
+   "sale_median84": 23500,
+   "ratio": 85.1
+  },
+  {
+   "umd": "중앙탑면 용전리",
+   "apt": "e편한세상충주",
+   "built": 2017,
+   "jeonse_n": 25,
+   "jeonse_median84": 24000,
+   "sale_n": 50,
+   "sale_median84": 28800,
+   "ratio": 83.3
+  },
+  {
+   "umd": "호암동",
+   "apt": "충주호암두진하트리움아파트",
+   "built": 2019,
+   "jeonse_n": 3,
+   "jeonse_median84": 38500,
+   "sale_n": 12,
+   "sale_median84": 46400,
+   "ratio": 83.0
+  },
+  {
+   "umd": "호암동",
+   "apt": "우미린에듀시티",
+   "built": 2019,
+   "jeonse_n": 3,
+   "jeonse_median84": 40000,
+   "sale_n": 21,
+   "sale_median84": 48800,
+   "ratio": 82.0
+  },
+  {
+   "umd": "연수동",
+   "apt": "연수아이파크",
+   "built": 2006,
+   "jeonse_n": 3,
+   "jeonse_median84": 25000,
+   "sale_n": 12,
+   "sale_median84": 30800,
+   "ratio": 81.2
+  },
+  {
+   "umd": "용산동",
+   "apt": "동일하이빌",
+   "built": 2008,
+   "jeonse_n": 3,
+   "jeonse_median84": 25000,
+   "sale_n": 12,
+   "sale_median84": 30950,
+   "ratio": 80.8
+  }
+ ],
+ "low_ratio_apts": [
+  {
+   "umd": "호암동",
+   "apt": "호암리버빌(1단지)",
+   "built": 2002,
+   "jeonse_n": 2,
+   "jeonse_median84": 14250,
+   "sale_n": 12,
+   "sale_median84": 22000,
+   "ratio": 64.8
+  },
+  {
+   "umd": "칠금동",
+   "apt": "세영첼시빌",
+   "built": 2002,
+   "jeonse_n": 2,
+   "jeonse_median84": 16500,
+   "sale_n": 9,
+   "sale_median84": 25000,
+   "ratio": 66.0
+  },
+  {
+   "umd": "주덕읍 화곡리",
+   "apt": "서충주푸르지오더퍼스트",
+   "built": 2025,
+   "jeonse_n": 21,
+   "jeonse_median84": 27000,
+   "sale_n": 6,
+   "sale_median84": 40750,
+   "ratio": 66.3
+  },
+  {
+   "umd": "연수동",
+   "apt": "임광",
+   "built": 1991,
+   "jeonse_n": 3,
+   "jeonse_median84": 10000,
+   "sale_n": 12,
+   "sale_median84": 15050,
+   "ratio": 66.4
+  },
+  {
+   "umd": "봉방동",
+   "apt": "세중참사랑",
+   "built": 2004,
+   "jeonse_n": 2,
+   "jeonse_median84": 13000,
+   "sale_n": 3,
+   "sale_median84": 19500,
+   "ratio": 66.7
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "jeonse_count": 157,
+   "n84": 47,
+   "jeonse_median84": 24000
+  },
+  {
+   "month": "2026-02",
+   "jeonse_count": 92,
+   "n84": 23,
+   "jeonse_median84": 27000
+  },
+  {
+   "month": "2026-03",
+   "jeonse_count": 105,
+   "n84": 21,
+   "jeonse_median84": 24000
+  },
+  {
+   "month": "2026-04",
+   "jeonse_count": 89,
+   "n84": 22,
+   "jeonse_median84": 22000
+  },
+  {
+   "month": "2026-05",
+   "jeonse_count": 84,
+   "n84": 18,
+   "jeonse_median84": 22500
+  },
+  {
+   "month": "2026-06",
+   "jeonse_count": 78,
+   "n84": 22,
+   "jeonse_median84": 24500
+  },
+  {
+   "month": "2026-07",
+   "jeonse_count": 76,
+   "n84": 24,
+   "jeonse_median84": 23050
+  },
+  {
+   "month": "2026-08",
+   "jeonse_count": 66,
+   "n84": 16,
+   "jeonse_median84": 25250
+  },
+  {
+   "month": "2026-09",
+   "jeonse_count": 50,
+   "n84": 17,
+   "jeonse_median84": 32000
+  },
+  {
+   "month": "2026-10",
+   "jeonse_count": 198,
+   "n84": 44,
+   "jeonse_median84": 18762
+  },
+  {
+   "month": "2026-11",
+   "jeonse_count": 73,
+   "n84": 16,
+   "jeonse_median84": 25500
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 23,
+   "n84": 7,
+   "jeonse_median84": 32000
+  }
+ ],
+ "rank": 39,
+ "rank_of": 164,
+ "avg_ratio84_all": 71.0,
+ "ratio_vs_avg_pp": 11.8,
+ "umd_ratio_high": {
+  "name": "안림동",
+  "ratio": 105.0
+ },
+ "umd_ratio_low": {
+  "name": "중앙탑면 용전리",
+  "ratio": 77.3
+ },
+ "umd_spread_pp": 27.7,
+ "gap84": 5000
 }
