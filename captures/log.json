@@ -1,78 +1,5 @@
 [
  {
-  "name": "harrington-place-mullae-score-2026-12-calc-1",
-  "ok": true,
-  "status": null,
-  "title": "pages/calculator.md",
-  "size": [
-   760,
-   431
-  ],
-  "bytes": 19384,
-  "url": "pages/calculator.md",
-  "at": "2026-12-07 09:54"
- },
- {
-  "name": "harrington-place-mullae-score-2026-12-calc-2",
-  "ok": true,
-  "status": null,
-  "title": "pages/calculator.md",
-  "size": [
-   760,
-   431
-  ],
-  "bytes": 19352,
-  "url": "pages/calculator.md",
-  "at": "2026-12-07 09:54"
- },
- {
-  "name": "gw-raemian-weave-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "래미안위브 관리비는 한 달 얼마이고 어느 칸이 높았나요?",
-   "answer": "2026년 8월 세대 평균 27만 4,238원, 개별사용료가 ㎡당 1,406원으로 개별난방 중앙값 1,162원보다 21.0% 높았어요",
-   "compare": {
-    "head": [
-     "구분",
-     "래미안위브",
-     "동대문구 중앙값"
-    ],
-    "rows": [
-     [
-      "세대 평균 합계",
-      "27만 4,238원",
-      "25만 8,625원"
-     ],
-     [
-      "개별사용료 ㎡당",
-      "1,406원",
-      "1,162원"
-     ],
-     [
-      "전기료 ㎡당",
-      "1,138원",
-      "879원"
-     ],
-     [
-      "공용관리비 ㎡당",
-      "1,024원",
-      "1,124원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-22"
-  },
-  "size": [
-   760,
-   547
-  ],
-  "bytes": 38432,
-  "at": "2026-12-07 11:28"
- },
- {
   "name": "js-sudogwon-jeonse-change-1207-card",
   "ok": true,
   "card": {
@@ -5097,5 +5024,68 @@
   ],
   "bytes": 31038,
   "at": "2026-12-14 11:28"
+ },
+ {
+  "name": "js-43112-chungbuk-sido-1214",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_sido",
+   "lawd": "43112"
+  },
+  "size": [
+   760,
+   460
+  ],
+  "bytes": 14762,
+  "at": "2026-12-14 12:44"
+ },
+ {
+  "name": "js-chungbuk-jeonse-1214-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "충청북도 아파트 전세가율은 어디가 높습니까?",
+   "answer": "제천시 101.4%는 전세 56건 값이고, 청주 네 구는 서원구 92.7%부터 흥덕구 54.3%까지 갈립니다",
+   "points": [
+    {
+     "label": "청주시 서원구",
+     "value": "92.7% (18위)"
+    },
+    {
+     "label": "청주시 상당구",
+     "value": "84.6% (41위)"
+    },
+    {
+     "label": "청주시 청원구",
+     "value": "61.2% (135위)"
+    },
+    {
+     "label": "청주시 흥덕구",
+     "value": "54.3% (154위)"
+    }
+   ],
+   "source": "국토교통부 실거래가",
+   "date": "2026-12-13"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 34452,
+  "at": "2026-12-14 12:44"
+ },
+ {
+  "name": "js-43112-gaesin-calc-1214",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   381
+  ],
+  "bytes": 15352,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-14 12:44"
  }
 ]
