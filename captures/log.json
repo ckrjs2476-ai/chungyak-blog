@@ -1,101 +1,5 @@
 [
  {
-  "name": "js-sudogwon-jeonse-change-1207-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "compare",
-   "title": "수도권 아파트 전세, 석 달 사이 가장 크게 움직인 곳은?",
-   "answer": "성남시 수정구 +24.9%로 가장 크게 올랐고 남양주시는 -18.3%로 내려갔습니다",
-   "compare": {
-    "head": [
-     "시군구",
-     "5~7월 가운데값",
-     "8월 이후 가운데값"
-    ],
-    "rows": [
-     [
-      "성남시 수정구",
-      "5억 7,000만 원",
-      "7억 1,200만 원"
-     ],
-     [
-      "서울 금천구",
-      "4억 5,005만 원",
-      "5억 5,000만 원"
-     ],
-     [
-      "서울 서초구",
-      "10억 8,000만 원",
-      "9억 5,000만 원"
-     ],
-     [
-      "남양주시",
-      "3억 7,000만 원",
-      "3억 211만 원"
-     ]
-    ]
-   },
-   "source": "국토교통부 실거래가 공개시스템 84㎡ 전세 신고",
-   "date": "2026-12-07"
-  },
-  "size": [
-   760,
-   507
-  ],
-  "bytes": 37142,
-  "at": "2026-12-07 12:45"
- },
- {
-  "name": "js-41360-rt-form-1207",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7276,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-12-07 12:46"
- },
- {
-  "name": "dr-drone-gwangalli-drone-show-schedule-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "광안리 드론쇼 12월 일정은?",
-   "answer": "토요일마다 19시·21시 두 번, 12월 31일은 23시 50분 한 번",
-   "points": [
-    {
-     "label": "12월 토요일",
-     "value": "5·12·19·26일, 회차당 약 12분"
-    },
-    {
-     "label": "레이저 함께",
-     "value": "5일·19일·31일"
-    },
-    {
-     "label": "3~9월 시각",
-     "value": "20시·22시 (1시간 늦어짐)"
-    },
-    {
-     "label": "관람료",
-     "value": "무료"
-    }
-   ],
-   "source": "부산광역시 광안리 M 드론라이트쇼 일정 공지",
-   "date": "2026년 12월 7일 기준"
-  },
-  "size": [
-   760,
-   521
-  ],
-  "bytes": 30714,
-  "at": "2026-12-07 14:19"
- },
- {
   "name": "cy-wangsuk-hanshin-thehue-centum-competition-2026-12-1w-card",
   "ok": true,
   "card": {
@@ -5087,5 +4991,78 @@
   "bytes": 15352,
   "url": "blogs/jeonse/pages/calculator.md",
   "at": "2026-12-14 12:44"
+ },
+ {
+  "name": "dr-drone-license-self-study-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론 자격증 독학, 어디까지 혼자 되나요?",
+   "answer": "학과는 혼자 준비해도 되지만 1~3종 비행경력은 교육기관 증명서만 인정돼요",
+   "compare": {
+    "head": [
+     "단계",
+     "혼자 할 수 있나",
+     "기준"
+    ],
+    "rows": [
+     [
+      "학과시험",
+      "가능",
+      "40문항 중 70% 이상"
+     ],
+     [
+      "비행경력",
+      "불가(기관 발급만)",
+      "1종 20시간·2종 10시간·3종 6시간"
+     ],
+     [
+      "실기시험",
+      "기체·서류는 본인 준비",
+      "영리 신고 기체, 72,600원"
+     ],
+     [
+      "4종",
+      "가능(온라인)",
+      "강의 6시간, 만 10세 이상"
+     ]
+    ]
+   },
+   "source": "한국교통안전공단 TS국가자격시험 응시자격안내·자주하는 질문",
+   "date": "2026년 12월 14일 기준"
+  },
+  "size": [
+   760,
+   507
+  ],
+  "bytes": 37538,
+  "at": "2026-12-14 14:16"
+ },
+ {
+  "name": "dr-kotsa-faq-flightlog-1214b",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 > 자주하는질문 > 항공자격",
+  "size": [
+   760,
+   95
+  ],
+  "bytes": 6406,
+  "url": "https://lic.kotsa.or.kr/tsportal/board/index.do?menu_idx=18&manage_idx=33&category1=0002&rowCount=50&viewPage=1",
+  "at": "2026-12-14 14:16"
+ },
+ {
+  "name": "dr-kotsa-eligibility-1214b",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 응시자격안내",
+  "size": [
+   760,
+   2563
+  ],
+  "bytes": 118970,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=99",
+  "at": "2026-12-14 14:16"
  }
 ]
