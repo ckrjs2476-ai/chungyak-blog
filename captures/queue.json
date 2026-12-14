@@ -1,1 +1,5 @@
-[]
+[
+ {"name": "js-chungbuk-jeonse-1214-card", "card": {"blog": "jeonse", "layout": "points", "title": "충청북도 아파트 전세가율은 어디가 높습니까?", "answer": "제천시 101.4%는 전세 56건 값이고, 청주 네 구는 서원구 92.7%부터 흥덕구 54.3%까지 갈립니다", "points": [{"label": "청주시 서원구", "value": "92.7% (18위)"}, {"label": "청주시 상당구", "value": "84.6% (41위)"}, {"label": "청주시 청원구", "value": "61.2% (135위)"}, {"label": "청주시 흥덕구", "value": "54.3% (154위)"}], "source": "국토교통부 실거래가", "date": "2026-12-13"}},
+ {"name": "js-43112-chungbuk-sido-1214", "chart": {"type": "jeonse_sido", "lawd": "43112"}},
+ {"name": "js-43112-gaesin-calc-1214", "page": "blogs/jeonse/pages/calculator.md", "width": 760, "steps": [{"fill": ["#sale", "21825"]}, {"fill": ["#dep", "26200"]}, {"pick": ["#reg", "서원"]}], "crop": {"from": "매매가(만 원)", "to": "전세가율은 이렇게"}, "pad": 16}
+]
