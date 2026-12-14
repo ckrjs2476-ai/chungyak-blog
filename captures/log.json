@@ -1,56 +1,5 @@
 [
  {
-  "name": "js-41117-dong-1207",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "41117",
-   "highlight": "매탄동"
-  },
-  "size": [
-   760,
-   364
-  ],
-  "bytes": 13530,
-  "at": "2026-12-07 19:47"
- },
- {
-  "name": "js-yeongtong-gu-jeonse-1207-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "영통구 아파트 전세는 84㎡ 기준 얼마입니까?",
-   "answer": "5억 2,500만 원, 전세가율 66.9%이고 동별로는 하동 49.3%부터 망포동 70.9%까지 갈립니다",
-   "points": [
-    {
-     "label": "영통구 84㎡ 전세",
-     "value": "5억 2,500만 원"
-    },
-    {
-     "label": "망포동 전세가율",
-     "value": "70.9%"
-    },
-    {
-     "label": "하동 전세가율",
-     "value": "49.3%"
-    },
-    {
-     "label": "70% 이상 단지",
-     "value": "76곳 중 21곳"
-    }
-   ],
-   "source": "국토교통부 아파트 전월세·매매 실거래가",
-   "date": "2026-11-24"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 32698,
-  "at": "2026-12-07 19:47"
- },
- {
   "name": "js-41117-maetan-calc-1207",
   "ok": true,
   "status": null,
@@ -5030,5 +4979,54 @@
   "bytes": 70670,
   "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
   "at": "2026-12-14 14:21"
+ },
+ {
+  "name": "cy-sacheon-seonin-competition-2026-12-2w-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "사천선인지구 경쟁률은?",
+   "answer": "1순위 평균 0.1대 1, 12월 2주 9곳 중 8위예요",
+   "points": [
+    {
+     "label": "3.3㎡당 평균 분양가",
+     "value": "1,403만 원"
+    },
+    {
+     "label": "경남 민영 13곳 중 가격",
+     "value": "12위"
+    },
+    {
+     "label": "2순위 뒤 남은 세대",
+     "value": "488세대"
+    },
+    {
+     "label": "같은 주 1위 세종 L8",
+     "value": "24.85대 1"
+    }
+   ],
+   "source": "청약홈 입주자모집공고·경쟁률",
+   "date": "2026년 12월 14일 집계"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 23998,
+  "at": "2026-12-14 18:51"
+ },
+ {
+  "name": "cy-2026000568-special-1214",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   289
+  ],
+  "bytes": 14206,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000568&pblancNo=2026000568",
+  "at": "2026-12-14 18:51"
  }
 ]
