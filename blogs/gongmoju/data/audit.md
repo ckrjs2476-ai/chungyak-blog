@@ -1,4 +1,4 @@
-# 애드센스 기준 점검: gongmoju (2026-12-13 23:45 KST)
+# 애드센스 기준 점검: gongmoju (2026-12-15 01:05 KST)
 
 - 공개 글: 46편
 - 2편 이상에 반복된 문장 비율: 0% (목표 5% 미만)
@@ -24,7 +24,7 @@
 
 | 점수 | 글 | 글자 | 틀 문장 | 본문 내부 링크 | 검수 오류 |
 | --- | --- | --- | --- | --- | --- |
-| 85 | [엠디에스코리아 공모주, 자금 91.3%가 시설자금인](https://gongmoju-breakdown.blogspot.com/2026/11/mds-korea-ipo-2026-12.html) `2026-11-18-00566418-ipo.md` | 2964 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N만 주 가운데 N만 주는 / 청약은 N월 N일과 N일 이틀 / 중앙값 N억 원과 |
+| 85 | [엠디에스코리아 공모주, 자금 91.3%가 시설자금인](https://gongmoju-breakdown.blogspot.com/2026/11/mds-korea-ipo-2026-12.html) `2026-11-18-00566418-ipo.md` | 2964 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N만 주 가운데 N만 주는 / N월 N일 DART에 접수된 발행조건확정 / 중앙값 |
 | 90 | [넥스아이 공모가 10,500원, 11월 2~6일 공](https://gongmoju-breakdown.blogspot.com/2026/10/ipo-week-2026-10-26.html) `2026-10-26-wk1026-weekly.md` | 3123 | 1 | 3 | - |
 | 90 | [동원파츠 공모가 23,000원, 11월 2~13일 ](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-02.html) `2026-11-02-wk1102-weekly.md` | 3265 | 1 | 2 | - |
 | 90 | [씨아이에스케미칼 공모주: 1월 21일 청약·5,00](https://gongmoju-breakdown.blogspot.com/2026/11/cis-chemical-ipo-2026-12.html) `2026-11-03-01077540-ipo.md` | 3385 | 1 | 1 | - |
@@ -34,7 +34,7 @@
 | 90 | [에이엔에이치스트럭쳐 공모주, 자금 41.4%를 빚 ](https://gongmoju-breakdown.blogspot.com/2026/11/anh-structure-ipo-2026-11.html) `2026-11-06-01366675-ipo.md` | 2636 | 1 | 1 | - |
 | 90 | [엔키화이트햇 공모주 221억 원, 신영증권 단독 인](https://gongmoju-breakdown.blogspot.com/2026/11/enki-whitehat-ipo-2026-12.html) `2026-11-01-01795859-ipo.md` | 3004 | 1 | 2 | - |
 | 90 | [엠비디 공모주 192억 원, 다섯 갈래 자금 중 타](https://gongmoju-breakdown.blogspot.com/2026/10/mbd-ipo-2026-11.html) `2026-10-29-01705740-ipo.md` | 2500 | 1 | 3 | - |
-| 90 | [제논 수요예측: 공모가 9,700원 확정, 12월 ](https://gongmoju-breakdown.blogspot.com/2026/12/ipo-week-2026-12-07.html) `2026-12-07-wk1207-weekly.md` | 3963 | 1 | 3 | - |
+| 90 | [제논 수요예측: 공모가 9,700원 확정, 12월 ](https://gongmoju-breakdown.blogspot.com/2026/12/ipo-week-2026-12-07.html) `2026-12-07-wk1207-weekly.md` | 3947 | 1 | 3 | - |
 | 90 | [태석광학 공모주 433.6억 원, 23곳 중 규모 ](https://gongmoju-breakdown.blogspot.com/2026/11/taeseok-optical-ipo-2026-12.html) `2026-11-13-01912128-ipo.md` | 3130 | 1 | 5 | - |
 | 100 | [12월 공모주 10월 31일 기준 7곳, 27곳 중](https://gongmoju-breakdown.blogspot.com/2026/10/ipo-december-2026-12.html) `2026-10-30-december-topic.md` | 3922 | 0 | 4 | - |
 | 100 | [KTE 공모주 535억 원, NH투자증권 단독 인수](https://gongmoju-breakdown.blogspot.com/2026/11/kte-ipo-2026-12.html) `2026-11-04-00208709-ipo.md` | 3372 | 0 | 1 | - |
