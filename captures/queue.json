@@ -1,1 +1,13 @@
-[]
+[
+ {"name": "dr-kotsa-faq-flightlog-1214b", "url": "https://lic.kotsa.or.kr/tsportal/board/index.do?menu_idx=18&manage_idx=33&category1=0002&rowCount=50&viewPage=1", "dump": true,
+  "steps": [{"click": "1대1 교육으로 비행경력증명서 발행이 가능한가요"}, {"wait": 1.5}],
+  "crop": {"from": "1대1 교육으로 비행경력증명서 발행이 가능한가요", "to": "자격 차등화에 따른 비행기록"}, "pad": 16, "width": 1100},
+ {"name": "dr-kotsa-eligibility-1214b", "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=99", "dump": true,
+  "crop": {"from": "기본 응시요건", "to": "무인비행선"}, "pad": 16, "width": 1100},
+ {"name": "dr-drone-license-self-study-2026-card", "card": {"blog": "drone", "layout": "compare",
+  "title": "드론 자격증 독학, 어디까지 혼자 되나요?",
+  "answer": "학과는 혼자 준비해도 되지만 1~3종 비행경력은 교육기관 증명서만 인정돼요",
+  "compare": {"head": ["단계", "혼자 할 수 있나", "기준"],
+   "rows": [["학과시험", "가능", "40문항 중 70% 이상"], ["비행경력", "불가(기관 발급만)", "1종 20시간·2종 10시간·3종 6시간"], ["실기시험", "기체·서류는 본인 준비", "영리 신고 기체, 72,600원"], ["4종", "가능(온라인)", "강의 6시간, 만 10세 이상"]]},
+  "source": "한국교통안전공단 TS국가자격시험 응시자격안내·자주하는 질문", "date": "2026년 12월 14일 기준"}}
+]
