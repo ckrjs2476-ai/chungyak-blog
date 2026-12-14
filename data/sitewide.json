@@ -1,39 +1,34 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "blogs": {
   "cheongyak": {
-   "posts": 115,
-   "skeleton_pairs": [
-    [
-     "2026-11-11-2026000499-competition.md",
-     "2026-12-13-yeonsu-2025-12-2026-11-region.md",
-     0.8,
-     0.0
-    ]
-   ],
+   "posts": 117,
+   "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "competition": 2,
-    "remainder": 1,
+    "competition": 1,
     "region": 2,
     "score": 2,
-    "market": 1
+    "market": 1,
+    "notice": 1,
+    "stats": 1
    },
    "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 1
+   "to_fix": 0
   },
   "jeonse": {
-   "posts": 95,
+   "posts": 97,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "region": 6,
-    "topic": 2
+    "region": 4,
+    "topic": 3,
+    "ranking": 1
    },
-   "format_concentrated": true,
+   "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
@@ -55,13 +50,13 @@
    "to_fix": 0
   },
   "gwanribi": {
-   "posts": 101,
+   "posts": 103,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
     "topic": 4,
-    "complex": 3,
-    "region": 1
+    "complex": 2,
+    "region": 2
    },
    "format_concentrated": false,
    "stale": {},
@@ -70,15 +65,14 @@
    "to_fix": 0
   },
   "drone": {
-   "posts": 85,
+   "posts": 88,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "rule": 1,
-    "edu": 5,
+    "edu": 6,
     "basic": 2
    },
-   "format_concentrated": false,
+   "format_concentrated": true,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
