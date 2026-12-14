@@ -1,41 +1,5 @@
 [
  {
-  "name": "cy-remainder-cheongyak-2026-11-09-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "11월 9일 무순위 청약, 어떤 물량이 나왔나요?",
-   "answer": "쌍용 더 플래티넘 센텀 53세대가 9월 공고 최고가 그대로 다시 나왔어요",
-   "points": [
-    {
-     "label": "쌍용 더 플래티넘 센텀 84㎡ 최고가",
-     "value": "13억 2,100만 원"
-    },
-    {
-     "label": "수영구 신축 84㎡ 중앙값 대비",
-     "value": "10% 높음"
-    },
-    {
-     "label": "9월 1순위 평균 경쟁률",
-     "value": "0.59대 1"
-    },
-    {
-     "label": "11월 9일 접수 무순위 공고",
-     "value": "7건"
-    }
-   ],
-   "source": "청약홈 무순위 공고·국토교통부 실거래가",
-   "date": "2026-11-05"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 30510,
-  "at": "2026-12-07 23:43"
- },
- {
   "name": "cy-gyeyang-kaib-yubora-ac3-ac4-competition-2026-11-card",
   "ok": true,
   "card": {
@@ -4992,5 +4956,41 @@
   "bytes": 38726,
   "url": "https://www.mafra.go.kr/PLS/2071/subview.do",
   "at": "2026-12-14 20:25"
+ },
+ {
+  "name": "gw-management-fee-statement-pyeongtaek-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "평택 관리비 명세서, 칸마다 얼마였나요?",
+   "answer": "8월 ㎡당 합계 중앙값은 2,732원이고 전기료 칸이 1,090원으로 가장 컸어요",
+   "points": [
+    {
+     "label": "공용관리비 중앙값",
+     "value": "㎡당 1,026원"
+    },
+    {
+     "label": "개별사용료 중앙값",
+     "value": "㎡당 1,487원"
+    },
+    {
+     "label": "장기수선충당금 중앙값",
+     "value": "㎡당 202원"
+    },
+    {
+     "label": "세대 평균 합계 중앙값",
+     "value": "27만 5,198원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
+   "date": "2026년 10월 31일 갱신"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 33628,
+  "at": "2026-12-14 21:18"
  }
 ]
