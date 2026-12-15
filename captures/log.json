@@ -1,54 +1,5 @@
 [
  {
-  "name": "dr-drone-academy-national-funding-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론학원 국비지원은 얼마까지 되나요?",
-   "answer": "고용24에 올라온 정부승인 훈련과정이면 내일배움카드로 5년간 300만 원 한도예요",
-   "points": [
-    {
-     "label": "기본 계좌 한도",
-     "value": "5년간 300만 원"
-    },
-    {
-     "label": "추가 지원 포함 총 한도",
-     "value": "500만 원"
-    },
-    {
-     "label": "본인 부담",
-     "value": "정부승인 훈련비의 0~55%"
-    },
-    {
-     "label": "하루 5시간 이상 훈련장려금",
-     "value": "일 5,800원, 월 최대 116,000원"
-    }
-   ],
-   "source": "고용노동부 국민내일배움카드 운영규정, 고용24",
-   "date": "2026년 12월 8일 기준"
-  },
-  "size": [
-   760,
-   516
-  ],
-  "bytes": 38654,
-  "at": "2026-12-08 08:53"
- },
- {
-  "name": "dr-work24-naeil-card-guide-2026-12-08",
-  "ok": true,
-  "status": 200,
-  "title": "발급안내 | 국민내일배움카드 | 직업능력개발",
-  "size": [
-   760,
-   700
-  ],
-  "bytes": 21212,
-  "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do",
-  "at": "2026-12-08 08:53"
- },
- {
   "name": "dr-work24-naeil-card-guide-top-2026-12-08",
   "ok": true,
   "status": 200,
@@ -4917,5 +4868,54 @@
   ],
   "bytes": 31340,
   "at": "2026-12-15 11:29"
+ },
+ {
+  "name": "js-gangbuk-gu-jeonse-1215-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "강북구 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 12개월 가운데 금액 5억 원, 매매 7억 6,500만 원과 견준 전세가율은 65.4%입니다",
+   "points": [
+    {
+     "label": "전월세 신고 중 월세 비중",
+     "value": "51.8%"
+    },
+    {
+     "label": "최근 석 달 84㎡ 가운데 금액",
+     "value": "5억 4,300만 원"
+    },
+    {
+     "label": "미아동 84㎡ 가운데 금액",
+     "value": "5억 5,000만 원"
+    },
+    {
+     "label": "단지별 전세가율",
+     "value": "43.8~72.3%"
+    }
+   ],
+   "source": "국토교통부 실거래가",
+   "date": "2026-12-08"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 32596,
+  "at": "2026-12-15 12:43"
+ },
+ {
+  "name": "js-11305-rt-1215",
+  "ok": true,
+  "status": 200,
+  "title": "국토교통부 실거래가공개시스템 자료제공",
+  "size": [
+   760,
+   387
+  ],
+  "bytes": 7366,
+  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
+  "at": "2026-12-15 12:44"
  }
 ]
