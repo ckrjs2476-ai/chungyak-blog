@@ -279,3 +279,12 @@
   - 리디렉션 오류 관찰: 공모주 hana-aerodynamics-ipo-2026-11 12/9 크롤링(12/9 밤 요청 뒤)도 실패. 실패 크롤링 시각이 저녁 20~21시대에 몰림(12/1 20:09, 12/2 20:45, 12/6 20:30, 12/7 20:38) — 매일 20:25 색인 요청 직후 크롤링과 겹치는지 계속 확인. 반면 12/11 21:47·21:48, 12/12 22:14 크롤링은 성공
   - 다음 실행 12-15 20:25: 공모주(리디렉션 오류 글 1건) → 전세 → 드론 → 청약(daesin 먼저) → 관리비(리디렉션 오류 글 2건)
 - 12-15 0시 확인: 12/14 재요청한 리디렉션 오류 글 2건 모두 해소 — mapo-raemian-prugio(12/14 22:40 가져오기 성공), kmf-ipo(12/14 21:56 성공). 재요청한 오류 글 5건 중 5건 해소(drone-3class, drone-filming, gwanribi seongdong은 확인 대기 아님: 3class·filming 확인됨, seongdong 미확인). 색인 보고서는 아직 12/11 기준
+
+- 12-15 밤(20:25~) 11건 요청 → 12번째(관리비 seoul-forest-riverview-xi-management, 리디렉션 오류 글)에서 할당량 초과로 중단
+  - 드론 3: drone-license-job-2026(교육), drone-practical-exam-course-2026(교육), drone-spraying-altitude-2026
+  - 공모주 1: dabeeo-ipo-2026-11(리디렉션 오류 재요청, 마지막 크롤링 11/27 13:33 실패)
+  - 전세 2: daejeon-seo-gu-jeonse-complex-ratio, seoul-gangbuk-gu-jeonse-wolse-share
+  - 청약 2: daesin-haemoro-classium-bunyangga-2026, november-notice-price-vs-result-2026-11
+  - 관리비 3: uijeongbu-apartment-management-fee, management-fee-statement-pyeongtaek, wolgye-siyeong-gocheung-management-fee(리디렉션 오류 재요청, 마지막 크롤링 11/26 13:14 실패)
+  - 1-2 추적: mapo-raemian-prugio 12/14 22:40 성공, kmf-ipo 12/14 21:56 성공(자정 확인분). 색인 보고서는 아직 12/11 기준, 유효성 검사 5개 모두 '시작됨'
+  - 다음 실행 12-16 20:25: 전세 → 드론 → 청약 → 관리비(seoul-forest-riverview-xi-management 먼저, 리디렉션 오류) → 공모주(리디렉션 오류 1건). 어제 재요청한 dabeeo·wolgye 결과 확인
