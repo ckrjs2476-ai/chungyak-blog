@@ -1,112 +1,5 @@
 [
  {
-  "name": "js-songpa-gu-jeonse-ratio-4weeks-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "steps",
-   "title": "송파구 전세가율은 4주 새 왜 39.5%가 됐습니까?",
-   "answer": "전세 중앙값 8억 5,000만 원은 그대로였고 매매 중앙값만 2.9% 올랐습니다",
-   "steps": [
-    "10월 18일 전세가율 40.7%",
-    "4주 동안 84㎡ 전세 중앙값 8억 5,000만 원 그대로",
-    "매매 중앙값 20억 9,000만 원 → 21억 5,000만 원",
-    "11월 10일 전세가율 39.5%, 1.2%p 하락"
-   ],
-   "source": "국토교통부 실거래가 공개시스템, 전세 온도계 매일 계산 기록",
-   "date": "2026-11-10"
-  },
-  "size": [
-   760,
-   531
-  ],
-  "bytes": 36896,
-  "at": "2026-12-07 23:43"
- },
- {
-  "name": "gw-ipark-bundang-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "아이파크분당 관리비는 한 달 얼마이고 어느 칸이 달랐나요?",
-   "answer": "2026년 8월 세대 평균 87만 1,002원, 장기수선충당금이 ㎡당 1,023원으로 분당구 120곳 중 1위였어요",
-   "compare": {
-    "head": [
-     "정자동 2003년 단지",
-     "장기수선충당금 ㎡당",
-     "합계 순위"
-    ],
-    "rows": [
-     [
-      "아이파크분당",
-      "1,023원(1위)",
-      "3위"
-     ],
-     [
-      "미켈란쉐르빌",
-      "260원(80위)",
-      "2위"
-     ],
-     [
-      "정자로얄팰리스",
-      "339원(51위)",
-      "4위"
-     ],
-     [
-      "분당구 중앙값",
-      "306원",
-      "-"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-28"
-  },
-  "size": [
-   760,
-   547
-  ],
-  "bytes": 37722,
-  "at": "2026-12-07 23:43"
- },
- {
-  "name": "gw-homaesil-bellseom-city-14-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "호매실벨섬시티 14단지 관리비는 한 달 얼마인가요?",
-   "answer": "8월 세대 평균 25만 1,315원, 공용관리비는 ㎡당 606원으로 권선구 95곳 중 94위였어요",
-   "points": [
-    {
-     "label": "세대 평균 관리비",
-     "value": "25만 1,315원"
-    },
-    {
-     "label": "권선구 세대당 중앙값",
-     "value": "26만 9,788원"
-    },
-    {
-     "label": "합계 ㎡당",
-     "value": "1,750원 (중앙값 2,622원)"
-    },
-    {
-     "label": "공용관리비 ㎡당",
-     "value": "606원 (95곳 중 94위)"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-26"
-  },
-  "size": [
-   760,
-   516
-  ],
-  "bytes": 38494,
-  "at": "2026-12-07 23:43"
- },
- {
   "name": "gw-jamsil-ricenz-management-fee-2026-08-card",
   "ok": true,
   "card": {
@@ -4945,5 +4838,67 @@
   ],
   "bytes": 32568,
   "at": "2026-12-15 09:11"
+ },
+ {
+  "name": "cy-goyang-hanshin-thehue-firstone-dangcheom-gajeom-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "고양 한신더휴 퍼스트원 당첨 가점은?",
+   "answer": "해당지역 최저 59㎡ 55점, 71㎡ 48점, 84㎡ 54점이에요",
+   "points": [
+    {
+     "label": "59㎡ 해당지역 경쟁률",
+     "value": "15.86대 1 · 최저 55점"
+    },
+    {
+     "label": "71㎡ 해당지역 경쟁률",
+     "value": "3.48대 1 · 최저 48점"
+    },
+    {
+     "label": "84㎡ 해당지역 경쟁률",
+     "value": "4.15대 1 · 최저 54점"
+    },
+    {
+     "label": "1순위 평균 경기 민영 38곳 중",
+     "value": "14.12대 1 · 4위"
+    }
+   ],
+   "source": "청약홈 당첨 가점·경쟁률",
+   "date": "2026년 12월 14일 기준"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 32374,
+  "at": "2026-12-15 09:54"
+ },
+ {
+  "name": "goyang-hanshin-thehue-firstone-dangcheom-gajeom-2026-12-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 19288,
+  "url": "pages/calculator.md",
+  "at": "2026-12-15 09:54"
+ },
+ {
+  "name": "goyang-hanshin-thehue-firstone-dangcheom-gajeom-2026-12-calc-2",
+  "ok": true,
+  "status": null,
+  "title": "pages/calculator.md",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 19204,
+  "url": "pages/calculator.md",
+  "at": "2026-12-15 09:54"
  }
 ]
