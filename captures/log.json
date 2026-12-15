@@ -1,20 +1,5 @@
 [
  {
-  "name": "gw-26230-gaegeum3-chart-1208",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "26230",
-   "code": "A61482207"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 16198,
-  "at": "2026-12-08 21:30"
- },
- {
   "name": "dr-drone-license-validity-2026-card",
   "ok": true,
   "card": {
@@ -4963,5 +4948,41 @@
   "bytes": 29646,
   "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=99",
   "at": "2026-12-16 08:52"
+ },
+ {
+  "name": "dr-drone-1st-grade-license-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 1급 자격증, 지금은 뭐라고 부르나요?",
+   "answer": "공식 이름은 1종, 2021년 3월 1일 전 증명은 1종으로 자동 전환",
+   "points": [
+    {
+     "label": "1종 기체",
+     "value": "최대이륙중량 25kg 초과"
+    },
+    {
+     "label": "옛 증명",
+     "value": "새로 발급 없이 1종"
+    },
+    {
+     "label": "2021년 전 12kg 초과 영리용 경력",
+     "value": "1종 경력 인정"
+    },
+    {
+     "label": "1종 응시 비행시간",
+     "value": "20시간(3종 6시간)"
+    }
+   ],
+   "source": "한국교통안전공단 TS국가자격시험, 국토교통부 고시 제2025-185호",
+   "date": "2026-12-16"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 35874,
+  "at": "2026-12-16 08:55"
  }
 ]
