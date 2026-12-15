@@ -1,14 +1,1 @@
-[
- {
-  "name": "dr-kotsa-practical-standard-zip-1215",
-  "url": "https://lic.kotsa.or.kr/tsportal/board/view.do?menu_idx=58&manage_idx=18&board_idx=102",
-  "dump": true,
-  "sleep": 2,
-  "steps": [
-   {
-    "js": "async () => {\n  const urls=['/board/boardFile/download/18/102/4387.do','/tsportal/board/boardFile/download/18/102/4387.do'];\n  let out='';\n  for (const u of urls){\n    try{\n      const r=await fetch(u,{credentials:'include'});\n      const buf=new Uint8Array(await r.arrayBuffer());\n      let s=''; for(let i=0;i<buf.length;i+=32768){ s+=String.fromCharCode.apply(null, buf.subarray(i,i+32768)); }\n      out+='URL '+u+' STATUS '+r.status+' TYPE '+r.headers.get('content-type')+' DISP '+r.headers.get('content-disposition')+' LEN '+buf.length+'\\nB64START'+btoa(s)+'B64END\\n';\n    }catch(e){ out+='URL '+u+' ERR '+e+'\\n'; }\n  }\n  document.body.innerHTML='<pre id=\"dl\"></pre>';\n  document.getElementById('dl').textContent=out;\n  return out.length;\n}",
-    "wait": 2
-   }
-  ]
- }
-]
+[]
