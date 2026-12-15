@@ -65,6 +65,53 @@
  "special_share_pct": 0,
  "price_84_min": 88210,
  "price_84_max": 92070,
+ "competition": {
+  "types": [
+   {
+    "ty": "84.8592C",
+    "supply": 59,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 43
+   },
+   {
+    "ty": "84.921B",
+    "supply": 33,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 25
+   },
+   {
+    "ty": "84.9443A",
+    "supply": 102,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 42
+   },
+   {
+    "ty": "84.954D",
+    "supply": 77,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 67
+   },
+   {
+    "ty": "103.8518A",
+    "supply": 53,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 37
+   }
+  ],
+  "req_total": 110,
+  "rank1_req": 0,
+  "supply_total": 324,
+  "final_shortfall_total": 214,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 5,
+  "rank1_avg_rate": 0.0
+ },
  "market": {
   "region": "인천광역시 서해구",
   "lawd": "28275",
