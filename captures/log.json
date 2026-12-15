@@ -1,86 +1,5 @@
 [
  {
-  "name": "dr-work24-naeil-card-guide-top-2026-12-08",
-  "ok": true,
-  "status": 200,
-  "title": "발급안내 | 국민내일배움카드 | 직업능력개발",
-  "size": [
-   760,
-   900
-  ],
-  "bytes": 34426,
-  "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do",
-  "at": "2026-12-08 08:53"
- },
- {
-  "name": "dr-work24-naeil-card-fee-2026-12-08",
-  "ok": true,
-  "status": 200,
-  "title": "발급안내 | 국민내일배움카드 | 직업능력개발",
-  "size": [
-   760,
-   243
-  ],
-  "bytes": 12152,
-  "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do",
-  "at": "2026-12-08 08:54"
- },
- {
-  "name": "cy-hwajeong1-arel-score-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "화정1지구 아르엘 당첨 가점은?",
-   "answer": "울산 거주자 커트라인 59A 50점, 84A 35점, 84C 31점이었어요",
-   "compare": {
-    "head": [
-     "타입",
-     "커트라인",
-     "1순위 경쟁률"
-    ],
-    "rows": [
-     [
-      "59A",
-      "50점",
-      "8.69대 1"
-     ],
-     [
-      "84A",
-      "35점",
-      "1.80대 1"
-     ],
-     [
-      "84C",
-      "31점",
-      "1.53대 1"
-     ]
-    ]
-   },
-   "source": "청약홈 당첨 가점·경쟁률 자료",
-   "date": "2026-12-01"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 21934,
-  "at": "2026-12-08 09:53"
- },
- {
-  "name": "hwajeong1-arel-score-2026-12-calc-1",
-  "ok": true,
-  "status": null,
-  "title": "pages/calculator.md",
-  "size": [
-   760,
-   431
-  ],
-  "bytes": 19350,
-  "url": "pages/calculator.md",
-  "at": "2026-12-08 09:53"
- },
- {
   "name": "hwajeong1-arel-score-2026-12-calc-2",
   "ok": true,
   "status": null,
@@ -4917,5 +4836,70 @@
   "bytes": 7366,
   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
   "at": "2026-12-15 12:44"
+ },
+ {
+  "name": "dr-drone-license-job-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론 자격증 취업, 채용에서 몇 종부터 쳐 주나요?",
+   "answer": "소방 공채 가점과 육군 드론운용및정비병 모두 1·2종부터, 3종 이하는 빠져요",
+   "compare": {
+    "head": [
+     "증명",
+     "소방 공채 가점",
+     "드론운용및정비병 배점"
+    ],
+    "rows": [
+     [
+      "실기평가조종자",
+      "5%",
+      "15점"
+     ],
+     [
+      "지도조종자(교관)",
+      "3%",
+      "13점"
+     ],
+     [
+      "1종 조종자",
+      "1%",
+      "10점"
+     ],
+     [
+      "2종 조종자",
+      "1%",
+      "8점"
+     ]
+    ]
+   },
+   "source": "소방공무원 임용령 시행규칙 별표6, 병무청 모집안내",
+   "date": "2026-12-15"
+  },
+  "size": [
+   760,
+   507
+  ],
+  "bytes": 32788,
+  "at": "2026-12-15 14:25"
+ },
+ {
+  "name": "dr-mma-drone-soldier-1215",
+  "ok": false,
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.mma.go.kr/contents.do?mc=mma0002278\", waiting until \"networkidle\"\n",
+  "url": "https://www.mma.go.kr/contents.do?mc=mma0002278"
+ },
+ {
+  "name": "dr-mma-drone-soldier-top-1215",
+  "ok": false,
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.mma.go.kr/contents.do?mc=mma0002278\", waiting until \"networkidle\"\n",
+  "url": "https://www.mma.go.kr/contents.do?mc=mma0002278"
+ },
+ {
+  "name": "dr-incheon119-bonus-1215",
+  "ok": false,
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.incheon.go.kr/119/NE030306\", waiting until \"networkidle\"\n",
+  "url": "https://www.incheon.go.kr/119/NE030306"
  }
 ]
