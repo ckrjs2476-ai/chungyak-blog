@@ -1,1 +1,4 @@
-[]
+[
+ {"name": "js-gangbuk-gu-jeonse-1215-card", "card": {"blog": "jeonse", "layout": "points", "title": "강북구 아파트 전세는 얼마입니까?", "answer": "84㎡ 12개월 가운데 금액 5억 원, 매매 7억 6,500만 원과 견준 전세가율은 65.4%입니다", "points": [{"label": "전월세 신고 중 월세 비중", "value": "51.8%"}, {"label": "최근 석 달 84㎡ 가운데 금액", "value": "5억 4,300만 원"}, {"label": "미아동 84㎡ 가운데 금액", "value": "5억 5,000만 원"}, {"label": "단지별 전세가율", "value": "43.8~72.3%"}], "source": "국토교통부 실거래가", "date": "2026-12-08"}},
+ {"name": "js-11305-rt-1215", "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=", "sleep": 3, "pad": 20, "steps": [{"click": "전월세", "exact": true, "wait": 1.5}, {"pick": ["#srhSidoCd", "서울"], "wait": 2}, {"pick": ["#srhSggCd", "강북"], "wait": 2}], "crop": {"from": "연립/다세대"}, "height": 560}
+]
