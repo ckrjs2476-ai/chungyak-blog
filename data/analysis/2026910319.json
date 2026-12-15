@@ -47,6 +47,39 @@
  "special_share_pct": 0,
  "price_84_min": 62486,
  "price_84_max": 63043,
+ "competition": {
+  "types": [
+   {
+    "ty": "59.996A",
+    "supply": 27,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 23
+   },
+   {
+    "ty": "84.9888A",
+    "supply": 64,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 59
+   },
+   {
+    "ty": "84.9928E",
+    "supply": 28,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 28
+   }
+  ],
+  "req_total": 9,
+  "rank1_req": 0,
+  "supply_total": 119,
+  "final_shortfall_total": 110,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 3,
+  "rank1_avg_rate": 0.0
+ },
  "market": {
   "region": "강원특별자치도 춘천시",
   "lawd": "51110",
