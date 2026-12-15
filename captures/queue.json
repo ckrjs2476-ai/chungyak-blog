@@ -1,1 +1,6 @@
-[]
+[
+ {"name": "dr-drone-license-job-2026-card", "card": {"blog": "drone", "layout": "compare", "title": "드론 자격증 취업, 채용에서 몇 종부터 쳐 주나요?", "answer": "소방 공채 가점과 육군 드론운용및정비병 모두 1·2종부터, 3종 이하는 빠져요", "compare": {"head": ["증명", "소방 공채 가점", "드론운용및정비병 배점"], "rows": [["실기평가조종자", "5%", "15점"], ["지도조종자(교관)", "3%", "13점"], ["1종 조종자", "1%", "10점"], ["2종 조종자", "1%", "8점"]]}, "source": "소방공무원 임용령 시행규칙 별표6, 병무청 모집안내", "date": "2026-12-15"}},
+ {"name": "dr-mma-drone-soldier-1215", "url": "https://www.mma.go.kr/contents.do?mc=mma0002278", "sleep": 3, "dump": true, "crop": {"from": "자격증 배점"}, "height": 520},
+ {"name": "dr-mma-drone-soldier-top-1215", "url": "https://www.mma.go.kr/contents.do?mc=mma0002278", "sleep": 3, "dump": true},
+ {"name": "dr-incheon119-bonus-1215", "url": "https://www.incheon.go.kr/119/NE030306", "sleep": 3, "dump": true, "crop": {"from": "실기평가조종자"}, "height": 420}
+]
