@@ -1,75 +1,5 @@
 [
  {
-  "name": "hwajeong1-arel-score-2026-12-calc-1",
-  "ok": true,
-  "status": null,
-  "title": "pages/calculator.md",
-  "size": [
-   760,
-   431
-  ],
-  "bytes": 19372,
-  "url": "pages/calculator.md",
-  "at": "2026-12-08 09:54"
- },
- {
-  "name": "gw-changdong-jugong-3-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "창동주공3단지 관리비는 한 달 얼마이고 창동주공 다른 단지와 어떻게 다른가요?",
-   "answer": "2026년 8월 세대 평균 17만 3,687원, ㎡당 합계 2,120원으로 창동주공 다섯 단지 중 가장 낮았어요",
-   "compare": {
-    "head": [
-     "단지",
-     "㎡당 합계(도봉구 순위)",
-     "공용 ㎡당"
-    ],
-    "rows": [
-     [
-      "창동주공4단지",
-      "3,173원 (3위)",
-      "1,635원"
-     ],
-     [
-      "창동주공19단지",
-      "2,246원 (38위)",
-      "1,012원"
-     ],
-     [
-      "창동주공3단지",
-      "2,120원 (42위)",
-      "1,005원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026-10-21"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 39538,
-  "at": "2026-12-08 11:29"
- },
- {
-  "name": "js-28177-dong-1208",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "28177",
-   "highlight": "용현동"
-  },
-  "size": [
-   760,
-   332
-  ],
-  "bytes": 12540,
-  "at": "2026-12-08 12:45"
- },
- {
   "name": "js-michuhol-gu-jeonse-1208-card",
   "ok": true,
   "card": {
@@ -4935,5 +4865,37 @@
   ],
   "bytes": 36218,
   "at": "2026-12-15 14:29"
+ },
+ {
+  "name": "dr-law-fire-byl6-1215",
+  "ok": true,
+  "status": 200,
+  "title": "자격증 등 소지자 가점비율(제19조제2항 및 제24조 관련) > 별표·서식 | 법제처 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 24022,
+  "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm=소방공무원임용령시행규칙&bylNo=0006&bylBrNo=00&bylCls=BE&bylEfYd=&bylEfYdYn=Y",
+  "at": "2026-12-15 14:31"
+ },
+ {
+  "name": "dr-law-fire-byl6-crop-1215",
+  "ok": false,
+  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"실기평가조종자\").first\n",
+  "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm=소방공무원임용령시행규칙&bylNo=0006&bylBrNo=00&bylCls=BE&bylEfYd=&bylEfYdYn=Y"
+ },
+ {
+  "name": "dr-law-admrul-instructor-1215",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치 조종자의 자격 및 전문교육기관 지정기준 > 행정규칙 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 37996,
+  "url": "https://www.law.go.kr/행정규칙/무인비행장치조종자의자격및전문교육기관지정기준",
+  "at": "2026-12-15 14:31"
  }
 ]
