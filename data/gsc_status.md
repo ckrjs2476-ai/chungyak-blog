@@ -288,3 +288,10 @@
   - 관리비 3: uijeongbu-apartment-management-fee, management-fee-statement-pyeongtaek, wolgye-siyeong-gocheung-management-fee(리디렉션 오류 재요청, 마지막 크롤링 11/26 13:14 실패)
   - 1-2 추적: mapo-raemian-prugio 12/14 22:40 성공, kmf-ipo 12/14 21:56 성공(자정 확인분). 색인 보고서는 아직 12/11 기준, 유효성 검사 5개 모두 '시작됨'
   - 다음 실행 12-16 20:25: 전세 → 드론 → 청약 → 관리비(seoul-forest-riverview-xi-management 먼저, 리디렉션 오류) → 공모주(리디렉션 오류 1건). 어제 재요청한 dabeeo·wolgye 결과 확인
+
+## 2026-12-16 밤
+- 추적(검사만): dabeeo-ipo-2026-11 12/16 01:05 '가져오기 성공'(크롤링됨-미색인), wolgye-siyeong-gocheung 12/16 01:35 성공 → 재요청한 리디렉션 오류 글 6건 모두 재크롤링 성공
+- 색인 보고서는 여전히 12/11 기준(관리비 색인 0·리디렉션 46 유효성 검사 시작됨)
+- 색인 생성 요청됨 11건: 드론 drone-license-lookup-2026, drone-1st-grade-license-2026, drone-survey-method-2026 / 전세 daegu-suseong-gu-jeonse-ratio-followup, incheon-yeonsu-okryeon-dong-jeonse / 청약 uiwang-bunyang-2025-11-2026-10, goyang-hanshin-thehue-firstone / 관리비 seoul-forest-riverview-xi-management(리디렉션 오류, 최근 크롤링 11/26), bundang-gu-apartment-management-fee, common-management-fee-daegu-buk-gu-2026, jung-gu-apartment-management-fee-gap(리디렉션 오류, 최근 크롤링 11/27)
+- 12번째 공모주 interx-ipo-2026-12(리디렉션 오류, 최근 크롤링 11/27)에서 할당량 초과 → 다음 날 우선
+- 다음 추적 대상: seoul-forest, jung-gu, (interx 요청 후)
