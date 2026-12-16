@@ -1,58 +1,58 @@
 {
  "corp_code": "01013612",
  "corp_name": "피지티",
- "rcept_no": "20261207000174",
- "rcept_dt": "20261207",
+ "rcept_no": "20261216000283",
+ "rcept_dt": "20261216",
  "report_nm": "[기재정정]증권신고서(지분증권)",
  "corp_cls": "E",
- "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000174",
- "subscription": "2026년 12월 17일 ~ 2026년 12월 18일",
- "payment_date": "2026년 12월 22일",
- "notice_date": "2026년 12월 17일",
- "allot_date": "2026년 12월 22일",
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000283",
+ "subscription": "2027년 01월 26일 ~ 2027년 01월 27일",
+ "payment_date": "2027년 01월 29일",
+ "notice_date": "2027년 01월 26일",
+ "allot_date": "2027년 01월 29일",
  "stock_kind": "보통주",
  "shares": 1400000,
  "face_value": 500,
- "price": 18000,
- "total": 25200000000,
+ "price": 15000,
+ "total": 21000000000,
  "method": "일반공모",
  "underwriters": [
   {
    "name": "한국투자증권",
    "shares": 1330000,
-   "amount": 23940000000,
-   "fee": 1111320000,
+   "amount": 19950000000,
+   "fee": 926100000,
    "how": "총액인수"
   },
   {
    "name": "유안타증권",
    "shares": 70000,
-   "amount": 1260000000,
-   "fee": 56700000,
+   "amount": 1050000000,
+   "fee": 47250000,
    "how": "총액인수"
   }
  ],
  "fund_uses": [
   {
    "use": "시설자금",
-   "amount": 20000000000,
-   "share_pct": 77.1,
-   "amount_eok": 200.0
+   "amount": 16000000000,
+   "share_pct": 74.0,
+   "amount_eok": 160.0
   },
   {
    "use": "운영자금",
-   "amount": 4736000000,
-   "share_pct": 18.2,
-   "amount_eok": 47.4
+   "amount": 4603000000,
+   "share_pct": 21.3,
+   "amount_eok": 46.0
   },
   {
    "use": "발행제비용",
-   "amount": 1220000000,
+   "amount": 1027000000,
    "share_pct": 4.7,
-   "amount_eok": 12.2
+   "amount_eok": 10.3
   }
  ],
- "fund_total": 25956000000,
+ "fund_total": 21630000000,
  "sellers": [],
  "sell_shares": null,
  "company": {
@@ -76,21 +76,21 @@
  "correction_requested": false,
  "lead_underwriter": "한국투자증권",
  "underwriting_fee_pct": 4.63,
- "total_eok": 252.0,
+ "total_eok": 210.0,
  "fund_matches_total": true,
  "fund_uses_unreliable": false,
  "company_age_years": 15,
- "total_rank": 9,
- "total_rank_of": 13,
- "total_vs_median_pct": -16.0,
+ "total_rank": 10,
+ "total_rank_of": 12,
+ "total_vs_median_pct": -25.5,
  "top_fund_use": {
   "use": "시설자금",
-  "amount": 20000000000,
-  "share_pct": 77.1,
-  "amount_eok": 200.0
+  "amount": 16000000000,
+  "share_pct": 74.0,
+  "amount_eok": 160.0
  },
- "compare_median_total": 30000000000,
- "compare_count": 13,
- "median_fee_pct": 3.91,
- "compare_median_total_eok": 300.0
+ "compare_median_total": 28200000000,
+ "compare_count": 12,
+ "median_fee_pct": 3.75,
+ "compare_median_total_eok": 282.0
 }
