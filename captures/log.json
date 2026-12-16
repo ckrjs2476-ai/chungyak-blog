@@ -1,43 +1,5 @@
 [
  {
-  "name": "cy-ilgwang-the-s-competition-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "steps",
-   "title": "일광 THE S 경쟁률은 얼마였나요?",
-   "answer": "1순위 평균 0.13대 1, 1,952세대에 260건이 들어왔어요",
-   "steps": [
-    "12월 7일 특별공급 접수",
-    "12월 8일 1순위: 260건, 다섯 타입 모두 미달",
-    "84㎡ 해당지역 164건, 468세대 남음",
-    "12월 9일 2순위: 남은 1,692세대 접수",
-    "12월 15일 당첨자 발표, 12월 28~30일 계약"
-   ],
-   "source": "청약홈 경쟁률 자료",
-   "date": "2026-12-09"
-  },
-  "size": [
-   760,
-   567
-  ],
-  "bytes": 31884,
-  "at": "2026-12-09 18:40"
- },
- {
-  "name": "cy-2026000588-special-1209",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   316
-  ],
-  "bytes": 15278,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588",
-  "at": "2026-12-09 18:40"
- },
- {
   "name": "js-mokdong-jeonse-1209-card",
   "ok": true,
   "card": {
@@ -4852,5 +4814,60 @@
   ],
   "bytes": 35134,
   "at": "2026-12-16 22:11"
+ },
+ {
+  "name": "dr-drone-tethered-drone-law-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "유선드론도 기체신고와 비행승인을 받나요?",
+   "answer": "사업에 안 쓰면 신고 제외, 관제권과 150m 이상은 승인 필요",
+   "compare": {
+    "head": [
+     "구분",
+     "사업에 안 씀",
+     "사업에 씀"
+    ],
+    "rows": [
+     [
+      "기체신고",
+      "안 해도 됨(시행령 제24조 제3호)",
+      "예외 조건에서 빠짐"
+     ],
+     [
+      "비행제한공역 승인",
+      "대상 아님(시행규칙 제308조)",
+      "드론원스톱 안내상 승인 대상"
+     ],
+     [
+      "관제권·150m 이상",
+      "승인 필요(법 제127조 제3항)",
+      "승인 필요"
+     ]
+    ]
+   },
+   "source": "국가법령정보센터 항공안전법·시행령·시행규칙, 드론원스톱",
+   "date": "2026년 12월 17일 확인"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 36416,
+  "at": "2026-12-17 08:55"
+ },
+ {
+  "name": "dr-onestop-approval-tab-1217",
+  "ok": true,
+  "status": 200,
+  "title": "드론원스톱 민원서비스",
+  "size": [
+   760,
+   484
+  ],
+  "bytes": 18958,
+  "url": "https://drone.onestop.go.kr/introduce/systemintro2",
+  "at": "2026-12-17 08:55"
  }
 ]
