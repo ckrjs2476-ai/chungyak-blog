@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-drone-license-validity-2026-easylaw",
-  "ok": true,
-  "status": 200,
-  "title": "content",
-  "size": [
-   760,
-   436
-  ],
-  "bytes": 35516,
-  "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1814/2-3-1-5/parsed/content.view.html",
-  "at": "2026-12-08 21:30"
- },
- {
-  "name": "dr-drone-license-validity-2026-easylaw-top",
-  "ok": true,
-  "status": 200,
-  "title": "content",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 40362,
-  "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1814/2-3-1-5/parsed/content.view.html",
-  "at": "2026-12-08 21:31"
- },
- {
   "name": "cy-october-apartment-supply-result-2026-10-card",
   "ok": true,
   "card": {
@@ -4989,5 +4963,70 @@
   ],
   "bytes": 35990,
   "at": "2026-12-16 11:28"
+ },
+ {
+  "name": "js-27260-manchon-history-1216",
+  "ok": true,
+  "chart": {
+   "type": "history",
+   "blog": "jeonse",
+   "entity": "27260:만촌동",
+   "metric": "ratio",
+   "title": "수성구 만촌동 84㎡ 전세가율 기록",
+   "unit": "%"
+  },
+  "size": [
+   760,
+   380
+  ],
+  "bytes": 12616,
+  "at": "2026-12-16 12:42"
+ },
+ {
+  "name": "js-suseong-gu-ratio-followup-1216-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "수성구 전세가율은 6주 새 얼마나 바뀌었습니까?",
+   "answer": "59.3%에서 62.6%로 3.3%p 올랐고, 매매 쪽이 1,500만 원 내린 영향이 컸습니다",
+   "compare": {
+    "head": [
+     "항목",
+     "10월 31일",
+     "12월 13일"
+    ],
+    "rows": [
+     [
+      "수성구 전세가율",
+      "59.3%",
+      "62.6%"
+     ],
+     [
+      "84㎡ 매매 중앙값",
+      "5억 9,000만 원",
+      "5억 7,500만 원"
+     ],
+     [
+      "만촌동 전세가율",
+      "84.9%",
+      "90.7%"
+     ],
+     [
+      "범어동 전세가율",
+      "46.3%",
+      "46.2%"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가, 전세 온도계 매일 기록",
+   "date": "2026-12-13"
+  },
+  "size": [
+   760,
+   507
+  ],
+  "bytes": 33898,
+  "at": "2026-12-16 12:42"
  }
 ]
