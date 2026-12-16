@@ -61,6 +61,39 @@
   "노부모 부양": 19,
   "기관추천": 57
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "59.98A",
+    "supply": 165,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 138
+   },
+   {
+    "ty": "59.98B",
+    "supply": 107,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 96
+   },
+   {
+    "ty": "84.98",
+    "supply": 184,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 160
+   }
+  ],
+  "req_total": 62,
+  "rank1_req": 62,
+  "supply_total": 456,
+  "final_shortfall_total": 394,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 3,
+  "rank1_avg_rate": 0.14
+ },
  "region_price": {
   "scope": "용인시",
   "supply_kind": "민영",
@@ -104,12 +137,24 @@
   "peer_avg_rate": 2.73,
   "peer_max_rate": 5.56
  },
+ "region_competition": {
+  "scope": "용인시",
+  "peer_count": 3,
+  "peers": [
+   "용인반도체클러스터 동일하이빌 파크밸리(D1-1블록)",
+   "중앙하이츠 구성 플랫폼시티",
+   "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)"
+  ],
+  "peer_avg_rate": 2.73,
+  "rank": 4,
+  "of": 4
+ },
  "market": {
   "region": "경기도 용인시 처인구",
   "lawd": "41461",
   "months": 12,
-  "updated": "2026-12-16",
-  "n84": 920,
+  "updated": "2026-12-17",
+  "n84": 921,
   "median84": 42000,
   "p25_84": 31500,
   "p75_84": 52500,

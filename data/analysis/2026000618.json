@@ -71,6 +71,51 @@
   "노부모 부양": 1,
   "기관추천": 1
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "49.9881",
+    "supply": 1,
+    "closed_at": "1순위 해당지역",
+    "rate": 7.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "59.9942A",
+    "supply": 2,
+    "closed_at": "1순위 해당지역",
+    "rate": 2.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "74.993",
+    "supply": 2,
+    "closed_at": "1순위 기타지역",
+    "rate": 11.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.9956A",
+    "supply": 5,
+    "closed_at": "1순위 해당지역",
+    "rate": 1.0,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 140,
+  "rank1_req": 140,
+  "supply_total": 10,
+  "final_shortfall_total": 0,
+  "closed_types": 4,
+  "rank1_closed_types": 4,
+  "type_count": 4,
+  "rank1_avg_rate": 14.0,
+  "best": {
+   "ty": "74.993",
+   "rate": 11.0,
+   "stage": "1순위 기타지역"
+  }
+ },
  "region_price": {
   "scope": "의왕시",
   "supply_kind": "민영",
@@ -113,12 +158,23 @@
   "peer_avg_rate": 6.5,
   "peer_max_rate": 6.53
  },
+ "region_competition": {
+  "scope": "의왕시",
+  "peer_count": 2,
+  "peers": [
+   "의왕역 SK VIEW",
+   "의왕역 한신더휴"
+  ],
+  "peer_avg_rate": 6.5,
+  "rank": 1,
+  "of": 3
+ },
  "market": {
   "region": "경기도 의왕시",
   "lawd": "41430",
   "months": 12,
-  "updated": "2026-12-16",
-  "n84": 932,
+  "updated": "2026-12-17",
+  "n84": 939,
   "median84": 78000,
   "p25_84": 57000,
   "p75_84": 98500,
@@ -126,7 +182,7 @@
   "new_median84": 93400,
   "new_build_years": 5,
   "umd": "삼동",
-  "umd_n84": 67,
+  "umd_n84": 68,
   "umd_median84": 64000,
   "diff_vs_median84": 18200,
   "diff_pct_vs_median84": 23,
