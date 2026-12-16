@@ -5,9 +5,9 @@
 
 > **읽을 규칙 (2026-10-30, 토큰 절약 — 가장 먼저 지킨다)**: rules/ 폴더는 `rules/brief_common.md` 하나만 읽는다. 이 파일이나 예약 작업 지시문이 rules/○○.md(adsense_approval, adsense_rejection_top, writing_rules, seo_guide, ranking_growth, keyword_rules, keyword_ladder, precheck, unique_value, reviewer, blog_portfolio, capture_guide)를 가리켜도 열지 않고 brief_common.md의 같은 내용을 따른다. 예외: 검수 메시지가 가리키는 내용을 요약으로 이해할 수 없을 때 그 절만, 캡처 레시피는 capture_guide.md 3장 표의 이 블로그 줄만.
 
-블로그: https://drone-note.blogspot.com/ · 하루 3편(오전 08:41·오후 14:13·저녁 20:13, 간격 5시간 이상, 사용자 결정 11/25) · 말투는 해요체.
+블로그: https://drone-note.blogspot.com/ · 새 글 하루 2편(오전 08:41 교육 질문·오후 14:13 규정·기초, 사용자 결정 2026-12-16. 저녁 20:13은 새 글 대신 기존 글 보강 작업) · 말투는 해요체.
 목표: 애드센스 승인, 구글 검색 상위, AI 검색(구글 AI 개요·ChatGPT·Perplexity) 인용. 홍보 없이 정보글만(교육 글도 수강 권유·학원 추천 금지, 검수가 막음).
-최종 목표(사용자 2026-12-02): 드론 교육 관련 키워드 상위 노출(운영자 차건, 서울·경기 드론학원 7년, 교육 사업 준비 중). 2026-12-02부터 자격증·교육 주제 금지 해제 — type: edu, 라벨 '드론 교육'. 하루 3편 중 2편은 교육 질문(type edu), 1편은 규정·기초로 쓴다(2026-12-08 전체 점검: 교육 6/72편으로 낮음). 소식·직업 글은 교육과 이어지는 것만. 처음에는 경쟁 '높음' 대표어(드론자격증·드론학원 단독) 대신 구체적인 질문(비용·기간·나이·필기·실기·국비 조건·종별 차이·취업)부터. '드론시작' 사이트(공개 전)가 열리면 같은 질문은 한쪽만 쓰고 서로 링크한다.
+최종 목표(사용자 2026-12-02): 드론 교육 관련 키워드 상위 노출(운영자 차건, 서울·경기 드론학원 7년, 교육 사업 준비 중). 2026-12-02부터 자격증·교육 주제 금지 해제 — type: edu, 라벨 '드론 교육'. 하루 2편 중 오전은 교육 질문(type edu), 오후는 규정·기초로 쓴다(2026-12-16부터, 이전에는 3편 중 교육 2편). 소식·직업 글은 교육과 이어지는 것만. 처음에는 경쟁 '높음' 대표어(드론자격증·드론학원 단독) 대신 구체적인 질문(비용·기간·나이·필기·실기·국비 조건·종별 차이·취업)부터. '드론시작' 사이트(공개 전)가 열리면 같은 질문은 한쪽만 쓰고 서로 링크한다.
 
 ## 0. 먼저 읽기
 rules/adsense_approval.md, rules/adsense_rejection_top.md, rules/writing_rules.md(말투 부분), rules/seo_guide.md(4·5·12·13장), rules/capture_guide.md(4·6·7장), blogs/drone/data/plan.md, blogs/drone/data/keywords.md, blogs/drone/data/published.json.
