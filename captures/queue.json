@@ -1,1 +1,8 @@
-[]
+[
+ {"name": "dr-kotsa-isreal-1414", "url": "https://lic.kotsa.or.kr/airtest/module/licAir/licIsRealAir.do?menu_idx=141", "dump": true, "sleep": 3, "full": false},
+ {"name": "dr-kotsa-result-1414", "url": "https://lic.kotsa.or.kr/airtest/module/resultAir/certTestResultAir.do?menu_idx=129", "dump": true, "sleep": 3, "full": false},
+ {"name": "dr-kotsa-qualresult-1414", "url": "https://lic.kotsa.or.kr/airtest/module/airCert/applyQualList.do?menu_idx=123", "dump": true, "sleep": 3, "full": false},
+ {"name": "dr-kotsa-validcert-1414", "url": "https://lic.kotsa.or.kr/airtest/module/valCertAir/validationCertReqAir.do?menu_idx=133", "dump": true, "sleep": 3, "full": false},
+ {"name": "dr-kotsa-procedure-1414", "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=91", "dump": true, "sleep": 3, "full": false},
+ {"name": "dr-kotsa-validguide-1414", "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=15", "dump": true, "sleep": 3, "full": false}
+]
