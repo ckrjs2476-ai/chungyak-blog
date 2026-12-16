@@ -1,227 +1,5 @@
 [
  {
-  "name": "cy-october-apartment-supply-result-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "10월 분양 아파트, 3.3㎡당 분양가가 가장 높은 곳은?",
-   "answer": "아크메르 동탄 95가 4,708만 원으로 1위",
-   "points": [
-    {
-     "label": "2위 아크메르 동탄 99",
-     "value": "4,548만 원"
-    },
-    {
-     "label": "3위 산곡역자이힐스테이트앤하늘채",
-     "value": "2,995만 원"
-    },
-    {
-     "label": "가장 낮은 진도 승원팰리체 더 테라스",
-     "value": "1,117만 원"
-    },
-    {
-     "label": "10월 공고 공급 합계",
-     "value": "21,911세대"
-    }
-   ],
-   "source": "청약홈 모집공고·경쟁률",
-   "date": "2026-11-02"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 28514,
-  "at": "2026-12-08 22:42"
- },
- {
-  "name": "cy-cheongju-gagyeong-ipark-7-8-score-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "청주 가경 아이파크 당첨 가점, 커트라인은 몇 점?",
-   "answer": "84A 해당지역 최저 가점 8단지 72점, 7단지 69점",
-   "compare": {
-    "head": [
-     "구분",
-     "8단지",
-     "7단지"
-    ],
-    "rows": [
-     [
-      "84A 최저 가점",
-      "72점",
-      "69점"
-     ],
-     [
-      "84B 최저 가점",
-      "69점",
-      "67점"
-     ],
-     [
-      "1순위 평균 경쟁률",
-      "89.38대 1",
-      "194.59대 1"
-     ]
-    ]
-   },
-   "source": "청약홈 당첨 가점·경쟁률",
-   "date": "2026-10-28"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 24352,
-  "at": "2026-12-08 22:42"
- },
- {
-  "name": "cy-gtx-unjeong-city-pradium-3-4-competition-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "GTX운정중앙역 시티프라디움 경쟁률은 얼마였나요?",
-   "answer": "4단지 51.75대 1로 최근 6개월 경기 민영 39곳 중 1위",
-   "points": [
-    {
-     "label": "4단지 1순위 평균",
-     "value": "51.75대 1"
-    },
-    {
-     "label": "3단지 1순위 평균",
-     "value": "36.48대 1"
-    },
-    {
-     "label": "나머지 경기 민영 37곳 평균",
-     "value": "2.37대 1"
-    },
-    {
-     "label": "3단지 60㎡ 해당지역",
-     "value": "249.75대 1"
-    }
-   ],
-   "source": "청약홈 경쟁률",
-   "date": "2026-11-03"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 27190,
-  "at": "2026-12-08 22:42"
- },
- {
-  "name": "js-cheongju-seowon-gu-sajik-dong-jeonse-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "compare",
-   "title": "사직동 아파트 전세가율은 왜 서원구보다 낮나요?",
-   "answer": "84㎡ 전세 94건 중 75건이 푸르지오캐슬 한 단지 계약",
-   "compare": {
-    "head": [
-     "구분",
-     "84㎡ 전세가율"
-    ],
-    "rows": [
-     [
-      "청주시 서원구",
-      "93.2%"
-     ],
-     [
-      "산남동",
-      "93.0%"
-     ],
-     [
-      "사직동",
-      "67.9%"
-     ]
-    ]
-   },
-   "source": "국토교통부 실거래가",
-   "date": "2026-11-15"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 22348,
-  "at": "2026-12-08 22:42"
- },
- {
-  "name": "gw-geumhwa-jugong-3-management-fee-2026-09-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "금화마을주공3단지 장기수선충당금은 얼마인가요?",
-   "answer": "9월 세대 평균 5만 3,769원, 기흥구 115곳 중 2위",
-   "points": [
-    {
-     "label": "㎡당 장기수선충당금",
-     "value": "665원"
-    },
-    {
-     "label": "기흥구 중앙값",
-     "value": "㎡당 300원"
-    },
-    {
-     "label": "중앙값 대비",
-     "value": "121.7% 높음"
-    }
-   ],
-   "source": "K-apt 9월 부과분",
-   "date": "2026-11-09"
-  },
-  "size": [
-   760,
-   339
-  ],
-  "bytes": 24262,
-  "at": "2026-12-08 22:42"
- },
- {
-  "name": "gw-apartment-elevator-fee-suji-gu-2026-09-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "수지구 아파트 승강기유지비는 ㎡당 얼마인가요?",
-   "answer": "중앙값 23원, 가장 높은 단지는 100원",
-   "compare": {
-    "head": [
-     "구분",
-     "㎡당"
-    ],
-    "rows": [
-     [
-      "수지스카이뷰푸르지오 승강기유지비",
-      "100원"
-     ],
-     [
-      "수지구 승강기유지비 중앙값",
-      "23원"
-     ],
-     [
-      "수지구 공용관리비 중앙값",
-      "1,082원"
-     ]
-    ]
-   },
-   "source": "K-apt 9월 부과분",
-   "date": "2026-11-12"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 23586,
-  "at": "2026-12-08 22:42"
- },
- {
   "name": "cy-sejong-smartcity-l-sujain-competition-2026-12-card",
   "ok": true,
   "card": {
@@ -5028,5 +4806,83 @@
   ],
   "bytes": 33898,
   "at": "2026-12-16 12:42"
+ },
+ {
+  "name": "dr-kotsa-isreal-1414",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 항공자격 > 자격증/면허발급 > 자격진위여부",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 11594,
+  "url": "https://lic.kotsa.or.kr/airtest/module/licAir/licIsRealAir.do?menu_idx=141",
+  "at": "2026-12-16 14:16"
+ },
+ {
+  "name": "dr-kotsa-result-1414",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 항공자격 > 시험결과발표 > 자격시험",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 11224,
+  "url": "https://lic.kotsa.or.kr/airtest/module/resultAir/certTestResultAir.do?menu_idx=129",
+  "at": "2026-12-16 14:16"
+ },
+ {
+  "name": "dr-kotsa-qualresult-1414",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 항공자격 > 응시자격 > 응시자격신청결과확인",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 11296,
+  "url": "https://lic.kotsa.or.kr/airtest/module/airCert/applyQualList.do?menu_idx=123",
+  "at": "2026-12-16 14:16"
+ },
+ {
+  "name": "dr-kotsa-validcert-1414",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 항공자격 > 유효성확인증명서 > 유효성확인증명서발급신청",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 12122,
+  "url": "https://lic.kotsa.or.kr/airtest/module/valCertAir/validationCertReqAir.do?menu_idx=133",
+  "at": "2026-12-16 14:16"
+ },
+ {
+  "name": "dr-kotsa-procedure-1414",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격취득 절차안내",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 26870,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=91",
+  "at": "2026-12-16 14:16"
+ },
+ {
+  "name": "dr-kotsa-validguide-1414",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 조종사 > 유효성확인증명서 발급",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 31112,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=15",
+  "at": "2026-12-16 14:16"
  }
 ]
