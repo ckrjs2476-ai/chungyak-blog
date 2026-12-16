@@ -530,7 +530,13 @@ def video_block(meta: dict) -> str:
             + (f' · <a href="{ch}" style="color:#1a56db;">운영자 유튜브</a>' if ch else "") + "</p></div>")
 
 
-def byline_block(file: str, published: str) -> str:
+HUB_BY_LABEL = {  # 주제별 총정리(허브) 고정 페이지. 글 끝 줄에 이 글이 속한 허브로 가는 링크를 단다(2026-12-16)
+    "drone": {"드론 교육": "hub-license.md", "드론 규정": "hub-rules.md", "드론 기초": "hub-rules.md",
+              "드론 직업": "hub-jobs.md"},
+}
+
+
+def byline_block(file: str, published: str, labels: list | None = None) -> str:
     """글쓴이·처음 올린 날·마지막으로 고친 날(원고 파일의 실제 마지막 수정일)·자료 출처. 날짜를 지어내지 않는다."""
     pages = json.loads(PAGES_JSON.read_text("utf-8")) if PAGES_JSON.exists() else {}
     about = (pages.get("about.md") or {}).get("url")
@@ -544,6 +550,10 @@ def byline_block(file: str, published: str) -> str:
         parts.append(f"마지막 수정 {edited}")
     if BLOG in SOURCE_TEXT:
         parts.append(f"자료 {SOURCE_TEXT[BLOG]}")
+    hub_file = HUB_BY_LABEL.get(BLOG, {}).get((labels or [""])[0])
+    hub = pages.get(hub_file or "") or {}
+    if hub.get("url"):
+        parts.append(f'<a href="{hub["url"]}" style="color:#1a56db;">{hub.get("title", "주제 총정리").split(":")[0]}</a>')
     guide = (pages.get("guide.md") or {}).get("url")
     if guide:  # 전체 글 목록(주제별) 페이지로 가는 내부 링크(2026-11-28)
         parts.append(f'<a href="{guide}" style="color:#1a56db;">전체 글 목록</a>')
@@ -579,7 +589,7 @@ def article_jsonld(meta: dict, file: str, published: str, url: str = "") -> str:
 
 
 def seo_extras(file: str, published: str, body: str, meta: dict | None = None, url: str = "") -> str:
-    return byline_block(file, published) + faq_jsonld(body) + article_jsonld(meta or {}, file, published, url)
+    return byline_block(file, published, (meta or {}).get("labels")) + faq_jsonld(body) + article_jsonld(meta or {}, file, published, url)
 
 
 # ---- 청약노트 공고 글: 경쟁률·당첨 가점이 나오면 결과를 글 끝에 이어 붙인다 (rules/unique_value.md 2장) ----
