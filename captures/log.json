@@ -1,80 +1,5 @@
 [
  {
-  "name": "cy-sejong-smartcity-l-sujain-competition-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "세종스마트시티 엘 수자인 경쟁률은 블록마다 얼마였나요?",
-   "answer": "L8 24.85대 1이 가장 높고, 일반공급이 441세대로 불어난 L7은 2.42대 1",
-   "compare": {
-    "head": [
-     "블록",
-     "1순위 일반공급",
-     "1순위 평균"
-    ],
-    "rows": [
-     [
-      "L8",
-      "80세대",
-      "24.85대 1"
-     ],
-     [
-      "L11",
-      "217세대",
-      "10.8대 1"
-     ],
-     [
-      "L6",
-      "375세대",
-      "9.31대 1"
-     ],
-     [
-      "L7",
-      "441세대",
-      "2.42대 1"
-     ]
-    ]
-   },
-   "source": "청약홈 모집공고·경쟁률 자료",
-   "date": "2026-12-09"
-  },
-  "size": [
-   760,
-   517
-  ],
-  "bytes": 28048,
-  "at": "2026-12-09 09:54"
- },
- {
-  "name": "cy-2026000571-special-1209",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   289
-  ],
-  "bytes": 14612,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000571&pblancNo=2026000571",
-  "at": "2026-12-09 09:55"
- },
- {
-  "name": "gw-11170-cellitous-chart-1209",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "11170",
-   "code": "A10027908"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 15112,
-  "at": "2026-12-09 11:28"
- },
- {
   "name": "gw-raemian-cellitous-management-fee-2026-08-card",
   "ok": true,
   "card": {
@@ -4884,5 +4809,56 @@
   "bytes": 31112,
   "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=15",
   "at": "2026-12-16 14:16"
+ },
+ {
+  "name": "dr-drone-license-lookup-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "드론 자격증 조회, 언제 어디서 보나요?",
+   "answer": "항공자격 신청·조회 메뉴 4곳, 모두 본인인증 뒤에 열려요",
+   "steps": [
+    "응시자격신청결과확인: 심사 3~7일(근무일)",
+    "학과 결과: 시험 끝나면 바로, 공식은 18:00 이후",
+    "실기 결과: 시험 당일 18:00, 채점표도 확인",
+    "접수(발급)내역: 인터넷 신청 뒤 업무일 7일 이내",
+    "자격진위여부: 발급된 자격을 본인인증으로 확인"
+   ],
+   "source": "한국교통안전공단 TS국가자격시험 항공자격",
+   "date": "2026년 12월 16일 기준"
+  },
+  "size": [
+   760,
+   567
+  ],
+  "bytes": 38138,
+  "at": "2026-12-16 14:18"
+ },
+ {
+  "name": "dr-kotsa-issue-1416",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격증 발급",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 33046,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=102",
+  "at": "2026-12-16 14:18"
+ },
+ {
+  "name": "dr-kotsa-eligibility-1416",
+  "ok": true,
+  "status": 200,
+  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 응시자격안내",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 29646,
+  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=99",
+  "at": "2026-12-16 14:18"
  }
 ]
