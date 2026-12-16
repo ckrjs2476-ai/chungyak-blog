@@ -1,37 +1,44 @@
 {
  "lawd": "47210",
  "name": "경상북도 영주시",
- "updated": "2026-11-30",
+ "updated": "2026-12-16",
  "months": 12,
- "jeonse_count": 417,
- "wolse_count": 196,
- "wolse_share_pct": 32.0,
- "renew_share_pct": 78.7,
- "jeonse_n84": 295,
+ "jeonse_count": 439,
+ "wolse_count": 186,
+ "wolse_share_pct": 29.8,
+ "renew_share_pct": 79.3,
+ "jeonse_n84": 305,
  "jeonse_median84": 17402,
- "sale_n84": 235,
+ "sale_n84": 220,
  "sale_median84": 26000,
  "ratio84": 66.9,
  "jeonse_recent3_median84": 17402,
  "jeonse_prev3_median84": 17402,
  "jeonse_change_pct": 0.0,
- "apts_with_both": 5,
+ "apts_with_both": 4,
  "apts_ratio_80_plus": 2,
  "apts_ratio_70_plus": 3,
  "umd": {
   "가흥동": {
-   "jeonse_n": 282,
+   "jeonse_n": 292,
    "jeonse_median84": 17402,
-   "sale_n": 76,
-   "sale_median84": 37400,
-   "ratio": 46.5
+   "sale_n": 72,
+   "sale_median84": 37500,
+   "ratio": 46.4
+  },
+  "상망동": {
+   "jeonse_n": 3,
+   "jeonse_median84": 33000,
+   "sale_n": 33,
+   "sale_median84": 28000,
+   "ratio": 117.9
   },
   "휴천동": {
-   "jeonse_n": 11,
+   "jeonse_n": 8,
    "jeonse_median84": 34000,
-   "sale_n": 66,
-   "sale_median84": 19750,
-   "ratio": 172.2
+   "sale_n": 59,
+   "sale_median84": 19500,
+   "ratio": 174.4
   }
  },
  "top_ratio_apts": [
@@ -51,59 +58,43 @@
    "built": 2011,
    "jeonse_n": 2,
    "jeonse_median84": 30000,
-   "sale_n": 16,
-   "sale_median84": 35600,
-   "ratio": 84.3
+   "sale_n": 12,
+   "sale_median84": 34650,
+   "ratio": 86.6
   },
   {
    "umd": "가흥동",
    "apt": "영주가흥더리브스위트엠",
    "built": 2021,
-   "jeonse_n": 9,
+   "jeonse_n": 10,
    "jeonse_median84": 30000,
-   "sale_n": 32,
-   "sale_median84": 41000,
-   "ratio": 73.2
-  },
-  {
-   "umd": "휴천동",
-   "apt": "휴천현대1차",
-   "built": 1992,
-   "jeonse_n": 2,
-   "jeonse_median84": 13000,
-   "sale_n": 13,
-   "sale_median84": 19500,
-   "ratio": 66.7
+   "sale_n": 35,
+   "sale_median84": 40900,
+   "ratio": 73.3
   },
   {
    "umd": "가흥동",
    "apt": "영주가흥사랑으로부영",
    "built": 2016,
-   "jeonse_n": 270,
+   "jeonse_n": 279,
    "jeonse_median84": 17402,
-   "sale_n": 15,
-   "sale_median84": 34500,
-   "ratio": 50.4
+   "sale_n": 14,
+   "sale_median84": 34750,
+   "ratio": 50.1
   }
  ],
  "low_ratio_apts": [],
  "monthly": [
   {
-   "month": "2025-12",
-   "jeonse_count": 21,
-   "n84": 17,
-   "jeonse_median84": 17145
-  },
-  {
    "month": "2026-01",
-   "jeonse_count": 18,
-   "n84": 12,
+   "jeonse_count": 21,
+   "n84": 13,
    "jeonse_median84": 17145
   },
   {
    "month": "2026-02",
-   "jeonse_count": 10,
-   "n84": 8,
+   "jeonse_count": 11,
+   "n84": 9,
    "jeonse_median84": 17145
   },
   {
@@ -138,8 +129,8 @@
   },
   {
    "month": "2026-08",
-   "jeonse_count": 30,
-   "n84": 17,
+   "jeonse_count": 31,
+   "n84": 18,
    "jeonse_median84": 17402
   },
   {
@@ -150,29 +141,26 @@
   },
   {
    "month": "2026-10",
-   "jeonse_count": 95,
-   "n84": 70,
+   "jeonse_count": 105,
+   "n84": 77,
    "jeonse_median84": 17402
   },
   {
    "month": "2026-11",
-   "jeonse_count": 60,
-   "n84": 47,
+   "jeonse_count": 71,
+   "n84": 51,
+   "jeonse_median84": 17402
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 17,
+   "n84": 13,
    "jeonse_median84": 17402
   }
  ],
- "rank": 111,
- "rank_of": 178,
- "avg_ratio84_all": 72.4,
- "ratio_vs_avg_pp": -5.5,
- "umd_ratio_high": {
-  "name": "휴천동",
-  "ratio": 172.2
- },
- "umd_ratio_low": {
-  "name": "가흥동",
-  "ratio": 46.5
- },
- "umd_spread_pp": 125.7,
+ "rank": 110,
+ "rank_of": 177,
+ "avg_ratio84_all": 72.5,
+ "ratio_vs_avg_pp": -5.6,
  "gap84": 8598
 }
