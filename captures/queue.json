@@ -1,1 +1,5 @@
-[]
+[
+ {"name": "dr-kotsa-issue-1416", "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=102", "dump": true, "sleep": 3, "full": false},
+ {"name": "dr-kotsa-eligibility-1416", "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=99", "dump": true, "sleep": 3, "full": false},
+ {"name": "dr-drone-license-lookup-2026-card", "card": {"blog": "drone", "layout": "steps", "title": "드론 자격증 조회, 언제 어디서 보나요?", "answer": "항공자격 신청·조회 메뉴 4곳, 모두 본인인증 뒤에 열려요", "steps": ["응시자격신청결과확인: 심사 3~7일(근무일)", "학과 결과: 시험 끝나면 바로, 공식은 18:00 이후", "실기 결과: 시험 당일 18:00, 채점표도 확인", "접수(발급)내역: 인터넷 신청 뒤 업무일 7일 이내", "자격진위여부: 발급된 자격을 본인인증으로 확인"], "source": "한국교통안전공단 TS국가자격시험 항공자격", "date": "2026년 12월 16일 기준"}}
+]
