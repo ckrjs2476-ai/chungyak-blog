@@ -295,3 +295,10 @@
 - 색인 생성 요청됨 11건: 드론 drone-license-lookup-2026, drone-1st-grade-license-2026, drone-survey-method-2026 / 전세 daegu-suseong-gu-jeonse-ratio-followup, incheon-yeonsu-okryeon-dong-jeonse / 청약 uiwang-bunyang-2025-11-2026-10, goyang-hanshin-thehue-firstone / 관리비 seoul-forest-riverview-xi-management(리디렉션 오류, 최근 크롤링 11/26), bundang-gu-apartment-management-fee, common-management-fee-daegu-buk-gu-2026, jung-gu-apartment-management-fee-gap(리디렉션 오류, 최근 크롤링 11/27)
 - 12번째 공모주 interx-ipo-2026-12(리디렉션 오류, 최근 크롤링 11/27)에서 할당량 초과 → 다음 날 우선
 - 다음 추적 대상: seoul-forest, jung-gu, (interx 요청 후)
+
+## 2026-12-17 밤
+- 추적(검사만): 관리비 seoul-forest-riverview-xi-management 12/16 22:51 '가져오기 성공', jung-gu-apartment-management-fee-gap 12/16 22:55 성공(둘 다 크롤링됨-미색인) → 재요청한 리디렉션 오류 글 8건 모두 재크롤링 성공
+- 색인 보고서 12/14 기준으로 갱신: 색인 드론 4·관리비 0·공모주 2·청약 11·전세 14 / 리디렉션 오류(유효성 검사 시작됨) 드론 33·관리비 43·공모주 36·청약 48·전세 42 / 크롤링됨-미색인 드론 72(유효성 검사 '실패함')·관리비 33·공모주 17·청약 38·전세 31 / 발견됨-미색인 드론 14·관리비 46·공모주 11·청약 48·전세 29
+- 색인 생성 요청됨 11건: 공모주 interx-ipo-2026-12(리디렉션 오류, 최근 크롤링 11/27), dongwonparts-ipo-2026-11 / 드론 drone-tethered-drone-law-2026, drone-developer-salary-2026, p/drone-rules-guide(총정리 페이지) / 청약 namhansanseong-hanshin-thehue-arcel, seocho-lotte-castle-art-palace / 관리비 dongducheon-apartment-management-fee, geumcheon-gu-apartment-management-fee(2026/10) / 전세 busan-dongnae-gu-jeonse-oncheon-complex, busan-haeundae-gu-jeonse-udong-jaesong
+- 12번째 드론 p/drone-license-guide에서 할당량 초과 → 다음 날 우선
+- Bing: 웹마스터 도구가 로그아웃 상태(about 페이지로 이동)라 제출 0건. 사용자 로그인 필요. 대기: 드론 tethered·developer-salary·총정리 3페이지, 청약 namhansanseong, 관리비 oryu-shindonga·dongducheon, 전세 busan-haeundae·busan-dongnae
