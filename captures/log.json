@@ -1,41 +1,5 @@
 [
  {
-  "name": "gw-sanggye-jugong-9-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "상계주공9단지 관리비는 한 달에 얼마인가요?",
-   "answer": "8월 세대 평균 18만 8,359원, 합계는 노원구 중앙값 근처지만 경비비가 공용관리비의 52.6%예요",
-   "points": [
-    {
-     "label": "㎡당 합계",
-     "value": "2,445원 (105곳 중 65위)"
-    },
-    {
-     "label": "경비비 ㎡당",
-     "value": "695원 (중앙값 431원)"
-    },
-    {
-     "label": "경비비 중앙값 대비",
-     "value": "61.3% 높음"
-    },
-    {
-     "label": "공용관리비 중 경비비",
-     "value": "52.6%"
-    }
-   ],
-   "source": "K-apt 2026년 8월 부과분",
-   "date": "2026-10-19"
-  },
-  "size": [
-   760,
-   516
-  ],
-  "bytes": 35984,
-  "at": "2026-12-10 11:33"
- },
- {
   "name": "dr-drone-hobby-flight-approval-2026-card",
   "ok": true,
   "card": {
@@ -4872,5 +4836,41 @@
   ],
   "bytes": 30924,
   "at": "2026-12-17 19:50"
+ },
+ {
+  "name": "gw-long-term-repair-reserve-item-wonmi-gu-2026-09-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "원미구 장기수선충당금 항목은 얼마였나요?",
+   "answer": "㎡당 중앙값 350원이고, 단가 1위·고지서 금액 1위·잔액 1위가 모두 다른 단지예요",
+   "points": [
+    {
+     "label": "원미구 ㎡당 중앙값",
+     "value": "350원"
+    },
+    {
+     "label": "단가 1위 중동금호한양한신",
+     "value": "665원"
+    },
+    {
+     "label": "세대 평균 1위 상동라일락서해",
+     "value": "7만 7,235원"
+    },
+    {
+     "label": "세대당 잔액 1위 상동진달래마을푸르지오",
+     "value": "303만 7,832원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt), 관리비 돋보기 계산",
+   "date": "2026-09 부과분"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 34340,
+  "at": "2026-12-17 21:19"
  }
 ]
