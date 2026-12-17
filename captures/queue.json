@@ -1,1 +1,39 @@
-[]
+[
+ {
+  "name": "js-seodaemun-gu-1217-card",
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "서대문구 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 중앙값 7억 원이고, 동별로 홍은동 5억 500만 원부터 북아현동 8억 7,500만 원까지 갈립니다",
+   "points": [
+    {
+     "label": "서대문구 84㎡ 전세",
+     "value": "7억 원"
+    },
+    {
+     "label": "홍은동",
+     "value": "5억 500만 원"
+    },
+    {
+     "label": "북아현동",
+     "value": "8억 7,500만 원"
+    },
+    {
+     "label": "구 전세가율",
+     "value": "63.6%"
+    }
+   ],
+   "source": "국토교통부 실거래가, 전세 온도계 계산",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "name": "js-11410-dong-1217",
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "11410",
+   "highlight": "홍은동"
+  }
+ }
+]
