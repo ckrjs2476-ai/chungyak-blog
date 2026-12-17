@@ -1,0 +1,172 @@
+{
+ "lawd": "27720",
+ "name": "대구광역시 군위군",
+ "ym": "202610",
+ "ym_label": "2026년 10월",
+ "updated": "2026-12-17",
+ "n_list": 1,
+ "n_complex": 1,
+ "min_households": 300,
+ "median": {
+  "common_m2": 943,
+  "indiv_m2": 504,
+  "ltsm_m2": null,
+  "total_m2": 1447,
+  "common_hh": 37440,
+  "total_hh": 57449
+ },
+ "item_median_m2": {},
+ "by_size": {
+  "500~999세대": {
+   "common_m2": 943,
+   "total_m2": 1447,
+   "count": 1
+  }
+ },
+ "by_heat": {
+  "개별난방": {
+   "indiv_m2": 504,
+   "total_m2": 1447,
+   "count": 1
+  }
+ },
+ "total_m2_high": {
+  "name": "군위 서부 LH천년나무 1단지아파트",
+  "total_m2": 1447
+ },
+ "total_m2_low": {
+  "name": "군위 서부 LH천년나무 1단지아파트",
+  "total_m2": 1447
+ },
+ "total_m2_spread": 0,
+ "total_m2_ratio_high_low": 1.0,
+ "n_indiv_incomplete": 0,
+ "n_ltsm_missing": 1,
+ "rank_common_low5": [
+  {
+   "name": "군위 서부 LH천년나무 1단지아파트",
+   "common_m2": 943
+  }
+ ],
+ "rank_common_high5": [
+  {
+   "name": "군위 서부 LH천년나무 1단지아파트",
+   "common_m2": 943
+  }
+ ],
+ "complexes": [
+  {
+   "code": "A10028057",
+   "name": "군위 서부 LH천년나무 1단지아파트",
+   "umd": "군위읍",
+   "households": 592,
+   "fee_area_m2": 23507,
+   "dong_count": 3,
+   "heat": "개별난방",
+   "apt_type": "아파트",
+   "manage": "위탁관리",
+   "sale": "임대",
+   "built_year": 2015,
+   "size_group": "500~999세대",
+   "common_won": 22164520,
+   "indiv_won": 11845480,
+   "ltsm_levy_won": 0,
+   "common_items_won": {
+    "인건비": 14051870,
+    "제사무비": 245140,
+    "제세공과금": 93250,
+    "피복비": 0,
+    "교육훈련비": 0,
+    "차량유지비": 0,
+    "기타부대비용": 50900,
+    "청소비": 6067640,
+    "경비비": 0,
+    "소독비": 0,
+    "승강기유지비": 770000,
+    "홈네트워크유지비": 0,
+    "수선비": 0,
+    "시설유지비": 885720,
+    "안전점검비": 0,
+    "재해예방비": 0,
+    "위탁관리수수료": 0
+   },
+   "indiv_items_won": {
+    "난방비": 0,
+    "급탕비": 0,
+    "가스사용료": 10080,
+    "전기료": 8130020,
+    "수도료": 3647900,
+    "정화조오물수수료": 0,
+    "생활폐기물수수료": 38880,
+    "입주자대표회의운영비": 0,
+    "건물보험료": 18600,
+    "선거관리위원회운영비": 0
+   },
+   "common_m2": 943,
+   "indiv_m2": 504,
+   "ltsm_m2": null,
+   "total_m2": 1447,
+   "common_hh": 37440,
+   "indiv_hh": 20009,
+   "ltsm_hh": null,
+   "total_hh": 57449,
+   "common_items_m2": {
+    "인건비": 598,
+    "제사무비": 10,
+    "제세공과금": 4,
+    "피복비": 0,
+    "교육훈련비": 0,
+    "차량유지비": 0,
+    "기타부대비용": 2,
+    "청소비": 258,
+    "경비비": 0,
+    "소독비": 0,
+    "승강기유지비": 33,
+    "홈네트워크유지비": 0,
+    "수선비": 0,
+    "시설유지비": 38,
+    "안전점검비": 0,
+    "재해예방비": 0,
+    "위탁관리수수료": 0
+   },
+   "indiv_items_m2": {
+    "난방비": 0,
+    "급탕비": 0,
+    "가스사용료": 0,
+    "전기료": 346,
+    "수도료": 155,
+    "정화조오물수수료": 0,
+    "생활폐기물수수료": 2,
+    "입주자대표회의운영비": 0,
+    "건물보험료": 1,
+    "선거관리위원회운영비": 0
+   },
+   "ltsm_rate_pct": 0.0,
+   "ltsm_balance_won": 0,
+   "ltsm_balance_hh": null,
+   "ltsm_use_won": 0,
+   "age_years": 11,
+   "ltsm_missing": true,
+   "rank_common_m2": 1,
+   "rank_common_m2_of": 1,
+   "common_m2_vs_median_pct": 0.0,
+   "rank_indiv_m2": 1,
+   "rank_indiv_m2_of": 1,
+   "indiv_m2_vs_median_pct": 0.0,
+   "indiv_incomplete": false,
+   "items_vs_median_pct": {},
+   "common_m2_vs_size_median_pct": null,
+   "indiv_m2_vs_heat_median_pct": null,
+   "common_top_items": [
+    "인건비",
+    "청소비",
+    "시설유지비"
+   ],
+   "common_top_share_pct": {
+    "인건비": 63.4,
+    "청소비": 27.4,
+    "시설유지비": 4.0
+   }
+  }
+ ]
+}
