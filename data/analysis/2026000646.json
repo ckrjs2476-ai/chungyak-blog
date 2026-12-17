@@ -1,0 +1,130 @@
+{
+ "no": "2026000646",
+ "name": "힐스테이트 고덕엘리스트 A35BL",
+ "kind": "apt",
+ "region": "경기",
+ "notice_date": "2026-12-17",
+ "rank1_date": "2026-12-23",
+ "city": "평택시",
+ "supply_kind": "국민",
+ "winner_date": "2027-01-04",
+ "price_cap": true,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
+ "households": 753,
+ "types": [
+  {
+   "ty": "84.97A",
+   "size": 84,
+   "price": 57936,
+   "area_m2": 109.6825,
+   "general": 127,
+   "special": 388,
+   "pyeong_price": 1746,
+   "special_share_pct": 75
+  },
+  {
+   "ty": "84.97B",
+   "size": 84,
+   "price": 57261,
+   "area_m2": 109.9725,
+   "general": 41,
+   "special": 118,
+   "pyeong_price": 1721,
+   "special_share_pct": 74
+  },
+  {
+   "ty": "84.97C",
+   "size": 84,
+   "price": 57267,
+   "area_m2": 110.0425,
+   "general": 21,
+   "special": 58,
+   "pyeong_price": 1720,
+   "special_share_pct": 73
+  }
+ ],
+ "general_total": 189,
+ "special_total": 564,
+ "special_share_pct": 75,
+ "pyeong_min": 1720,
+ "pyeong_max": 1746,
+ "pyeong_avg": 1738,
+ "price_84_min": 57261,
+ "price_84_max": 57936,
+ "special_kinds": {
+  "신혼부부": 76,
+  "생애최초": 112,
+  "신생아": 152,
+  "다자녀": 76,
+  "노부모 부양": 22,
+  "기관추천": 111
+ },
+ "region_price": {
+  "scope": "평택시",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 4,
+  "peers": [
+   "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+   "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+   "힐스테이트 고덕엘리스트 A31BL",
+   "힐스테이트 고덕엘리스트 A34BL"
+  ],
+  "peer_avg_pyeong": 1751,
+  "diff": -13,
+  "diff_pct": -1,
+  "rank": 3,
+  "of": 5
+ },
+ "region_price_wide": {
+  "scope": "경기",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 27,
+  "peers": [
+   "고양창릉지구 S-3블록 이익공유형 분양주택(본청약)",
+   "고양창릉 S-4블록 공공분양주택(본청약)",
+   "의정부우정 A2블록 공공분양주택(본청약)",
+   "양주회천지구 A-26블록 공공분양주택",
+   "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+   "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+   "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+   "광교 자연앤 센트레빌(A17BL) 지분적립형 분양주택"
+  ],
+  "peer_avg_pyeong": 1973,
+  "diff": -235,
+  "diff_pct": -12,
+  "rank": 19,
+  "of": 28
+ },
+ "area_competition": {
+  "scope": "평택시",
+  "peer_count": 2,
+  "peer_avg_rate": 0.11,
+  "peer_max_rate": 0.13
+ },
+ "market": {
+  "region": "경기도 평택시",
+  "lawd": "41220",
+  "months": 12,
+  "updated": "2026-12-16",
+  "n84": 2735,
+  "median84": 36500,
+  "p25_84": 25800,
+  "p75_84": 51900,
+  "new_n84": 736,
+  "new_median84": 57000,
+  "new_build_years": 5,
+  "umd": "고덕동",
+  "umd_n84": 439,
+  "umd_median84": 57700,
+  "diff_vs_median84": 21436,
+  "diff_pct_vs_median84": 59,
+  "diff_vs_new_median84": 936,
+  "diff_pct_vs_new_median84": 2,
+  "diff_vs_umd_median84": 236,
+  "diff_pct_vs_umd_median84": 0
+ }
+}

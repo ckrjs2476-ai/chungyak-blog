@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "weekly_competition": [
   {
    "no": "2026000547",
@@ -49,7 +49,7 @@
    "region": "경기",
    "rank1_avg_rate": 0.14,
    "best": null,
-   "final_shortfall_total": 394,
+   "final_shortfall_total": 350,
    "rank1_closed_types": 0,
    "type_count": 3
   }
@@ -71,36 +71,6 @@
     {
      "ty": "84.8949B",
      "price": 108600,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910315",
-   "name": "중앙하이츠 구성 플랫폼시티",
-   "region": "경기",
-   "households": 21,
-   "rcept_date": "2026-12-14",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
-   "types": [
-    {
-     "ty": "59.967A",
-     "price": 57730,
-     "pyeong_price": null
-    },
-    {
-     "ty": "74.9857",
-     "price": 75080,
-     "pyeong_price": null
-    },
-    {
-     "ty": "79.978",
-     "price": 82270,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.9932",
-     "price": 85210,
      "pyeong_price": null
     }
    ]
@@ -156,56 +126,6 @@
     {
      "ty": "84.9928E",
      "price": 63043,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910320",
-   "name": "평택 고덕 우미 린 더 프리미어",
-   "region": "경기",
-   "households": 5,
-   "rcept_date": "2026-12-14",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
-   "types": [
-    {
-     "ty": "111.5911A",
-     "price": 66760,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910321",
-   "name": "청라 아크원 푸르지오",
-   "region": "인천",
-   "households": 324,
-   "rcept_date": "2026-12-14",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
-   "types": [
-    {
-     "ty": "84.9443A",
-     "price": 92070,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.921B",
-     "price": 89920,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.8592C",
-     "price": 88210,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.954D",
-     "price": 90350,
-     "pyeong_price": null
-    },
-    {
-     "ty": "103.8518A",
-     "price": 117100,
      "pyeong_price": null
     }
    ]
@@ -860,16 +780,22 @@
     "min_pyeong": 5063
    },
    "경기": {
-    "count": 5,
-    "avg_pyeong": 2250,
+    "count": 8,
+    "avg_pyeong": 2066,
     "max_pyeong": 4105,
-    "min_pyeong": 1732
+    "min_pyeong": 1699
    },
    "부산": {
     "count": 3,
     "avg_pyeong": 2290,
     "max_pyeong": 2506,
     "min_pyeong": 2093
+   },
+   "대전": {
+    "count": 1,
+    "avg_pyeong": 2104,
+    "max_pyeong": 2104,
+    "min_pyeong": 2104
    },
    "울산": {
     "count": 1,
@@ -969,6 +895,22 @@
     }
    },
    {
+    "no": "2026000623",
+    "name": "대전도안 라온프라이빗",
+    "region": "대전",
+    "households": 264,
+    "pyeong_avg": 2104,
+    "price_84_min": 69440,
+    "special_kinds": {
+     "신혼부부": 37,
+     "생애최초": 18,
+     "신생아": 26,
+     "다자녀": 24,
+     "노부모 부양": 8,
+     "기관추천": 28
+    }
+   },
+   {
     "no": "2026000606",
     "name": "양정엘리온",
     "region": "부산",
@@ -1032,6 +974,22 @@
     }
    },
    {
+    "no": "2026000645",
+    "name": "힐스테이트 고덕엘리스트 A34BL",
+    "region": "경기",
+    "households": 679,
+    "pyeong_avg": 1842,
+    "price_84_min": null,
+    "special_kinds": {
+     "신혼부부": 66,
+     "생애최초": 101,
+     "신생아": 132,
+     "다자녀": 66,
+     "노부모 부양": 20,
+     "기관추천": 99
+    }
+   },
+   {
     "no": "2026000617",
     "name": "의정부법조타운지구 S3블록 공공분양주택",
     "region": "경기",
@@ -1073,6 +1031,22 @@
     }
    },
    {
+    "no": "2026000646",
+    "name": "힐스테이트 고덕엘리스트 A35BL",
+    "region": "경기",
+    "households": 753,
+    "pyeong_avg": 1738,
+    "price_84_min": 57261,
+    "special_kinds": {
+     "신혼부부": 76,
+     "생애최초": 112,
+     "신생아": 152,
+     "다자녀": 76,
+     "노부모 부양": 22,
+     "기관추천": 111
+    }
+   },
+   {
     "no": "2026000595",
     "name": "용인반도체클러스터 라온프라이빗 파크원",
     "region": "경기",
@@ -1086,6 +1060,22 @@
      "다자녀": 57,
      "노부모 부양": 19,
      "기관추천": 57
+    }
+   },
+   {
+    "no": "2026000640",
+    "name": "힐스테이트 고덕엘리스트 A31BL",
+    "region": "경기",
+    "households": 690,
+    "pyeong_avg": 1699,
+    "price_84_min": 56578,
+    "special_kinds": {
+     "신혼부부": 68,
+     "생애최초": 103,
+     "신생아": 136,
+     "다자녀": 68,
+     "노부모 부양": 21,
+     "기관추천": 102
     }
    },
    {
@@ -1115,14 +1105,14 @@
    }
   ],
   "special_totals": {
-   "신혼부부": 461,
-   "생애최초": 375,
-   "신생아": 443,
-   "다자녀": 351,
-   "노부모 부양": 101,
-   "기관추천": 383
+   "신혼부부": 708,
+   "생애최초": 709,
+   "신생아": 889,
+   "다자녀": 585,
+   "노부모 부양": 172,
+   "기관추천": 723
   },
-  "households_total": 3662
+  "households_total": 6048
  },
  "last_month": {
   "month": "2026-11",
@@ -1795,6 +1785,20 @@
    }
   },
   {
+   "no": "2026000573",
+   "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L11블록, 꽃나루마을 28단지)",
+   "region": "세종",
+   "min": {
+    "score": 34,
+    "ty": "84B",
+    "reside": "기타지역"
+   },
+   "max": {
+    "score": 60,
+    "ty": "84.9652C"
+   }
+  },
+  {
    "no": "2026000386",
    "name": "용인 양지 서희스타힐스 하이뷰 (조합원 취소분)",
    "region": "경기",
@@ -1806,76 +1810,6 @@
    "max": {
     "score": 58,
     "ty": "84.9989B"
-   }
-  },
-  {
-   "no": "2026000436",
-   "name": "더샵 시에르네(조합원취소분)(2회차)",
-   "region": "울산",
-   "min": {
-    "score": 0,
-    "ty": "74.9469",
-    "reside": "기타지역"
-   },
-   "max": {
-    "score": 61,
-    "ty": "84.963A"
-   }
-  },
-  {
-   "no": "2026000445",
-   "name": "삼천 하늘채 라비엘",
-   "region": "전북",
-   "min": {
-    "score": 0,
-    "ty": "59.9831",
-    "reside": "기타지역"
-   },
-   "max": {
-    "score": 71,
-    "ty": "74.9225A"
-   }
-  },
-  {
-   "no": "2026000446",
-   "name": "진주 판문지구 레이크써밋 웰가",
-   "region": "경남",
-   "min": {
-    "score": 0,
-    "ty": "78.8382",
-    "reside": "기타지역"
-   },
-   "max": {
-    "score": 80,
-    "ty": "84.9115A"
-   }
-  },
-  {
-   "no": "2026000448",
-   "name": "숭의역 노르웨이숲 더 스카이",
-   "region": "인천",
-   "min": {
-    "score": 0,
-    "ty": "69.7032",
-    "reside": "기타지역"
-   },
-   "max": {
-    "score": 64,
-    "ty": "69.7032"
-   }
-  },
-  {
-   "no": "2026000453",
-   "name": "광명 시티프라디움 에듀하임",
-   "region": "경기",
-   "min": {
-    "score": 0,
-    "ty": "59.7421B",
-    "reside": "해당지역"
-   },
-   "max": {
-    "score": 65,
-    "ty": "59.9742A"
    }
   },
   {
