@@ -302,3 +302,10 @@
 - 색인 생성 요청됨 11건: 공모주 interx-ipo-2026-12(리디렉션 오류, 최근 크롤링 11/27), dongwonparts-ipo-2026-11 / 드론 drone-tethered-drone-law-2026, drone-developer-salary-2026, p/drone-rules-guide(총정리 페이지) / 청약 namhansanseong-hanshin-thehue-arcel, seocho-lotte-castle-art-palace / 관리비 dongducheon-apartment-management-fee, geumcheon-gu-apartment-management-fee(2026/10) / 전세 busan-dongnae-gu-jeonse-oncheon-complex, busan-haeundae-gu-jeonse-udong-jaesong
 - 12번째 드론 p/drone-license-guide에서 할당량 초과 → 다음 날 우선
 - Bing: 웹마스터 도구가 로그아웃 상태(about 페이지로 이동)라 제출 0건. 사용자 로그인 필요. 대기: 드론 tethered·developer-salary·총정리 3페이지, 청약 namhansanseong, 관리비 oryu-shindonga·dongducheon, 전세 busan-haeundae·busan-dongnae
+
+## 2026-12-18 밤
+- 추적(검사만): 공모주 interx-ipo-2026-12 12/17 22:38 '가져오기 성공'(크롤링됨-미색인) → 재요청한 리디렉션 오류 글 9건 모두 재크롤링 성공
+- 색인 보고서는 여전히 12/14 기준(드론 색인 4, 크롤링됨-미색인 72 유효성 검사 '실패함', 리디렉션 33 시작됨)
+- 색인 생성 요청됨 12건: 드론 p/drone-license-guide, p/drone-jobs-guide, drone-thermal-drone-night-2026, drone-us-bvlos-part108-2026, drone-delivery-business-steps-2026(12/2 발행인데 'Google에 아직 알려지지 않은 URL') / 청약 hillstate-godeok-elist-a31-a34-a35, yongin-raon-private-parkone-competition / 관리비 long-term-repair-reserve-item-wonmi-gu, yeongtong-gu-apartment-management-fee / 공모주 ykmc-ipo-2026-11 / 전세 seoul-seodaemun-gu-jeonse-hongeun-dong, sudogwon-jeonse-3month-change-2026-12
+- 13번째 드론 drone-underwater-drone-law-2026에서 할당량 초과
+- Bing: 여전히 로그아웃(about 페이지) → 제출 0건, 사용자 로그인 필요
