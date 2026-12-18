@@ -1,67 +1,5 @@
 [
  {
-  "name": "dr-drone-hobby-flight-approval-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "취미용 드론도 비행승인을 받아야 하나요?",
-   "answer": "25kg 이하는 원칙적으로 면제, 아래 4가지 상황에선 무게와 관계없이 받아요",
-   "points": [
-    {
-     "label": "공항 주변 관제권",
-     "value": "반경 9.3km 안"
-    },
-    {
-     "label": "비행금지구역",
-     "value": "P73 등 12개 이름"
-    },
-    {
-     "label": "고도",
-     "value": "150m 이상"
-    },
-    {
-     "label": "야간(일몰~일출)",
-     "value": "특별비행승인, 30일 이내 처리"
-    }
-   ],
-   "source": "생활법령정보 드론 비행승인",
-   "date": "2026-12-10"
-  },
-  "size": [
-   760,
-   516
-  ],
-  "bytes": 33540,
-  "at": "2026-12-10 14:26"
- },
- {
-  "name": "dr-drone-hobby-flight-approval-2026-calc-1",
-  "ok": true,
-  "status": null,
-  "title": "blogs/drone/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 14694,
-  "url": "blogs/drone/pages/calculator.md",
-  "at": "2026-12-10 14:26"
- },
- {
-  "name": "dr-drone-hobby-flight-approval-2026-calc-2",
-  "ok": true,
-  "status": null,
-  "title": "blogs/drone/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 14430,
-  "url": "blogs/drone/pages/calculator.md",
-  "at": "2026-12-10 14:26"
- },
- {
   "name": "cy-remainder-cheongyak-2026-12-14-card",
   "ok": true,
   "card": {
@@ -4872,5 +4810,55 @@
   ],
   "bytes": 34340,
   "at": "2026-12-17 21:19"
+ },
+ {
+  "name": "dr-drone-thermal-drone-night-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "열화상드론, 밤에 띄우려면 무엇을 확인하나요?",
+   "answer": "카메라 종류보다 무게·용도·시간·장소가 기준이에요",
+   "steps": [
+    "2kg 초과이거나 영리면 30일 안에 기체신고",
+    "관제권·비행금지구역·150m 이상이면 비행승인",
+    "일몰 후~일출 전은 특별비행승인(처리 30일)",
+    "공공기관 긴급비행 11개 목적은 승인 예외"
+   ],
+   "source": "찾기쉬운 생활법령정보 드론 장치신고·특별비행승인",
+   "date": "2026년 12월 18일 확인"
+  },
+  "size": [
+   760,
+   500
+  ],
+  "bytes": 34804,
+  "at": "2026-12-18 09:34"
+ },
+ {
+  "name": "dr-drone-thermal-drone-night-2026-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "blogs/drone/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14682,
+  "url": "blogs/drone/pages/calculator.md",
+  "at": "2026-12-18 09:34"
+ },
+ {
+  "name": "dr-drone-thermal-drone-night-2026-calc-2",
+  "ok": true,
+  "status": null,
+  "title": "blogs/drone/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 13800,
+  "url": "blogs/drone/pages/calculator.md",
+  "at": "2026-12-18 09:34"
  }
 ]
