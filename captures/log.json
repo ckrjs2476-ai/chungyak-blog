@@ -1,31 +1,5 @@
 [
  {
-  "name": "js-41113-gwonseon-calc-1210",
-  "ok": true,
-  "status": null,
-  "title": "blogs/jeonse/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 14996,
-  "url": "blogs/jeonse/pages/calculator.md",
-  "at": "2026-12-10 19:49"
- },
- {
-  "name": "js-41113-rt-1210",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7380,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-12-10 19:50"
- },
- {
   "name": "gw-long-term-repair-reserve-status-yeonsu-gu-2026-09-card",
   "ok": true,
   "card": {
@@ -4844,5 +4818,65 @@
   ],
   "bytes": 32106,
   "at": "2026-12-18 11:28"
+ },
+ {
+  "name": "dr-drone-us-bvlos-part108-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "미국 Part 108과 한국 특별비행승인, 무엇이 다른가요?",
+   "answer": "미국은 아직 제안 규칙, 한국은 비행마다 30일 심사예요",
+   "compare": {
+    "head": [
+     "구분",
+     "미국 Part 108 제안",
+     "한국 특별비행승인"
+    ],
+    "rows": [
+     [
+      "상태",
+      "제안 규칙(최종 미확인)",
+      "2017년 신설, 시행 중"
+     ],
+     [
+      "승인 방식",
+      "운영자 허가·인증",
+      "비행 건별 승인"
+     ],
+     [
+      "사람 기준",
+      "자격증 대신 운항 책임자",
+      "조종 능력·경력 증명"
+     ],
+     [
+      "기간",
+      "의견 60일, 재개 14일",
+      "처리 30일(특별 사유 90일)"
+     ]
+    ]
+   },
+   "source": "미국 연방관보, 항공안전법 시행규칙 제312조의2",
+   "date": "2026년 12월 18일 확인"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 39132,
+  "at": "2026-12-18 14:27"
+ },
+ {
+  "name": "dr-law-312-2-special-flight-1218",
+  "ok": true,
+  "status": 200,
+  "title": "조문정보 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 44660,
+  "url": "http://www.law.go.kr/lsLinkProc.do?lsNm=%ED%95%AD%EA%B3%B5%EC%95%88%EC%A0%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99&lsId=60816&chrClsCd=010202&joNo=031202001&mode=10&gubun=admRul&datClsCd=010102",
+  "at": "2026-12-18 14:27"
  }
 ]
