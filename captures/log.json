@@ -1,54 +1,5 @@
 [
  {
-  "name": "cy-remainder-cheongyak-2026-12-14-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "12월 14일 무순위 청약, 어디서 몇 세대인가요?",
-   "answer": "청라 아크원 324세대·구성 플랫폼시티 21세대·고덕 우미 린 5세대, 발표는 12월 17일",
-   "points": [
-    {
-     "label": "청라 84A 무순위",
-     "value": "102세대 (1순위 공급 91세대)"
-    },
-    {
-     "label": "청라 84A 최고가",
-     "value": "9억 2,070만 원"
-    },
-    {
-     "label": "서해구 신축 84㎡ 중앙값 대비",
-     "value": "47% 높음"
-    },
-    {
-     "label": "고덕 111A",
-     "value": "1순위 6세대 중 5세대 다시"
-    }
-   ],
-   "source": "청약홈 무순위 공고·경쟁률, 국토교통부 실거래가",
-   "date": "2026-12-10"
-  },
-  "size": [
-   760,
-   552
-  ],
-  "bytes": 35594,
-  "at": "2026-12-10 18:41"
- },
- {
-  "name": "cy-2026910321-remndr",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   900
-  ],
-  "bytes": 28896,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
-  "at": "2026-12-10 18:41"
- },
- {
   "name": "js-gwonseon-dong-jeonse-1210-card",
   "ok": true,
   "card": {
@@ -4860,5 +4811,42 @@
   "bytes": 13800,
   "url": "blogs/drone/pages/calculator.md",
   "at": "2026-12-18 09:34"
+ },
+ {
+  "name": "cy-yongin-raon-private-parkone-competition-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "steps",
+   "title": "용인반도체클러스터 라온프라이빗 파크원 경쟁률은?",
+   "answer": "1순위 평균 0.14대 1, 2순위까지 받고도 350세대가 남았어요",
+   "steps": [
+    "공고 때 일반공급 20세대",
+    "특공 잔여분이 넘어와 1순위 공급 456세대",
+    "1순위 신청 62건, 평균 0.14대 1",
+    "2순위까지 신청 106건, 350세대 남음"
+   ],
+   "source": "청약홈 모집공고·경쟁률",
+   "date": "2026년 12월 18일 수집"
+  },
+  "size": [
+   760,
+   500
+  ],
+  "bytes": 31008,
+  "at": "2026-12-18 09:52"
+ },
+ {
+  "name": "cy-2026000595-supply-1218",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   488
+  ],
+  "bytes": 19252,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+  "at": "2026-12-18 09:52"
  }
 ]
