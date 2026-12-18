@@ -1,0 +1,158 @@
+{
+ "no": "2026000641",
+ "name": "엘리프 진주",
+ "kind": "apt",
+ "region": "경남",
+ "notice_date": "2026-12-18",
+ "rank1_date": "2026-12-29",
+ "city": "진주시",
+ "supply_kind": "민영",
+ "winner_date": "2027-01-06",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
+ "households": 588,
+ "types": [
+  {
+   "ty": "84.9773A",
+   "size": 84,
+   "price": 55200,
+   "area_m2": 109.9872,
+   "general": 91,
+   "special": 105,
+   "pyeong_price": 1659,
+   "special_share_pct": 54
+  },
+  {
+   "ty": "84.9077B",
+   "size": 84,
+   "price": 53600,
+   "area_m2": 109.6606,
+   "general": 118,
+   "special": 139,
+   "pyeong_price": 1616,
+   "special_share_pct": 54
+  },
+  {
+   "ty": "84.9584C",
+   "size": 84,
+   "price": 55800,
+   "area_m2": 110.0149,
+   "general": 59,
+   "special": 71,
+   "pyeong_price": 1677,
+   "special_share_pct": 55
+  },
+  {
+   "ty": "93.6377T",
+   "size": 93,
+   "price": 53200,
+   "area_m2": 120.2592,
+   "general": 2,
+   "special": 0,
+   "pyeong_price": 1462,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "98.0993T",
+   "size": 98,
+   "price": 55700,
+   "area_m2": 125.9178,
+   "general": 2,
+   "special": 0,
+   "pyeong_price": 1462,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "98.0804T",
+   "size": 98,
+   "price": 56300,
+   "area_m2": 125.9454,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 1478,
+   "special_share_pct": 0
+  }
+ ],
+ "general_total": 273,
+ "special_total": 315,
+ "special_share_pct": 54,
+ "pyeong_min": 1462,
+ "pyeong_max": 1677,
+ "pyeong_avg": 1643,
+ "price_84_min": 53600,
+ "price_84_max": 55800,
+ "special_kinds": {
+  "신혼부부": 86,
+  "생애최초": 40,
+  "신생아": 57,
+  "다자녀": 57,
+  "노부모 부양": 18,
+  "기관추천": 57
+ },
+ "region_price": {
+  "scope": "진주시",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 2,
+  "peers": [
+   "포레나힐스테이트 진주",
+   "진주 판문지구 레이크써밋 웰가"
+  ],
+  "peer_avg_pyeong": 1623,
+  "diff": 20,
+  "diff_pct": 1,
+  "rank": 1,
+  "of": 3
+ },
+ "region_price_wide": {
+  "scope": "경남",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 9,
+  "peers": [
+   "거제 푸르지오 마린피스",
+   "트리븐 김해",
+   "함안가야 휴니온아르떼",
+   "창원 한신더휴 메가센텀",
+   "센트레빌 아스테리움 거제",
+   "포레나힐스테이트 진주",
+   "진주 판문지구 레이크써밋 웰가",
+   "힐스테이트 거제시그니처(1회차)"
+  ],
+  "peer_avg_pyeong": 1591,
+  "diff": 52,
+  "diff_pct": 3,
+  "rank": 3,
+  "of": 10
+ },
+ "area_competition": {
+  "scope": "진주시",
+  "peer_count": 2,
+  "peer_avg_rate": 28.05,
+  "peer_max_rate": 34.95
+ },
+ "market": {
+  "region": "경상남도 진주시",
+  "lawd": "48170",
+  "months": 12,
+  "updated": "2026-12-19",
+  "n84": 1584,
+  "median84": 38000,
+  "p25_84": 25300,
+  "p75_84": 53800,
+  "new_n84": 64,
+  "new_median84": 67250,
+  "new_build_years": 5,
+  "umd": "판문동",
+  "umd_n84": 5,
+  "umd_median84": 18400,
+  "diff_vs_median84": 17800,
+  "diff_pct_vs_median84": 47,
+  "diff_vs_new_median84": -11450,
+  "diff_pct_vs_new_median84": -17,
+  "diff_vs_umd_median84": 37400,
+  "diff_pct_vs_umd_median84": 203
+ }
+}

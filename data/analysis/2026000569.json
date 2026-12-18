@@ -1,0 +1,122 @@
+{
+ "no": "2026000569",
+ "name": "에르노 클래식 청주",
+ "kind": "apt",
+ "region": "충북",
+ "notice_date": "2026-12-18",
+ "rank1_date": "2026-12-30",
+ "city": "청주시",
+ "supply_kind": "민영",
+ "winner_date": "2027-01-08",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+ "households": 612,
+ "types": [
+  {
+   "ty": "84.98A",
+   "size": 84,
+   "price": 56079,
+   "area_m2": 120.8436,
+   "general": 94,
+   "special": 263,
+   "pyeong_price": 1534,
+   "special_share_pct": 74
+  },
+  {
+   "ty": "84.81B",
+   "size": 84,
+   "price": 54835,
+   "area_m2": 119.9278,
+   "general": 14,
+   "special": 31,
+   "pyeong_price": 1512,
+   "special_share_pct": 69
+  },
+  {
+   "ty": "84.97C",
+   "size": 84,
+   "price": 55571,
+   "area_m2": 120.3403,
+   "general": 13,
+   "special": 29,
+   "pyeong_price": 1527,
+   "special_share_pct": 69
+  },
+  {
+   "ty": "96.9A",
+   "size": 96,
+   "price": 66267,
+   "area_m2": 137.409,
+   "general": 58,
+   "special": 26,
+   "pyeong_price": 1594,
+   "special_share_pct": 31
+  },
+  {
+   "ty": "96.87B",
+   "size": 96,
+   "price": 65992,
+   "area_m2": 136.8392,
+   "general": 58,
+   "special": 26,
+   "pyeong_price": 1594,
+   "special_share_pct": 31
+  }
+ ],
+ "general_total": 237,
+ "special_total": 375,
+ "special_share_pct": 61,
+ "pyeong_min": 1512,
+ "pyeong_max": 1594,
+ "pyeong_avg": 1548,
+ "price_84_min": 54835,
+ "price_84_max": 56079,
+ "special_kinds": {
+  "신혼부부": 65,
+  "생애최초": 29,
+  "신생아": 43,
+  "다자녀": 59,
+  "노부모 부양": 16,
+  "기관추천": 43
+ },
+ "region_price": {
+  "scope": "청주시",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 3,
+  "peers": [
+   "신분평 에피트 더웨이시티",
+   "청주 가경 아이파크 7단지",
+   "청주 가경 아이파크 8단지"
+  ],
+  "peer_avg_pyeong": 1570,
+  "diff": -22,
+  "diff_pct": -1,
+  "rank": 3,
+  "of": 4
+ },
+ "region_price_wide": {
+  "scope": "충북",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 3,
+  "peers": [
+   "신분평 에피트 더웨이시티",
+   "청주 가경 아이파크 7단지",
+   "청주 가경 아이파크 8단지"
+  ],
+  "peer_avg_pyeong": 1570,
+  "diff": -22,
+  "diff_pct": -1,
+  "rank": 3,
+  "of": 4
+ },
+ "area_competition": {
+  "scope": "청주시",
+  "peer_count": 3,
+  "peer_avg_rate": 95.08,
+  "peer_max_rate": 194.59
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "no": "2026000620",
+ "name": "괴정역 푸르지오 더 센트럴",
+ "kind": "apt",
+ "region": "부산",
+ "notice_date": "2026-12-18",
+ "rank1_date": "2026-12-29",
+ "city": "사하구",
+ "supply_kind": "민영",
+ "winner_date": "2027-01-07",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+ "households": 228,
+ "types": [
+  {
+   "ty": "59.8566A",
+   "size": 59,
+   "price": 56300,
+   "area_m2": 81.4651,
+   "general": 31,
+   "special": 37,
+   "pyeong_price": 2285,
+   "special_share_pct": 54
+  },
+  {
+   "ty": "59.9787B",
+   "size": 59,
+   "price": 55300,
+   "area_m2": 81.6891,
+   "general": 72,
+   "special": 88,
+   "pyeong_price": 2238,
+   "special_share_pct": 55
+  }
+ ],
+ "general_total": 103,
+ "special_total": 125,
+ "special_share_pct": 55,
+ "pyeong_min": 2238,
+ "pyeong_max": 2285,
+ "pyeong_avg": 2252,
+ "special_kinds": {
+  "신혼부부": 34,
+  "생애최초": 16,
+  "신생아": 23,
+  "다자녀": 23,
+  "노부모 부양": 7,
+  "기관추천": 22
+ },
+ "region_price": {
+  "scope": "부산",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 16,
+  "peers": [
+   "부산 장안지구 B-2블록 중흥S-클래스(본청약)",
+   "더샵 트리센트",
+   "두산위브더제니스 대연",
+   "쌍용 더 플래티넘 센텀",
+   "에코델타시티 금강펜테리움 에코리버",
+   "연제갤러리자이",
+   "연산 센텀 월드메르디앙",
+   "연산역 수자인 센트리오"
+  ],
+  "peer_avg_pyeong": 2447,
+  "diff": -195,
+  "diff_pct": -8,
+  "rank": 12,
+  "of": 17
+ },
+ "area_competition": {
+  "scope": "부산",
+  "peer_count": 13,
+  "peer_avg_rate": 4.0,
+  "peer_max_rate": 27.07
+ }
+}

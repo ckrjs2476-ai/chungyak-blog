@@ -1,0 +1,111 @@
+{
+ "no": "2026000628",
+ "name": "영종에테르자이르네",
+ "kind": "apt",
+ "region": "인천",
+ "notice_date": "2026-12-18",
+ "rank1_date": "2026-12-29",
+ "city": "영종구",
+ "supply_kind": "민영",
+ "winner_date": "2027-01-07",
+ "price_cap": true,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+ "households": 438,
+ "types": [
+  {
+   "ty": "84.7256A",
+   "size": 84,
+   "price": 59370,
+   "area_m2": 109.1755,
+   "general": 42,
+   "special": 119,
+   "pyeong_price": 1798,
+   "special_share_pct": 74
+  },
+  {
+   "ty": "84.9468B",
+   "size": 84,
+   "price": 59090,
+   "area_m2": 109.1732,
+   "general": 34,
+   "special": 84,
+   "pyeong_price": 1789,
+   "special_share_pct": 71
+  },
+  {
+   "ty": "84.7448C",
+   "size": 84,
+   "price": 58960,
+   "area_m2": 110.1907,
+   "general": 15,
+   "special": 45,
+   "pyeong_price": 1769,
+   "special_share_pct": 75
+  },
+  {
+   "ty": "84.8561D",
+   "size": 84,
+   "price": 58670,
+   "area_m2": 110.678,
+   "general": 5,
+   "special": 14,
+   "pyeong_price": 1752,
+   "special_share_pct": 74
+  },
+  {
+   "ty": "107.9914A",
+   "size": 107,
+   "price": 78078,
+   "area_m2": 138.5104,
+   "general": 62,
+   "special": 18,
+   "pyeong_price": 1863,
+   "special_share_pct": 22
+  }
+ ],
+ "general_total": 158,
+ "special_total": 280,
+ "special_share_pct": 64,
+ "pyeong_min": 1752,
+ "pyeong_max": 1863,
+ "pyeong_avg": 1801,
+ "price_84_min": 58670,
+ "price_84_max": 59370,
+ "special_kinds": {
+  "신혼부부": 53,
+  "생애최초": 60,
+  "신생아": 35,
+  "다자녀": 42,
+  "노부모 부양": 13,
+  "기관추천": 35
+ },
+ "region_price": {
+  "scope": "인천",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 8,
+  "peers": [
+   "시티오씨엘 9단지 오션파크뷰",
+   "숭의역 노르웨이숲 더 스카이",
+   "산곡역자이힐스테이트앤하늘채",
+   "청라 아크원 푸르지오",
+   "계양신도시 카이브 유보라(AC3BL)",
+   "계양신도시 카이브 유보라(AC4BL)",
+   "송도 대광로제비앙 모아엘가",
+   "검단 서해그랑블 라비에"
+  ],
+  "peer_avg_pyeong": 2337,
+  "diff": -536,
+  "diff_pct": -23,
+  "rank": 8,
+  "of": 9
+ },
+ "area_competition": {
+  "scope": "인천",
+  "peer_count": 7,
+  "peer_avg_rate": 0.84,
+  "peer_max_rate": 2.23
+ }
+}

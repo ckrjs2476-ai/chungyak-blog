@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "weekly_competition": [
   {
    "no": "2026000547",
@@ -56,41 +56,6 @@
  ],
  "weekly_remainder": [
   {
-   "no": "2026910314",
-   "name": "천왕역 모아엘가 트레뷰(12차)",
-   "region": "서울",
-   "households": 18,
-   "rcept_date": "2026-12-15",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
-   "types": [
-    {
-     "ty": "84.5396A",
-     "price": 107600,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.8949B",
-     "price": 108600,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910316",
-   "name": "연산 센텀 월드메르디앙",
-   "region": "부산",
-   "households": 10,
-   "rcept_date": "2026-12-15",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
-   "types": [
-    {
-     "ty": "59.6263",
-     "price": 42316,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
    "no": "2026910317",
    "name": "형곡 센트럴 아테라",
    "region": "경북",
@@ -101,31 +66,6 @@
     {
      "ty": "59.9883A",
      "price": 38200,
-     "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026910319",
-   "name": "남춘천 센트레빌",
-   "region": "강원",
-   "households": 119,
-   "rcept_date": "2026-12-15",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
-   "types": [
-    {
-     "ty": "59.996A",
-     "price": 46513,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.9888A",
-     "price": 62486,
-     "pyeong_price": null
-    },
-    {
-     "ty": "84.9928E",
-     "price": 63043,
      "pyeong_price": null
     }
    ]
@@ -794,17 +734,29 @@
     "max_pyeong": 5063,
     "min_pyeong": 5063
    },
+   "충북": {
+    "count": 1,
+    "avg_pyeong": 1548,
+    "max_pyeong": 1548,
+    "min_pyeong": 1548
+   },
    "경기": {
-    "count": 8,
-    "avg_pyeong": 2066,
+    "count": 10,
+    "avg_pyeong": 2025,
     "max_pyeong": 4105,
     "min_pyeong": 1699
    },
    "부산": {
-    "count": 3,
-    "avg_pyeong": 2290,
+    "count": 4,
+    "avg_pyeong": 2280,
     "max_pyeong": 2506,
     "min_pyeong": 2093
+   },
+   "인천": {
+    "count": 2,
+    "avg_pyeong": 1778,
+    "max_pyeong": 1801,
+    "min_pyeong": 1756
    },
    "대전": {
     "count": 1,
@@ -823,6 +775,12 @@
     "avg_pyeong": 1443,
     "max_pyeong": 1443,
     "min_pyeong": 1443
+   },
+   "경남": {
+    "count": 1,
+    "avg_pyeong": 1643,
+    "max_pyeong": 1643,
+    "min_pyeong": 1643
    }
   }
  },
@@ -910,6 +868,22 @@
     }
    },
    {
+    "no": "2026000620",
+    "name": "괴정역 푸르지오 더 센트럴",
+    "region": "부산",
+    "households": 228,
+    "pyeong_avg": 2252,
+    "price_84_min": null,
+    "special_kinds": {
+     "신혼부부": 34,
+     "생애최초": 16,
+     "신생아": 23,
+     "다자녀": 23,
+     "노부모 부양": 7,
+     "기관추천": 22
+    }
+   },
+   {
     "no": "2026000623",
     "name": "대전도안 라온프라이빗",
     "region": "대전",
@@ -973,6 +947,22 @@
     }
    },
    {
+    "no": "2026000648",
+    "name": "수원당수지구 B-3블록 공공분양주택",
+    "region": "경기",
+    "households": 394,
+    "pyeong_avg": 2018,
+    "price_84_min": 72515,
+    "special_kinds": {
+     "신혼부부": 41,
+     "생애최초": 59,
+     "신생아": 80,
+     "다자녀": 41,
+     "노부모 부양": 11,
+     "기관추천": 58
+    }
+   },
+   {
     "no": "2026000644",
     "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
     "region": "경기",
@@ -1021,6 +1011,22 @@
     }
    },
    {
+    "no": "2026000628",
+    "name": "영종에테르자이르네",
+    "region": "인천",
+    "households": 438,
+    "pyeong_avg": 1801,
+    "price_84_min": 58670,
+    "special_kinds": {
+     "신혼부부": 53,
+     "생애최초": 60,
+     "신생아": 35,
+     "다자녀": 42,
+     "노부모 부양": 13,
+     "기관추천": 35
+    }
+   },
+   {
     "no": "2026000635",
     "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
     "region": "경기",
@@ -1043,6 +1049,22 @@
      "다자녀": 35,
      "노부모 부양": 11,
      "기관추천": 54
+    }
+   },
+   {
+    "no": "2026000616",
+    "name": "검단 서해그랑블 라비에",
+    "region": "인천",
+    "households": 620,
+    "pyeong_avg": 1756,
+    "price_84_min": 59180,
+    "special_kinds": {
+     "신혼부부": 92,
+     "생애최초": 42,
+     "신생아": 60,
+     "다자녀": 60,
+     "노부모 부양": 17,
+     "기관추천": 60
     }
    },
    {
@@ -1078,6 +1100,22 @@
     }
    },
    {
+    "no": "2026000642",
+    "name": "지웰 엘리움 양주 덕계역(2회차)",
+    "region": "경기",
+    "households": 240,
+    "pyeong_avg": 1708,
+    "price_84_min": null,
+    "special_kinds": {
+     "신혼부부": 36,
+     "생애최초": 17,
+     "신생아": 24,
+     "다자녀": 24,
+     "노부모 부양": 7,
+     "기관추천": 24
+    }
+   },
+   {
     "no": "2026000640",
     "name": "힐스테이트 고덕엘리스트 A31BL",
     "region": "경기",
@@ -1103,6 +1141,38 @@
     "special_kinds": {}
    },
    {
+    "no": "2026000641",
+    "name": "엘리프 진주",
+    "region": "경남",
+    "households": 588,
+    "pyeong_avg": 1643,
+    "price_84_min": 53600,
+    "special_kinds": {
+     "신혼부부": 86,
+     "생애최초": 40,
+     "신생아": 57,
+     "다자녀": 57,
+     "노부모 부양": 18,
+     "기관추천": 57
+    }
+   },
+   {
+    "no": "2026000569",
+    "name": "에르노 클래식 청주",
+    "region": "충북",
+    "households": 612,
+    "pyeong_avg": 1548,
+    "price_84_min": 54835,
+    "special_kinds": {
+     "신혼부부": 65,
+     "생애최초": 29,
+     "신생아": 43,
+     "다자녀": 59,
+     "노부모 부양": 16,
+     "기관추천": 43
+    }
+   },
+   {
     "no": "2026000634",
     "name": "영등 해모로 에클라임",
     "region": "전북",
@@ -1120,14 +1190,14 @@
    }
   ],
   "special_totals": {
-   "신혼부부": 708,
-   "생애최초": 709,
-   "신생아": 889,
-   "다자녀": 585,
-   "노부모 부양": 172,
-   "기관추천": 723
+   "신혼부부": 1115,
+   "생애최초": 972,
+   "신생아": 1211,
+   "다자녀": 891,
+   "노부모 부양": 261,
+   "기관추천": 1022
   },
-  "households_total": 6048
+  "households_total": 9168
  },
  "last_month": {
   "month": "2026-11",
@@ -1811,6 +1881,20 @@
    "max": {
     "score": 60,
     "ty": "84.9652C"
+   }
+  },
+  {
+   "no": "2026000572",
+   "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지)",
+   "region": "세종",
+   "min": {
+    "score": 32,
+    "ty": "84.9652C",
+    "reside": "기타지역"
+   },
+   "max": {
+    "score": 55,
+    "ty": "84.9582B"
    }
   },
   {

@@ -1,0 +1,85 @@
+{
+ "no": "2026000642",
+ "name": "지웰 엘리움 양주 덕계역(2회차)",
+ "kind": "apt",
+ "region": "경기",
+ "notice_date": "2026-12-18",
+ "rank1_date": "2026-12-29",
+ "city": "양주시",
+ "supply_kind": "민영",
+ "winner_date": "2027-01-06",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+ "households": 240,
+ "types": [
+  {
+   "ty": "49.9922",
+   "size": 49,
+   "price": 35100,
+   "area_m2": 67.951,
+   "general": 108,
+   "special": 132,
+   "pyeong_price": 1708,
+   "special_share_pct": 55
+  }
+ ],
+ "general_total": 108,
+ "special_total": 132,
+ "special_share_pct": 55,
+ "pyeong_min": 1708,
+ "pyeong_max": 1708,
+ "pyeong_avg": 1708,
+ "special_kinds": {
+  "신혼부부": 36,
+  "생애최초": 17,
+  "신생아": 24,
+  "다자녀": 24,
+  "노부모 부양": 7,
+  "기관추천": 24
+ },
+ "region_price": {
+  "scope": "경기",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 39,
+  "peers": [
+   "더샵 분당하이스트",
+   "양주 회천지구 A-8BL 로제비앙 엘가",
+   "이천 휴먼빌 클래스원",
+   "의왕역 SK VIEW",
+   "남양주 진접 서한이다음(S1BL)",
+   "중동역 다채로움 더원",
+   "오산헤리티지자이 1단지",
+   "오산헤리티지자이 2단지"
+  ],
+  "peer_avg_pyeong": 2600,
+  "diff": -892,
+  "diff_pct": -34,
+  "rank": 33,
+  "of": 40
+ },
+ "area_competition": {
+  "scope": "경기",
+  "peer_count": 38,
+  "peer_avg_rate": 4.82,
+  "peer_max_rate": 51.75
+ },
+ "market": {
+  "region": "경기도 양주시",
+  "lawd": "41630",
+  "months": 12,
+  "updated": "2026-12-18",
+  "n84": 1348,
+  "median84": 33000,
+  "p25_84": 23000,
+  "p75_84": 43800,
+  "new_n84": 518,
+  "new_median84": 44925,
+  "new_build_years": 5,
+  "umd": "덕계동",
+  "umd_n84": 209,
+  "umd_median84": 26500
+ }
+}
