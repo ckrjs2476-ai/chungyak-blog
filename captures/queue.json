@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "name": "dr-work24-drone-title-search-1220",
+  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0",
+  "dump": true,
+  "sleep": 3,
+  "steps": [
+   {
+    "click_css": "label[for=srckeywordWantedTitle]",
+    "wait": 1.5
+   },
+   {
+    "js": "fn_Search(1)",
+    "wait": 6
+   }
+  ]
+ }
+]
