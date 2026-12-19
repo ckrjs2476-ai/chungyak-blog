@@ -309,3 +309,10 @@
 - 색인 생성 요청됨 12건: 드론 p/drone-license-guide, p/drone-jobs-guide, drone-thermal-drone-night-2026, drone-us-bvlos-part108-2026, drone-delivery-business-steps-2026(12/2 발행인데 'Google에 아직 알려지지 않은 URL') / 청약 hillstate-godeok-elist-a31-a34-a35, yongin-raon-private-parkone-competition / 관리비 long-term-repair-reserve-item-wonmi-gu, yeongtong-gu-apartment-management-fee / 공모주 ykmc-ipo-2026-11 / 전세 seoul-seodaemun-gu-jeonse-hongeun-dong, sudogwon-jeonse-3month-change-2026-12
 - 13번째 드론 drone-underwater-drone-law-2026에서 할당량 초과
 - Bing: 여전히 로그아웃(about 페이지) → 제출 0건, 사용자 로그인 필요
+
+## 2026-12-19 밤
+- 색인 보고서 여전히 12/14 기준(5일째 갱신 없음): 드론 색인 4, 크롤링됨-미색인 72 '실패함', 리디렉션 33 시작됨
+- 색인 생성 요청됨 11건: 드론 drone-underwater-drone-law-2026('Google에 아직 알려지지 않은 URL'), drone-night-flight-cost-2026, drone-racing-fpv-goggle-rules-2026, drone-maintenance-repair-law-2026 / 관리비 hanam-apartment-management-fee-2026-08, 2026/11 yeongdeungpo-gu-apartment-management(11/3 발행인데 '알려지지 않은 URL'), management-fee-billing-bupyeong-gu-2026 / 공모주 nexi-ipo-2026-11 / 전세 busan-suyeong-gu-namcheon-dong-jeonse, uijeongbu-si-howon-dong-jeonse-2026-12 / 청약 gyeongnam-bunyang-jinju-panmun, suwon-dangsu-b3-gonggong-bunyangga-2026
+- 12번째 전세 seongdong-gu-jeonse-sise-followup-2026에서 할당량 초과
+- 관찰: 발행 2~6주 지난 글 중 '알려지지 않은 URL'이 계속 나옴(드론 delivery 12/2·underwater 12/1, 관리비 yeongdeungpo 11/3) → 사이트맵·내부 링크로 발견되지 않는 글이 있음
+- Bing: 로그아웃 지속(3일째), 제출 0건
