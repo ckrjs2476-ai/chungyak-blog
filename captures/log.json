@@ -1,18 +1,5 @@
 [
  {
-  "name": "dr-kotsa-written-exempt",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
-  "size": [
-   760,
-   2391
-  ],
-  "bytes": 113212,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
-  "at": "2026-12-11 09:07"
- },
- {
   "name": "dr-kotsa-written-apply",
   "ok": true,
   "status": 200,
@@ -4914,5 +4901,41 @@
   "ok": false,
   "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"특별공급 공급대상\").first\n",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
+ },
+ {
+  "name": "gw-hanam-apartment-management-fee-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "하남 아파트 관리비는 어느 칸이 갈랐나요?",
+   "answer": "세대당 중앙값 28만 5,284원, ㎡당 가장 큰 칸은 전기료 1,056원이에요",
+   "points": [
+    {
+     "label": "㎡당 합계 중앙값",
+     "value": "2,634원"
+    },
+    {
+     "label": "전기료 ㎡당 중앙값",
+     "value": "1,056원"
+    },
+    {
+     "label": "지역난방 66곳 합계",
+     "value": "㎡당 2,836원"
+    },
+    {
+     "label": "개별난방 31곳 합계",
+     "value": "㎡당 2,364원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt), 관리비 돋보기 계산",
+   "date": "2026-08 부과분"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 31286,
+  "at": "2026-12-19 11:26"
  }
 ]
