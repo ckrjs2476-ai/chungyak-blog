@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 08:35",
+ "updated": "2026-12-20 07:57",
  "stage": 2,
  "band": [
   300,
@@ -7,80 +7,8 @@
  ],
  "keywords": [
   {
-   "keyword": "서초롯데캐슬아트팰리스청약",
-   "volume": 3450,
-   "comp": "낮음",
-   "entity": "서초롯데캐슬아트팰리스",
-   "entity_id": "2026000547",
-   "base_score": 100.0,
-   "growth": 1.1,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
-   "score": 100.0,
-   "used": false
-  },
-  {
-   "keyword": "엘리프진주분양가",
-   "volume": 420,
-   "comp": "중간",
-   "entity": "엘리프진주",
-   "entity_id": "2026000641",
-   "base_score": 85.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 85.0,
-   "used": false
-  },
-  {
-   "keyword": "에르노클래식청주분양가",
-   "volume": 230,
-   "comp": "중간",
-   "entity": "에르노클래식청주",
-   "entity_id": "2026000569",
-   "base_score": 51.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 51.0,
-   "used": false
-  },
-  {
-   "keyword": "괴정역푸르지오더센트럴분양가",
-   "volume": 210,
-   "comp": "중간",
-   "entity": "괴정역푸르지오더센트럴",
-   "entity_id": "2026000620",
-   "base_score": 51.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 51.0,
-   "used": false
-  },
-  {
-   "keyword": "세종스마트시티엘수자인경쟁률",
-   "volume": 270,
-   "comp": "낮음",
-   "entity": "세종스마트시티엘수자인",
-   "entity_id": "2026000571",
-   "base_score": 60.0,
-   "growth": 0.55,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 지금 쓸 글(score)이 답하는 질문과 다름",
-   "score": 33.0,
-   "used": false
-  },
-  {
-   "keyword": "트리븐가흥분양가",
-   "volume": 200,
-   "comp": "중간",
-   "entity": "트리븐가흥",
-   "entity_id": "2026000589",
-   "base_score": 51.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(score)이 답하는 질문과 다름",
-   "score": 25.5,
-   "used": false
-  },
-  {
    "keyword": "청약가점계산기",
-   "volume": 1310,
+   "volume": 1290,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -88,42 +16,6 @@
    "growth": 1.0,
    "why": "",
    "score": 25.0,
-   "used": false
-  },
-  {
-   "keyword": "부동산청약홈",
-   "volume": 890,
-   "comp": "낮음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 25.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 25.0,
-   "used": false
-  },
-  {
-   "keyword": "서초롯데캐슬아트팰리스경쟁률",
-   "volume": 80,
-   "comp": "낮음",
-   "entity": "서초롯데캐슬아트팰리스",
-   "entity_id": "2026000547",
-   "base_score": 20.0,
-   "growth": 1.1,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
-   "score": 22.0,
-   "used": false
-  },
-  {
-   "keyword": "세종스마트시티엘수자인당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "세종스마트시티엘수자인",
-   "entity_id": "2026000571",
-   "base_score": 20.0,
-   "growth": 1.1,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
-   "score": 22.0,
    "used": false
   },
   {
@@ -140,7 +32,7 @@
   },
   {
    "keyword": "청약조건",
-   "volume": 3210,
+   "volume": 3220,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -152,7 +44,7 @@
   },
   {
    "keyword": "신혼부부청약",
-   "volume": 1570,
+   "volume": 1740,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -164,7 +56,7 @@
   },
   {
    "keyword": "광명청약",
-   "volume": 490,
+   "volume": 470,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -187,8 +79,20 @@
    "used": false
   },
   {
+   "keyword": "부동산청약홈",
+   "volume": 860,
+   "comp": "중간",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 21.2,
+   "growth": 1.0,
+   "why": "",
+   "score": 21.2,
+   "used": false
+  },
+  {
    "keyword": "무순위",
-   "volume": 1200,
+   "volume": 1170,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -200,7 +104,7 @@
   },
   {
    "keyword": "분양가상한제",
-   "volume": 4110,
+   "volume": 3990,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -211,200 +115,8 @@
    "used": false
   },
   {
-   "keyword": "영종에테르자이르네분양가",
-   "volume": 70,
-   "comp": "낮음",
-   "entity": "영종에테르자이르네",
-   "entity_id": "2026000628",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "영종에테르자이르네청약",
-   "volume": 15,
-   "comp": "낮음",
-   "entity": "영종에테르자이르네",
-   "entity_id": "2026000628",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "에르노클래식청주청약",
-   "volume": 25,
-   "comp": "낮음",
-   "entity": "에르노클래식청주",
-   "entity_id": "2026000569",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "지웰엘리움양주덕계역청약",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "지웰엘리움양주덕계역",
-   "entity_id": "2026000642",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "시흥거모지구A10블록공공분양주택분양가",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "시흥거모지구A10블록공공분양주택",
-   "entity_id": "2026000644",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "시흥거모지구A10블록공공분양주택청약",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "시흥거모지구A10블록공공분양주택",
-   "entity_id": "2026000644",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "양정엘리온분양가",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "양정엘리온",
-   "entity_id": "2026000606",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "양정엘리온청약",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "양정엘리온",
-   "entity_id": "2026000606",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "검단서해그랑블라비에청약",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "검단서해그랑블라비에",
-   "entity_id": "2026000616",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "수원당수지구B3블록공공분양주택분양가",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "수원당수지구B3블록공공분양주택",
-   "entity_id": "2026000648",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "수원당수지구B3블록공공분양주택청약",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "수원당수지구B3블록공공분양주택",
-   "entity_id": "2026000648",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "E편한세상센텀리버루체분양가",
-   "volume": 90,
-   "comp": "낮음",
-   "entity": "e편한세상센텀리버루체",
-   "entity_id": "2026000624",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "더루나스535분양가",
-   "volume": 50,
-   "comp": "낮음",
-   "entity": "더루나스535",
-   "entity_id": "2026000447",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "더루나스535청약",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "더루나스535",
-   "entity_id": "2026000447",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "트리븐가흥당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "트리븐가흥",
-   "entity_id": "2026000589",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
-   "keyword": "힐스테이트고덕엘리스트청약",
-   "volume": 25,
-   "comp": "중간",
-   "entity": "힐스테이트고덕엘리스트",
-   "entity_id": "2026000645",
-   "base_score": 17.0,
-   "growth": 1.1,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
-   "score": 18.7,
-   "used": false
-  },
-  {
    "keyword": "무순위청약",
-   "volume": 2160,
+   "volume": 2100,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -416,7 +128,7 @@
   },
   {
    "keyword": "분양일정",
-   "volume": 340,
+   "volume": 330,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -428,7 +140,7 @@
   },
   {
    "keyword": "서울미분양아파트",
-   "volume": 760,
+   "volume": 770,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -440,7 +152,7 @@
   },
   {
    "keyword": "아파트분양일정",
-   "volume": 3830,
+   "volume": 3810,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -452,7 +164,7 @@
   },
   {
    "keyword": "분양아파트",
-   "volume": 540,
+   "volume": 550,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -476,7 +188,7 @@
   },
   {
    "keyword": "서울아파트분양",
-   "volume": 2860,
+   "volume": 2840,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -488,7 +200,7 @@
   },
   {
    "keyword": "아파트분양정보",
-   "volume": 360,
+   "volume": 350,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -500,7 +212,7 @@
   },
   {
    "keyword": "서울분양아파트",
-   "volume": 590,
+   "volume": 570,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -512,7 +224,7 @@
   },
   {
    "keyword": "서울분양",
-   "volume": 1110,
+   "volume": 1090,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -524,7 +236,7 @@
   },
   {
    "keyword": "서울아파트청약",
-   "volume": 1420,
+   "volume": 1400,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -536,30 +248,6 @@
   },
   {
    "keyword": "분양정보",
-   "volume": 400,
-   "comp": "높음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 17.5,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.5,
-   "used": false
-  },
-  {
-   "keyword": "아파트분양권",
-   "volume": 380,
-   "comp": "높음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 17.5,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.5,
-   "used": false
-  },
-  {
-   "keyword": "사전청약",
    "volume": 390,
    "comp": "높음",
    "entity": "",
@@ -571,8 +259,32 @@
    "used": false
   },
   {
+   "keyword": "아파트분양권",
+   "volume": 370,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 17.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 17.5,
+   "used": false
+  },
+  {
+   "keyword": "사전청약",
+   "volume": 380,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 17.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 17.5,
+   "used": false
+  },
+  {
    "keyword": "분양권",
-   "volume": 1060,
+   "volume": 1040,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -596,7 +308,19 @@
   },
   {
    "keyword": "분양가",
-   "volume": 650,
+   "volume": 640,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 17.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 17.5,
+   "used": false
+  },
+  {
+   "keyword": "신축아파트청약",
+   "volume": 385,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -608,7 +332,7 @@
   },
   {
    "keyword": "공모주청약",
-   "volume": 4810,
+   "volume": 4640,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -632,7 +356,7 @@
   },
   {
    "keyword": "경기도미분양아파트",
-   "volume": 590,
+   "volume": 580,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -644,7 +368,7 @@
   },
   {
    "keyword": "세종분양",
-   "volume": 2360,
+   "volume": 2340,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -656,7 +380,7 @@
   },
   {
    "keyword": "동탄청약",
-   "volume": 1550,
+   "volume": 1590,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -680,7 +404,7 @@
   },
   {
    "keyword": "서울무순위청약",
-   "volume": 660,
+   "volume": 620,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -692,7 +416,7 @@
   },
   {
    "keyword": "부동산청약",
-   "volume": 1490,
+   "volume": 1480,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -704,7 +428,7 @@
   },
   {
    "keyword": "서울줍줍",
-   "volume": 1210,
+   "volume": 1180,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -716,7 +440,7 @@
   },
   {
    "keyword": "줍줍청약",
-   "volume": 2680,
+   "volume": 2570,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -728,7 +452,7 @@
   },
   {
    "keyword": "입주자모집공고",
-   "volume": 570,
+   "volume": 550,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -740,7 +464,7 @@
   },
   {
    "keyword": "미분양",
-   "volume": 720,
+   "volume": 710,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -752,7 +476,7 @@
   },
   {
    "keyword": "서울분양예정아파트",
-   "volume": 960,
+   "volume": 970,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -764,7 +488,7 @@
   },
   {
    "keyword": "주택청약신청방법",
-   "volume": 4260,
+   "volume": 4230,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -776,7 +500,7 @@
   },
   {
    "keyword": "서울청약일정",
-   "volume": 1950,
+   "volume": 1880,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -788,7 +512,7 @@
   },
   {
    "keyword": "아파트분양권매매",
-   "volume": 1660,
+   "volume": 1640,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -812,7 +536,7 @@
   },
   {
    "keyword": "서울청약",
-   "volume": 4380,
+   "volume": 4300,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -824,7 +548,7 @@
   },
   {
    "keyword": "경기도청약일정",
-   "volume": 900,
+   "volume": 870,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -836,7 +560,7 @@
   },
   {
    "keyword": "디에이치방배분양가",
-   "volume": 760,
+   "volume": 770,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -848,7 +572,7 @@
   },
   {
    "keyword": "서울주택청약",
-   "volume": 310,
+   "volume": 320,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -860,7 +584,7 @@
   },
   {
    "keyword": "울산분양",
-   "volume": 650,
+   "volume": 640,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -884,7 +608,7 @@
   },
   {
    "keyword": "인천청약",
-   "volume": 1630,
+   "volume": 1610,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -908,7 +632,7 @@
   },
   {
    "keyword": "공공분양",
-   "volume": 4310,
+   "volume": 4270,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -920,7 +644,7 @@
   },
   {
    "keyword": "서울아파트청약일정",
-   "volume": 450,
+   "volume": 430,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -932,7 +656,7 @@
   },
   {
    "keyword": "경기도분양일정",
-   "volume": 380,
+   "volume": 370,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -944,7 +668,7 @@
   },
   {
    "keyword": "세종시분양일정",
-   "volume": 560,
+   "volume": 550,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -956,7 +680,7 @@
   },
   {
    "keyword": "세종시아파트분양",
-   "volume": 2180,
+   "volume": 2140,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -968,7 +692,7 @@
   },
   {
    "keyword": "세종시분양",
-   "volume": 2250,
+   "volume": 2240,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -979,236 +703,8 @@
    "used": false
   },
   {
-   "keyword": "괴정역푸르지오더센트럴청약",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "괴정역푸르지오더센트럴",
-   "entity_id": "2026000620",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "지웰엘리움양주덕계역분양가",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "지웰엘리움양주덕계역",
-   "entity_id": "2026000642",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "영등해모로에클라임분양가",
-   "volume": 50,
-   "comp": "중간",
-   "entity": "영등해모로에클라임",
-   "entity_id": "2026000634",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "검단서해그랑블라비에분양가",
-   "volume": 60,
-   "comp": "중간",
-   "entity": "검단서해그랑블라비에",
-   "entity_id": "2026000616",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "E편한세상센텀리버루체청약",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "e편한세상센텀리버루체",
-   "entity_id": "2026000624",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "서초롯데캐슬아트팰리스분양가",
-   "volume": 3020,
-   "comp": "낮음",
-   "entity": "서초롯데캐슬아트팰리스",
-   "entity_id": "2026000547",
-   "base_score": 100.0,
-   "growth": 0.15,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁); 지금 쓸 글(competition)이 답하는 질문과 다름",
-   "score": 15.0,
-   "used": true
-  },
-  {
-   "keyword": "엘리프진주청약",
-   "volume": 40,
-   "comp": "높음",
-   "entity": "엘리프진주",
-   "entity_id": "2026000641",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
-   "keyword": "영등해모로에클라임청약",
-   "volume": 10,
-   "comp": "높음",
-   "entity": "영등해모로에클라임",
-   "entity_id": "2026000634",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
-   "keyword": "힐스테이트울산역리버포레분양가",
-   "volume": 60,
-   "comp": "높음",
-   "entity": "힐스테이트울산역리버포레",
-   "entity_id": "2026000629",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
-   "keyword": "힐스테이트울산역리버포레청약",
-   "volume": 10,
-   "comp": "높음",
-   "entity": "힐스테이트울산역리버포레",
-   "entity_id": "2026000629",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
-   "keyword": "대전도안라온프라이빗분양가",
-   "volume": 100,
-   "comp": "높음",
-   "entity": "대전도안라온프라이빗",
-   "entity_id": "2026000623",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
-   "keyword": "대전도안라온프라이빗청약",
-   "volume": 10,
-   "comp": "높음",
-   "entity": "대전도안라온프라이빗",
-   "entity_id": "2026000623",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
-   "keyword": "서울분양권",
-   "volume": 180,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 12.8,
-   "growth": 1.0,
-   "why": "",
-   "score": 12.8,
-   "used": false
-  },
-  {
-   "keyword": "서울시분양",
-   "volume": 220,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 12.8,
-   "growth": 1.0,
-   "why": "",
-   "score": 12.8,
-   "used": false
-  },
-  {
-   "keyword": "당진아파트분양",
-   "volume": 160,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 12.8,
-   "growth": 1.0,
-   "why": "",
-   "score": 12.8,
-   "used": false
-  },
-  {
-   "keyword": "세종스마트시티엘수자인분양가",
-   "volume": 1200,
-   "comp": "중간",
-   "entity": "세종스마트시티엘수자인",
-   "entity_id": "2026000571",
-   "base_score": 85.0,
-   "growth": 0.15,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁); 지금 쓸 글(score)이 답하는 질문과 다름",
-   "score": 12.8,
-   "used": true
-  },
-  {
-   "keyword": "세종스마트시티엘수자인청약",
-   "volume": 890,
-   "comp": "중간",
-   "entity": "세종스마트시티엘수자인",
-   "entity_id": "2026000571",
-   "base_score": 85.0,
-   "growth": 0.15,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁); 지금 쓸 글(score)이 답하는 질문과 다름",
-   "score": 12.8,
-   "used": true
-  },
-  {
-   "keyword": "서초롯데캐슬아트팰리스당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "서초롯데캐슬아트팰리스",
-   "entity_id": "2026000547",
-   "base_score": 20.0,
-   "growth": 0.55,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 지금 쓸 글(competition)이 답하는 질문과 다름",
-   "score": 11.0,
-   "used": false
-  },
-  {
-   "keyword": "힐스테이트고덕엘리스트당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "힐스테이트고덕엘리스트",
-   "entity_id": "2026000645",
-   "base_score": 20.0,
-   "growth": 0.55,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 11.0,
-   "used": false
-  },
-  {
    "keyword": "줍줍분양",
-   "volume": 170,
+   "volume": 160,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1220,7 +716,7 @@
   },
   {
    "keyword": "서울분양일정",
-   "volume": 260,
+   "volume": 240,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1256,7 +752,7 @@
   },
   {
    "keyword": "분양공고",
-   "volume": 200,
+   "volume": 190,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1267,8 +763,8 @@
    "used": false
   },
   {
-   "keyword": "신축아파트청약",
-   "volume": 245,
+   "keyword": "서울분양권",
+   "volume": 170,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1280,7 +776,7 @@
   },
   {
    "keyword": "공모주청약방법",
-   "volume": 160,
+   "volume": 170,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1292,7 +788,7 @@
   },
   {
    "keyword": "수도권미분양아파트",
-   "volume": 220,
+   "volume": 230,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1304,7 +800,7 @@
   },
   {
    "keyword": "아파트분양가",
-   "volume": 200,
+   "volume": 190,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1317,6 +813,18 @@
   {
    "keyword": "서울아파트분양가",
    "volume": 160,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 10.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 10.5,
+   "used": false
+  },
+  {
+   "keyword": "서울시분양",
+   "volume": 220,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1364,7 +872,7 @@
   },
   {
    "keyword": "주식청약",
-   "volume": 220,
+   "volume": 210,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1376,7 +884,7 @@
   },
   {
    "keyword": "11월청약일정",
-   "volume": 170,
+   "volume": 160,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1397,6 +905,18 @@
    "why": "",
    "score": 10.5,
    "used": true
+  },
+  {
+   "keyword": "당진아파트분양",
+   "volume": 160,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 10.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 10.5,
+   "used": false
   },
   {
    "keyword": "송파청약",
@@ -1423,368 +943,8 @@
    "used": false
   },
   {
-   "keyword": "영종에테르자이르네경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "영종에테르자이르네",
-   "entity_id": "2026000628",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "영종에테르자이르네당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "영종에테르자이르네",
-   "entity_id": "2026000628",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "에르노클래식청주경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "에르노클래식청주",
-   "entity_id": "2026000569",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "에르노클래식청주당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "에르노클래식청주",
-   "entity_id": "2026000569",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "괴정역푸르지오더센트럴경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "괴정역푸르지오더센트럴",
-   "entity_id": "2026000620",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "괴정역푸르지오더센트럴당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "괴정역푸르지오더센트럴",
-   "entity_id": "2026000620",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "지웰엘리움양주덕계역경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "지웰엘리움양주덕계역",
-   "entity_id": "2026000642",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "지웰엘리움양주덕계역당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "지웰엘리움양주덕계역",
-   "entity_id": "2026000642",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "시흥거모지구A10블록공공분양주택경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "시흥거모지구A10블록공공분양주택",
-   "entity_id": "2026000644",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "엘리프진주경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "엘리프진주",
-   "entity_id": "2026000641",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "엘리프진주당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "엘리프진주",
-   "entity_id": "2026000641",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "시흥거모지구A10블록공공분양주택당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "시흥거모지구A10블록공공분양주택",
-   "entity_id": "2026000644",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "양정엘리온경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "양정엘리온",
-   "entity_id": "2026000606",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "양정엘리온당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "양정엘리온",
-   "entity_id": "2026000606",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "영등해모로에클라임경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "영등해모로에클라임",
-   "entity_id": "2026000634",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "영등해모로에클라임당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "영등해모로에클라임",
-   "entity_id": "2026000634",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "검단서해그랑블라비에경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "검단서해그랑블라비에",
-   "entity_id": "2026000616",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "검단서해그랑블라비에당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "검단서해그랑블라비에",
-   "entity_id": "2026000616",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "수원당수지구B3블록공공분양주택경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "수원당수지구B3블록공공분양주택",
-   "entity_id": "2026000648",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "수원당수지구B3블록공공분양주택당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "수원당수지구B3블록공공분양주택",
-   "entity_id": "2026000648",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "힐스테이트울산역리버포레경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "힐스테이트울산역리버포레",
-   "entity_id": "2026000629",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "E편한세상센텀리버루체경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "e편한세상센텀리버루체",
-   "entity_id": "2026000624",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "E편한세상센텀리버루체당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "e편한세상센텀리버루체",
-   "entity_id": "2026000624",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "힐스테이트울산역리버포레당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "힐스테이트울산역리버포레",
-   "entity_id": "2026000629",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "대전도안라온프라이빗경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "대전도안라온프라이빗",
-   "entity_id": "2026000623",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "대전도안라온프라이빗당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "대전도안라온프라이빗",
-   "entity_id": "2026000623",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "더루나스535경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "더루나스535",
-   "entity_id": "2026000447",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "더루나스535당첨가점",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "더루나스535",
-   "entity_id": "2026000447",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "트리븐가흥경쟁률",
-   "volume": 50,
-   "comp": "낮음",
-   "entity": "트리븐가흥",
-   "entity_id": "2026000589",
-   "base_score": 20.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(score)이 답하는 질문과 다름",
-   "score": 10.0,
-   "used": false
-  },
-  {
-   "keyword": "트리븐가흥청약",
-   "volume": 110,
-   "comp": "중간",
-   "entity": "트리븐가흥",
-   "entity_id": "2026000589",
-   "base_score": 17.0,
-   "growth": 0.5,
-   "why": "지금 쓸 글(score)이 답하는 질문과 다름",
-   "score": 8.5,
-   "used": false
-  },
-  {
    "keyword": "청약일정",
-   "volume": 5920,
+   "volume": 5850,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1796,7 +956,7 @@
   },
   {
    "keyword": "아파트청약",
-   "volume": 8220,
+   "volume": 8060,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1808,7 +968,7 @@
   },
   {
    "keyword": "아파트분양",
-   "volume": 5760,
+   "volume": 5770,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1820,7 +980,7 @@
   },
   {
    "keyword": "분양",
-   "volume": 6190,
+   "volume": 6110,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1832,7 +992,7 @@
   },
   {
    "keyword": "청약홈페이지",
-   "volume": 8040,
+   "volume": 7860,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1844,7 +1004,7 @@
   },
   {
    "keyword": "주택청약1순위조건",
-   "volume": 5130,
+   "volume": 5110,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1855,32 +1015,8 @@
    "used": false
   },
   {
-   "keyword": "힐스테이트고덕엘리스트분양가",
-   "volume": 50,
-   "comp": "중간",
-   "entity": "힐스테이트고덕엘리스트",
-   "entity_id": "2026000645",
-   "base_score": 17.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 5.1,
-   "used": true
-  },
-  {
    "keyword": "상도푸르지오클라베뉴무순위",
    "volume": 10,
-   "comp": "낮음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 5.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 5.0,
-   "used": false
-  },
-  {
-   "keyword": "아파텔분양",
-   "volume": 15,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -1939,18 +1075,6 @@
    "used": false
   },
   {
-   "keyword": "생숙분양",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 5.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 5.0,
-   "used": false
-  },
-  {
    "keyword": "분양권강의",
    "volume": 10,
    "comp": "낮음",
@@ -1988,18 +1112,6 @@
   },
   {
    "keyword": "아파트분양홍보관",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 5.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 5.0,
-   "used": false
-  },
-  {
-   "keyword": "헤리언트42분양가",
    "volume": 10,
    "comp": "낮음",
    "entity": "",
@@ -2083,18 +1195,6 @@
    "used": false
   },
   {
-   "keyword": "아파트분양소식",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 5.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 5.0,
-   "used": false
-  },
-  {
    "keyword": "상도역헤리언트42분양",
    "volume": 10,
    "comp": "낮음",
@@ -2131,18 +1231,6 @@
    "used": false
   },
   {
-   "keyword": "분양클래스",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 5.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 5.0,
-   "used": false
-  },
-  {
    "keyword": "아파트청약추천",
    "volume": 10,
    "comp": "낮음",
@@ -2155,7 +1243,7 @@
    "used": false
   },
   {
-   "keyword": "청약전략",
+   "keyword": "2024아파트분양",
    "volume": 10,
    "comp": "낮음",
    "entity": "",
@@ -2167,7 +1255,7 @@
    "used": false
   },
   {
-   "keyword": "2024아파트분양",
+   "keyword": "홍제동아파트분양",
    "volume": 10,
    "comp": "낮음",
    "entity": "",
@@ -2264,18 +1352,6 @@
   },
   {
    "keyword": "4월공모주청약일정",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 5.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 5.0,
-   "used": false
-  },
-  {
-   "keyword": "트리우스광명미분양",
    "volume": 10,
    "comp": "낮음",
    "entity": "",
@@ -2395,6 +1471,18 @@
    "used": false
   },
   {
+   "keyword": "군산더샵프리미엘분양가",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 5.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 5.0,
+   "used": false
+  },
+  {
    "keyword": "2월공모주청약일정",
    "volume": 10,
    "comp": "낮음",
@@ -2416,18 +1504,6 @@
    "growth": 1.0,
    "why": "",
    "score": 5.0,
-   "used": false
-  },
-  {
-   "keyword": "아파트분양계획",
-   "volume": 30,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
    "used": false
   },
   {
@@ -2455,30 +1531,6 @@
    "used": false
   },
   {
-   "keyword": "상도푸르지오클라베뉴분양가",
-   "volume": 30,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "리조트분양",
-   "volume": 30,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
    "keyword": "미분양아파트매입",
    "volume": 15,
    "comp": "중간",
@@ -2491,7 +1543,7 @@
    "used": false
   },
   {
-   "keyword": "동작하이팰리스분양가",
+   "keyword": "헤리언트42분양가",
    "volume": 10,
    "comp": "중간",
    "entity": "",
@@ -2515,104 +1567,8 @@
    "used": false
   },
   {
-   "keyword": "서울분양정보",
-   "volume": 20,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "서울시아파트미분양",
-   "volume": 25,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "분양예정아파트",
-   "volume": 90,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "분양중인아파트",
-   "volume": 15,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "수도권분양",
-   "volume": 50,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "서울아파트분양정보",
-   "volume": 15,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "서울주상복합분양",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "은평구분양아파트",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
    "keyword": "양산미분양",
-   "volume": 25,
+   "volume": 30,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2623,8 +1579,8 @@
    "used": false
   },
   {
-   "keyword": "수도권미분양",
-   "volume": 20,
+   "keyword": "강동역SK리더스뷰분양가",
+   "volume": 15,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2636,7 +1592,7 @@
   },
   {
    "keyword": "광명미분양아파트",
-   "volume": 15,
+   "volume": 25,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2647,19 +1603,7 @@
    "used": false
   },
   {
-   "keyword": "경남분양",
-   "volume": 20,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "수도권공공분양",
+   "keyword": "트리우스광명분양가",
    "volume": 60,
    "comp": "중간",
    "entity": "",
@@ -2671,8 +1615,20 @@
    "used": false
   },
   {
+   "keyword": "수도권공공분양",
+   "volume": 50,
+   "comp": "중간",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 4.2,
+   "growth": 1.0,
+   "why": "",
+   "score": 4.2,
+   "used": false
+  },
+  {
    "keyword": "신혼희망타운분양",
-   "volume": 80,
+   "volume": 70,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2684,7 +1640,7 @@
   },
   {
    "keyword": "강동SK리더스뷰분양가",
-   "volume": 15,
+   "volume": 10,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2720,7 +1676,7 @@
   },
   {
    "keyword": "여의대방더마크원분양가",
-   "volume": 25,
+   "volume": 15,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2744,7 +1700,7 @@
   },
   {
    "keyword": "천호역분양",
-   "volume": 50,
+   "volume": 45,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2767,20 +1723,8 @@
    "used": false
   },
   {
-   "keyword": "서울도시형생활주택분양",
-   "volume": 15,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "송파리버레이크분양가",
-   "volume": 35,
+   "keyword": "서울소형아파트분양",
+   "volume": 25,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2804,7 +1748,7 @@
   },
   {
    "keyword": "리버레이크송파분양가",
-   "volume": 110,
+   "volume": 100,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2816,7 +1760,7 @@
   },
   {
    "keyword": "리버레이크송파분양",
-   "volume": 120,
+   "volume": 130,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2839,18 +1783,6 @@
    "used": false
   },
   {
-   "keyword": "아파트분양권전매",
-   "volume": 25,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
    "keyword": "센텀파크SK뷰분양가",
    "volume": 25,
    "comp": "중간",
@@ -2863,44 +1795,8 @@
    "used": false
   },
   {
-   "keyword": "군산더샵프리미엘분양가",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
    "keyword": "군산청약",
    "volume": 100,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "군산분양",
-   "volume": 45,
-   "comp": "중간",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 4.2,
-   "growth": 1.0,
-   "why": "",
-   "score": 4.2,
-   "used": false
-  },
-  {
-   "keyword": "더샵분양",
-   "volume": 60,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2959,6 +1855,18 @@
    "used": false
   },
   {
+   "keyword": "아파트분양계획",
+   "volume": 30,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "주상복합분양",
    "volume": 15,
    "comp": "높음",
@@ -2983,8 +1891,32 @@
    "used": false
   },
   {
+   "keyword": "아파텔분양",
+   "volume": 10,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "서울분양예정",
    "volume": 80,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "상도푸르지오클라베뉴분양가",
+   "volume": 30,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3055,6 +1987,18 @@
    "used": false
   },
   {
+   "keyword": "리조트분양",
+   "volume": 30,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "청약스터디",
    "volume": 10,
    "comp": "높음",
@@ -3069,6 +2013,18 @@
   {
    "keyword": "콘도분양",
    "volume": 15,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "생숙분양",
+   "volume": 10,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3140,7 +2096,7 @@
   },
   {
    "keyword": "서울시아파트청약",
-   "volume": 50,
+   "volume": 60,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3175,6 +2131,18 @@
    "used": false
   },
   {
+   "keyword": "동작하이팰리스분양가",
+   "volume": 10,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "서울시아파트분양일정",
    "volume": 50,
    "comp": "높음",
@@ -3189,6 +2157,18 @@
   {
    "keyword": "서울시미분양",
    "volume": 30,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "서울분양정보",
+   "volume": 20,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3284,7 +2264,19 @@
   },
   {
    "keyword": "신규아파트분양",
-   "volume": 10,
+   "volume": 15,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "서울시아파트미분양",
+   "volume": 25,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3319,7 +2311,31 @@
    "used": false
   },
   {
+   "keyword": "분양예정아파트",
+   "volume": 90,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "서울신규분양아파트",
+   "volume": 15,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "분양중인아파트",
    "volume": 15,
    "comp": "높음",
    "entity": "",
@@ -3355,6 +2371,18 @@
    "used": false
   },
   {
+   "keyword": "수도권분양",
+   "volume": 50,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "일반분양아파트",
    "volume": 10,
    "comp": "높음",
@@ -3379,8 +2407,44 @@
    "used": false
   },
   {
+   "keyword": "서울아파트분양정보",
+   "volume": 15,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "소형아파트분양",
    "volume": 15,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "서울주상복합분양",
+   "volume": 10,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "은평구분양아파트",
+   "volume": 10,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3451,6 +2515,18 @@
    "used": false
   },
   {
+   "keyword": "아파트분양소식",
+   "volume": 10,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "은평구아파트분양",
    "volume": 40,
    "comp": "높음",
@@ -3499,8 +2575,8 @@
    "used": false
   },
   {
-   "keyword": "분양안내",
-   "volume": 10,
+   "keyword": "수도권미분양",
+   "volume": 20,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3511,8 +2587,8 @@
    "used": false
   },
   {
-   "keyword": "강동역SK리더스뷰분양가",
-   "volume": 15,
+   "keyword": "분양안내",
+   "volume": 10,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3536,19 +2612,7 @@
   },
   {
    "keyword": "경기도분양정보",
-   "volume": 10,
-   "comp": "높음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 3.5,
-   "growth": 1.0,
-   "why": "",
-   "score": 3.5,
-   "used": false
-  },
-  {
-   "keyword": "트리우스광명분양가",
-   "volume": 60,
+   "volume": 15,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3632,7 +2696,7 @@
   },
   {
    "keyword": "하이엔드분양",
-   "volume": 15,
+   "volume": 20,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3641,6 +2705,18 @@
    "why": "",
    "score": 3.5,
    "used": false
+  },
+  {
+   "keyword": "경남분양",
+   "volume": 20,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": true
   },
   {
    "keyword": "경북분양",
@@ -3739,6 +2815,30 @@
    "used": false
   },
   {
+   "keyword": "분양클래스",
+   "volume": 10,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "청약전략",
+   "volume": 10,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "생활숙박시설분양",
    "volume": 10,
    "comp": "높음",
@@ -3776,7 +2876,7 @@
   },
   {
    "keyword": "분양전환아파트",
-   "volume": 25,
+   "volume": 15,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3801,18 +2901,6 @@
   {
    "keyword": "경기도아파트분양정보",
    "volume": 15,
-   "comp": "높음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 3.5,
-   "growth": 1.0,
-   "why": "",
-   "score": 3.5,
-   "used": false
-  },
-  {
-   "keyword": "홍제동아파트분양",
-   "volume": 10,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3956,7 +3044,7 @@
   },
   {
    "keyword": "서울주택분양",
-   "volume": 10,
+   "volume": 15,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -4004,7 +3092,7 @@
   },
   {
    "keyword": "전국미분양아파트",
-   "volume": 70,
+   "volume": 80,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -4100,19 +3188,7 @@
   },
   {
    "keyword": "석촌역분양",
-   "volume": 10,
-   "comp": "높음",
-   "entity": "",
-   "entity_id": "",
-   "base_score": 3.5,
-   "growth": 1.0,
-   "why": "",
-   "score": 3.5,
-   "used": false
-  },
-  {
-   "keyword": "서울소형아파트분양",
-   "volume": 25,
+   "volume": 15,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -4147,6 +3223,18 @@
    "used": false
   },
   {
+   "keyword": "트리우스광명미분양",
+   "volume": 10,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "강동구아파트분양",
    "volume": 60,
    "comp": "높음",
@@ -4171,6 +3259,30 @@
    "used": false
   },
   {
+   "keyword": "서울도시형생활주택분양",
+   "volume": 15,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "송파리버레이크분양가",
+   "volume": 35,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "주택청약일정",
    "volume": 110,
    "comp": "높음",
@@ -4184,7 +3296,7 @@
   },
   {
    "keyword": "송파구분양",
-   "volume": 70,
+   "volume": 60,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -4279,6 +3391,18 @@
    "used": false
   },
   {
+   "keyword": "아파트분양권전매",
+   "volume": 25,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
    "keyword": "소사역분양",
    "volume": 70,
    "comp": "높음",
@@ -4316,7 +3440,7 @@
   },
   {
    "keyword": "광명시청약",
-   "volume": 60,
+   "volume": 50,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -4376,7 +3500,7 @@
   },
   {
    "keyword": "명지분양",
-   "volume": 15,
+   "volume": 25,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -4412,7 +3536,19 @@
   },
   {
    "keyword": "군산아파트청약",
-   "volume": 20,
+   "volume": 30,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "군산분양",
+   "volume": 45,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -4425,6 +3561,18 @@
   {
    "keyword": "하남시분양",
    "volume": 40,
+   "comp": "높음",
+   "entity": "",
+   "entity_id": "",
+   "base_score": 3.5,
+   "growth": 1.0,
+   "why": "",
+   "score": 3.5,
+   "used": false
+  },
+  {
+   "keyword": "더샵분양",
+   "volume": 50,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -4471,20 +3619,8 @@
    "used": false
   },
   {
-   "keyword": "힐스테이트고덕엘리스트경쟁률",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "힐스테이트고덕엘리스트",
-   "entity_id": "2026000645",
-   "base_score": 17.0,
-   "growth": 0.15,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁); 지금 쓸 글(notice)이 답하는 질문과 다름",
-   "score": 2.5,
-   "used": false
-  },
-  {
    "keyword": "청약",
-   "volume": 39300,
+   "volume": 38700,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -4496,7 +3632,7 @@
   },
   {
    "keyword": "주택청약",
-   "volume": 26290,
+   "volume": 26030,
    "comp": "높음",
    "entity": "",
    "entity_id": "",

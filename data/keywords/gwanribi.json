@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 08:35",
+ "updated": "2026-12-20 07:57",
  "stage": 2,
  "band": [
   300,
@@ -19,8 +19,20 @@
    "used": true
   },
   {
+   "keyword": "아파트관리비고지서",
+   "volume": 300,
+   "comp": "중간",
+   "entity": "주제 글(우리 단지 데이터로 예시)",
+   "entity_id": "topic",
+   "base_score": 85.0,
+   "growth": 1.1,
+   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
+   "score": 93.5,
+   "used": true
+  },
+  {
    "keyword": "장기수선계획",
-   "volume": 390,
+   "volume": 370,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -32,7 +44,7 @@
   },
   {
    "keyword": "관리비고지서",
-   "volume": 740,
+   "volume": 710,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -44,7 +56,7 @@
   },
   {
    "keyword": "장기수선충당금계산",
-   "volume": 200,
+   "volume": 210,
    "comp": "낮음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -55,20 +67,8 @@
    "used": true
   },
   {
-   "keyword": "아파트관리비고지서",
-   "volume": 290,
-   "comp": "중간",
-   "entity": "주제 글(우리 단지 데이터로 예시)",
-   "entity_id": "topic",
-   "base_score": 51.0,
-   "growth": 1.1,
-   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
-   "score": 56.1,
-   "used": true
-  },
-  {
    "keyword": "아파트난방비",
-   "volume": 180,
+   "volume": 190,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -80,7 +80,7 @@
   },
   {
    "keyword": "장기수선충당금",
-   "volume": 12330,
+   "volume": 12270,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -463,6 +463,18 @@
    "used": false
   },
   {
+   "keyword": "래미안첼리투스관리비",
+   "volume": 20,
+   "comp": "낮음",
+   "entity": "래미안첼리투스",
+   "entity_id": "A10027908",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
    "keyword": "파크타워관리비",
    "volume": 10,
    "comp": "낮음",
@@ -792,6 +804,18 @@
    "comp": "낮음",
    "entity": "산천리버힐제2",
    "entity_id": "A14076401",
+   "base_score": 20.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 20.0,
+   "used": false
+  },
+  {
+   "keyword": "용산베르디움프렌즈관리비",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "용산 베르디움 프렌즈",
+   "entity_id": "A10024333",
    "base_score": 20.0,
    "growth": 1.0,
    "why": "",
@@ -4171,18 +4195,6 @@
    "used": false
   },
   {
-   "keyword": "상계주공2단지관리비",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "상계주공2단지",
-   "entity_id": "A13983004",
-   "base_score": 20.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 20.0,
-   "used": false
-  },
-  {
    "keyword": "상계한신1차관리비",
    "volume": 10,
    "comp": "낮음",
@@ -6307,6 +6319,18 @@
    "used": false
   },
   {
+   "keyword": "장기수선",
+   "volume": 130,
+   "comp": "중간",
+   "entity": "주제 글(우리 단지 데이터로 예시)",
+   "entity_id": "topic",
+   "base_score": 17.0,
+   "growth": 1.1,
+   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
+   "score": 18.7,
+   "used": false
+  },
+  {
    "keyword": "장기수선계획조정",
    "volume": 60,
    "comp": "중간",
@@ -6344,7 +6368,7 @@
   },
   {
    "keyword": "아파트장기수선계획",
-   "volume": 90,
+   "volume": 80,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6368,7 +6392,7 @@
   },
   {
    "keyword": "아파트관리비",
-   "volume": 3080,
+   "volume": 3060,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6392,7 +6416,7 @@
   },
   {
    "keyword": "아파트관리사무소",
-   "volume": 1090,
+   "volume": 1070,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6404,7 +6428,7 @@
   },
   {
    "keyword": "관리사무소",
-   "volume": 2950,
+   "volume": 2920,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6412,30 +6436,6 @@
    "growth": 1.0,
    "why": "",
    "score": 17.5,
-   "used": false
-  },
-  {
-   "keyword": "래미안첼리투스관리비",
-   "volume": 20,
-   "comp": "중간",
-   "entity": "래미안첼리투스",
-   "entity_id": "A10027908",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
-   "used": false
-  },
-  {
-   "keyword": "용산베르디움프렌즈관리비",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "용산 베르디움 프렌즈",
-   "entity_id": "A10024333",
-   "base_score": 17.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 17.0,
    "used": false
   },
   {
@@ -6480,6 +6480,18 @@
    "comp": "중간",
    "entity": "창동주공4단지",
    "entity_id": "A13204104",
+   "base_score": 17.0,
+   "growth": 1.0,
+   "why": "",
+   "score": 17.0,
+   "used": false
+  },
+  {
+   "keyword": "상계주공2단지관리비",
+   "volume": 10,
+   "comp": "중간",
+   "entity": "상계주공2단지",
+   "entity_id": "A13983004",
    "base_score": 17.0,
    "growth": 1.0,
    "why": "",
@@ -6535,18 +6547,6 @@
    "used": true
   },
   {
-   "keyword": "장기수선",
-   "volume": 130,
-   "comp": "높음",
-   "entity": "주제 글(우리 단지 데이터로 예시)",
-   "entity_id": "topic",
-   "base_score": 14.0,
-   "growth": 1.1,
-   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
-   "score": 15.4,
-   "used": false
-  },
-  {
    "keyword": "장기수선계획프로그램",
    "volume": 10,
    "comp": "높음",
@@ -6560,7 +6560,7 @@
   },
   {
    "keyword": "난방비줄이는방법",
-   "volume": 40,
+   "volume": 50,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6776,7 +6776,7 @@
   },
   {
    "keyword": "트리마제관리비",
-   "volume": 80,
+   "volume": 70,
    "comp": "낮음",
    "entity": "트리마제",
    "entity_id": "A10026988",
@@ -7220,7 +7220,7 @@
   },
   {
    "keyword": "메세나폴리스관리비",
-   "volume": 30,
+   "volume": 25,
    "comp": "중간",
    "entity": "메세나폴리스",
    "entity_id": "A12174601",
@@ -7232,7 +7232,7 @@
   },
   {
    "keyword": "아파트관리비확인",
-   "volume": 50,
+   "volume": 40,
    "comp": "낮음",
    "entity": "",
    "entity_id": "",
@@ -7412,7 +7412,7 @@
   },
   {
    "keyword": "관리비확인",
-   "volume": 70,
+   "volume": 80,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7508,7 +7508,7 @@
   },
   {
    "keyword": "관리비비교",
-   "volume": 20,
+   "volume": 30,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7520,7 +7520,7 @@
   },
   {
    "keyword": "관리비프로그램",
-   "volume": 50,
+   "volume": 40,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7532,7 +7532,7 @@
   },
   {
    "keyword": "관리비내역",
-   "volume": 50,
+   "volume": 40,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7580,7 +7580,7 @@
   },
   {
    "keyword": "관리비부과프로그램",
-   "volume": 15,
+   "volume": 10,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7664,7 +7664,7 @@
   },
   {
    "keyword": "관리비명세서",
-   "volume": 80,
+   "volume": 90,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
