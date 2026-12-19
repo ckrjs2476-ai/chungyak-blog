@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-kotsa-written-place",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
-  "size": [
-   760,
-   2708
-  ],
-  "bytes": 120066,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
-  "at": "2026-12-11 09:07"
- },
- {
-  "name": "dr-kotsa-written-method",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
-  "size": [
-   760,
-   1711
-  ],
-  "bytes": 90898,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
-  "at": "2026-12-11 09:08"
- },
- {
   "name": "dr-kotsa-written-pass",
   "ok": true,
   "status": 200,
@@ -4949,5 +4923,65 @@
   "bytes": 5776,
   "url": "https://www.kiast.or.kr/kr/sub06_06_01_05.do",
   "at": "2026-12-19 14:26"
+ },
+ {
+  "name": "cy-gyeongnam-bunyang-jinju-panmun-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "경남 분양 판문동 두 단지, 값은 얼마나 달라요?",
+   "answer": "3.3㎡당 엘리프 진주 1,643만 원, 레이크써밋 웰가 1,637만 원이에요",
+   "compare": {
+    "head": [
+     "구분",
+     "엘리프 진주",
+     "레이크써밋 웰가"
+    ],
+    "rows": [
+     [
+      "공고일",
+      "12월 18일",
+      "9월 18일"
+     ],
+     [
+      "84㎡ 최고가",
+      "5억 3,600만~5억 5,800만 원",
+      "5억 5,300만~5억 5,600만 원"
+     ],
+     [
+      "1순위",
+      "12월 29일 접수",
+      "평균 34.95대 1"
+     ],
+     [
+      "특별공급",
+      "315세대",
+      "346세대"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·경쟁률",
+   "date": "2026-12-19"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 32754,
+  "at": "2026-12-19 18:39"
+ },
+ {
+  "name": "cy-2026000641-price-jinju1219",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   293
+  ],
+  "bytes": 10080,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
+  "at": "2026-12-19 18:39"
  }
 ]
