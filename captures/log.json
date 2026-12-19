@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-kotsa-written-apply",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
-  "size": [
-   760,
-   1975
-  ],
-  "bytes": 95368,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
-  "at": "2026-12-11 09:07"
- },
- {
-  "name": "dr-kotsa-written-fee",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
-  "size": [
-   760,
-   1606
-  ],
-  "bytes": 79422,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
-  "at": "2026-12-11 09:07"
- },
- {
   "name": "dr-kotsa-written-place",
   "ok": true,
   "status": 200,
@@ -4937,5 +4911,43 @@
   ],
   "bytes": 31286,
   "at": "2026-12-19 11:26"
+ },
+ {
+  "name": "dr-drone-night-flight-cost-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "드론 야간비행 비용은 언제 얼마를 내나요?",
+   "answer": "검사 수수료 40,000원에 현장검사여비·부가세가 따로 붙어요",
+   "steps": [
+    "드론원스톱에서 신청서 접수(지방항공청)",
+    "기술원이 수수료 40,000원과 여비 통보",
+    "신청자 납부 뒤 서류·현장검사(2인·당일 기준 여비)",
+    "검사 결과 송부는 원칙 25근무일 안",
+    "지방항공청 승인서 발급, 법정 기한 30일"
+   ],
+   "source": "항공안전기술원 특별비행승인 수수료·절차 안내",
+   "date": "2026-12-19"
+  },
+  "size": [
+   760,
+   567
+  ],
+  "bytes": 37128,
+  "at": "2026-12-19 14:26"
+ },
+ {
+  "name": "dr-kiast-night-fee-1219",
+  "ok": true,
+  "status": 200,
+  "title": "특별비행승인 소요기간 및 수수료 < 무인비행장치 특별비행승인 < 특별비행승인 < 미래항공 < 항공안전기술원",
+  "size": [
+   760,
+   290
+  ],
+  "bytes": 5776,
+  "url": "https://www.kiast.or.kr/kr/sub06_06_01_05.do",
+  "at": "2026-12-19 14:26"
  }
 ]
