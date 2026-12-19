@@ -1,44 +1,5 @@
 [
  {
-  "name": "dr-kotsa-airtest-12",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 조종사 > 학과시험안내",
-  "size": [
-   760,
-   1323
-  ],
-  "bytes": 66086,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=12",
-  "at": "2026-12-11 09:03"
- },
- {
-  "name": "dr-kotsa-portal-drone-exam",
-  "ok": true,
-  "status": 200,
-  "title": "초경량비행장치(드론) 조종자 증명 시험 | 드론안전 · UAM 안전 | 항공ㆍ철도 | TS한국교통안전공단",
-  "size": [
-   760,
-   1790
-  ],
-  "bytes": 77884,
-  "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=02020200",
-  "at": "2026-12-11 09:03"
- },
- {
-  "name": "dr-kotsa-written-subject",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
-  "size": [
-   760,
-   2009
-  ],
-  "bytes": 97822,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
-  "at": "2026-12-11 09:07"
- },
- {
   "name": "dr-kotsa-written-exempt",
   "ok": true,
   "status": 200,
@@ -4896,5 +4857,62 @@
   ],
   "bytes": 31980,
   "at": "2026-12-18 21:17"
+ },
+ {
+  "name": "cy-suwon-dangsu-b3-bunyangga-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "수원당수지구 B-3블록 공공분양주택 분양가는 얼마인가요?",
+   "answer": "84A 최고가 7억 2,515만 원, 권선구 신축 84㎡ 중앙값보다 3% 낮아요",
+   "compare": {
+    "head": [
+     "구분",
+     "84㎡ 금액"
+    ],
+    "rows": [
+     [
+      "B-3블록 84A 최고가",
+      "7억 2,515만 원"
+     ],
+     [
+      "권선구 준공 5년 이내 중앙값",
+      "7억 4,625만 원"
+     ],
+     [
+      "권선구 전체 중앙값",
+      "5억 4,800만 원"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·국토교통부 실거래가",
+   "date": "2026년 12월 18일 공고·12월 16일 갱신"
+  },
+  "size": [
+   760,
+   470
+  ],
+  "bytes": 32274,
+  "at": "2026-12-19 09:52"
+ },
+ {
+  "name": "cy-2026000648-price",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   210
+  ],
+  "bytes": 8432,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+  "at": "2026-12-19 09:53"
+ },
+ {
+  "name": "cy-2026000648-schedule",
+  "ok": false,
+  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"특별공급 공급대상\").first\n",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
  }
 ]
