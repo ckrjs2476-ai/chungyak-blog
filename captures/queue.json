@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "name": "dr-work24-drone-search-1220",
+  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0",
+  "dump": true,
+  "sleep": 3
+ },
+ {
+  "name": "dr-work24-pilot-search-1220",
+  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EC%A1%B0%EC%A2%85",
+  "dump": true,
+  "sleep": 3
+ },
+ {
+  "name": "dr-work24-spray-search-1220",
+  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EB%B0%A9%EC%A0%9C",
+  "dump": true,
+  "sleep": 3
+ },
+ {
+  "name": "dr-work24-film-search-1220",
+  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EC%B4%AC%EC%98%81",
+  "dump": true,
+  "sleep": 3
+ },
+ {
+  "name": "dr-work24-survey-search-1220",
+  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EC%B8%A1%EB%9F%89",
+  "dump": true,
+  "sleep": 3
+ },
+ {
+  "name": "dr-work24-repair-search-1220",
+  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EC%A0%95%EB%B9%84",
+  "dump": true,
+  "sleep": 3
+ }
+]
