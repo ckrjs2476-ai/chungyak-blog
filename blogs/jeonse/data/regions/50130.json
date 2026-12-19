@@ -1,42 +1,42 @@
 {
  "lawd": "50130",
  "name": "제주특별자치도 서귀포시",
- "updated": "2026-12-02",
+ "updated": "2026-12-18",
  "months": 12,
- "jeonse_count": 362,
- "wolse_count": 982,
- "wolse_share_pct": 73.1,
- "renew_share_pct": 26.2,
- "jeonse_n84": 167,
- "jeonse_median84": 26000,
- "sale_n84": 218,
- "sale_median84": 40975,
- "ratio84": 63.5,
- "jeonse_recent3_median84": 25000,
+ "jeonse_count": 391,
+ "wolse_count": 1077,
+ "wolse_share_pct": 73.4,
+ "renew_share_pct": 26.6,
+ "jeonse_n84": 182,
+ "jeonse_median84": 27000,
+ "sale_n84": 226,
+ "sale_median84": 41250,
+ "ratio84": 65.5,
+ "jeonse_recent3_median84": 27000,
  "jeonse_prev3_median84": 28000,
- "jeonse_change_pct": -10.7,
- "apts_with_both": 10,
+ "jeonse_change_pct": -3.6,
+ "apts_with_both": 11,
  "apts_ratio_80_plus": 1,
  "apts_ratio_70_plus": 7,
  "umd": {
   "강정동": {
-   "jeonse_n": 36,
+   "jeonse_n": 41,
    "jeonse_median84": 35000,
-   "sale_n": 61,
+   "sale_n": 64,
    "sale_median84": 50000,
    "ratio": 70.0
   },
   "동홍동": {
-   "jeonse_n": 13,
-   "jeonse_median84": 29400,
-   "sale_n": 49,
+   "jeonse_n": 14,
+   "jeonse_median84": 28700,
+   "sale_n": 51,
    "sale_median84": 29500,
-   "ratio": 99.7
+   "ratio": 97.3
   },
   "서호동": {
-   "jeonse_n": 78,
+   "jeonse_n": 80,
    "jeonse_median84": 23961,
-   "sale_n": 27,
+   "sale_n": 29,
    "sale_median84": 43700,
    "ratio": 54.8
   },
@@ -48,11 +48,18 @@
    "ratio": 87.0
   },
   "중문동": {
-   "jeonse_n": 26,
+   "jeonse_n": 31,
    "jeonse_median84": 31000,
    "sale_n": 26,
    "sale_median84": 43900,
    "ratio": 70.6
+  },
+  "표선면 표선리": {
+   "jeonse_n": 3,
+   "jeonse_median84": 27000,
+   "sale_n": 5,
+   "sale_median84": 54500,
+   "ratio": 49.5
   }
  },
  "top_ratio_apts": [
@@ -60,7 +67,7 @@
    "umd": "중문동",
    "apt": "중문남해오네뜨오션힐",
    "built": 2016,
-   "jeonse_n": 6,
+   "jeonse_n": 10,
    "jeonse_median84": 25000,
    "sale_n": 9,
    "sale_median84": 30800,
@@ -77,24 +84,24 @@
    "ratio": 76.6
   },
   {
-   "umd": "강정동",
-   "apt": "서귀포강정골드클래스",
-   "built": 2017,
-   "jeonse_n": 8,
-   "jeonse_median84": 35000,
-   "sale_n": 12,
-   "sale_median84": 46250,
-   "ratio": 75.7
-  },
-  {
    "umd": "동홍동",
    "apt": "동홍동센트레빌",
    "built": 2021,
    "jeonse_n": 7,
    "jeonse_median84": 35500,
-   "sale_n": 9,
-   "sale_median84": 47000,
-   "ratio": 75.5
+   "sale_n": 10,
+   "sale_median84": 46750,
+   "ratio": 75.9
+  },
+  {
+   "umd": "강정동",
+   "apt": "서귀포강정골드클래스",
+   "built": 2017,
+   "jeonse_n": 8,
+   "jeonse_median84": 35000,
+   "sale_n": 13,
+   "sale_median84": 46500,
+   "ratio": 75.3
   },
   {
    "umd": "동홍동",
@@ -110,31 +117,21 @@
    "umd": "중문동",
    "apt": "e편한세상중문",
    "built": 2021,
-   "jeonse_n": 14,
-   "jeonse_median84": 33500,
+   "jeonse_n": 15,
+   "jeonse_median84": 33000,
    "sale_n": 12,
    "sale_median84": 45800,
-   "ratio": 73.1
+   "ratio": 72.1
   },
   {
    "umd": "강정동",
    "apt": "서귀포강정지구3블럭중흥에스-클래스",
    "built": 2016,
-   "jeonse_n": 13,
+   "jeonse_n": 16,
    "jeonse_median84": 36000,
-   "sale_n": 30,
+   "sale_n": 32,
    "sale_median84": 50250,
    "ratio": 71.6
-  },
-  {
-   "umd": "강정동",
-   "apt": "제주강정유승한내들퍼스트오션",
-   "built": 2017,
-   "jeonse_n": 9,
-   "jeonse_median84": 36000,
-   "sale_n": 19,
-   "sale_median84": 51800,
-   "ratio": 69.5
   },
   {
    "umd": "중문동",
@@ -147,29 +144,90 @@
    "ratio": 68.9
   },
   {
+   "umd": "강정동",
+   "apt": "제주강정유승한내들퍼스트오션",
+   "built": 2017,
+   "jeonse_n": 10,
+   "jeonse_median84": 35500,
+   "sale_n": 19,
+   "sale_median84": 51800,
+   "ratio": 68.5
+  },
+  {
    "umd": "서호동",
    "apt": "HausD블루오션",
    "built": 2015,
-   "jeonse_n": 22,
+   "jeonse_n": 24,
    "jeonse_median84": 29000,
-   "sale_n": 18,
-   "sale_median84": 44650,
-   "ratio": 64.9
+   "sale_n": 20,
+   "sale_median84": 44200,
+   "ratio": 65.6
   }
  ],
- "low_ratio_apts": [],
+ "low_ratio_apts": [
+  {
+   "umd": "표선면 표선리",
+   "apt": "루첸시아표선IBEDU",
+   "built": 2026,
+   "jeonse_n": 2,
+   "jeonse_median84": 27000,
+   "sale_n": 3,
+   "sale_median84": 55000,
+   "ratio": 49.1
+  },
+  {
+   "umd": "서호동",
+   "apt": "HausD블루오션",
+   "built": 2015,
+   "jeonse_n": 24,
+   "jeonse_median84": 29000,
+   "sale_n": 20,
+   "sale_median84": 44200,
+   "ratio": 65.6
+  },
+  {
+   "umd": "강정동",
+   "apt": "제주강정유승한내들퍼스트오션",
+   "built": 2017,
+   "jeonse_n": 10,
+   "jeonse_median84": 35500,
+   "sale_n": 19,
+   "sale_median84": 51800,
+   "ratio": 68.5
+  },
+  {
+   "umd": "중문동",
+   "apt": "포레나제주중문",
+   "built": 2023,
+   "jeonse_n": 2,
+   "jeonse_median84": 36500,
+   "sale_n": 3,
+   "sale_median84": 53000,
+   "ratio": 68.9
+  },
+  {
+   "umd": "강정동",
+   "apt": "서귀포강정지구3블럭중흥에스-클래스",
+   "built": 2016,
+   "jeonse_n": 16,
+   "jeonse_median84": 36000,
+   "sale_n": 32,
+   "sale_median84": 50250,
+   "ratio": 71.6
+  }
+ ],
  "monthly": [
   {
    "month": "2026-01",
-   "jeonse_count": 52,
-   "n84": 30,
-   "jeonse_median84": 29500
+   "jeonse_count": 53,
+   "n84": 31,
+   "jeonse_median84": 30000
   },
   {
    "month": "2026-02",
-   "jeonse_count": 27,
-   "n84": 7,
-   "jeonse_median84": 28000
+   "jeonse_count": 28,
+   "n84": 8,
+   "jeonse_median84": 29000
   },
   {
    "month": "2026-03",
@@ -179,7 +237,7 @@
   },
   {
    "month": "2026-04",
-   "jeonse_count": 38,
+   "jeonse_count": 39,
    "n84": 25,
    "jeonse_median84": 23961
   },
@@ -209,7 +267,7 @@
   },
   {
    "month": "2026-09",
-   "jeonse_count": 24,
+   "jeonse_count": 26,
    "n84": 7,
    "jeonse_median84": 32000
   },
@@ -221,23 +279,29 @@
   },
   {
    "month": "2026-11",
-   "jeonse_count": 30,
-   "n84": 12,
+   "jeonse_count": 35,
+   "n84": 15,
    "jeonse_median84": 23961
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 19,
+   "n84": 10,
+   "jeonse_median84": 28500
   }
  ],
- "rank": 129,
+ "rank": 117,
  "rank_of": 177,
  "avg_ratio84_all": 72.5,
- "ratio_vs_avg_pp": -9.0,
+ "ratio_vs_avg_pp": -7.0,
  "umd_ratio_high": {
   "name": "동홍동",
-  "ratio": 99.7
+  "ratio": 97.3
  },
  "umd_ratio_low": {
   "name": "서호동",
   "ratio": 54.8
  },
- "umd_spread_pp": 44.9,
- "gap84": 14975
+ "umd_spread_pp": 42.5,
+ "gap84": 14250
 }

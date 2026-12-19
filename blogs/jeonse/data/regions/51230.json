@@ -1,37 +1,37 @@
 {
  "lawd": "51230",
  "name": "강원특별자치도 삼척시",
- "updated": "2026-12-02",
+ "updated": "2026-12-18",
  "months": 12,
- "jeonse_count": 86,
- "wolse_count": 329,
- "wolse_share_pct": 79.3,
- "renew_share_pct": 19.8,
- "jeonse_n84": 20,
+ "jeonse_count": 92,
+ "wolse_count": 363,
+ "wolse_share_pct": 79.8,
+ "renew_share_pct": 21.7,
+ "jeonse_n84": 23,
  "jeonse_median84": 25000,
- "sale_n84": 86,
- "sale_median84": 33000,
- "ratio84": 75.8,
- "jeonse_recent3_median84": 30000,
+ "sale_n84": 92,
+ "sale_median84": 32900,
+ "ratio84": 76.0,
+ "jeonse_recent3_median84": 27000,
  "jeonse_prev3_median84": 23000,
- "jeonse_change_pct": 30.4,
- "apts_with_both": 3,
+ "jeonse_change_pct": 17.4,
+ "apts_with_both": 4,
  "apts_ratio_80_plus": 0,
  "apts_ratio_70_plus": 1,
  "umd": {
   "교동": {
    "jeonse_n": 7,
    "jeonse_median84": 23000,
-   "sale_n": 32,
-   "sale_median84": 32900,
-   "ratio": 69.9
+   "sale_n": 33,
+   "sale_median84": 32800,
+   "ratio": 70.1
   },
   "정상동": {
-   "jeonse_n": 11,
-   "jeonse_median84": 26000,
-   "sale_n": 30,
+   "jeonse_n": 13,
+   "jeonse_median84": 25200,
+   "sale_n": 31,
    "sale_median84": 41500,
-   "ratio": 62.7
+   "ratio": 60.7
   }
  },
  "top_ratio_apts": [
@@ -47,13 +47,23 @@
   },
   {
    "umd": "정상동",
+   "apt": "현진에버빌",
+   "built": 2005,
+   "jeonse_n": 2,
+   "jeonse_median84": 20000,
+   "sale_n": 8,
+   "sale_median84": 28600,
+   "ratio": 69.9
+  },
+  {
+   "umd": "정상동",
    "apt": "삼척센트럴두산위브",
    "built": 2024,
-   "jeonse_n": 10,
+   "jeonse_n": 11,
    "jeonse_median84": 26000,
-   "sale_n": 18,
-   "sale_median84": 42100,
-   "ratio": 61.8
+   "sale_n": 19,
+   "sale_median84": 42200,
+   "ratio": 61.6
   },
   {
    "umd": "갈천동",
@@ -61,9 +71,9 @@
    "built": 2021,
    "jeonse_n": 2,
    "jeonse_median84": 23500,
-   "sale_n": 7,
-   "sale_median84": 39000,
-   "ratio": 60.3
+   "sale_n": 8,
+   "sale_median84": 39450,
+   "ratio": 59.6
   }
  ],
  "low_ratio_apts": [],
@@ -94,9 +104,9 @@
   },
   {
    "month": "2026-05",
-   "jeonse_count": 8,
-   "n84": 1,
-   "jeonse_median84": 20000
+   "jeonse_count": 9,
+   "n84": 2,
+   "jeonse_median84": 22600
   },
   {
    "month": "2026-06",
@@ -112,7 +122,7 @@
   },
   {
    "month": "2026-08",
-   "jeonse_count": 3,
+   "jeonse_count": 4,
    "n84": 1,
    "jeonse_median84": 15000
   },
@@ -130,14 +140,20 @@
   },
   {
    "month": "2026-11",
-   "jeonse_count": 3,
-   "n84": 0,
-   "jeonse_median84": null
+   "jeonse_count": 5,
+   "n84": 1,
+   "jeonse_median84": 20000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 2,
+   "n84": 1,
+   "jeonse_median84": 15000
   }
  ],
  "rank": 66,
  "rank_of": 177,
  "avg_ratio84_all": 72.5,
- "ratio_vs_avg_pp": 3.3,
- "gap84": 8000
+ "ratio_vs_avg_pp": 3.5,
+ "gap84": 7900
 }

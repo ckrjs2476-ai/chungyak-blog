@@ -1,33 +1,43 @@
 {
  "lawd": "51190",
  "name": "강원특별자치도 태백시",
- "updated": "2026-12-02",
+ "updated": "2026-12-18",
  "months": 12,
- "jeonse_count": 411,
- "wolse_count": 661,
- "wolse_share_pct": 61.7,
- "renew_share_pct": 84.7,
- "jeonse_n84": 81,
+ "jeonse_count": 416,
+ "wolse_count": 702,
+ "wolse_share_pct": 62.8,
+ "renew_share_pct": 84.4,
+ "jeonse_n84": 85,
  "jeonse_median84": 19573,
- "sale_n84": 82,
+ "sale_n84": 87,
  "sale_median84": 18000,
  "ratio84": 108.7,
  "jeonse_recent3_median84": 19573,
  "jeonse_prev3_median84": 19573,
  "jeonse_change_pct": 0.0,
- "apts_with_both": 2,
- "apts_ratio_80_plus": 1,
- "apts_ratio_70_plus": 2,
+ "apts_with_both": 3,
+ "apts_ratio_80_plus": 2,
+ "apts_ratio_70_plus": 3,
  "umd": {
   "황지동": {
-   "jeonse_n": 79,
+   "jeonse_n": 83,
    "jeonse_median84": 19573,
-   "sale_n": 61,
-   "sale_median84": 20500,
-   "ratio": 95.5
+   "sale_n": 64,
+   "sale_median84": 20250,
+   "ratio": 96.7
   }
  },
  "top_ratio_apts": [
+  {
+   "umd": "황지동",
+   "apt": "현대",
+   "built": 1996,
+   "jeonse_n": 2,
+   "jeonse_median84": 13000,
+   "sale_n": 3,
+   "sale_median84": 11000,
+   "ratio": 118.2
+  },
   {
    "umd": "황지동",
    "apt": "THE센츄리아파트",
@@ -44,9 +54,9 @@
    "built": 2007,
    "jeonse_n": 3,
    "jeonse_median84": 13000,
-   "sale_n": 10,
-   "sale_median84": 17750,
-   "ratio": 73.2
+   "sale_n": 11,
+   "sale_median84": 17800,
+   "ratio": 73.0
   }
  ],
  "low_ratio_apts": [],
@@ -95,14 +105,14 @@
   },
   {
    "month": "2026-08",
-   "jeonse_count": 43,
-   "n84": 20,
+   "jeonse_count": 44,
+   "n84": 21,
    "jeonse_median84": 19573
   },
   {
    "month": "2026-09",
-   "jeonse_count": 13,
-   "n84": 5,
+   "jeonse_count": 14,
+   "n84": 6,
    "jeonse_median84": 19573
   },
   {
@@ -113,9 +123,15 @@
   },
   {
    "month": "2026-11",
-   "jeonse_count": 2,
-   "n84": 0,
-   "jeonse_median84": null
+   "jeonse_count": 4,
+   "n84": 1,
+   "jeonse_median84": 13000
+  },
+  {
+   "month": "2026-12",
+   "jeonse_count": 1,
+   "n84": 1,
+   "jeonse_median84": 19380
   }
  ],
  "rank": 6,
