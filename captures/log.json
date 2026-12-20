@@ -1,18 +1,5 @@
 [
  {
-  "name": "dr-kotsa-procedure-2026-12-12",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격취득 절차안내",
-  "size": [
-   760,
-   1143
-  ],
-  "bytes": 43064,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=91",
-  "at": "2026-12-12 08:44"
- },
- {
   "name": "dr-kotsa-eligibility-2026-12-12",
   "ok": true,
   "status": 200,
@@ -4902,5 +4889,37 @@
   "bytes": 14730,
   "url": "blogs/drone/pages/calculator.md",
   "at": "2026-12-21 08:53"
+ },
+ {
+  "name": "dr-drone-apartment-filming-rules-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "아파트 드론 촬영, 어디까지 되나요?",
+   "answer": "관제권·금지구역 밖이면 승인 없이 되지만 높이와 비행 방식에 선이 있어요",
+   "points": [
+    {
+     "label": "고도 기준점",
+     "value": "반경 150m 안 가장 높은 옥상 위 150m"
+    },
+    {
+     "label": "관제권",
+     "value": "비행장 반경 9.3km, 무게와 상관없이 승인"
+    },
+    {
+     "label": "주거지역 상공 위험 비행",
+     "value": "300만 원 이하 과태료"
+    }
+   ],
+   "source": "찾기쉬운 생활법령정보(항공안전법·시행규칙)",
+   "date": "2026-12-21"
+  },
+  "size": [
+   760,
+   411
+  ],
+  "bytes": 36908,
+  "at": "2026-12-21 08:57"
  }
 ]
