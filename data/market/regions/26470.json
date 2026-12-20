@@ -2,16 +2,16 @@
  "lawd": "26470",
  "name": "부산광역시 연제구",
  "months": 12,
- "updated": "2026-12-16",
- "trade_count": 2359,
- "cancel_count": 116,
- "n84": 1034,
+ "updated": "2026-12-20",
+ "trade_count": 2374,
+ "cancel_count": 117,
+ "n84": 1035,
  "median84": 59300,
  "p25_84": 40000,
- "p75_84": 74125,
- "median84_pyeong_excl": 2312,
- "new_n84": 252,
- "new_median84": 87250,
+ "p75_84": 74500,
+ "median84_pyeong_excl": 2310,
+ "new_n84": 253,
+ "new_median84": 87500,
  "new_build_years": 5,
  "umd84": {
   "연산동": {
@@ -19,8 +19,8 @@
    "median": 56500
   },
   "거제동": {
-   "n": 445,
-   "median": 70000
+   "n": 446,
+   "median": 70250
   }
  },
  "monthly": [
@@ -86,15 +86,15 @@
   },
   {
    "month": "2026-11",
-   "count": 186,
+   "count": 187,
    "n84": 86,
    "median84": 59000
   },
   {
    "month": "2026-12",
-   "count": 57,
-   "n84": 17,
-   "median84": 40000
+   "count": 71,
+   "n84": 18,
+   "median84": 44000
   }
  ],
  "top_apts": [
@@ -117,22 +117,34 @@
    "built": 2023
   },
   {
+   "name": "연산동 연산엘지",
+   "count": 69,
+   "median84": 32600,
+   "built": 1999
+  },
+  {
    "name": "연산동 연제롯데캐슬데시앙",
    "count": 69,
    "median84": 74000,
    "built": 2018
   },
   {
-   "name": "연산동 연산엘지",
-   "count": 68,
-   "median84": 32600,
-   "built": 1999
-  },
-  {
    "name": "연산동 연산롯데캐슬골드포레",
-   "count": 66,
+   "count": 67,
    "median84": 76700,
    "built": 2020
+  },
+  {
+   "name": "거제동 레이카운티(2단지)",
+   "count": 65,
+   "median84": 120000,
+   "built": 2023
+  },
+  {
+   "name": "거제동 거제센트럴자이",
+   "count": 64,
+   "median84": 79650,
+   "built": 2018
   },
   {
    "name": "거제동 거제1차현대홈타운",
@@ -141,22 +153,10 @@
    "built": 2001
   },
   {
-   "name": "거제동 레이카운티(2단지)",
-   "count": 64,
-   "median84": 120000,
-   "built": 2023
-  },
-  {
    "name": "연산동 연산자이",
    "count": 64,
    "median84": 59650,
    "built": 2010
-  },
-  {
-   "name": "연산동 연산더샵",
-   "count": 62,
-   "median84": 68500,
-   "built": 2019
   }
  ]
 }
