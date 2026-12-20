@@ -1,14 +1,20 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "blogs": {
   "cheongyak": {
-   "posts": 125,
-   "skeleton_pairs": [],
+   "posts": 126,
+   "skeleton_pairs": [
+    [
+     "2026-12-17-2026000610-notice.md",
+     "2026-12-20-changwon-2025-11-2026-07-region.md",
+     0.81,
+     0.0
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
-    "monthly": 1,
     "score": 1,
-    "region": 1,
+    "region": 2,
     "notice": 3,
     "competition": 1,
     "market": 1
@@ -17,21 +23,28 @@
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 1
   },
   "jeonse": {
-   "posts": 105,
-   "skeleton_pairs": [],
+   "posts": 106,
+   "skeleton_pairs": [
+    [
+     "2026-12-06-52113-region.md",
+     "2026-12-20-11590-topic.md",
+     0.82,
+     0.0
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
-    "region": 6,
-    "topic": 2
+    "region": 5,
+    "topic": 3
    },
-   "format_concentrated": true,
+   "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 1
   },
   "gongmoju": {
    "posts": 46,
@@ -53,8 +66,15 @@
    "to_fix": 1
   },
   "gwanribi": {
-   "posts": 112,
-   "skeleton_pairs": [],
+   "posts": 113,
+   "skeleton_pairs": [
+    [
+     "2026-11-26-A12175203-complex.md",
+     "2026-12-20-41173-region.md",
+     0.81,
+     0.0
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
     "region": 4,
@@ -65,17 +85,17 @@
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 1
   },
   "drone": {
-   "posts": 98,
+   "posts": 100,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "basic": 2,
-    "edu": 2,
-    "job": 1,
+    "edu": 1,
+    "job": 2,
     "rule": 2,
+    "basic": 2,
     "news": 1
    },
    "format_concentrated": false,
