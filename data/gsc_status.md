@@ -316,3 +316,10 @@
 - 12번째 전세 seongdong-gu-jeonse-sise-followup-2026에서 할당량 초과
 - 관찰: 발행 2~6주 지난 글 중 '알려지지 않은 URL'이 계속 나옴(드론 delivery 12/2·underwater 12/1, 관리비 yeongdeungpo 11/3) → 사이트맵·내부 링크로 발견되지 않는 글이 있음
 - Bing: 로그아웃 지속(3일째), 제출 0건
+
+## 2026-12-20 밤
+- 색인 보고서 여전히 12/14 기준(6일째 갱신 없음): 드론 색인 4, 크롤링됨-미색인 72 '실패함', 리디렉션 33
+- 색인 생성 요청됨 10건: 전세 seongdong-gu-jeonse-sise-followup-2026, seoul-dongjak-sadang-dong-jeonse, incheon-namdong-gu-jeonse-guwol-mansu / 공모주 baropharm-ipo-2026-11 / 드론 drone-taxi-how-it-flies-2026, drone-job-posting-work24-2026 / 청약 sejong-l-sujain-dangcheom-gajeom-2026-12, changwon-apartment-pyeong-price-2025-11 / 관리비 dongan-gu-apartment-management-fee-2026, management-fee-average-busanjin-gu-2026
+- 11번째 드론 drone-battery-fire-charge-2026(크롤링됨-미색인)에서 '오류 발생: 색인 생성 요청을 제출하는 중에 문제가 발생했습니다' → 중단, 다음 날 우선
+- 공모주는 이제 미요청 글 0건(LIVE 글 전부 요청 완료)
+- Bing: 로그아웃 지속(4일째), 제출 0건
