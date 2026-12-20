@@ -1,78 +1,5 @@
 [
  {
-  "name": "gw-yongsan-wonhyo-lumini-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "용산원효루미니는 8월 관리비를 세대당 얼마 냈나요?",
-   "answer": "세대 평균 20만 5,194원, 개별사용료는 용산구 개별난방 단지 중앙값보다 22.9% 낮았어요",
-   "points": [
-    {
-     "label": "㎡당 합계",
-     "value": "2,639원 (장기수선충당금 0원)"
-    },
-    {
-     "label": "개별사용료 ㎡당",
-     "value": "1,113원 (개별난방 중앙값 1,444원)"
-    },
-    {
-     "label": "전기료 ㎡당",
-     "value": "961원 (용산구 중앙값 1,152원)"
-    },
-    {
-     "label": "청소비 ㎡당",
-     "value": "368원 (용산구 중앙값 246원)"
-    }
-   ],
-   "source": "K-apt 2026년 8월 부과분",
-   "date": "2026-10-24"
-  },
-  "size": [
-   760,
-   552
-  ],
-  "bytes": 45056,
-  "at": "2026-12-11 21:16"
- },
- {
-  "name": "cy-cheongna-arkone-prugio-score-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "청라 아크원 푸르지오 당첨 가점은 몇 점이었나요?",
-   "answer": "인천 거주자 커트라인 84A 46점, 84B 40점",
-   "compare": {
-    "head": [
-     "타입",
-     "인천 거주자 최저",
-     "인천 밖 최저"
-    ],
-    "rows": [
-     [
-      "84A",
-      "46점",
-      "42점"
-     ],
-     [
-      "84B",
-      "40점",
-      "36점"
-     ]
-    ]
-   },
-   "source": "청약홈 당첨 가점 자료",
-   "date": "2026-11-12"
-  },
-  "size": [
-   760,
-   382
-  ],
-  "bytes": 20728,
-  "at": "2026-12-11 23:17"
- },
- {
   "name": "cy-bucheon-daejang-housetory-decent-bunyangga-2026-11-card",
   "ok": true,
   "card": {
@@ -4961,5 +4888,55 @@
   "bytes": 18978,
   "url": "pages/calculator.md",
   "at": "2026-12-20 18:39"
+ },
+ {
+  "name": "js-26470-sido-1220",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_sido",
+   "lawd": "26470"
+  },
+  "size": [
+   760,
+   620
+  ],
+  "bytes": 16764,
+  "at": "2026-12-20 19:47"
+ },
+ {
+  "name": "js-yeonje-gu-1220-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "연제구 아파트 전세는 지금 얼마입니까?",
+   "answer": "84㎡ 12개월 중앙값은 3억 8,000만 원이고, 9월 이후 신고 묶음은 3억 8,150만 원으로 6~8월보다 4.5% 낮습니다",
+   "points": [
+    {
+     "label": "84㎡ 12개월 중앙값",
+     "value": "3억 8,000만 원"
+    },
+    {
+     "label": "9월 이후 신고 묶음",
+     "value": "3억 8,150만 원"
+    },
+    {
+     "label": "6~8월 신고 묶음",
+     "value": "3억 9,950만 원"
+    },
+    {
+     "label": "전세가율(177곳 중 127위)",
+     "value": "64.0%"
+    }
+   ],
+   "source": "국토교통부 실거래가, 전세 온도계 계산",
+   "date": "2026-12-11 계산"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 36896,
+  "at": "2026-12-20 19:47"
  }
 ]
