@@ -1,66 +1,5 @@
 [
  {
-  "name": "cy-bucheon-daejang-housetory-decent-bunyangga-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "steps",
-   "title": "부천대장 하우스토리 디센트 청약 일정은?",
-   "answer": "3.3㎡당 평균 2,483만 원, 84㎡ 최고 8억 5,406만 원",
-   "steps": [
-    "특별공급 11월 23일",
-    "1순위 11월 24일",
-    "2순위 11월 25일",
-    "당첨자 발표 12월 1일",
-    "계약 2027년 1월 25일부터 29일까지"
-   ],
-   "source": "청약홈 입주자모집공고",
-   "date": "2026-11-13"
-  },
-  "size": [
-   760,
-   567
-  ],
-  "bytes": 26782,
-  "at": "2026-12-11 23:17"
- },
- {
-  "name": "cy-gyeyang-kaib-yubora-score-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "계양신도시 카이브 유보라 당첨 가점은?",
-   "answer": "AC3 84A 인천 거주자 최저 16점, 최고 69점",
-   "points": [
-    {
-     "label": "최저 가점",
-     "value": "16점"
-    },
-    {
-     "label": "평균 가점",
-     "value": "35.69점"
-    },
-    {
-     "label": "최고 가점",
-     "value": "69점"
-    },
-    {
-     "label": "1순위 인천 신청",
-     "value": "149건 · 2.16대 1"
-    }
-   ],
-   "source": "청약홈 당첨 가점 자료",
-   "date": "2026-11-13"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 22016,
-  "at": "2026-12-11 23:17"
- },
- {
   "name": "gm-dabeeo-ipo-2026-11-card-4",
   "ok": true,
   "card": {
@@ -4938,5 +4877,52 @@
   ],
   "bytes": 36896,
   "at": "2026-12-20 19:47"
+ },
+ {
+  "name": "gw-dowon-samsung-raemian-management-fee-2026-08-chart",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "11170",
+   "code": "A14007002"
+  },
+  "size": [
+   760,
+   420
+  ],
+  "bytes": 14834,
+  "at": "2026-12-20 21:17"
+ },
+ {
+  "name": "gw-dowon-samsung-raemian-management-fee-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "도원삼성래미안 관리비는 얼마인가요?",
+   "answer": "2026년 8월 세대 평균 23만 4,965원, ㎡당 합계는 용산구 29곳 중 가장 낮았어요",
+   "points": [
+    {
+     "label": "㎡당 합계",
+     "value": "2,161원 (용산구 중앙값 3,031원)"
+    },
+    {
+     "label": "공용관리비 ㎡당",
+     "value": "799원 (33곳 중 33위)"
+    },
+    {
+     "label": "경비비 ㎡당",
+     "value": "220원 (중앙값 424원)"
+    }
+   ],
+   "source": "K-apt 2026년 8월 부과분, 관리비 돋보기 계산",
+   "date": "2026-12-20"
+  },
+  "size": [
+   760,
+   442
+  ],
+  "bytes": 33926,
+  "at": "2026-12-20 21:17"
  }
 ]
