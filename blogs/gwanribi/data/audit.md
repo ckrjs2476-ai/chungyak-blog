@@ -1,4 +1,4 @@
-# 애드센스 기준 점검: gwanribi (2026-12-20 14:50 KST)
+# 애드센스 기준 점검: gwanribi (2026-12-20 15:44 KST)
 
 - 공개 글: 113편
 - 2편 이상에 반복된 문장 비율: 0% (목표 5% 미만)
@@ -28,12 +28,11 @@
 
 | 점수 | 글 | 글자 | 틀 문장 | 본문 내부 링크 | 검수 오류 |
 | --- | --- | --- | --- | --- | --- |
-| 75 | [창동주공3단지 관리비: 세대당 17만 3,687원,](https://gwanribi-dotbogi.blogspot.com/2026/12/changdong-jugong-3-management-fee-2026.html) `2026-12-08-A13204105-complex.md` | 3080 | 1 | 2 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: 세대 평균은 N만 N원이었어요N ㎡당 / N년 N월 세대 평균은 N만 / N세대  |
 | 90 | [나인원한남 관리비, 개별사용료 ㎡당 4,507원으로](https://gwanribi-dotbogi.blogspot.com/2026/10/nine-one-hannam-management-fee-2026-08.html) `2026-10-26-A10025192-complex.md` | 3035 | 0 | 0 | - |
 | 90 | [동두천 아파트 관리비는 세대당 19만 7,652원,](https://gwanribi-dotbogi.blogspot.com/2026/12/dongducheon-apartment-management-fee.html) `2026-12-17-41250-region.md` | 3070 | 1 | 2 | - |
-| 90 | [동안구 아파트 관리비 1위 vs 80위, ㎡당 3,](https://gwanribi-dotbogi.blogspot.com/2026/12/dongan-gu-apartment-management-fee-2026.html) `2026-12-20-41173-region.md` | 3453 | 1 | 2 | - |
+| 90 | [동안구 아파트 관리비 1위 vs 80위, ㎡당 3,](https://gwanribi-dotbogi.blogspot.com/2026/12/dongan-gu-apartment-management-fee-2026.html) `2026-12-20-41173-region.md` | 3454 | 1 | 2 | - |
 | 90 | [마포구 아파트 관리비, 1,000세대 이상 9곳 ㎡](https://gwanribi-dotbogi.blogspot.com/2026/11/mapo-gu-apartment-management-fee-by.html) `2026-11-10-11440-region.md` | 3917 | 1 | 3 | - |
-| 90 | [만안구 아파트 관리비: 세대당 24만 6,826원,](https://gwanribi-dotbogi.blogspot.com/2026/12/manan-gu-apartment-management-fee-2026.html) `2026-12-14-41171-region.md` | 3178 | 1 | 2 | - |
+| 90 | [만안구 아파트 관리비: 세대당 24만 6,826원,](https://gwanribi-dotbogi.blogspot.com/2026/12/manan-gu-apartment-management-fee-2026.html) `2026-12-14-41171-region.md` | 3225 | 1 | 2 | - |
 | 90 | [분당구 아파트 관리비 순위: ㎡당 1위 5,022원](https://gwanribi-dotbogi.blogspot.com/2026/12/bundang-gu-apartment-management-fee.html) `2026-12-16-41135-region.md` | 3510 | 1 | 2 | - |
 | 90 | [샛별한양4-2,3차 관리비, 공용관리비 동안구 84](https://gwanribi-dotbogi.blogspot.com/2026/11/saetbyeol-hanyang-4-2-3-management-fee.html) `2026-11-02-A43181102-complex.md` | 3164 | 1 | 2 | - |
 | 90 | [신내우디안1단지 관리비는 세대당 21만 2,792원](https://gwanribi-dotbogi.blogspot.com/2026/12/sinnae-udian-1-management-fee-2026-08.html) `2026-12-12-A13113008-complex.md` | 3332 | 1 | 2 | - |
@@ -41,9 +40,10 @@
 | 90 | [아파트 난방비, 권선구 관리비로 본 지역난방 ㎡당 ](https://gwanribi-dotbogi.blogspot.com/2026/10/apartment-heating-cost-gwonseon-gu-2026.html) `2026-10-27-41113-topic.md` | 2848 | 1 | 1 | - |
 | 90 | [영등포구 아파트 관리비, 전기료 ㎡당 866원이 가](https://gwanribi-dotbogi.blogspot.com/2026/11/yeongdeungpo-gu-apartment-management.html) `2026-11-03-11560-region.md` | 3656 | 1 | 2 | - |
 | 90 | [영통구 아파트 관리비는 세대당 30만 9,439원이](https://gwanribi-dotbogi.blogspot.com/2026/12/yeongtong-gu-apartment-management-fee.html) `2026-12-03-41117-region.md` | 3271 | 1 | 3 | - |
-| 90 | [의정부 아파트 관리비 지역난방 vs 개별난방: ㎡당](https://gwanribi-dotbogi.blogspot.com/2026/12/uijeongbu-apartment-management-fee.html) `2026-12-15-41150-region.md` | 3442 | 1 | 2 | - |
+| 90 | [의정부 아파트 관리비 지역난방 vs 개별난방: ㎡당](https://gwanribi-dotbogi.blogspot.com/2026/12/uijeongbu-apartment-management-fee.html) `2026-12-15-41150-region.md` | 3473 | 1 | 2 | - |
 | 90 | [종로구 아파트 관리비, 세대당 28만 9,378원에](https://gwanribi-dotbogi.blogspot.com/2026/11/jongno-gu-apartment-management-fee.html) `2026-11-29-11110-region.md` | 3246 | 1 | 2 | - |
 | 90 | [중원구 관리비 내역 2023년 분양 vs 임대: 공](https://gwanribi-dotbogi.blogspot.com/2026/12/management-fee-details-jungwon-gu-2026.html) `2026-12-13-41133-topic.md` | 3369 | 1 | 2 | - |
+| 90 | [창동주공3단지 관리비: 세대당 17만 3,687원,](https://gwanribi-dotbogi.blogspot.com/2026/12/changdong-jugong-3-management-fee-2026.html) `2026-12-08-A13204105-complex.md` | 3087 | 1 | 2 | - |
 | 90 | [트리마제 관리비, ㎡당 7,503원으로 성동구 56](https://gwanribi-dotbogi.blogspot.com/2026/10/trimage-management-fee-2026-08.html) `2026-10-29-A10026988-complex.md` | 3689 | 1 | 1 | - |
 | 90 | [팔달구 아파트 관리비는? 세대당 26만 3,696원](https://gwanribi-dotbogi.blogspot.com/2026/12/paldal-gu-apartment-management-fee-gap.html) `2026-12-12-41115-region.md` | 3306 | 1 | 3 | - |
 | 90 | [하남 아파트 관리비: 세대당 28만 5,284원, ](https://gwanribi-dotbogi.blogspot.com/2026/12/hanam-apartment-management-fee-2026-08.html) `2026-12-19-41450-region.md` | 3250 | 1 | 3 | - |
@@ -56,7 +56,7 @@
 | 100 | [강동구 아파트 관리비, 난방 방식 따라 개별사용료 ](https://gwanribi-dotbogi.blogspot.com/2026/10/gangdong-gu-apartment-management-fee.html) `2026-10-15-11740-region.md` | 3475 | 0 | 1 | - |
 | 100 | [강북구 아파트 관리비, 1위 한일유앤아이 ㎡당 4,](https://gwanribi-dotbogi.blogspot.com/2026/11/gangbuk-gu-apartment-management-fee-gap.html) `2026-11-15-11305-region.md` | 3140 | 0 | 2 | - |
 | 100 | [개금주공3단지 장기수선충당금 vs 2단지: 관리비 ](https://gwanribi-dotbogi.blogspot.com/2026/12/gaegeum-jugong-3-management-fee-2026-10.html) `2026-12-08-A61482207-complex.md` | 2785 | 0 | 2 | - |
-| 100 | [고덕국제신도시 다해브 관리비, 장기수선충당금 51원](https://gwanribi-dotbogi.blogspot.com/2026/11/godeok-dahaev-management-fee-2026-08.html) `2026-11-06-A10021455-complex.md` | 2837 | 0 | 2 | - |
+| 100 | [고덕국제신도시 다해브 관리비, 장기수선충당금 51원](https://gwanribi-dotbogi.blogspot.com/2026/11/godeok-dahaev-management-fee-2026-08.html) `2026-11-06-A10021455-complex.md` | 2859 | 0 | 2 | - |
 | 100 | [관리비 고지서 칸을 나눠 보니 기흥구 전기료가 25](https://gwanribi-dotbogi.blogspot.com/2026/12/management-fee-bill-lines-giheung-gu.html) `2026-12-04-41463-topic.md` | 3141 | 0 | 2 | - |
 | 100 | [관리비 항목 읽는 법, 마포구 65개 단지로 본 칸](https://gwanribi-dotbogi.blogspot.com/2026/10/management-fee-items-mapo-gu-2026-08.html) `2026-10-19-11440-topic.md` | 3295 | 0 | 1 | - |
 | 100 | [관악구 아파트 관리비, 공용관리비 300~499세대](https://gwanribi-dotbogi.blogspot.com/2026/10/gwanak-gu-apartment-management-fee-by.html) `2026-10-16-11620-region.md` | 3653 | 0 | 3 | - |
@@ -76,7 +76,7 @@
 | 100 | [동탄역시범한화꿈에그린프레스티지 관리비, 장기수선충당](https://gwanribi-dotbogi.blogspot.com/2026/11/dongtan-station-hanwha-dreamgreen.html) `2026-11-22-A10027830-complex.md` | 3376 | 0 | 3 | - |
 | 100 | [래미안위브 관리비는 세대당 27만 4,238원, 개](https://gwanribi-dotbogi.blogspot.com/2026/12/raemian-weave-management-fee-2026-08.html) `2026-12-07-A13003007-complex.md` | 3225 | 0 | 2 | - |
 | 100 | [래미안크레시티 관리비, ㎡당 3,975원 동대문구 ](https://gwanribi-dotbogi.blogspot.com/2026/11/raemian-crecity-management-fee-2026-08.html) `2026-11-27-A13071302-complex.md` | 3268 | 0 | 2 | - |
-| 100 | [마포래미안푸르지오 관리비, 장기수선충당금 137원 ](https://gwanribi-dotbogi.blogspot.com/2026/11/mapo-raemian-prugio-management-fee-2026.html) `2026-11-26-A12175203-complex.md` | 3405 | 0 | 2 | - |
+| 100 | [마포래미안푸르지오 관리비, 장기수선충당금 137원 ](https://gwanribi-dotbogi.blogspot.com/2026/11/mapo-raemian-prugio-management-fee-2026.html) `2026-11-26-A12175203-complex.md` | 3455 | 0 | 2 | - |
 | 100 | [메세나폴리스 관리비, ㎡당 5,875원 마포구 53](https://gwanribi-dotbogi.blogspot.com/2026/11/mecenatpolis-management-fee-2026-08.html) `2026-11-18-A12174601-complex.md` | 2839 | 0 | 2 | - |
 | 100 | [미사강변골든센트로 관리비, 개별사용료 ㎡당 2,17](https://gwanribi-dotbogi.blogspot.com/2026/11/misa-gangbyeon-golden-centro-management.html) `2026-11-01-A10028139-complex.md` | 3557 | 0 | 2 | - |
 | 100 | [미사강변리슈빌NHF 관리비, 공용 560원·합계 1](https://gwanribi-dotbogi.blogspot.com/2026/11/misa-gangbyeon-riche-nhf-management-fee.html) `2026-11-13-A10026523-complex.md` | 2862 | 0 | 2 | - |
