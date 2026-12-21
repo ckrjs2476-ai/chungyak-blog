@@ -1,88 +1,5 @@
 [
  {
-  "name": "gw-paldal-gu-apartment-management-fee-gap-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "팔달구 아파트 관리비, 1위와 28위는 어느 칸에서 갈렸나요?",
-   "answer": "합계는 2.04배였지만 공용관리비는 1,573원과 1,125원, 크게 갈린 칸은 전기료였어요",
-   "compare": {
-    "head": [
-     "㎡당",
-     "인계파밀리에",
-     "우만주공1단지"
-    ],
-    "rows": [
-     [
-      "공용관리비",
-      "1,573원",
-      "1,125원"
-     ],
-     [
-      "개별사용료",
-      "1,464원",
-      "393원"
-     ],
-     [
-      "그중 전기료",
-      "1,125원",
-      "25원"
-     ],
-     [
-      "합계",
-      "3,379원",
-      "1,657원"
-     ]
-    ]
-   },
-   "source": "K-apt 2026년 8월 부과분",
-   "date": "2026-10-27"
-  },
-  "size": [
-   760,
-   547
-  ],
-  "bytes": 31722,
-  "at": "2026-12-12 11:28"
- },
- {
-  "name": "js-seohae-gu-jeonse-1212-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "서해구 아파트 전세는 얼마입니까?",
-   "answer": "84㎡ 중앙값 3억 6,000만 원, 구 전세가율은 60.1%지만 단지 66곳 중 29곳은 70% 이상",
-   "points": [
-    {
-     "label": "84㎡ 전세 중앙값",
-     "value": "3억 6,000만 원"
-    },
-    {
-     "label": "84㎡ 매매 중앙값",
-     "value": "5억 9,900만 원"
-    },
-    {
-     "label": "청라동 전세가율",
-     "value": "56.0%"
-    },
-    {
-     "label": "70% 이상 단지",
-     "value": "66곳 중 29곳"
-    }
-   ],
-   "source": "국토교통부 실거래가",
-   "date": "2026-12-11"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 32186,
-  "at": "2026-12-12 12:44"
- },
- {
   "name": "js-28275-rt-1212",
   "ok": true,
   "status": 200,
@@ -4951,5 +4868,31 @@
   "ok": false,
   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.korea.kr/briefing/pressReleaseView.do?newsId=156748328\", waiting until \"networkidle\"\n",
   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156748328"
+ },
+ {
+  "name": "dr-law-excellent-business-notice-1221",
+  "ok": true,
+  "status": 200,
+  "title": "드론 우수사업자의 지정 및 지원에 관한 규정 > 행정규칙 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 43724,
+  "url": "https://www.law.go.kr/행정규칙/드론우수사업자의지정및지원에관한규정",
+  "at": "2026-12-21 14:35"
+ },
+ {
+  "name": "dr-mkoreakr-localization-0312-1221",
+  "ok": true,
+  "status": 200,
+  "title": "섬 배송·재난 대응까지 드론 활용 확대 … 드론 기술 국산화 본격 추진 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+  "size": [
+   480,
+   900
+  ],
+  "bytes": 26678,
+  "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156748328",
+  "at": "2026-12-21 14:35"
  }
 ]
