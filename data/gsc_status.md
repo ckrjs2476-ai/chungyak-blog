@@ -323,3 +323,13 @@
 - 11번째 드론 drone-battery-fire-charge-2026(크롤링됨-미색인)에서 '오류 발생: 색인 생성 요청을 제출하는 중에 문제가 발생했습니다' → 중단, 다음 날 우선
 - 공모주는 이제 미요청 글 0건(LIVE 글 전부 요청 완료)
 - Bing: 로그아웃 지속(4일째), 제출 0건
+
+## 2026-12-21 밤
+- 색인 보고서 12/18 기준으로 갱신(12/14 대비):
+  - 색인: 드론 4·관리비 0·공모주 2·청약 11·전세 14 (변화 없음)
+  - 크롤링됨-미색인: 드론 100(+28, 유효성 검사 '실패함')·관리비 55(+22)·공모주 24(+7)·청약 52(+14)·전세 47(+16)
+  - 발견됨-미색인: 드론 11·관리비 43·공모주 8·청약 47·전세 27
+  - 리디렉션 오류(시작됨): 드론 33·관리비 41(-2)·공모주 35(-1)·청약 48·전세 42
+  - 해석: 색인 요청한 글은 크롤링까지 가지만 색인되지 않음 → 품질·가치 판단 단계에서 막힘
+- 색인 생성 요청됨 12건: 드론 drone-battery-fire-charge-2026, drone-korean-made-drone-policy-2026, drone-apartment-filming-rules-2026, 2026/11 drone-china-regulation-2026 / 전세 jeonbuk-jeonse-ratio-ranking-2026-12, busan-yeonje-gu-jeonse-3month-2026-12, seoul-gwanak-gu-jeonse-wolse-share-2026 / 청약 seoul-apartment-competition-seocho, gangneung-apartment-pyeong-price-2025, sosa-humanvill-competition-2026-12 / 관리비 management-fee-bill-lines-giheung-gu, dobong-hanshin-management-fee-2026-08
+- Bing: 로그아웃 지속(5일째), 제출 0건
