@@ -1,31 +1,5 @@
 [
  {
-  "name": "js-28275-rt-1212",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7382,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-12-12 12:44"
- },
- {
-  "name": "js-28275-calc-1212",
-  "ok": true,
-  "status": null,
-  "title": "blogs/jeonse/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 15024,
-  "url": "blogs/jeonse/pages/calculator.md",
-  "at": "2026-12-12 12:44"
- },
- {
   "name": "dr-kotsa-procedure-1413",
   "ok": true,
   "status": 200,
@@ -4894,5 +4868,60 @@
   "bytes": 26678,
   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156748328",
   "at": "2026-12-21 14:35"
+ },
+ {
+  "name": "cy-seoul-apartment-competition-2026-12-3w-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "서초 롯데캐슬 아트팰리스 청약 경쟁률은 몇 대 1이었나요?",
+   "answer": "1순위 평균 24.53대 1, 12월 15일 서울 해당지역에서 6개 타입이 모두 찼어요",
+   "compare": {
+    "head": [
+     "타입",
+     "1순위 신청",
+     "경쟁률"
+    ],
+    "rows": [
+     [
+      "46㎡ (9세대)",
+      "577건",
+      "64.11대 1"
+     ],
+     [
+      "39B (18세대)",
+      "716건",
+      "39.78대 1"
+     ],
+     [
+      "37C (14세대)",
+      "84건",
+      "6대 1"
+     ]
+    ]
+   },
+   "source": "청약홈 청약 경쟁률",
+   "date": "2026년 12월 21일 집계"
+  },
+  "size": [
+   760,
+   500
+  ],
+  "bytes": 29242,
+  "at": "2026-12-21 18:39"
+ },
+ {
+  "name": "cy-2026000547-schedule-1221",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   571
+  ],
+  "bytes": 23046,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+  "at": "2026-12-21 18:39"
  }
 ]
