@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-kotsa-eligibility-2026-12-12",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 응시자격안내",
-  "size": [
-   760,
-   4239
-  ],
-  "bytes": 196114,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=99",
-  "at": "2026-12-12 08:44"
- },
- {
-  "name": "dr-kotsa-issue-2026-12-12",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격증 발급",
-  "size": [
-   760,
-   1079
-  ],
-  "bytes": 57488,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=102",
-  "at": "2026-12-12 08:45"
- },
- {
   "name": "dr-drone-license-issue-period-2026-card",
   "ok": true,
   "card": {
@@ -4921,5 +4895,54 @@
   ],
   "bytes": 36908,
   "at": "2026-12-21 08:57"
+ },
+ {
+  "name": "cy-gangneung-apartment-pyeong-price-2025-12-2026-07-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "강릉 분양 아파트, 3.3㎡당 얼마였고 몇 세대 남았나요?",
+   "answer": "4곳 모두 1,599만~1,786만 원 사이였고, 세 곳은 2순위 뒤에도 세대가 남았어요",
+   "points": [
+    {
+     "label": "우미 린 더 프리미어",
+     "value": "1,621만 원 · 488세대 남음"
+    },
+    {
+     "label": "성보필리오 더센트럴힐즈",
+     "value": "1,786만 원 · 141세대 남음"
+    },
+    {
+     "label": "리쉐스302",
+     "value": "1,599만 원 · 295세대 남음"
+    },
+    {
+     "label": "경남아너스빌 취소분",
+     "value": "1,700만 원 · 1세대 남음"
+    }
+   ],
+   "source": "청약홈 입주자모집공고·청약 경쟁률",
+   "date": "2026년 12월 21일 집계"
+  },
+  "size": [
+   760,
+   552
+  ],
+  "bytes": 38870,
+  "at": "2026-12-21 09:52"
+ },
+ {
+  "name": "cy-2026000097-price",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   238
+  ],
+  "bytes": 8996,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000097&pblancNo=2026000097",
+  "at": "2026-12-21 09:52"
  }
 ]
