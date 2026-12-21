@@ -1,0 +1,89 @@
+{
+ "corp_code": "01625480",
+ "corp_name": "바이다",
+ "rcept_no": "20261221000270",
+ "rcept_dt": "20261221",
+ "report_nm": "증권신고서(지분증권)",
+ "corp_cls": "E",
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000270",
+ "subscription": "2027년 02월 02일 ~ 2027년 02월 03일",
+ "payment_date": "2027년 02월 05일",
+ "notice_date": "2027년 02월 02일",
+ "allot_date": "2027년 02월 05일",
+ "stock_kind": "보통주",
+ "shares": 2200000,
+ "face_value": 100,
+ "price": 7000,
+ "total": 15400000000,
+ "method": "일반공모",
+ "underwriters": [
+  {
+   "name": "NH투자증권",
+   "shares": 2200000,
+   "amount": 15400000000,
+   "fee": 793100000,
+   "how": "총액인수"
+  }
+ ],
+ "fund_uses": [
+  {
+   "use": "시설자금",
+   "amount": 5590000000,
+   "share_pct": 35.2,
+   "amount_eok": 55.9
+  },
+  {
+   "use": "운영자금",
+   "amount": 9377812320,
+   "share_pct": 59.1,
+   "amount_eok": 93.8
+  },
+  {
+   "use": "발행제비용",
+   "amount": 894187680,
+   "share_pct": 5.6,
+   "amount_eok": 8.9
+  }
+ ],
+ "fund_total": 15862000000,
+ "sellers": [],
+ "sell_shares": null,
+ "company": {
+  "corp_name": "(주)바이다",
+  "ceo_nm": "김병성",
+  "induty_code": "26299",
+  "est_dt": "20151026",
+  "hm_url": "www.bydasensor.com",
+  "adres": "서울특별시 중구 한강대로 416 10층 (남대문로5가, 서울스퀘어)"
+ },
+ "raw_groups": [
+  "일반사항",
+  "증권의종류",
+  "인수인정보",
+  "자금의사용목적",
+  "매출인에관한사항",
+  "일반청약자환매청구권"
+ ],
+ "is_spac": false,
+ "price_confirmed": false,
+ "correction_requested": false,
+ "lead_underwriter": "NH투자증권",
+ "underwriting_fee_pct": 5.15,
+ "total_eok": 154.0,
+ "fund_matches_total": true,
+ "fund_uses_unreliable": false,
+ "company_age_years": 11,
+ "total_rank": 10,
+ "total_rank_of": 10,
+ "total_vs_median_pct": -27.9,
+ "top_fund_use": {
+  "use": "운영자금",
+  "amount": 9377812320,
+  "share_pct": 59.1,
+  "amount_eok": 93.8
+ },
+ "compare_median_total": 21357500000,
+ "compare_count": 10,
+ "median_fee_pct": 3.75,
+ "compare_median_total_eok": 213.6
+}
