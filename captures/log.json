@@ -1,41 +1,5 @@
 [
  {
-  "name": "dr-drone-license-issue-period-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 자격증 발급 기간은?",
-   "answer": "인터넷은 업무일 7일 이내, 방문은 10~20분",
-   "points": [
-    {
-     "label": "인터넷 신청",
-     "value": "업무일 7일 이내 + 등기 2일 이상"
-    },
-    {
-     "label": "방문 신청",
-     "value": "10~20분 (평일 09:00~18:00)"
-    },
-    {
-     "label": "발급 수수료",
-     "value": "11,000원"
-    },
-    {
-     "label": "서류 보완 기한",
-     "value": "신청일부터 1개월"
-    }
-   ],
-   "source": "한국교통안전공단 TS국가자격시험 자격증 발급 안내",
-   "date": "2026-12-12"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 31660,
-  "at": "2026-12-12 08:49"
- },
- {
   "name": "cy-the-sharp-cheonan-lakeone-score-2026-12-card",
   "ok": true,
   "card": {
@@ -4944,5 +4908,47 @@
   "bytes": 8996,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000097&pblancNo=2026000097",
   "at": "2026-12-21 09:52"
+ },
+ {
+  "name": "gw-dobong-hanshin-management-fee-2026-08-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "도봉한신 관리비는 한 달에 얼마인가요?",
+   "answer": "세대당 25만 1,721원, ㎡당 합계는 도봉구 49곳 중 23위예요",
+   "compare": {
+    "head": [
+     "구분(㎡당)",
+     "도봉한신",
+     "도봉구 중앙값"
+    ],
+    "rows": [
+     [
+      "공용관리비",
+      "955원",
+      "1,111원"
+     ],
+     [
+      "장기수선충당금",
+      "390원",
+      "300원"
+     ],
+     [
+      "합계",
+      "2,458원",
+      "2,435원"
+     ]
+    ]
+   },
+   "source": "K-apt 2026년 8월 부과분, 관리비 돋보기 계산",
+   "date": "2026-12-21"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 26262,
+  "at": "2026-12-21 11:27"
  }
 ]
