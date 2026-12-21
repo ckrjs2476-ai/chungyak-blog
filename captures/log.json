@@ -1,67 +1,5 @@
 [
  {
-  "name": "dr-kotsa-issue-1413",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격증 발급",
-  "size": [
-   760,
-   1079
-  ],
-  "bytes": 57488,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=102",
-  "at": "2026-12-12 14:20"
- },
- {
-  "name": "cy-ulsan-bunyang-ulju-silgeorae-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "울산 분양 리버포레 84㎡, 울주군 거래와 견주면?",
-   "answer": "84A 최고가 7억 1,400만 원, 울주군 신축 84㎡ 중앙값보다 42% 높아요",
-   "points": [
-    {
-     "label": "1순위 접수",
-     "value": "12월 22일"
-    },
-    {
-     "label": "울주군 84㎡ 중앙값(704건)",
-     "value": "3억 8,000만 원"
-    },
-    {
-     "label": "울주군 신축 84㎡ 중앙값(68건)",
-     "value": "5억 350만 원"
-    },
-    {
-     "label": "같은 신화리 폴리시아 84A(2025년 9월)",
-     "value": "4억 7,830만 원"
-    }
-   ],
-   "source": "청약홈 입주자모집공고 · 국토교통부 실거래가",
-   "date": "2026-12-11"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 34190,
-  "at": "2026-12-12 18:41"
- },
- {
-  "name": "cy-31710-rt-1212",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7400,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-12-12 18:41"
- },
- {
   "name": "dr-drone-battery-disposal-2026-card",
   "ok": true,
   "card": {
@@ -4968,5 +4906,68 @@
   ],
   "bytes": 30634,
   "at": "2026-12-21 23:10"
+ },
+ {
+  "name": "ipo-01625480-size",
+  "ok": true,
+  "chart": {
+   "type": "gongmoju_size",
+   "corp_code": "01625480"
+  },
+  "size": [
+   760,
+   460
+  ],
+  "bytes": 14804,
+  "at": "2026-12-22 07:54"
+ },
+ {
+  "name": "gm-byda-ipo-2027-02-card",
+  "ok": true,
+  "card": {
+   "blog": "gongmoju",
+   "layout": "points",
+   "title": "바이다 공모주 청약은 언제인가요?",
+   "answer": "2027년 2월 2~3일 청약, 12월 21일 신고서 기준 공모가는 7,000원이에요",
+   "points": [
+    {
+     "label": "청약일",
+     "value": "2월 2~3일"
+    },
+    {
+     "label": "신고서 기준 공모가",
+     "value": "7,000원"
+    },
+    {
+     "label": "공모 규모",
+     "value": "154억 원"
+    },
+    {
+     "label": "인수수수료율",
+     "value": "5.15%"
+    }
+   ],
+   "source": "DART 바이다 증권신고서",
+   "date": "2026-12-21"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 26286,
+  "at": "2026-12-22 07:54"
+ },
+ {
+  "name": "ipo-01625480-dart",
+  "ok": true,
+  "status": 200,
+  "title": "바이다/증권신고서(지분증권)/2026.12.21",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 30822,
+  "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000270",
+  "at": "2026-12-22 07:54"
  }
 ]
