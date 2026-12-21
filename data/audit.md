@@ -1,6 +1,6 @@
-# 애드센스 기준 점검: cheongyak (2026-12-20 15:43 KST)
+# 애드센스 기준 점검: cheongyak (2026-12-21 15:52 KST)
 
-- 공개 글: 126편
+- 공개 글: 128편
 - 2편 이상에 반복된 문장 비율: 0% (목표 5% 미만)
 - 약한 글(점수 70 미만): 0편
 - 겹침·합치기 후보: 0쌍
@@ -8,9 +8,9 @@
 ## 라벨별 글 수 (라벨마다 8편 이상 권장)
 
 - 수도권: 74편
-- 청약 결과: 56편
-- 청약통계: 53편
-- 지방: 48편
+- 청약 결과: 57편
+- 청약통계: 54편
+- 지방: 50편
 - 청약일정: 36편
 
 ## 겹침·합치기 후보
@@ -25,11 +25,13 @@
 
 | 점수 | 글 | 글자 | 틀 문장 | 본문 내부 링크 | 검수 오류 |
 | --- | --- | --- | --- | --- | --- |
+| 85 | [11월 2일 무순위 청약, 화서역 아너스빌 84㎡ ](https://daily-cheongyak.blogspot.com/2026/10/remainder-cheongyak-2026-11-02.html) `2026-10-29-remainder-1102-remainder.md` | 3737 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: NA 최고가 N억 N만 원은 / N억 N만 원N NB N억 / N만 원N NB N |
+| 85 | [고양 분양 아파트 공고 6건, 창릉 S-3 1,96](https://daily-cheongyak.blogspot.com/2026/11/goyang-apartment-bunyang-2025-09-2026-11.html) `2026-11-22-goyang-2025-09-2026-11-region.md` | 3117 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: 가운데 값은 N억 N만 원이고N / N만 원N N㎡ N억 N만 / 글에서 이어 볼 |
+| 85 | [서초 롯데캐슬 아트팰리스 분양가는 3.3㎡당 5,0](https://daily-cheongyak.blogspot.com/2026/12/seocho-lotte-castle-art-palace.html) `2026-12-06-2026000547-notice.md` | 3086 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: 공급면적 N㎡당 평균 N만 원으로N / 당첨자 발표는 N월 N일N 계약은 / N만 |
 | 90 | [대신 해모로 클래시움 분양가는? 3.3㎡당 2,27](https://daily-cheongyak.blogspot.com/2026/12/daesin-haemoro-classium-bunyangga-2026.html) `2026-12-14-2026000609-notice.md` | 3921 | 1 | 2 | - |
 | 90 | [더샵 천안라크원 당첨 가점은? 84A 46점, 84](https://daily-cheongyak.blogspot.com/2026/12/the-sharp-cheonan-lakeone-score-2026-12.html) `2026-12-12-2026000521-score.md` | 2836 | 1 | 3 | - |
 | 90 | [수원당수지구 B-3블록 공공분양주택 분양가는 84㎡](https://daily-cheongyak.blogspot.com/2026/12/suwon-dangsu-b3-gonggong-bunyangga-2026.html) `2026-12-19-2026000648-notice.md` | 2742 | 1 | 2 | - |
 | 90 | [안양 분양 아파트 6곳 평당가, 1순위에서 전 타입](https://daily-cheongyak.blogspot.com/2026/11/anyang-apartment-pyeong-price-2025-10.html) `2026-11-03-anyang-2025-10-2026-04-region.md` | 2478 | 1 | 2 | - |
-| 90 | [왕숙 한신더휴 센텀 경쟁률 77.84대 1로 12월](https://daily-cheongyak.blogspot.com/2026/12/wangsuk-hanshin-thehue-centum.html) `2026-12-07-weekly-competition-1130-stats.md` | 3872 | 1 | 3 | - |
 | 90 | [왕숙 한신더휴 센텀 분양가, 3.3㎡당 2,435만](https://daily-cheongyak.blogspot.com/2026/11/wangsuk-hanshin-thehue-centum-bunyangga.html) `2026-11-27-2026000575-notice.md` | 2805 | 1 | 3 | - |
 | 90 | [용인 분양 아파트 7곳 평당 분양가, 처인구 1,6](https://daily-cheongyak.blogspot.com/2026/11/yongin-apartment-pyeong-price-2025-12.html) `2026-11-03-yongin-2025-12-2026-08-region.md` | 2389 | 1 | 1 | - |
 | 90 | [중화역 라온프라이빗 센트로 당첨 가점은? 59㎡ 6](https://daily-cheongyak.blogspot.com/2026/12/junghwa-raon-private-centro-score-2026.html) `2026-12-02-2026000497-score.md` | 3137 | 1 | 2 | - |
@@ -46,17 +48,17 @@
 | 100 | [11월 16일 무순위 청약, 청계 노르웨이숲 14차](https://daily-cheongyak.blogspot.com/2026/11/remainder-cheongyak-2026-11-16.html) `2026-11-12-remainder-1116-remainder.md` | 4222 | 0 | 4 | - |
 | 100 | [11월 1주 청약 경쟁률 순위, 운정 4단지 51.](https://daily-cheongyak.blogspot.com/2026/11/weekly-competition-ranking-2026-11-1w.html) `2026-11-09-weekly-competition-1102-stats.md` | 3110 | 0 | 3 | - |
 | 100 | [11월 23일 무순위 청약, 연제갤러리자이 315세](https://daily-cheongyak.blogspot.com/2026/11/remainder-cheongyak-2026-11-23.html) `2026-11-19-remainder-1123-remainder.md` | 4289 | 0 | 3 | - |
-| 100 | [11월 2일 무순위 청약, 화서역 아너스빌 84㎡ ](https://daily-cheongyak.blogspot.com/2026/10/remainder-cheongyak-2026-11-02.html) `2026-10-29-remainder-1102-remainder.md` | 3737 | 0 | 2 | - |
 | 100 | [11월 30일 무순위 청약, 10월 마감 타입만 나](https://daily-cheongyak.blogspot.com/2026/11/remainder-cheongyak-2026-11-30.html) `2026-11-27-remainder-1130-remainder.md` | 4853 | 0 | 5 | - |
 | 100 | [11월 3주 청약 경쟁률 순위, 중화역 19.85대](https://daily-cheongyak.blogspot.com/2026/11/weekly-competition-ranking-2026-11-3w.html) `2026-11-23-weekly-competition-1116-stats.md` | 3142 | 0 | 2 | - |
 | 100 | [11월 9일 무순위 청약, 쌍용 더 플래티넘 센텀 ](https://daily-cheongyak.blogspot.com/2026/11/remainder-cheongyak-2026-11-09.html) `2026-11-05-remainder-1109-remainder.md` | 3481 | 0 | 2 | - |
 | 100 | [11월 분양 아파트 결산: 3.3㎡당 1위 경희궁 ](https://daily-cheongyak.blogspot.com/2026/12/november-apartment-supply-result-2026-11.html) `2026-12-02-2026-11-monthly-result-stats.md` | 4085 | 0 | 3 | - |
 | 100 | [11월 분양 아파트 경쟁률, 25.76대 1 vs ](https://daily-cheongyak.blogspot.com/2026/12/november-notice-price-vs-result-2026-11.html) `2026-12-15-2026-11-followup-monthly.md` | 2932 | 0 | 5 | - |
-| 100 | [12월 14일 무순위 청약은 청라 아크원 84A 1](https://daily-cheongyak.blogspot.com/2026/12/remainder-cheongyak-2026-12-14.html) `2026-12-10-remainder-1214-remainder.md` | 4697 | 0 | 3 | - |
+| 100 | [12월 14일 무순위 청약, 청라 아크원 84A 1](https://daily-cheongyak.blogspot.com/2026/12/remainder-cheongyak-2026-12-14.html) `2026-12-10-remainder-1214-remainder.md` | 4697 | 0 | 3 | - |
 | 100 | [12월 7일 무순위 청약: 아크메르 동탄 84C 1](https://daily-cheongyak.blogspot.com/2026/12/remainder-cheongyak-2026-12-07.html) `2026-12-03-remainder-1207-remainder.md` | 3953 | 0 | 3 | - |
 | 100 | [GTX운정중앙역 시티프라디움 경쟁률, 4단지 51.](https://daily-cheongyak.blogspot.com/2026/11/gtx-unjeong-city-pradium-3-4.html) `2026-11-04-2026000517-2026000518-competition.md` | 3240 | 0 | 2 | - |
-| 100 | [GTX운정중앙역 시티프라디움 분양가·청약 일정, 4](https://daily-cheongyak.blogspot.com/2026/11/gtx-unjeong-city-pradium-3-4-bunyangga.html) `2026-11-01-2026000517-2026000518-notice.md` | 2966 | 0 | 2 | - |
+| 100 | [GTX운정중앙역 시티프라디움 분양가·청약 일정, 4](https://daily-cheongyak.blogspot.com/2026/11/gtx-unjeong-city-pradium-3-4-bunyangga.html) `2026-11-01-2026000517-2026000518-notice.md` | 3253 | 0 | 2 | - |
 | 100 | [강동구 아파트 실거래가, 신축 84㎡ 중앙값 20억](https://daily-cheongyak.blogspot.com/2026/10/gangdong-gu-apartment-silgeorae-2026-10.html) `2026-10-24-gangdong-market.md` | 3580 | 0 | 1 | - |
+| 100 | [강릉 분양 아파트 4곳은 3.3㎡당 1,599만~1](https://daily-cheongyak.blogspot.com/2026/12/gangneung-apartment-pyeong-price-2025.html) `2026-12-21-gangneung-2025-12-2026-07-region.md` | 3144 | 0 | 2 | - |
 | 100 | [경기 분양 아파트 9·10월 평당 분양가 비교, 9](https://daily-cheongyak.blogspot.com/2026/10/gyeonggi-apartment-pyeong-price-2026-09.html) `2026-10-16-gyeonggi-sep-oct-region.md` | 3747 | 0 | 3 | - |
 | 100 | [경남 분양 아파트 3~10월, 진주는 전 타입 마감](https://daily-cheongyak.blogspot.com/2026/10/gyeongnam-apartment-pyeong-price-2026.html) `2026-10-31-gyeongnam-2026-03-10-region.md` | 2829 | 0 | 2 | - |
 | 100 | [경남 분양 판문동 엘리프 진주 vs 웰가, 3.3㎡](https://daily-cheongyak.blogspot.com/2026/12/gyeongnam-bunyang-jinju-panmun.html) `2026-12-19-jinju-48170-market.md` | 4601 | 0 | 2 | - |
@@ -67,7 +69,6 @@
 | 100 | [계양신도시 카이브 유보라 경쟁률, 1순위 0.74·](https://daily-cheongyak.blogspot.com/2026/11/gyeyang-kaib-yubora-ac3-ac4-competition.html) `2026-11-06-2026000530-2026000532-competition.md` | 3022 | 0 | 2 | - |
 | 100 | [계양신도시 카이브 유보라 당첨 가점, 84A 인천 ](https://daily-cheongyak.blogspot.com/2026/11/gyeyang-kaib-yubora-score-2026-11.html) `2026-11-13-2026000530-2026000532-score.md` | 2806 | 0 | 3 | - |
 | 100 | [계양신도시 카이브 유보라 분양가·청약 일정, AC3](https://daily-cheongyak.blogspot.com/2026/10/gyeyang-kaib-yubora-ac3-ac4-bunyangga.html) `2026-10-25-2026000530-2026000532-notice.md` | 3029 | 0 | 2 | - |
-| 100 | [고양 분양 아파트 공고 6건, 창릉 S-3 1,96](https://daily-cheongyak.blogspot.com/2026/11/goyang-apartment-bunyang-2025-09-2026-11.html) `2026-11-22-goyang-2025-09-2026-11-region.md` | 3117 | 0 | 2 | - |
 | 100 | [고양 한신더휴 퍼스트원 당첨 가점: 71㎡ 48점,](https://daily-cheongyak.blogspot.com/2026/12/goyang-hanshin-thehue-firstone.html) `2026-12-15-2026000585-score.md` | 2645 | 0 | 2 | - |
 | 100 | [광명 청약 1년, 철산역자이 37.96대 1·시티프](https://daily-cheongyak.blogspot.com/2026/12/gwangmyeong-cheongyak-2025-09-2026-11.html) `2026-12-11-gwangmyeong-2025-09-2026-11-region.md` | 3081 | 0 | 2 | - |
 | 100 | [구미 파크원 데시앙 청약, 1순위 0.62대 1·4](https://daily-cheongyak.blogspot.com/2026/11/gumi-parkone-desian-cheongyak-2026-11.html) `2026-11-28-2026000536-competition.md` | 2894 | 0 | 2 | - |
@@ -75,24 +76,24 @@
 | 100 | [남양주 아파트 실거래가, 다산동 84㎡ 9억 1,0](https://daily-cheongyak.blogspot.com/2026/11/namyangju-apartment-silgeorae-2026-11.html) `2026-11-07-namyangju-market.md` | 3903 | 0 | 1 | - |
 | 100 | [남한산성입구역 한신더휴 아르크엘 분양가는? 104㎡](https://daily-cheongyak.blogspot.com/2026/12/namhansanseong-hanshin-thehue-arcel.html) `2026-12-17-2026000610-notice.md` | 3174 | 0 | 2 | - |
 | 100 | [대전 분양 아파트 평당가, 10곳 중 1위 도룡자이](https://daily-cheongyak.blogspot.com/2026/10/daejeon-apartment-pyeong-price-2025-10.html) `2026-10-26-daejeon-2025-10-2026-10-region.md` | 3153 | 0 | 2 | - |
-| 100 | [더샵 동인센트리체 청약 경쟁률, 1순위 신청 17건](https://daily-cheongyak.blogspot.com/2026/10/the-sharp-dongin-centriche-competition.html) `2026-10-15-2026000494-competition.md` | 2134 | 0 | 1 | - |
+| 100 | [더샵 동인센트리체 청약: 310세대에 1순위 17건](https://daily-cheongyak.blogspot.com/2026/10/the-sharp-dongin-centriche-competition.html) `2026-10-15-2026000494-competition.md` | 2084 | 0 | 1 | - |
 | 100 | [더샵 천안라크원 경쟁률 5.42대 1에도 102㎡는](https://daily-cheongyak.blogspot.com/2026/12/the-sharp-cheonan-lakeone-competition.html) `2026-12-03-2026000521-competition.md` | 2754 | 0 | 2 | - |
 | 100 | [더샵 천안라크원 분양가·청약 일정, 천안 민영 9곳](https://daily-cheongyak.blogspot.com/2026/11/the-sharp-cheonan-lakeone-bunyangga.html) `2026-11-20-2026000521-notice.md` | 2940 | 0 | 3 | - |
-| 100 | [더샵 트리센트 청약은 같은 분양가에 18.29대 1](https://daily-cheongyak.blogspot.com/2026/11/the-sharp-tricent-cheongyak-result-2026.html) `2026-11-26-2026000563-competition.md` | 3131 | 0 | 2 | - |
+| 100 | [더샵 트리센트 청약은 같은 분양가에 18.29대 1](https://daily-cheongyak.blogspot.com/2026/11/the-sharp-tricent-cheongyak-result-2026.html) `2026-11-26-2026000563-competition.md` | 3089 | 0 | 2 | - |
 | 100 | [동래구 분양 아파트 6곳, 1순위 1대 1 넘긴 곳](https://daily-cheongyak.blogspot.com/2026/11/dongnae-apartment-pyeong-price-2025-09.html) `2026-11-15-dongnae-2025-09-2026-05-region.md` | 2884 | 0 | 2 | - |
 | 100 | [부산 남구 아파트 실거래가, 대연동 7억대·문현동 ](https://daily-cheongyak.blogspot.com/2026/11/busan-namgu-apartment-silgeorae-2026-11.html) `2026-11-21-busan-namgu-market.md` | 3777 | 0 | 2 | - |
 | 100 | [부산 분양 아파트 10월 민영 4곳, 평당 1,78](https://daily-cheongyak.blogspot.com/2026/10/busan-apartment-pyeong-price-2026-10.html) `2026-10-19-busan-2026-10-region.md` | 4565 | 0 | 1 | - |
 | 100 | [부천 분양 아파트 13곳, 무순위 785세대에 신청](https://daily-cheongyak.blogspot.com/2026/10/bucheon-apartment-bunyang-2025-10-2026.html) `2026-10-27-bucheon-2025-10-2026-09-region.md` | 3410 | 0 | 1 | - |
 | 100 | [부천대장 하우스토리 디센트 경쟁률, 1순위 평균 1](https://daily-cheongyak.blogspot.com/2026/11/bucheon-daejang-housetory-decent_01178761601.html) `2026-11-25-2026000457-competition.md` | 3077 | 0 | 4 | - |
 | 100 | [부천대장 하우스토리 디센트 분양가·청약 일정, 평당](https://daily-cheongyak.blogspot.com/2026/11/bucheon-daejang-housetory-decent.html) `2026-11-13-2026000457-notice.md` | 2887 | 0 | 2 | - |
-| 100 | [사천선인지구 경쟁률은 0.1대 1로 12월 2주 9](https://daily-cheongyak.blogspot.com/2026/12/sacheon-seonin-competition-2026-12-2w.html) `2026-12-14-weekly-competition-1208-stats.md` | 3575 | 0 | 3 | - |
+| 100 | [사천선인지구 경쟁률: 1순위 0.1대 1, 2순위 ](https://daily-cheongyak.blogspot.com/2026/12/sacheon-seonin-competition-2026-12-2w.html) `2026-12-14-weekly-competition-1208-stats.md` | 3186 | 0 | 3 | - |
 | 100 | [산곡역자이힐스테이트앤하늘채 청약 일정·분양가, 평당](https://daily-cheongyak.blogspot.com/2026/10/sangok-station-xi-hillstate-haneulchae.html) `2026-10-09-2026000458-notice.md` | 3007 | 0 | 2 | - |
 | 100 | [삼천 하늘채 라비엘 당첨 가점, 74B 커트라인 5](https://daily-cheongyak.blogspot.com/2026/10/samcheon-haneulchae-raviel-score-2026-10.html) `2026-10-11-2026000445-score.md` | 2425 | 0 | 1 | - |
 | 100 | [서울 분양 아파트 3~8월 19곳, 평당 3,468](https://daily-cheongyak.blogspot.com/2026/10/seoul-apartment-pyeong-price-2026-03-08.html) `2026-10-29-seoul-2026-03-08-region.md` | 3313 | 0 | 1 | - |
-| 100 | [서초 롯데캐슬 아트팰리스 분양가는 3.3㎡당 5,0](https://daily-cheongyak.blogspot.com/2026/12/seocho-lotte-castle-art-palace.html) `2026-12-06-2026000547-notice.md` | 3086 | 0 | 2 | - |
 | 100 | [성남 분양 아파트 6곳, 8,041만 원 분당하이스](https://daily-cheongyak.blogspot.com/2026/11/seongnam-apartment-bunyang-2025-10-2026.html) `2026-11-22-seongnam-2025-10-2026-09-region.md` | 3059 | 0 | 2 | - |
 | 100 | [세종스마트시티 엘 수자인 분양가, 84㎡ 6억 3,](https://daily-cheongyak.blogspot.com/2026/12/sejong-smartcity-l-sujain-bunyangga.html) `2026-12-01-2026000570-notice.md` | 3179 | 0 | 2 | - |
 | 100 | [세종스마트시티 엘 수자인 청약: L8 24.85대 ](https://daily-cheongyak.blogspot.com/2026/12/sejong-smartcity-l-sujain-competition.html) `2026-12-09-2026000572-competition.md` | 2899 | 0 | 3 | - |
+| 100 | [세종시 분양 당첨 가점: 엘 수자인 L6 84A 5](https://daily-cheongyak.blogspot.com/2026/12/sejong-l-sujain-dangcheom-gajeom-2026-12.html) `2026-12-20-2026000570-2026000571-2026000572-2026000573-score.md` | 2899 | 0 | 2 | - |
 | 100 | [소사 휴먼빌 경쟁률은? 1순위 0.77대 1, 84](https://daily-cheongyak.blogspot.com/2026/12/sosa-humanvill-competition-2026-12.html) `2026-12-04-2026000591-competition.md` | 2750 | 0 | 2 | - |
 | 100 | [소사 휴먼빌 당첨 가점: 59A 35점·59D 30](https://daily-cheongyak.blogspot.com/2026/12/sosa-humanvill-dangcheom-gajeom-2026-12.html) `2026-12-13-2026000591-score.md` | 2724 | 0 | 2 | - |
 | 100 | [소사 휴먼빌 분양가·청약 일정, 84㎡는 소사구 신](https://daily-cheongyak.blogspot.com/2026/11/sosa-humanvill-bunyangga-2026-11.html) `2026-11-21-2026000591-notice.md` | 2548 | 0 | 2 | - |
@@ -115,13 +116,14 @@
 | 100 | [연수구 분양 아파트 9곳, 1순위 0.1대 1부터 ](https://daily-cheongyak.blogspot.com/2026/12/yeonsu-gu-bunyang-2025-12-2026-11.html) `2026-12-13-yeonsu-2025-12-2026-11-region.md` | 3710 | 0 | 2 | - |
 | 100 | [영종 분양 아파트 5곳, 1순위 0.09~0.23대](https://daily-cheongyak.blogspot.com/2026/11/yeongjong-apartment-pyeong-price-2025.html) `2026-11-15-incheon-junggu-2025-09-2026-03-region.md` | 2995 | 0 | 2 | - |
 | 100 | [오산 분양 아파트 평당 분양가, 5곳 모두 1순위 ](https://daily-cheongyak.blogspot.com/2026/11/osan-apartment-pyeong-price-2025-09.html) `2026-11-07-osan-2025-09-2026-07-region.md` | 2376 | 0 | 1 | - |
+| 100 | [왕숙 한신더휴 센텀 경쟁률 77.84대 1로 12월](https://daily-cheongyak.blogspot.com/2026/12/wangsuk-hanshin-thehue-centum.html) `2026-12-07-weekly-competition-1130-stats.md` | 3872 | 0 | 3 | - |
 | 100 | [용인반도체클러스터 동일하이빌 파크밸리 경쟁률: 2단](https://daily-cheongyak.blogspot.com/2026/12/yongin-dongil-highvill-parkvalley-2.html) `2026-12-11-2026000612-competition.md` | 3304 | 0 | 3 | - |
 | 100 | [용인반도체클러스터 동일하이빌 파크밸리 분양가, 2단](https://daily-cheongyak.blogspot.com/2026/11/yongin-dongil-highvill-parkvalley-2.html) `2026-11-28-2026000612-notice.md` | 2801 | 0 | 2 | - |
 | 100 | [용인반도체클러스터 라온프라이빗 파크원 경쟁률은 0.](https://daily-cheongyak.blogspot.com/2026/12/yongin-raon-private-parkone-competition.html) `2026-12-18-2026000595-competition.md` | 3104 | 0 | 3 | - |
 | 100 | [용인반도체클러스터 라온프라이빗 파크원 분양가: 84](https://daily-cheongyak.blogspot.com/2026/12/yongin-raon-private-parkone-bunyangga.html) `2026-12-06-2026000595-notice.md` | 2544 | 0 | 3 | - |
 | 100 | [울산 남구 분양 아파트 평당 분양가, 10곳 중 9](https://daily-cheongyak.blogspot.com/2026/10/ulsan-namgu-apartment-pyeong-price-2025.html) `2026-10-23-ulsan-namgu-2025-09-2026-09-region.md` | 3200 | 0 | 1 | - |
 | 100 | [울산 분양 리버포레 84㎡는 울주군 신축 거래보다 ](https://daily-cheongyak.blogspot.com/2026/12/ulsan-bunyang-ulju-silgeorae-2026-12.html) `2026-12-12-ulju-31710-market.md` | 3911 | 0 | 2 | - |
-| 100 | [울주군 분양 아파트 9곳, 1순위 마감은 3.3㎡당](https://daily-cheongyak.blogspot.com/2026/11/ulju-gun-apartment-pyeong-price-2025-09.html) `2026-11-19-ulju-2025-09-2026-09-region.md` | 3096 | 0 | 2 | - |
+| 100 | [울주군 분양 아파트 1년 결과는? 9곳 중 민영은 ](https://daily-cheongyak.blogspot.com/2026/11/ulju-gun-apartment-pyeong-price-2025-09.html) `2026-11-19-ulju-2025-09-2026-09-region.md` | 2919 | 0 | 2 | - |
 | 100 | [의왕 분양 1년, 의왕역 SK VIEW 3.3㎡당 ](https://daily-cheongyak.blogspot.com/2026/12/uiwang-bunyang-2025-11-2026-10.html) `2026-12-16-uiwang-2025-11-2026-10-region.md` | 3655 | 0 | 2 | - |
 | 100 | [이천 분양 아파트 4곳 평당가, 가장 싼 예미지 1](https://daily-cheongyak.blogspot.com/2026/11/icheon-apartment-pyeong-price-2025-11.html) `2026-11-18-icheon-2025-11-2026-07-region.md` | 2863 | 0 | 2 | - |
 | 100 | [인천 분양 아파트 평당 분양가 비교, 송도 3,78](https://daily-cheongyak.blogspot.com/2026/10/incheon-apartment-pyeong-price-2026-05.html) `2026-10-16-incheon-may-oct-region.md` | 4150 | 0 | 2 | - |

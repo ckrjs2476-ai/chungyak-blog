@@ -1,15 +1,15 @@
-# 애드센스 기준 점검: jeonse (2026-12-20 15:43 KST)
+# 애드센스 기준 점검: jeonse (2026-12-21 15:52 KST)
 
-- 공개 글: 105편
+- 공개 글: 107편
 - 2편 이상에 반복된 문장 비율: 0% (목표 5% 미만)
 - 약한 글(점수 70 미만): 0편
 - 겹침·합치기 후보: 0쌍
 
 ## 라벨별 글 수 (라벨마다 8편 이상 권장)
 
-- 지역 전세가율: 78편
+- 지역 전세가율: 80편
 - 수도권: 70편
-- 지방: 41편
+- 지방: 43편
 - 전세 읽는 법: 27편
 
 ## 겹침·합치기 후보
@@ -18,43 +18,43 @@
 
 ## 반복이 많은 문장 (3편 이상)
 
-- 3편: 이 글의 숫자는 국토교통부 아파트 전월세·매매 실거래가 공개 자료로 직접 계산했습니다N
+- 없음
 
 ## 글별 점수 (낮은 순)
 
 | 점수 | 글 | 글자 | 틀 문장 | 본문 내부 링크 | 검수 오류 |
 | --- | --- | --- | --- | --- | --- |
-| 85 | [강일동 아파트 전세 5억 4,600만 원, 전세가율](https://jeonse-ondogye.blogspot.com/2026/10/gangdong-gu-jeonse-dong-gap-2026-10.html) `2026-10-22-11740-region.md` | 3306 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원과 견주면 N / N㎡ 매매 가운데 금액으로 나눈 / N억 N만 원N |
-| 85 | [광명시 아파트 전세는 얼마? 84㎡ 5억 7,000](https://jeonse-ondogye.blogspot.com/2026/12/gwangmyeong-si-jeonse-dong-ratio-2026-12.html) `2026-12-02-41210-region.md` | 4593 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원에서 N억 N만 / N월 N일 N억 N만 원에서 / N만 원(N) 올 |
-| 85 | [덕양구 아파트 전세, 고양동 87.7%·덕은동 53](https://jeonse-ondogye.blogspot.com/2026/11/goyang-deogyang-gu-jeonse-dong-gap-2026.html) `2026-11-09-41281-region.md` | 3854 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N만 원과 N억 N만 원으로 / 실거래가 기준 최근 N개월 N㎡ / N월 N일 N |
-| 85 | [마곡동 아파트 전세 5억 7,096만 원, 강서구 ](https://jeonse-ondogye.blogspot.com/2026/11/seoul-gangseo-gu-magok-dong-jeonse-flow.html) `2026-11-01-11500-region.md` | 4099 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원N N월 N억 / N월 N억 N만 원N N월 / 중앙값 N억 N만 원 |
-| 85 | [미추홀구 아파트 전세 3억 1,000만 원, 용현동](https://jeonse-ondogye.blogspot.com/2026/12/incheon-michuhol-gu-jeonse-yonghyeon.html) `2026-12-08-28177-region.md` | 3383 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N개월 N억 N만 원보다 N / N만 원(N) 올라 N억 N만 / 원(N) 올라  |
-| 85 | [송파구 전세가율 4주 변화, 보증금 그대로인데 39](https://jeonse-ondogye.blogspot.com/2026/11/songpa-gu-jeonse-ratio-4weeks-2026-11.html) `2026-11-11-11710-topic.md` | 3035 | 0 | 3 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원에서 N억 N만 / N일 N에서 N월 N일 N로 / 석 달 묶음은 N |
-| 85 | [수지구 아파트 전세 5억 7,000만 원, 111개](https://jeonse-ondogye.blogspot.com/2026/11/yongin-suji-gu-jeonse-complex-ratio.html) `2026-11-06-41465-region.md` | 4002 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N만 원과 견준 전세가율은 N입니다N / N㎡ 전세 N억 N만 원N / N개월 N |
-| 85 | [신정동 아파트 전세 5억 1,500만 원, 울산에서](https://jeonse-ondogye.blogspot.com/2026/10/ulsan-nam-gu-sinjeong-dong-jeonse-flow.html) `2026-10-27-31140-region.md` | 3126 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 12개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N만 원에서 N월 N억 N만 / 매매 중앙값은 N억 N만 원입니다N / N억 N |
-| 85 | [옥련동 아파트 전세는? 2억 5,000만 원, 전세](https://jeonse-ondogye.blogspot.com/2026/12/incheon-yeonsu-okryeon-dong-jeonse.html) `2026-12-14-28185-topic.md` | 3346 | 0 | 3 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: 가운데 값은 N억 N만 원입니다N / N㎡ 전세 N억 N만 원은 / N월 N일 N |
-| 85 | [장기동 아파트 전세 3억 2,000만 원, 김포시 ](https://jeonse-ondogye.blogspot.com/2026/10/gimpo-janggi-dong-jeonse-ratio-2026-10.html) `2026-10-24-41570-region.md` | 3064 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 10개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N개 시군구 가운데 N위입니다N N곳 / 실거래가 기준 최근 N개월 N㎡ / 시 |
-| 85 | [파주시 아파트 전세, 98개 단지 중 70곳이 전세](https://jeonse-ondogye.blogspot.com/2026/10/paju-si-jeonse-apt-ratio-2026-10.html) `2026-10-22-41480-region.md` | 3710 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원N 그 앞 / 그 앞 N개월 N억 N만 / N㎡ 보증금 중앙값은 N억 |
+| 85 | [강일동 아파트 전세 5억 4,600만 원, 전세가율](https://jeonse-ondogye.blogspot.com/2026/10/gangdong-gu-jeonse-dong-gap-2026-10.html) `2026-10-22-11740-region.md` | 3306 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N만 원N N억 N만 원으로 / N㎡ 보증금 중앙값은 N억 N만 / N억 N만 원 |
+| 85 | [덕양구 아파트 전세, 고양동 87.7%·덕은동 53](https://jeonse-ondogye.blogspot.com/2026/11/goyang-deogyang-gu-jeonse-dong-gap-2026.html) `2026-11-09-41281-region.md` | 3854 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 8개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원N N월 N일 / N월 N일 N N월 N일 / N억 N만 원과 N억  |
+| 85 | [마곡동 아파트 전세 5억 7,096만 원, 강서구 ](https://jeonse-ondogye.blogspot.com/2026/11/seoul-gangseo-gu-magok-dong-jeonse-flow.html) `2026-11-01-11500-region.md` | 4099 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원입니다N 같은 동 / N㎡ 전세가율 N는 N월 N일 / 중앙값 N억  |
+| 85 | [분당구 아파트 전세: 같은 7억 원에 대장동 54.](https://jeonse-ondogye.blogspot.com/2026/11/seongnam-bundang-gu-jeonse-dong-gap.html) `2026-11-01-41135-region.md` | 3841 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원에서 N억 N만 / N를 넘긴 단지는 한 곳도 / N억 N만 원과 N |
+| 85 | [송파구 전세가율 4주 변화, 보증금 그대로인데 39](https://jeonse-ondogye.blogspot.com/2026/11/songpa-gu-jeonse-ratio-4weeks-2026-11.html) `2026-11-11-11710-topic.md` | 3035 | 0 | 3 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원으로 N만 원 / N억 N만 원에서 N억 N만 / 석 달 묶음은 N억 |
+| 85 | [수지구 아파트 전세 5억 7,000만 원, 111개](https://jeonse-ondogye.blogspot.com/2026/11/yongin-suji-gu-jeonse-complex-ratio.html) `2026-11-06-41465-region.md` | 4002 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N㎡ 전세 N억 N만 원N / N만 원과 견준 전세가율은 N입니다N / N억 N만 |
+| 85 | [신정동 아파트 전세 5억 1,500만 원, 울산에서](https://jeonse-ondogye.blogspot.com/2026/10/ulsan-nam-gu-sinjeong-dong-jeonse-flow.html) `2026-10-27-31140-region.md` | 3126 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 11개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N㎡ 전세 중앙값 N억 N만 / N억 N만 원이 가장 높고N / 전세가율 N는  |
+| 85 | [연수구 아파트 전세 3억 9,375만 원, 3.6%](https://jeonse-ondogye.blogspot.com/2026/10/yeonsu-gu-jeonse-flow-2026-10.html) `2026-10-21-28185-region.md` | 2962 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원에서 N억 N만 / 가운데 값 N억 N만 원이 / N곳 평균 N보다  |
+| 85 | [영종구 아파트 전세 2억 8,000만 원, 7곳 전](https://jeonse-ondogye.blogspot.com/2026/11/yeongjong-gu-same-deposit-jeonse-ratio.html) `2026-11-03-same-deposit-topic.md` | 3379 | 0 | 2 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원N 매매 N억 / N만 원N 매매 N억 N만 / N㎡ 매매 중앙값이  |
+| 85 | [완산구 아파트 전세 3억 5,000만 원, 덕진구와](https://jeonse-ondogye.blogspot.com/2026/11/jeonju-wansan-gu-jeonse-ratio-2026-11.html) `2026-11-08-52111-region.md` | 3883 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 9개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N㎡ 전세 중앙값 N억 N만 / N억 N만 원이 매매 N억 / N만 원이 매매 N |
+| 85 | [장기동 아파트 전세 3억 2,000만 원, 김포시 ](https://jeonse-ondogye.blogspot.com/2026/10/gimpo-janggi-dong-jeonse-ratio-2026-10.html) `2026-10-24-41570-region.md` | 3064 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 12개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: 전세가율 N는 N월 N일 순위표에서 / N㎡ 전세가율 N는 N월 N일 / N일  |
+| 85 | [파주시 아파트 전세, 98개 단지 중 70곳이 전세](https://jeonse-ondogye.blogspot.com/2026/10/paju-si-jeonse-apt-ratio-2026-10.html) `2026-10-22-41480-region.md` | 3710 | 0 | 1 | 다른 글 3편 이상에 이미 나온 표현을 6개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: N억 N만 원으로N 그 앞 / N억 N만 원N 그 앞 / N㎡ 보증금 중앙값은 N |
 | 90 | [고척동 아파트 전세 5억 원, 구로구 여덟 동 중 ](https://jeonse-ondogye.blogspot.com/2026/12/seoul-guro-gu-gocheok-dong-jeonse-2026.html) `2026-12-11-11530-region.md` | 3239 | 1 | 2 | - |
 | 90 | [노원구 아파트 전세 5억 2,500만 원인데 11월](https://jeonse-ondogye.blogspot.com/2026/11/seoul-nowon-gu-jeonse-monthly-2026-11.html) `2026-11-25-11350-region.md` | 4210 | 1 | 2 | - |
 | 90 | [부산진구 아파트 전세: 동별 전세가율 범전동 54.](https://jeonse-ondogye.blogspot.com/2026/11/busanjin-gu-jeonse-dong-ratio-2026-11.html) `2026-11-25-26230-region.md` | 4030 | 1 | 2 | - |
 | 90 | [서해구 아파트 전세: 84㎡ 3억 6,000만 원,](https://jeonse-ondogye.blogspot.com/2026/12/incheon-seohae-gu-jeonse-complex-ratio.html) `2026-12-12-28275-region.md` | 4155 | 1 | 2 | - |
-| 90 | [성북구 아파트 전세, 전세가율 61.7%와 새 단지](https://jeonse-ondogye.blogspot.com/2026/11/seongbuk-gu-jeonse-built-year-ratio.html) `2026-11-27-11290-topic.md` | 4150 | 1 | 2 | - |
 | 90 | [원주시 아파트 전세가율 76.4%, 80% 넘는 단](https://jeonse-ondogye.blogspot.com/2026/10/wonju-si-jeonse-complex-ratio-2026-10.html) `2026-10-28-51130-region.md` | 3346 | 1 | 1 | - |
 | 90 | [중랑구 아파트 전세 56.8%가 갱신 계약, 음성군](https://jeonse-ondogye.blogspot.com/2026/10/jungnang-gu-jeonse-renewal-share-2026-10.html) `2026-10-28-renew-share-topic.md` | 3629 | 0 | 0 | - |
-| 90 | [해운대구 아파트 전세 우동 vs 재송동, 전세가율 ](https://jeonse-ondogye.blogspot.com/2026/12/busan-haeundae-gu-jeonse-udong-jaesong.html) `2026-12-16-26350-region.md` | 3530 | 1 | 2 | - |
 | 100 | [강남구 아파트 전세, 전세가율 32.4%로 179곳](https://jeonse-ondogye.blogspot.com/2026/10/gangnam-gu-jeonse-ratio-2026-10.html) `2026-10-14-11680-region.md` | 2955 | 0 | 1 | - |
 | 100 | [강동구 전세가율 변화, 석 달 보증금 9.9% 올라](https://jeonse-ondogye.blogspot.com/2026/11/gangdong-gu-jeonse-ratio-4weeks-2026-11.html) `2026-11-15-11740-topic.md` | 3412 | 0 | 2 | - |
 | 100 | [강릉시 아파트 전세: 2억 6,150만 원, 단지 ](https://jeonse-ondogye.blogspot.com/2026/11/gangneung-si-jeonse-complex-ratio-2026.html) `2026-11-21-51150-region.md` | 3750 | 0 | 2 | - |
 | 100 | [강북구 아파트 전세 5억 원, 신고의 51.8%는 ](https://jeonse-ondogye.blogspot.com/2026/12/seoul-gangbuk-gu-jeonse-wolse-share.html) `2026-12-15-11305-region.md` | 3123 | 0 | 2 | - |
 | 100 | [강원도 아파트 전세 3개월 변화, 동해시 35.1%](https://jeonse-ondogye.blogspot.com/2026/11/gangwon-jeonse-change-ranking-2026-11.html) `2026-11-09-gangwon-ranking.md` | 3586 | 0 | 3 | - |
 | 100 | [개포동 아파트 전세: 13억 6,500만 원, 강남](https://jeonse-ondogye.blogspot.com/2026/11/gangnam-gu-gaepo-dong-jeonse-4weeks.html) `2026-11-20-11680-topic.md` | 3175 | 0 | 2 | - |
-| 100 | [거제시 아파트 전세가율 105.6%, 2023년 준](https://jeonse-ondogye.blogspot.com/2026/10/geoje-masan-pocheon-new-complex-jeonse.html) `2026-10-31-new-complex-topic.md` | 4047 | 0 | 1 | - |
+| 100 | [거제시 아파트 전세가율 105.6%, 2023년 준](https://jeonse-ondogye.blogspot.com/2026/10/geoje-masan-pocheon-new-complex-jeonse.html) `2026-10-31-new-complex-topic.md` | 4067 | 0 | 1 | - |
 | 100 | [검단구 아파트 전세, 마전동 81.4%와 원당동 5](https://jeonse-ondogye.blogspot.com/2026/11/incheon-geomdan-gu-jeonse-dong-gap-2026.html) `2026-11-05-28290-region.md` | 3596 | 0 | 2 | - |
 | 100 | [경기도 아파트 전세 47개 시군구, 포천시 2위부터](https://jeonse-ondogye.blogspot.com/2026/11/gyeonggi-jeonse-ratio-ranking-2026-11.html) `2026-11-05-gyeonggi-ranking.md` | 4255 | 0 | 2 | - |
 | 100 | [경상남도 아파트 전세 12개 시군구, 4곳은 전세가](https://jeonse-ondogye.blogspot.com/2026/11/gyeongnam-jeonse-ratio-ranking-2026-11.html) `2026-11-13-gyeongnam-ranking.md` | 3417 | 0 | 2 | - |
 | 100 | [계양구 아파트 전세 2억 9,000만 원, 단지 4](https://jeonse-ondogye.blogspot.com/2026/11/incheon-gyeyang-gu-jeonse-complexes.html) `2026-11-29-28245-region.md` | 3427 | 0 | 2 | - |
 | 100 | [관악구 아파트 전세는 84㎡ 5억 8,000만 원이](https://jeonse-ondogye.blogspot.com/2026/12/seoul-gwanak-gu-jeonse-wolse-share-2026.html) `2026-12-03-11620-region.md` | 3572 | 0 | 2 | - |
+| 100 | [광명시 아파트 전세 철산동 vs 일직동, 보증금은 ](https://jeonse-ondogye.blogspot.com/2026/12/gwangmyeong-si-jeonse-dong-ratio-2026-12.html) `2026-12-02-41210-region.md` | 4557 | 0 | 2 | - |
 | 100 | [권선동 아파트 전세는 세류동과 같은 4억 2,000](https://jeonse-ondogye.blogspot.com/2026/12/suwon-gwonseon-gu-gwonseon-dong-jeonse.html) `2026-12-10-41113-region.md` | 3947 | 0 | 2 | - |
 | 100 | [금천구 아파트 전세는 최근 석 달 5억 5,000만](https://jeonse-ondogye.blogspot.com/2026/12/seoul-geumcheon-gu-jeonse-3month-2026-12.html) `2026-12-13-11545-region.md` | 3377 | 0 | 2 | - |
 | 100 | [기흥구 아파트 전세, 마북동 한 동에서 전세가율 8](https://jeonse-ondogye.blogspot.com/2026/10/giheung-gu-jeonse-apt-ratio-2026-10.html) `2026-10-18-41463-region.md` | 3789 | 0 | 1 | - |
@@ -76,20 +76,21 @@
 | 100 | [동탄구 아파트 전세 4억 2,000만 원, 동별 전](https://jeonse-ondogye.blogspot.com/2026/10/dongtan-gu-jeonse-dong-gap-2026-10.html) `2026-10-16-41597-region.md` | 3538 | 0 | 1 | - |
 | 100 | [마포구 아파트 전세, 보증금 8억 원 그대로 매매가](https://jeonse-ondogye.blogspot.com/2026/11/seoul-mapo-gu-jeonse-ratio-rank-2026-11.html) `2026-11-18-11440-region.md` | 3577 | 0 | 2 | - |
 | 100 | [만세구 아파트 전세 2,465건 중 1,279건이 ](https://jeonse-ondogye.blogspot.com/2026/10/hwaseong-manse-gu-jeonse-hagil-ri-2026.html) `2026-10-30-41591-region.md` | 3577 | 0 | 1 | - |
-| 100 | [목동 아파트 전세: 84㎡ 8억 원, 양천구는 석 ](https://jeonse-ondogye.blogspot.com/2026/12/seoul-yangcheon-gu-mokdong-jeonse-flow.html) `2026-12-10-11470-region.md` | 3669 | 0 | 2 | - |
+| 100 | [목동 아파트 전세는 84㎡ 8억 원이고 신시가지14](https://jeonse-ondogye.blogspot.com/2026/12/seoul-yangcheon-gu-mokdong-jeonse-flow.html) `2026-12-10-11470-region.md` | 3717 | 0 | 2 | - |
 | 100 | [묵동 아파트 전세 5억 5,000만 원, 전세가율 ](https://jeonse-ondogye.blogspot.com/2026/11/seoul-jungnang-gu-mukdong-jeonse-2026-11.html) `2026-11-27-11260-region.md` | 3320 | 0 | 2 | - |
+| 100 | [미추홀구 아파트 전세 3억 1,000만 원, 용현동](https://jeonse-ondogye.blogspot.com/2026/12/incheon-michuhol-gu-jeonse-yonghyeon.html) `2026-12-08-28177-region.md` | 3383 | 0 | 2 | - |
 | 100 | [부산 강서구 아파트 전세, 단지 25곳 중 12곳이](https://jeonse-ondogye.blogspot.com/2026/10/busan-gangseo-gu-jeonse-complex-ratio.html) `2026-10-27-26440-region.md` | 3174 | 0 | 1 | - |
 | 100 | [부산 아파트 전세, 구군 전세가율 영도구 94.9%](https://jeonse-ondogye.blogspot.com/2026/11/busan-jeonse-ratio-ranking-2026-11.html) `2026-11-02-busan-ranking.md` | 4174 | 0 | 1 | - |
 | 100 | [부평구 아파트 전세가율 75.0%, 군포·춘천과 같](https://jeonse-ondogye.blogspot.com/2026/10/bupyeong-gunpo-chuncheon-jeonse-ratio.html) `2026-10-21-28237-topic.md` | 3774 | 0 | 1 | - |
 | 100 | [북가좌동 아파트 전세가율 71.2%, 북아현동과 2](https://jeonse-ondogye.blogspot.com/2026/10/bukgajwa-dong-seoul-dong-gap-jeonse.html) `2026-10-29-seoul-dong-gap-topic.md` | 3479 | 0 | 1 | - |
-| 100 | [분당구 아파트 전세: 같은 7억 원에 대장동 54.](https://jeonse-ondogye.blogspot.com/2026/11/seongnam-bundang-gu-jeonse-dong-gap.html) `2026-11-01-41135-region.md` | 3841 | 0 | 1 | - |
 | 100 | [사당동 아파트 전세는 7억 4,000만 원, 단지별](https://jeonse-ondogye.blogspot.com/2026/12/seoul-dongjak-sadang-dong-jeonse.html) `2026-12-20-11590-topic.md` | 2999 | 0 | 2 | - |
 | 100 | [서대문구 아파트 전세는? 84㎡ 7억 원, 홍은동은](https://jeonse-ondogye.blogspot.com/2026/12/seoul-seodaemun-gu-jeonse-hongeun-dong.html) `2026-12-18-11410-region.md` | 3058 | 0 | 2 | - |
 | 100 | [서울 아파트 전세가율 25개 구 순위, 1위 도봉·](https://jeonse-ondogye.blogspot.com/2026/10/seoul-jeonse-ratio-ranking-2026-10.html) `2026-10-26-seoul-ranking.md` | 3714 | 0 | 3 | - |
-| 100 | [서초구 아파트 전세 7~10월 9.5% 하락, 전세](https://jeonse-ondogye.blogspot.com/2026/10/seocho-gu-jeonse-flow-2026-10.html) `2026-10-23-11650-region.md` | 3523 | 0 | 1 | - |
+| 100 | [서초구 아파트 전세는 8월부터 10억 원 아래로 내](https://jeonse-ondogye.blogspot.com/2026/10/seocho-gu-jeonse-flow-2026-10.html) `2026-10-23-11650-region.md` | 3571 | 0 | 2 | - |
 | 100 | [서초구 전세시세는 10억 원 그대로인데 전세가율은 ](https://jeonse-ondogye.blogspot.com/2026/12/seocho-gu-jeonse-sise-followup-2026-12.html) `2026-12-11-11650-topic.md` | 3697 | 0 | 2 | - |
 | 100 | [성동구 아파트 전세가율 44.7%, 단지 70곳 모](https://jeonse-ondogye.blogspot.com/2026/10/seongdong-gu-jeonse-ratio-2026-10.html) `2026-10-29-11200-region.md` | 3201 | 0 | 1 | - |
 | 100 | [성동구 전세시세 8억 1,900만 원: 성수동2가 ](https://jeonse-ondogye.blogspot.com/2026/12/seongdong-gu-jeonse-sise-followup-2026.html) `2026-12-03-11200-topic.md` | 3942 | 0 | 2 | - |
+| 100 | [성북구 아파트 전세, 전세가율 61.7%와 새 단지](https://jeonse-ondogye.blogspot.com/2026/11/seongbuk-gu-jeonse-built-year-ratio.html) `2026-11-27-11290-topic.md` | 4150 | 0 | 2 | - |
 | 100 | [세종시 아파트 전세 2억 6,675만 원, 전세가율](https://jeonse-ondogye.blogspot.com/2026/10/sejong-si-jeonse-ratio-2026-10.html) `2026-10-17-36110-region.md` | 3647 | 0 | 2 | - |
 | 100 | [송파구 아파트 전세, 전세가율 40.7%로 거여동 ](https://jeonse-ondogye.blogspot.com/2026/10/songpa-gu-jeonse-ratio-2026-10.html) `2026-10-13-11710-region.md` | 2662 | 0 | 1 | - |
 | 100 | [수도권 아파트 전세 석 달 변화: 수정구 24.9%](https://jeonse-ondogye.blogspot.com/2026/12/sudogwon-jeonse-3month-change-2026-12.html) `2026-12-07-sudogwon-ranking.md` | 3087 | 0 | 2 | - |
@@ -99,12 +100,11 @@
 | 100 | [아산시 아파트 전세 10월 3억 1,500만 원(1](https://jeonse-ondogye.blogspot.com/2026/11/asan-si-jeonse-flow-2026-11.html) `2026-11-13-44200-region.md` | 3230 | 0 | 2 | - |
 | 100 | [안성시 아파트 전세, 월세 비중 74.2%인데 전세](https://jeonse-ondogye.blogspot.com/2026/10/anseong-jeju-seosan-wolse-share-jeonse.html) `2026-10-24-wolse-share-topic.md` | 3445 | 0 | 1 | - |
 | 100 | [안양 동안구 아파트 전세, 석 달 새 4.8% 올라](https://jeonse-ondogye.blogspot.com/2026/11/anyang-dongan-gu-jeonse-flow-2026-11.html) `2026-11-22-41173-region.md` | 3389 | 0 | 2 | - |
-| 100 | [연수구 아파트 전세 3억 9,375만 원, 3.6%](https://jeonse-ondogye.blogspot.com/2026/10/yeonsu-gu-jeonse-flow-2026-10.html) `2026-10-21-28185-region.md` | 2962 | 0 | 1 | - |
+| 100 | [연제구 아파트 전세: 석 달 4.5% 하락, 11월](https://jeonse-ondogye.blogspot.com/2026/12/busan-yeonje-gu-jeonse-3month-2026-12.html) `2026-12-20-26470-region.md` | 3130 | 0 | 2 | - |
 | 100 | [염창동 아파트 전세 6억 원, 신월동은 5억 8,0](https://jeonse-ondogye.blogspot.com/2026/11/seoul-gangseo-yeomchang-dong-jeonse.html) `2026-11-29-11500-topic.md` | 3669 | 0 | 2 | - |
-| 100 | [영종구 아파트 전세 2억 8,000만 원, 7곳 전](https://jeonse-ondogye.blogspot.com/2026/11/yeongjong-gu-same-deposit-jeonse-ratio.html) `2026-11-03-same-deposit-topic.md` | 3379 | 0 | 2 | - |
 | 100 | [영통구 아파트 전세 5억 2,500만 원: 동별 비](https://jeonse-ondogye.blogspot.com/2026/12/suwon-yeongtong-gu-jeonse-dong-split.html) `2026-12-07-41117-region.md` | 3509 | 0 | 2 | - |
+| 100 | [옥련동 아파트 전세 2억 5,000만 원과 전세가율](https://jeonse-ondogye.blogspot.com/2026/12/incheon-yeonsu-okryeon-dong-jeonse.html) `2026-12-14-28185-topic.md` | 3172 | 0 | 3 | - |
 | 100 | [온천동 아파트 전세가율 128.3%, 아산 단지 중](https://jeonse-ondogye.blogspot.com/2026/10/oncheon-dong-asan-dong-vs-complex.html) `2026-10-25-dong-vs-complex-topic.md` | 3620 | 0 | 1 | - |
-| 100 | [완산구 아파트 전세 3억 5,000만 원, 덕진구와](https://jeonse-ondogye.blogspot.com/2026/11/jeonju-wansan-gu-jeonse-ratio-2026-11.html) `2026-11-08-52111-region.md` | 3883 | 0 | 1 | - |
 | 100 | [용산구 아파트 전세 7억 8,000만 원은 매매가의](https://jeonse-ondogye.blogspot.com/2026/12/seoul-yongsan-gu-jeonse-ratio-2026-12.html) `2026-12-08-11170-region.md` | 3476 | 0 | 2 | - |
 | 100 | [원주시 전세가율 변화, 보증금만 올라 76.4%가 ](https://jeonse-ondogye.blogspot.com/2026/11/wonju-si-jeonse-ratio-4weeks-2026-11.html) `2026-11-19-51130-topic.md` | 3634 | 0 | 3 | - |
 | 100 | [유성구 아파트 전세, 월세 60.0%에 대전 최저 ](https://jeonse-ondogye.blogspot.com/2026/11/daejeon-yuseong-gu-jeonse-wolse-share.html) `2026-11-20-30200-region.md` | 3021 | 0 | 2 | - |
@@ -113,6 +113,7 @@
 | 100 | [인천 아파트 전세 9개 구, 계양구 80.6%와 연](https://jeonse-ondogye.blogspot.com/2026/11/incheon-jeonse-ratio-ranking-2026-11.html) `2026-11-23-incheon-ranking.md` | 3559 | 0 | 2 | - |
 | 100 | [자양동 아파트 전세 7억 3,500만 원인데 전세가](https://jeonse-ondogye.blogspot.com/2026/11/gwangjin-gu-jayang-dong-jeonse-2026-11.html) `2026-11-26-11215-region.md` | 3145 | 0 | 2 | - |
 | 100 | [장안동 아파트 전세는 84㎡ 5억 9,000만 원,](https://jeonse-ondogye.blogspot.com/2026/12/seoul-dongdaemun-jangan-dong-jeonse.html) `2026-12-06-11230-topic.md` | 3704 | 0 | 2 | - |
+| 100 | [전북 아파트 전세가율은 어디가 높습니까? 8곳 중 ](https://jeonse-ondogye.blogspot.com/2026/12/jeonbuk-jeonse-ratio-ranking-2026-12.html) `2026-12-21-jeonbuk-ranking.md` | 3270 | 0 | 2 | - |
 | 100 | [전세가율 낮은 지역 4곳, 전세 계약이 한 동에 몰](https://jeonse-ondogye.blogspot.com/2026/10/low-jeonse-ratio-regions-complex-gap.html) `2026-10-19-low-ratio-topic.md` | 3098 | 0 | 1 | - |
 | 100 | [전세가율 높은 지역 12곳, 단지까지 100% 넘은](https://jeonse-ondogye.blogspot.com/2026/10/jeonse-ratio-top-regions-2026-10.html) `2026-10-19-ranking.md` | 5084 | 0 | 1 | - |
 | 100 | [전주 중동 아파트 전세 4억 3,500만 원, 전세](https://jeonse-ondogye.blogspot.com/2026/12/jeonju-deokjin-gu-jungdong-jeonse-2026.html) `2026-12-06-52113-region.md` | 3889 | 0 | 2 | - |
@@ -126,6 +127,7 @@
 | 100 | [평택 고덕동 아파트 전세 3억 원, 전세가율 53.](https://jeonse-ondogye.blogspot.com/2026/10/pyeongtaek-godeok-dong-jeonse-gap-2026.html) `2026-10-23-41220-region.md` | 3785 | 0 | 1 | - |
 | 100 | [포항시 북구 아파트 전세, 단지 72곳 중 47곳이](https://jeonse-ondogye.blogspot.com/2026/11/pohang-buk-gu-jeonse-complex-ratio-2026.html) `2026-11-18-47113-region.md` | 3744 | 0 | 2 | - |
 | 100 | [하남시 아파트 전세, 덕풍동 66.0%와 학암동 4](https://jeonse-ondogye.blogspot.com/2026/11/hanam-si-jeonse-deokpung-dong-2026-11.html) `2026-11-19-41450-region.md` | 3340 | 0 | 1 | - |
+| 100 | [해운대구 아파트 전세 우동 vs 재송동, 전세가율 ](https://jeonse-ondogye.blogspot.com/2026/12/busan-haeundae-gu-jeonse-udong-jaesong.html) `2026-12-16-26350-region.md` | 3530 | 0 | 2 | - |
 | 100 | [호원동 아파트 전세 3억 원: 전세가율 75.0%로](https://jeonse-ondogye.blogspot.com/2026/12/uijeongbu-si-howon-dong-jeonse-2026-12.html) `2026-12-04-41150-region.md` | 3233 | 0 | 2 | - |
 | 100 | [화명동 아파트 전세: 2억 9,000만 원, 북구 ](https://jeonse-ondogye.blogspot.com/2026/12/busan-buk-gu-hwamyeong-dong-jeonse-2026.html) `2026-12-13-26320-region.md` | 3592 | 0 | 2 | - |
 | 100 | [흥덕구 아파트 전세 석 달 30.4%(10월 31일](https://jeonse-ondogye.blogspot.com/2026/11/cheongju-heungdeok-gu-jeonse-flow-2026.html) `2026-11-12-43113-region.md` | 3701 | 0 | 2 | - |
