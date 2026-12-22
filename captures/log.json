@@ -1,43 +1,5 @@
 [
  {
-  "name": "dr-drone-battery-disposal-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "steps",
-   "title": "드론 배터리 폐기는 어디에 해요?",
-   "answer": "단자를 절연하고, 팩은 전지 수거함·기체째면 폐가전 수거함이에요",
-   "steps": [
-    "다시 충전하지 않고 방전된 상태로",
-    "드러난 단자에 절연테이프",
-    "팩만 버리면 폐건전지·폐배터리 수거함",
-    "기체째면 폐가전 수거함, 1kg 이상은 방문수거 1개부터",
-    "큰 배터리는 1899-7047에 문의"
-   ],
-   "source": "서울시 2차 전지 분리배출 안내·기후에너지환경부",
-   "date": "2026-12-12"
-  },
-  "size": [
-   760,
-   567
-  ],
-  "bytes": 34504,
-  "at": "2026-12-12 20:25"
- },
- {
-  "name": "dr-seoul-battery-disposal-1212",
-  "ok": true,
-  "status": 200,
-  "title": "폐전자제품(2차 전지) 분리배출 방법은?♻️ < 환경 | 서울특별시",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 23706,
-  "url": "https://news.seoul.go.kr/env/archives/565185",
-  "at": "2026-12-12 20:25"
- },
- {
   "name": "js-eunpyeong-gu-jeonse-sise-1212-card",
   "ok": true,
   "card": {
@@ -4969,5 +4931,65 @@
   "bytes": 30822,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000270",
   "at": "2026-12-22 07:54"
+ },
+ {
+  "name": "cy-dongjak-apartment-bunyang-2025-10-2026-07-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "동작구 아파트 분양, 84㎡ 당첨 가점은 몇 점이었나요?",
+   "answer": "가장 싼 이수역센트럴이 69~72점, 드파인 아르티아는 46~55점이었어요",
+   "compare": {
+    "head": [
+     "단지",
+     "3.3㎡당 평균",
+     "84㎡ 최저 가점"
+    ],
+    "rows": [
+     [
+      "써밋 더힐",
+      "8,872만 원",
+      "67~69점"
+     ],
+     [
+      "아크로 리버스카이",
+      "7,864만 원",
+      "53~59점"
+     ],
+     [
+      "드파인 아르티아",
+      "7,400만 원",
+      "46~55점"
+     ],
+     [
+      "힐스테이트 이수역센트럴",
+      "6,154만 원",
+      "69~72점"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·당첨 가점",
+   "date": "2026년 12월 22일 확인"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 33814,
+  "at": "2026-12-22 09:55"
+ },
+ {
+  "name": "cy-2026000241-price-1222",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   321
+  ],
+  "bytes": 11174,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000241&pblancNo=2026000241",
+  "at": "2026-12-22 09:55"
  }
 ]
