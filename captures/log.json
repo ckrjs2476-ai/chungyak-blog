@@ -1,143 +1,5 @@
 [
  {
-  "name": "cy-harrington-place-mullae-bunyangga-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "해링턴 플레이스 문래 분양가는 얼마인가요?",
-   "answer": "84A 최고 18억 2,700만 원, 영등포 신축 84㎡ 중앙값보다 1% 낮아요",
-   "compare": {
-    "head": [
-     "비교 기준",
-     "84㎡ 중앙값",
-     "84A 최고가와 차이"
-    ],
-    "rows": [
-     [
-      "영등포구 전체 887건",
-      "13억 3,000만 원",
-      "37% 높음"
-     ],
-     [
-      "준공 5년 이내 37건",
-      "18억 4,500만 원",
-      "1% 낮음"
-     ],
-     [
-      "문래동3가 34건",
-      "17억 8,000만 원",
-      "3% 높음"
-     ]
-    ]
-   },
-   "source": "청약홈 모집공고·국토교통부 실거래가",
-   "date": "2026-11-13"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 31332,
-  "at": "2026-12-12 23:03"
- },
- {
-  "name": "cy-siheung-apartment-silgeorae-2026-11-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "시흥 아파트 실거래가는 얼마인가요?",
-   "answer": "84㎡ 2,140건 중앙값 5억 4,000만 원, 동별로는 3억~7억 원대",
-   "points": [
-    {
-     "label": "84㎡ 월 중앙값 범위",
-     "value": "5억 1,300만~5억 5,500만 원"
-    },
-    {
-     "label": "준공 5년 이내 255건",
-     "value": "6억 5,500만 원"
-    },
-    {
-     "label": "정왕동 320건",
-     "value": "3억 2,500만 원"
-    },
-    {
-     "label": "군자동 58건",
-     "value": "7억 1,000만 원"
-    }
-   ],
-   "source": "국토교통부 실거래가",
-   "date": "2026-11-14"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 30764,
-  "at": "2026-12-12 23:03"
- },
- {
-  "name": "cy-dongnae-apartment-pyeong-price-2025-09-2026-05-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "동래구 분양 아파트 1순위 경쟁률은?",
-   "answer": "6곳 중 힐스테이트 사직 아시아드만 17.12대 1로 1대 1을 넘겼어요",
-   "compare": {
-    "head": [
-     "단지",
-     "3.3㎡당 평균",
-     "1순위 평균"
-    ],
-    "rows": [
-     [
-      "힐스테이트 사직 아시아드",
-      "2,543만 원",
-      "17.12대 1"
-     ],
-     [
-      "동래 푸르지오 에듀포레",
-      "2,468만 원",
-      "0.85대 1"
-     ],
-     [
-      "동래 에코팰리스 아시아드 리안",
-      "2,030만 원",
-      "0.11대 1"
-     ],
-     [
-      "동래사적공원 오네뜨",
-      "1,991만 원",
-      "0.21대 1"
-     ]
-    ]
-   },
-   "source": "청약홈 공고·경쟁률",
-   "date": "2026-11-11"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 31340,
-  "at": "2026-12-12 23:03"
- },
- {
-  "name": "dr-kotsa-written-fee-1213",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 학과시험안내",
-  "size": [
-   760,
-   4072
-  ],
-  "bytes": 189084,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100",
-  "at": "2026-12-13 08:49"
- },
- {
   "name": "dr-kotsa-practical-fee-1213",
   "ok": true,
   "status": 200,
@@ -4965,5 +4827,88 @@
   ],
   "bytes": 28986,
   "at": "2026-12-22 12:05"
+ },
+ {
+  "name": "js-11650-dong-1222",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "11650",
+   "highlight": "방배동"
+  },
+  "size": [
+   760,
+   396
+  ],
+  "bytes": 14200,
+  "at": "2026-12-22 12:44"
+ },
+ {
+  "name": "js-bangbae-dong-1222-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "방배동 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 중앙값 9억 3,500만 원이고, 매매 중앙값이 같은 서초동보다 보증금이 낮아 동 전세가율은 41.6%입니다",
+   "compare": {
+    "head": [
+     "구분",
+     "방배동",
+     "서초동"
+    ],
+    "rows": [
+     [
+      "84㎡ 전세 중앙값",
+      "9억 3,500만 원",
+      "11억 5,000만 원"
+     ],
+     [
+      "84㎡ 매매 중앙값",
+      "22억 5,000만 원",
+      "22억 5,000만 원"
+     ],
+     [
+      "동 전세가율",
+      "41.6%",
+      "51.1%"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가, 전세 온도계 계산",
+   "date": "2026-12-08 계산"
+  },
+  "size": [
+   760,
+   460
+  ],
+  "bytes": 33240,
+  "at": "2026-12-22 12:44"
+ },
+ {
+  "name": "js-11650-calc-1222-1",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14810,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-22 12:44"
+ },
+ {
+  "name": "js-11650-calc-1222-2",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14964,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-22 12:44"
  }
 ]
