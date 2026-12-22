@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "name": "dr-drone-security-certification-2026-card",
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론보안 인증은 얼마나 걸릴까?",
+   "answer": "IoT 보안인증 '교통(드론)' 분야, 등급 3개에 6~12주 이상",
+   "compare": {
+    "head": [
+     "등급",
+     "인증 소요기간"
+    ],
+    "rows": [
+     [
+      "Lite",
+      "6주 이상"
+     ],
+     [
+      "Basic",
+      "8주 이상"
+     ],
+     [
+      "Standard",
+      "12주 이상"
+     ]
+    ]
+   },
+   "source": "한국인터넷진흥원",
+   "date": "2026년 12월 22일 확인"
+  }
+ },
+ {
+  "name": "dr-kisa-iot-cert-period-1222",
+  "url": "https://www.kisa.or.kr/1050608",
+  "sleep": 5,
+  "crop": {
+   "from": "인증 소요기간"
+  },
+  "height": 700
+ }
+]
