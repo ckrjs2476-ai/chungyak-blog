@@ -1,18 +1,5 @@
 [
  {
-  "name": "dr-kotsa-edu-4class-1213",
-  "ok": true,
-  "status": 200,
-  "title": "한국교통안전공단 배움터",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 37862,
-  "url": "https://edu.kotsa.or.kr/",
-  "at": "2026-12-13 08:49"
- },
- {
   "name": "dr-drone-license-cost-2026-card",
   "ok": true,
   "card": {
@@ -4928,5 +4915,18 @@
   "ok": false,
   "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"인증 소요기간\").first\n",
   "url": "https://www.kisa.or.kr/1050608"
+ },
+ {
+  "name": "dr-kisa-iot-cert-period-1222",
+  "ok": true,
+  "status": 200,
+  "title": "KISA 한국인터넷진흥원>사업소개>디지털위협예방본부>정보보호 인증 관리>정보통신망연결기기 보안인증(IoT)",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 20906,
+  "url": "https://www.kisa.or.kr/1050608",
+  "at": "2026-12-22 14:28"
  }
 ]
