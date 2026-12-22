@@ -1,1 +1,45 @@
-[]
+[
+ {
+  "name": "gw-danwon-gu-apartment-management-fee-2026-09-card",
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "단원구 아파트 관리비는 한 달에 얼마인가요?",
+   "answer": "세대당 중앙값 23만 7,808원, 300~499세대 12곳은 ㎡당 2,810원이었어요",
+   "compare": {
+    "head": [
+     "세대 수 묶음",
+     "㎡당 합계",
+     "㎡당 공용"
+    ],
+    "rows": [
+     [
+      "300~499세대",
+      "2,810원",
+      "1,158원"
+     ],
+     [
+      "500~999세대",
+      "2,220원",
+      "1,016원"
+     ],
+     [
+      "1,000세대 이상",
+      "2,320원",
+      "950원"
+     ]
+    ]
+   },
+   "source": "공동주택관리정보시스템(K-apt)",
+   "date": "2026년 9월 부과분"
+  }
+ },
+ {
+  "name": "gw-danwon-gu-apartment-management-fee-2026-09-chart",
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "41273",
+   "code": "A10022898"
+  }
+ }
+]
