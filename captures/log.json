@@ -1,88 +1,5 @@
 [
  {
-  "name": "js-eunpyeong-gu-jeonse-sise-1212-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "compare",
-   "title": "은평구 전세시세는 얼마입니까?",
-   "answer": "84㎡ 4억 9,000만 원, 4주 새 구는 내리고 동은 대부분 올라",
-   "compare": {
-    "head": [
-     "84㎡ 기준",
-     "12월 9일 보증금",
-     "4주 변화"
-    ],
-    "rows": [
-     [
-      "은평구 전체",
-      "4억 9,000만 원",
-      "1,000만 원 내림"
-     ],
-     [
-      "진관동",
-      "3억 7,507만 원",
-      "+609만 원(1.7%)"
-     ],
-     [
-      "녹번동",
-      "6억 7,000만 원",
-      "+850만 원(1.3%)"
-     ],
-     [
-      "불광동",
-      "5억 3,000만 원",
-      "-1,000만 원(-1.9%)"
-     ]
-    ]
-   },
-   "source": "국토교통부 실거래가",
-   "date": "2026-12-09"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 30724,
-  "at": "2026-12-12 20:26"
- },
- {
-  "name": "gw-sinnae-udian-1-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "신내우디안1단지 관리비는 세대당 얼마였나요?",
-   "answer": "8월 세대당 21만 2,792원, 개별사용료 ㎡당 1,837원은 중랑구 3위였어요",
-   "points": [
-    {
-     "label": "㎡당 합계",
-     "value": "3,215원 (중랑구 37곳 중 5위)"
-    },
-    {
-     "label": "개별사용료 ㎡당",
-     "value": "1,837원 (개별난방 중앙값 1,252원)"
-    },
-    {
-     "label": "전기료 ㎡당",
-     "value": "1,482원 (중랑구 중앙값 850원)"
-    },
-    {
-     "label": "장기수선충당금 ㎡당",
-     "value": "145원 (37곳 중 33위)"
-    }
-   ],
-   "source": "K-apt 2026년 8월 부과분",
-   "date": "2026-10-21"
-  },
-  "size": [
-   760,
-   521
-  ],
-  "bytes": 41558,
-  "at": "2026-12-12 21:18"
- },
- {
   "name": "cy-harrington-place-mullae-bunyangga-2026-11-card",
   "ok": true,
   "card": {
@@ -4991,5 +4908,62 @@
   "bytes": 11174,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000241&pblancNo=2026000241",
   "at": "2026-12-22 09:55"
+ },
+ {
+  "name": "gw-danwon-gu-apartment-management-fee-2026-09-chart",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "41273",
+   "code": "A10022898"
+  },
+  "size": [
+   760,
+   420
+  ],
+  "bytes": 16730,
+  "at": "2026-12-22 12:05"
+ },
+ {
+  "name": "gw-danwon-gu-apartment-management-fee-2026-09-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "단원구 아파트 관리비는 한 달에 얼마인가요?",
+   "answer": "세대당 중앙값 23만 7,808원, 300~499세대 12곳은 ㎡당 2,810원이었어요",
+   "compare": {
+    "head": [
+     "세대 수 묶음",
+     "㎡당 합계",
+     "㎡당 공용"
+    ],
+    "rows": [
+     [
+      "300~499세대",
+      "2,810원",
+      "1,158원"
+     ],
+     [
+      "500~999세대",
+      "2,220원",
+      "1,016원"
+     ],
+     [
+      "1,000세대 이상",
+      "2,320원",
+      "950원"
+     ]
+    ]
+   },
+   "source": "공동주택관리정보시스템(K-apt)",
+   "date": "2026년 9월 부과분"
+  },
+  "size": [
+   760,
+   460
+  ],
+  "bytes": 28986,
+  "at": "2026-12-22 12:05"
  }
 ]
