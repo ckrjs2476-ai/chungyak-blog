@@ -1,33 +1,29 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "weekly_competition": [
   {
-   "no": "2026000547",
-   "name": "서초 롯데캐슬 아트팰리스",
-   "region": "서울",
-   "rank1_avg_rate": 24.53,
-   "best": {
-    "ty": "46.7159",
-    "rate": 64.11,
-    "stage": "1순위 해당지역"
-   },
-   "final_shortfall_total": 0,
-   "rank1_closed_types": 6,
-   "type_count": 6
-  },
-  {
-   "no": "2026000618",
-   "name": "의왕역 한신더휴(조합원 취소분)",
+   "no": "2026000635",
+   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
    "region": "경기",
-   "rank1_avg_rate": 14.0,
+   "rank1_avg_rate": 8.33,
    "best": {
-    "ty": "74.993",
-    "rate": 11.0,
+    "ty": "39.157",
+    "rate": 6.0,
     "stage": "1순위 기타지역"
    },
    "final_shortfall_total": 0,
-   "rank1_closed_types": 4,
-   "type_count": 4
+   "rank1_closed_types": 3,
+   "type_count": 3
+  },
+  {
+   "no": "2026000609",
+   "name": "대신 해모로 클래시움",
+   "region": "부산",
+   "rank1_avg_rate": 0.54,
+   "best": null,
+   "final_shortfall_total": 110,
+   "rank1_closed_types": 0,
+   "type_count": 5
   },
   {
    "no": "2026000595",
@@ -38,6 +34,56 @@
    "final_shortfall_total": 350,
    "rank1_closed_types": 0,
    "type_count": 3
+  },
+  {
+   "no": "2026000634",
+   "name": "영등 해모로 에클라임",
+   "region": "전북",
+   "rank1_avg_rate": 0.14,
+   "best": null,
+   "final_shortfall_total": 328,
+   "rank1_closed_types": 0,
+   "type_count": 5
+  },
+  {
+   "no": "2026000624",
+   "name": "e편한세상 센텀 리버루체",
+   "region": "부산",
+   "rank1_avg_rate": 0.08,
+   "best": null,
+   "final_shortfall_total": 230,
+   "rank1_closed_types": 0,
+   "type_count": 6
+  },
+  {
+   "no": "2026000606",
+   "name": "양정엘리온",
+   "region": "부산",
+   "rank1_avg_rate": 0.07,
+   "best": null,
+   "final_shortfall_total": 65,
+   "rank1_closed_types": 0,
+   "type_count": 2
+  },
+  {
+   "no": "2026000447",
+   "name": "더루나스535",
+   "region": "광주",
+   "rank1_avg_rate": 0.05,
+   "best": null,
+   "final_shortfall_total": 164,
+   "rank1_closed_types": 0,
+   "type_count": 4
+  },
+  {
+   "no": "2026000629",
+   "name": "힐스테이트 울산역리버포레",
+   "region": "울산",
+   "rank1_avg_rate": 0.02,
+   "best": null,
+   "final_shortfall_total": 427,
+   "rank1_closed_types": 0,
+   "type_count": 4
   }
  ],
  "weekly_remainder": [
@@ -77,6 +123,51 @@
     {
      "ty": "84.9557B",
      "price": 46000,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026910325",
+   "name": "더샵 트리센트(조합원 자격상실 세대분)",
+   "region": "부산",
+   "households": 2,
+   "rcept_date": "2026-12-28",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325",
+   "types": [
+    {
+     "ty": "84.4817",
+     "price": 82300,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026910326",
+   "name": "아르뮤제자이",
+   "region": "경기",
+   "households": 156,
+   "rcept_date": "2026-12-28",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326",
+   "types": [
+    {
+     "ty": "84.8861A",
+     "price": 110500,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026910330",
+   "name": "호반써밋 초량",
+   "region": "부산",
+   "households": 45,
+   "rcept_date": "2026-12-28",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910330&pblancNo=2026910330",
+   "types": [
+    {
+     "ty": "59.9445A",
+     "price": 56320,
      "pyeong_price": null
     }
    ]
@@ -725,10 +816,10 @@
     "min_pyeong": 2053
    },
    "서울": {
-    "count": 1,
-    "avg_pyeong": 5063,
+    "count": 2,
+    "avg_pyeong": 4303,
     "max_pyeong": 5063,
-    "min_pyeong": 5063
+    "min_pyeong": 3543
    },
    "충북": {
     "count": 1,
@@ -813,6 +904,22 @@
      "다자녀": 14,
      "노부모 부양": 4,
      "기관추천": 12
+    }
+   },
+   {
+    "no": "2026000613",
+    "name": "장안 솔렌시아 아파트",
+    "region": "서울",
+    "households": 39,
+    "pyeong_avg": 3543,
+    "price_84_min": null,
+    "special_kinds": {
+     "신혼부부": 5,
+     "생애최초": 3,
+     "신생아": 4,
+     "다자녀": 4,
+     "노부모 부양": 1,
+     "기관추천": 4
     }
    },
    {
@@ -1186,14 +1293,14 @@
    }
   ],
   "special_totals": {
-   "신혼부부": 1115,
-   "생애최초": 972,
-   "신생아": 1211,
-   "다자녀": 891,
-   "노부모 부양": 261,
-   "기관추천": 1022
+   "신혼부부": 1120,
+   "생애최초": 975,
+   "신생아": 1215,
+   "다자녀": 895,
+   "노부모 부양": 262,
+   "기관추천": 1026
   },
-  "households_total": 9168
+  "households_total": 9207
  },
  "last_month": {
   "month": "2026-11",
@@ -2241,6 +2348,20 @@
    "max": {
     "score": 35,
     "ty": "59.9906A"
+   }
+  },
+  {
+   "no": "2026000619",
+   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+   "region": "경기",
+   "min": {
+    "score": 0,
+    "ty": "59.9671A",
+    "reside": "해당지역"
+   },
+   "max": {
+    "score": 61,
+    "ty": "84.9999A"
    }
   }
  ]

@@ -51,6 +51,44 @@
  "pyeong_min": 1756,
  "pyeong_max": 1865,
  "pyeong_avg": 1795,
+ "competition": {
+  "types": [
+   {
+    "ty": "39.157",
+    "supply": 1,
+    "closed_at": "1순위 기타지역",
+    "rate": 6.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "48.819",
+    "supply": 1,
+    "closed_at": "1순위 기타지역",
+    "rate": 4.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "59.005B",
+    "supply": 1,
+    "closed_at": "1순위 해당지역",
+    "rate": 5.0,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 50,
+  "rank1_req": 25,
+  "supply_total": 3,
+  "final_shortfall_total": 0,
+  "closed_types": 3,
+  "rank1_closed_types": 3,
+  "type_count": 3,
+  "rank1_avg_rate": 8.33,
+  "best": {
+   "ty": "39.157",
+   "rate": 6.0,
+   "stage": "1순위 기타지역"
+  }
+ },
  "region_price": {
   "scope": "경기",
   "supply_kind": "민영",
@@ -78,11 +116,28 @@
   "peer_avg_rate": 4.82,
   "peer_max_rate": 51.75
  },
+ "region_competition": {
+  "scope": "경기",
+  "peer_count": 38,
+  "peers": [
+   "더샵 분당하이스트",
+   "양주 회천지구 A-8BL 로제비앙 엘가",
+   "이천 휴먼빌 클래스원",
+   "의왕역 SK VIEW",
+   "남양주 진접 서한이다음(S1BL)",
+   "중동역 다채로움 더원",
+   "오산헤리티지자이 1단지",
+   "오산헤리티지자이 2단지"
+  ],
+  "peer_avg_rate": 4.82,
+  "rank": 7,
+  "of": 39
+ },
  "market": {
   "region": "경기도 시흥시",
   "lawd": "41390",
   "months": 12,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "n84": 2166,
   "median84": 54000,
   "p25_84": 39875,

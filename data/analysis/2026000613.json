@@ -1,0 +1,139 @@
+{
+ "no": "2026000613",
+ "name": "장안 솔렌시아 아파트",
+ "kind": "apt",
+ "region": "서울",
+ "notice_date": "2026-12-21",
+ "rank1_date": "2027-01-04",
+ "city": "동대문구",
+ "supply_kind": "민영",
+ "winner_date": "2027-01-12",
+ "price_cap": false,
+ "rental": false,
+ "speculative_zone": true,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+ "households": 39,
+ "types": [
+  {
+   "ty": "54.08",
+   "size": 54,
+   "price": 80700,
+   "area_m2": 73.6628,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 3622,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "55.16",
+   "size": 55,
+   "price": 78700,
+   "area_m2": 76.3483,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 3408,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "58.93A",
+   "size": 58,
+   "price": 86700,
+   "area_m2": 79.7317,
+   "general": 3,
+   "special": 9,
+   "pyeong_price": 3595,
+   "special_share_pct": 75
+  },
+  {
+   "ty": "58.83B",
+   "size": 58,
+   "price": 81700,
+   "area_m2": 79.7282,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 3388,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "58.5C",
+   "size": 58,
+   "price": 81700,
+   "area_m2": 79.221,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 3409,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "59.63A",
+   "size": 59,
+   "price": 79700,
+   "area_m2": 82.5001,
+   "general": 1,
+   "special": 0,
+   "pyeong_price": 3194,
+   "special_share_pct": 0
+  },
+  {
+   "ty": "59.62B",
+   "size": 59,
+   "price": 87200,
+   "area_m2": 82.4706,
+   "general": 4,
+   "special": 7,
+   "pyeong_price": 3495,
+   "special_share_pct": 64
+  },
+  {
+   "ty": "59.16C",
+   "size": 59,
+   "price": 87200,
+   "area_m2": 80.1183,
+   "general": 6,
+   "special": 5,
+   "pyeong_price": 3598,
+   "special_share_pct": 45
+  }
+ ],
+ "general_total": 18,
+ "special_total": 21,
+ "special_share_pct": 54,
+ "pyeong_min": 3194,
+ "pyeong_max": 3622,
+ "pyeong_avg": 3543,
+ "special_kinds": {
+  "신혼부부": 5,
+  "생애최초": 3,
+  "신생아": 4,
+  "다자녀": 4,
+  "노부모 부양": 1,
+  "기관추천": 4
+ },
+ "region_price": {
+  "scope": "서울",
+  "supply_kind": "민영",
+  "days": 180,
+  "peer_count": 10,
+  "peers": [
+   "동작 센트럴 동문 디 이스트",
+   "월계 중흥S-클래스 리비에르",
+   "충정로역자이르네",
+   "써밋 클라비온",
+   "쌍용 더 플래티넘 서대문",
+   "브라운스톤 월곡 센트럴",
+   "중화역 라온프라이빗 센트로",
+   "경희궁 에피트"
+  ],
+  "peer_avg_pyeong": 5548,
+  "diff": -2005,
+  "diff_pct": -36,
+  "rank": 11,
+  "of": 11
+ },
+ "area_competition": {
+  "scope": "서울",
+  "peer_count": 10,
+  "peer_avg_rate": 45.95,
+  "peer_max_rate": 114.79
+ }
+}
