@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-kotsa-practical-fee-1213",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 실기시험안내",
-  "size": [
-   760,
-   2972
-  ],
-  "bytes": 138318,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=101",
-  "at": "2026-12-13 08:49"
- },
- {
-  "name": "dr-kotsa-issue-fee-1213",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격증 발급",
-  "size": [
-   760,
-   1079
-  ],
-  "bytes": 57488,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=102",
-  "at": "2026-12-13 08:49"
- },
- {
   "name": "dr-kotsa-edu-4class-1213",
   "ok": true,
   "status": 200,
@@ -4910,5 +4884,49 @@
   "bytes": 14964,
   "url": "blogs/jeonse/pages/calculator.md",
   "at": "2026-12-22 12:44"
+ },
+ {
+  "name": "dr-drone-security-certification-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론보안 인증은 얼마나 걸릴까?",
+   "answer": "IoT 보안인증 '교통(드론)' 분야, 등급 3개에 6~12주 이상",
+   "compare": {
+    "head": [
+     "등급",
+     "인증 소요기간"
+    ],
+    "rows": [
+     [
+      "Lite",
+      "6주 이상"
+     ],
+     [
+      "Basic",
+      "8주 이상"
+     ],
+     [
+      "Standard",
+      "12주 이상"
+     ]
+    ]
+   },
+   "source": "한국인터넷진흥원",
+   "date": "2026년 12월 22일 확인"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 20714,
+  "at": "2026-12-22 14:25"
+ },
+ {
+  "name": "dr-kisa-iot-cert-period-1222",
+  "ok": false,
+  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"인증 소요기간\").first\n",
+  "url": "https://www.kisa.or.kr/1050608"
  }
 ]
