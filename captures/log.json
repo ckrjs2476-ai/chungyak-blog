@@ -1,54 +1,5 @@
 [
  {
-  "name": "cy-sosa-humanvill-dangcheom-gajeom-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "소사 휴먼빌 당첨 가점은?",
-   "answer": "가점 기록은 59A 35점, 59D 30점 두 칸뿐이에요",
-   "points": [
-    {
-     "label": "59A 기타지역 최저",
-     "value": "35점"
-    },
-    {
-     "label": "59D 기타지역 최저",
-     "value": "30점"
-    },
-    {
-     "label": "해당지역 칸",
-     "value": "0점(실제 점수 아님)"
-    },
-    {
-     "label": "59B·59C·84㎡",
-     "value": "기록 없음(-)"
-    }
-   ],
-   "source": "청약홈 당첨 가점 자료",
-   "date": "2026-12-08"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 23572,
-  "at": "2026-12-13 09:55"
- },
- {
-  "name": "sosa-humanvill-dangcheom-gajeom-2026-12-calc-1",
-  "ok": true,
-  "status": null,
-  "title": "pages/calculator.md",
-  "size": [
-   760,
-   431
-  ],
-  "bytes": 18998,
-  "url": "pages/calculator.md",
-  "at": "2026-12-13 09:55"
- },
- {
   "name": "sosa-humanvill-dangcheom-gajeom-2026-12-calc-2",
   "ok": true,
   "status": null,
@@ -4928,5 +4879,56 @@
   ],
   "bytes": 36424,
   "at": "2026-12-22 18:37"
+ },
+ {
+  "name": "js-26410-dong-1222",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "26410",
+   "highlight": "장전동"
+  },
+  "size": [
+   760,
+   320
+  ],
+  "bytes": 10454,
+  "at": "2026-12-22 19:51"
+ },
+ {
+  "name": "js-geumjeong-gu-1222-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "금정구 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 중앙값 3억 5,000만 원, 매매가의 77.0%로 177곳 중 64위입니다",
+   "points": [
+    {
+     "label": "84㎡ 전세 중앙값",
+     "value": "3억 5,000만 원"
+    },
+    {
+     "label": "전세가율(177곳 중 64위)",
+     "value": "77.0%"
+    },
+    {
+     "label": "단지 30곳 중 80% 이상",
+     "value": "8곳"
+    },
+    {
+     "label": "래미안장전 단지 비율",
+     "value": "53.6%"
+    }
+   ],
+   "source": "국토교통부 실거래가, 전세 온도계 계산",
+   "date": "2026-12-11 계산"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 28920,
+  "at": "2026-12-22 19:51"
  }
 ]
