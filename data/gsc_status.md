@@ -333,3 +333,8 @@
   - 해석: 색인 요청한 글은 크롤링까지 가지만 색인되지 않음 → 품질·가치 판단 단계에서 막힘
 - 색인 생성 요청됨 12건: 드론 drone-battery-fire-charge-2026, drone-korean-made-drone-policy-2026, drone-apartment-filming-rules-2026, 2026/11 drone-china-regulation-2026 / 전세 jeonbuk-jeonse-ratio-ranking-2026-12, busan-yeonje-gu-jeonse-3month-2026-12, seoul-gwanak-gu-jeonse-wolse-share-2026 / 청약 seoul-apartment-competition-seocho, gangneung-apartment-pyeong-price-2025, sosa-humanvill-competition-2026-12 / 관리비 management-fee-bill-lines-giheung-gu, dobong-hanshin-management-fee-2026-08
 - Bing: 로그아웃 지속(5일째), 제출 0건
+
+## 2026-12-22 밤
+- 색인 보고서 여전히 12/18 기준(드론 색인 4)
+- 색인 생성 요청됨 12건: 드론 drone-security-certification-2026, 2026/11 drone-pesticide-spray-volume-2026, 2026/11 drone-gps-kass-accuracy-2026 / 청약 gimhae-apartment-pyeong-price-2025-10, dongjak-apartment-bunyang-score-2025-10, november-apartment-supply-result-2026-11 / 관리비 danwon-gu-apartment-management-fee-2026, deogyang-gu-apartment-management-fee / 전세 seocho-bangbae-dong-jeonse-2026-12, cheonan-seobuk-gu-jeonse-dujeong, 2026/11 incheon-gyeyang-gu-jeonse-complexes(11/29 발행인데 '알려지지 않은 URL') / 공모주 byda-ipo-2027-02
+- Bing: 로그아웃 지속(6일째), 제출 0건
