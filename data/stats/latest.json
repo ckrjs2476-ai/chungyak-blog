@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "weekly_competition": [
   {
    "no": "2026000635",
@@ -16,22 +16,40 @@
    "type_count": 3
   },
   {
+   "no": "2026000610",
+   "name": "남한산성입구역 한신더휴 아르크엘",
+   "region": "경기",
+   "rank1_avg_rate": 5.74,
+   "best": {
+    "ty": "15.99",
+    "rate": 21.0,
+    "stage": "1순위 해당지역"
+   },
+   "final_shortfall_total": 0,
+   "rank1_closed_types": 7,
+   "type_count": 7
+  },
+  {
    "no": "2026000609",
    "name": "대신 해모로 클래시움",
    "region": "부산",
    "rank1_avg_rate": 0.54,
-   "best": null,
-   "final_shortfall_total": 110,
+   "best": {
+    "ty": "59.82",
+    "rate": 10.67,
+    "stage": "2순위 해당지역"
+   },
+   "final_shortfall_total": 75,
    "rank1_closed_types": 0,
    "type_count": 5
   },
   {
-   "no": "2026000595",
-   "name": "용인반도체클러스터 라온프라이빗 파크원",
+   "no": "2026000646",
+   "name": "힐스테이트 고덕엘리스트 A35BL",
    "region": "경기",
-   "rank1_avg_rate": 0.14,
+   "rank1_avg_rate": 0.2,
    "best": null,
-   "final_shortfall_total": 350,
+   "final_shortfall_total": 502,
    "rank1_closed_types": 0,
    "type_count": 3
   },
@@ -41,9 +59,19 @@
    "region": "전북",
    "rank1_avg_rate": 0.14,
    "best": null,
-   "final_shortfall_total": 328,
+   "final_shortfall_total": 306,
    "rank1_closed_types": 0,
    "type_count": 5
+  },
+  {
+   "no": "2026000645",
+   "name": "힐스테이트 고덕엘리스트 A34BL",
+   "region": "경기",
+   "rank1_avg_rate": 0.1,
+   "best": null,
+   "final_shortfall_total": 573,
+   "rank1_closed_types": 0,
+   "type_count": 3
   },
   {
    "no": "2026000624",
@@ -51,7 +79,7 @@
    "region": "부산",
    "rank1_avg_rate": 0.08,
    "best": null,
-   "final_shortfall_total": 230,
+   "final_shortfall_total": 210,
    "rank1_closed_types": 0,
    "type_count": 6
   },
@@ -61,7 +89,7 @@
    "region": "부산",
    "rank1_avg_rate": 0.07,
    "best": null,
-   "final_shortfall_total": 65,
+   "final_shortfall_total": 57,
    "rank1_closed_types": 0,
    "type_count": 2
   },
@@ -71,9 +99,19 @@
    "region": "광주",
    "rank1_avg_rate": 0.05,
    "best": null,
-   "final_shortfall_total": 164,
+   "final_shortfall_total": 163,
    "rank1_closed_types": 0,
    "type_count": 4
+  },
+  {
+   "no": "2026000640",
+   "name": "힐스테이트 고덕엘리스트 A31BL",
+   "region": "경기",
+   "rank1_avg_rate": 0.05,
+   "best": null,
+   "final_shortfall_total": 634,
+   "rank1_closed_types": 0,
+   "type_count": 3
   },
   {
    "no": "2026000629",
@@ -81,7 +119,7 @@
    "region": "울산",
    "rank1_avg_rate": 0.02,
    "best": null,
-   "final_shortfall_total": 427,
+   "final_shortfall_total": 425,
    "rank1_closed_types": 0,
    "type_count": 4
   }
@@ -158,6 +196,31 @@
    ]
   },
   {
+   "no": "2026910327",
+   "name": "해링턴 플레이스 문래",
+   "region": "서울",
+   "households": 128,
+   "rcept_date": "2026-12-28",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+   "types": [
+    {
+     "ty": "84.9409A",
+     "price": 182700,
+     "pyeong_price": null
+    },
+    {
+     "ty": "84.9708B",
+     "price": 178500,
+     "pyeong_price": null
+    },
+    {
+     "ty": "84.9894C",
+     "price": 177500,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
    "no": "2026910330",
    "name": "호반써밋 초량",
    "region": "부산",
@@ -169,6 +232,21 @@
      "ty": "59.9445A",
      "price": 56320,
      "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026930052",
+   "name": "평택지제역자이",
+   "region": "경기",
+   "households": 1,
+   "rcept_date": "2026-12-28",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
+   "types": [
+    {
+     "ty": "84.9807B",
+     "price": 48680,
+     "pyeong_price": 1449
     }
    ]
   }
@@ -875,6 +953,15 @@
   "month": "2026-12",
   "units": [
    {
+    "no": "2026000651",
+    "name": "영등포자이 디그니티(조합원 취소분)",
+    "region": "서울",
+    "households": 4,
+    "pyeong_avg": 7226,
+    "price_84_min": 234600,
+    "special_kinds": {}
+   },
+   {
     "no": "2026000547",
     "name": "서초 롯데캐슬 아트팰리스",
     "region": "서울",
@@ -1300,7 +1387,7 @@
    "노부모 부양": 262,
    "기관추천": 1026
   },
-  "households_total": 9207
+  "households_total": 9211
  },
  "last_month": {
   "month": "2026-11",

@@ -61,6 +61,39 @@
   "노부모 부양": 22,
   "기관추천": 111
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "84.97A",
+    "supply": 401,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 294
+   },
+   {
+    "ty": "84.97B",
+    "supply": 153,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 146
+   },
+   {
+    "ty": "84.97C",
+    "supply": 71,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 62
+   }
+  ],
+  "req_total": 123,
+  "rank1_req": 123,
+  "supply_total": 625,
+  "final_shortfall_total": 502,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 3,
+  "rank1_avg_rate": 0.2
+ },
  "region_price": {
   "scope": "평택시",
   "supply_kind": "국민",
@@ -104,6 +137,19 @@
   "peer_count": 2,
   "peer_avg_rate": 0.11,
   "peer_max_rate": 0.13
+ },
+ "region_competition": {
+  "scope": "평택시",
+  "peer_count": 4,
+  "peers": [
+   "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+   "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+   "힐스테이트 고덕엘리스트 A31BL",
+   "힐스테이트 고덕엘리스트 A34BL"
+  ],
+  "peer_avg_rate": 0.09,
+  "rank": 1,
+  "of": 5
  },
  "market": {
   "region": "경기도 평택시",

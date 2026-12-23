@@ -86,47 +86,52 @@
    {
     "ty": "59.82",
     "supply": 26,
-    "closed_at": null,
-    "rate": null,
-    "final_shortfall": 3
+    "closed_at": "2순위 해당지역",
+    "rate": 10.67,
+    "final_shortfall": 0
    },
    {
     "ty": "73.86",
     "supply": 21,
-    "closed_at": null,
-    "rate": null,
-    "final_shortfall": 5
+    "closed_at": "2순위 해당지역",
+    "rate": 1.4,
+    "final_shortfall": 0
    },
    {
     "ty": "84.94A",
     "supply": 135,
     "closed_at": null,
     "rate": null,
-    "final_shortfall": 80
+    "final_shortfall": 60
    },
    {
     "ty": "84.92B",
     "supply": 36,
-    "closed_at": null,
-    "rate": null,
-    "final_shortfall": 2
+    "closed_at": "2순위 해당지역",
+    "rate": 7.0,
+    "final_shortfall": 0
    },
    {
     "ty": "84.96C",
     "supply": 23,
     "closed_at": null,
     "rate": null,
-    "final_shortfall": 20
+    "final_shortfall": 15
    }
   ],
-  "req_total": 131,
+  "req_total": 223,
   "rank1_req": 131,
   "supply_total": 241,
-  "final_shortfall_total": 110,
-  "closed_types": 0,
+  "final_shortfall_total": 75,
+  "closed_types": 3,
   "rank1_closed_types": 0,
   "type_count": 5,
-  "rank1_avg_rate": 0.54
+  "rank1_avg_rate": 0.54,
+  "best": {
+   "ty": "59.82",
+   "rate": 10.67,
+   "stage": "2순위 해당지역"
+  }
  },
  "region_price": {
   "scope": "부산",
