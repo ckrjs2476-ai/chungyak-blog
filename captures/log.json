@@ -1,83 +1,5 @@
 [
  {
-  "name": "cy-jeju-si-apartment-pyeong-price-2025-11-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "제주시 분양 아파트 평당가는 얼마였나요?",
-   "answer": "민영 6곳 3.3㎡당 1,673만~3,628만 원, 1순위 평균은 하나도 1대 1을 넘지 못했어요",
-   "compare": {
-    "head": [
-     "단지",
-     "3.3㎡당 평균",
-     "비교"
-    ],
-    "rows": [
-     [
-      "신제주 동문디이스트 시그니처원Ⅱ",
-      "3,628만 원",
-      "제주 민영 4곳 평균보다 63% 높음"
-     ],
-     [
-      "신제주 동문디이스트 시그니처원Ⅰ",
-      "3,562만 원",
-      "같은 평균보다 59% 높음"
-     ],
-     [
-      "이도이동 아이린8차",
-      "1순위 0.2대 1",
-      "민영 6곳 중 경쟁률 최고"
-     ]
-    ]
-   },
-   "source": "청약홈 입주자모집공고·청약 경쟁률",
-   "date": "2026-11-16"
-  },
-  "size": [
-   760,
-   460
-  ],
-  "bytes": 35776,
-  "at": "2026-12-13 23:22"
- },
- {
-  "name": "gm-innovo-therapeutics-ipo-2026-12-card-2",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "points",
-   "title": "이노보테라퓨틱스 공모주는 얼마나 크고 어디에 쓰나요?",
-   "answer": "440억 원으로 18곳 중 5위이고, 자금 1순위 칸 '기타'가 76.5%예요",
-   "points": [
-    {
-     "label": "공모 규모",
-     "value": "440억 원(18곳 중 5위)"
-    },
-    {
-     "label": "18곳 중앙값 대비",
-     "value": "57.4% 큼"
-    },
-    {
-     "label": "자금 1순위 '기타'",
-     "value": "76.5%"
-    },
-    {
-     "label": "청약일",
-     "value": "12월 7일~8일"
-    }
-   ],
-   "source": "DART 이노보테라퓨틱스 기재정정 증권신고서",
-   "date": "2026-12-06"
-  },
-  "size": [
-   760,
-   490
-  ],
-  "bytes": 31520,
-  "at": "2026-12-13 23:22"
- },
- {
   "name": "gm-interx-ipo-2026-12-card-2",
   "ok": true,
   "card": {
@@ -4957,5 +4879,54 @@
   "bytes": 32074,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000712",
   "at": "2026-12-24 07:53"
+ },
+ {
+  "name": "dr-drone-proposal-flight-rules-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 프로포즈, 승인이 필요할까요?",
+   "answer": "낮·관제권 밖·150m 아래면 승인 없이, 해 진 뒤면 특별비행승인부터",
+   "points": [
+    {
+     "label": "야경 배경(일몰 후)",
+     "value": "특별비행승인 30일 이내"
+    },
+    {
+     "label": "반지를 공중에서 떨어뜨리기",
+     "value": "과태료 300만 원 이하"
+    },
+    {
+     "label": "승인 없이 오를 수 있는 높이",
+     "value": "150m 미만"
+    },
+    {
+     "label": "업체가 돈 받고 촬영",
+     "value": "기체 신고·보험 의무"
+    }
+   ],
+   "source": "항공안전법 시행규칙 제310조·제312조의2, 생활법령정보",
+   "date": "2026-12-24"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 36472,
+  "at": "2026-12-24 08:53"
+ },
+ {
+  "name": "dr-calc-proposal-1224",
+  "ok": true,
+  "status": null,
+  "title": "blogs/drone/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 16904,
+  "url": "blogs/drone/pages/calculator.md",
+  "at": "2026-12-24 08:53"
  }
 ]
