@@ -1,23 +1,5 @@
 [
  {
-  "name": "js-11545-history-1213",
-  "ok": true,
-  "chart": {
-   "type": "history",
-   "blog": "jeonse",
-   "entity": "11545",
-   "metric": "jeonse_median84",
-   "title": "금천구 84㎡ 전세 12개월 가운데 금액 기록",
-   "unit": "만 원"
-  },
-  "size": [
-   760,
-   380
-  ],
-  "bytes": 14258,
-  "at": "2026-12-13 19:48"
- },
- {
   "name": "js-geumcheon-gu-jeonse-1213-card",
   "ok": true,
   "card": {
@@ -4936,5 +4918,41 @@
   ],
   "bytes": 28456,
   "at": "2026-12-23 12:44"
+ },
+ {
+  "name": "cy-uijeongbu-apartment-bunyangga-2026-03-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "의정부 아파트 분양가, 1년 새 얼마였나요?",
+   "answer": "공고 5곳 3.3㎡당 1,598만~2,373만 원, 민영과 공공이 갈려요",
+   "points": [
+    {
+     "label": "펠리스타워 양우내안애(민영)",
+     "value": "2,373만 원"
+    },
+    {
+     "label": "센트럴 아이파크(민영)",
+     "value": "2,140만 원"
+    },
+    {
+     "label": "법조타운 S1블록(공공)",
+     "value": "1,764만 원"
+    },
+    {
+     "label": "우정 A2블록(공공)",
+     "value": "1,598만 원"
+    }
+   ],
+   "source": "청약홈 모집공고, 3.3㎡당 평균",
+   "date": "2026-12-23 집계"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 29666,
+  "at": "2026-12-23 18:38"
  }
 ]
