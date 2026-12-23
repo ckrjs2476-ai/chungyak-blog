@@ -338,3 +338,9 @@
 - 색인 보고서 여전히 12/18 기준(드론 색인 4)
 - 색인 생성 요청됨 12건: 드론 drone-security-certification-2026, 2026/11 drone-pesticide-spray-volume-2026, 2026/11 drone-gps-kass-accuracy-2026 / 청약 gimhae-apartment-pyeong-price-2025-10, dongjak-apartment-bunyang-score-2025-10, november-apartment-supply-result-2026-11 / 관리비 danwon-gu-apartment-management-fee-2026, deogyang-gu-apartment-management-fee / 전세 seocho-bangbae-dong-jeonse-2026-12, cheonan-seobuk-gu-jeonse-dujeong, 2026/11 incheon-gyeyang-gu-jeonse-complexes(11/29 발행인데 '알려지지 않은 URL') / 공모주 byda-ipo-2027-02
 - Bing: 로그아웃 지속(6일째), 제출 0건
+
+## 2026-12-23 밤
+- 색인 보고서 여전히 12/18 기준(드론 색인 4)
+- 색인 생성 요청됨 12건: 청약 yeongdeungpo-apartment-bunyang-2026-03, 2026/11 ilgwang-s-bunyangga-2026-11, 2026/11 gumi-parkone-desian-cheongyak-2026-11 / 관리비 guri-apartment-management-fee-2026-09, management-fee-details-paju-2026-09, oryu-shindonga-management-fee-2026-09 / 전세 2026/11 seoul-gangseo-yeomchang-dong-jeonse, seoul-yeongdeungpo-gu-dangsan-dong, seoul-jungnang-gu-mukdong-jeonse-2026-11 / 드론 drone-agri-drone-insurance-2026, 2026/11 drone-us-regulation-2026, drone-facility-inspection-2026
+- '알려지지 않은 URL'(11월 발행): 청약 ilgwang·gumi, 전세 dangsan
+- Bing: 로그아웃 지속(7일째), 제출 0건
