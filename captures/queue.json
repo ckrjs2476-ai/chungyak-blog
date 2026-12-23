@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "name": "dr-drone-proposal-flight-rules-2026-card",
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 프로포즈, 승인이 필요할까요?",
+   "answer": "낮·관제권 밖·150m 아래면 승인 없이, 해 진 뒤면 특별비행승인부터",
+   "points": [
+    {"label": "야경 배경(일몰 후)", "value": "특별비행승인 30일 이내"},
+    {"label": "반지를 공중에서 떨어뜨리기", "value": "과태료 300만 원 이하"},
+    {"label": "승인 없이 오를 수 있는 높이", "value": "150m 미만"},
+    {"label": "업체가 돈 받고 촬영", "value": "기체 신고·보험 의무"}
+   ],
+   "source": "항공안전법 시행규칙 제310조·제312조의2, 생활법령정보",
+   "date": "2026-12-24"
+  }
+ },
+ {
+  "name": "dr-calc-proposal-1224",
+  "page": "blogs/drone/pages/calculator.md",
+  "width": 760,
+  "steps": [{"fill": ["#w", "0.9"]}, {"pick": ["#use", "사업"]}, {"pick": ["#where", "관제권·비행금지구역 밖"]}],
+  "crop": {"from": "최대이륙중량(kg)", "to": "이 기준으로 판단해요"},
+  "pad": 16
+ }
+]
