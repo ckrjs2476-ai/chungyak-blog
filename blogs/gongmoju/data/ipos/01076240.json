@@ -1,0 +1,89 @@
+{
+ "corp_code": "01076240",
+ "corp_name": "비앤비코리아",
+ "rcept_no": "20261223000712",
+ "rcept_dt": "20261223",
+ "report_nm": "증권신고서(지분증권)",
+ "corp_cls": "E",
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000712",
+ "subscription": "2027년 01월 21일 ~ 2027년 01월 22일",
+ "payment_date": "2027년 01월 26일",
+ "notice_date": "2027년 01월 21일",
+ "allot_date": "2027년 01월 26일",
+ "stock_kind": "보통주",
+ "shares": 2053000,
+ "face_value": 500,
+ "price": 60000,
+ "total": 123180000000,
+ "method": "일반공모",
+ "underwriters": [
+  {
+   "name": "미래에셋증권",
+   "shares": 2053000,
+   "amount": 123180000000,
+   "fee": 1862699400,
+   "how": "총액인수"
+  }
+ ],
+ "fund_uses": [],
+ "fund_total": null,
+ "sellers": [
+  {
+   "name": "(주)진백글로벌",
+   "relation": "최대주주",
+   "shares": 1120000
+  }
+ ],
+ "sell_shares": 1120000,
+ "company": {
+  "corp_name": "주식회사 비앤비코리아",
+  "ceo_nm": "함봉춘",
+  "induty_code": "20423",
+  "est_dt": "20110506",
+  "hm_url": "www.bnbkorea.co.kr",
+  "adres": "인천광역시 서구 도담로 176-4 (오류동,(주)비앤비코리아)"
+ },
+ "raw_groups": [
+  "일반사항",
+  "증권의종류",
+  "인수인정보",
+  "자금의사용목적",
+  "매출인에관한사항",
+  "일반청약자환매청구권"
+ ],
+ "is_spac": false,
+ "price_confirmed": false,
+ "correction_requested": false,
+ "lead_underwriter": "미래에셋증권",
+ "underwriting_fee_pct": 1.51,
+ "total_eok": 1231.8,
+ "fund_matches_total": false,
+ "fund_uses_unreliable": true,
+ "fund_uses_raw": [
+  {
+   "use": "시설투자",
+   "amount": 53100000000,
+   "share_pct": 93.2
+  },
+  {
+   "use": "운영자금",
+   "amount": 2879960000,
+   "share_pct": 5.1
+  },
+  {
+   "use": "발행제비용",
+   "amount": 1000000000,
+   "share_pct": 1.8
+  }
+ ],
+ "company_age_years": 15,
+ "total_rank": 2,
+ "total_rank_of": 9,
+ "total_vs_median_pct": 366.6,
+ "sell_share_pct": 54.6,
+ "top_fund_use": null,
+ "compare_median_total": 26400000000,
+ "compare_count": 9,
+ "median_fee_pct": 2.53,
+ "compare_median_total_eok": 264.0
+}
