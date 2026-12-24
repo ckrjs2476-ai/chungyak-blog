@@ -116,6 +116,23 @@
    "stage": "1순위 기타지역"
   }
  },
+ "score": {
+  "min": {
+   "score": 0,
+   "ty": "49.9881",
+   "reside": "기타지역"
+  },
+  "type_min": {
+   "49.9881": 0,
+   "59.9942A": 0,
+   "74.993": 0
+  },
+  "avg_min": 27.5,
+  "max": {
+   "score": 64,
+   "ty": "74.993"
+  }
+ },
  "region_price": {
   "scope": "의왕시",
   "supply_kind": "민영",
@@ -168,6 +185,16 @@
   "peer_avg_rate": 6.5,
   "rank": 1,
   "of": 3
+ },
+ "region_score": {
+  "scope": "의왕시",
+  "peer_count": 2,
+  "peers": [
+   "의왕역 SK VIEW",
+   "의왕역 한신더휴"
+  ],
+  "peer_avg_min": 0.0,
+  "diff": 0.0
  },
  "market": {
   "region": "경기도 의왕시",
