@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-kotsa-question-method-1214",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 문제출제방법안내",
-  "size": [
-   760,
-   813
-  ],
-  "bytes": 38678,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=98",
-  "at": "2026-12-14 08:52"
- },
- {
-  "name": "dr-kotsa-system-1214",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 시험제도 및 법적근거 안내",
-  "size": [
-   760,
-   1121
-  ],
-  "bytes": 49736,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=90",
-  "at": "2026-12-14 08:53"
- },
- {
   "name": "dr-kotsa-faq-1214",
   "ok": true,
   "status": 200,
@@ -4928,5 +4902,55 @@
   "bytes": 20416,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
   "at": "2026-12-24 10:28"
+ },
+ {
+  "name": "gw-gwacheon-apartment-management-fee-2026-09-chart",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_sido",
+   "lawd": "41290"
+  },
+  "size": [
+   760,
+   940
+  ],
+  "bytes": 30194,
+  "at": "2026-12-24 11:27"
+ },
+ {
+  "name": "gw-gwacheon-apartment-management-fee-2026-09-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "과천 아파트 관리비는 한 세대에 얼마인가요?",
+   "answer": "2026년 9월 부과분 15곳의 세대당 중앙값은 29만 9,449원이고, ㎡당 중앙값 2,733원은 101개 시군구 중 11위예요",
+   "points": [
+    {
+     "label": "세대당 중앙값",
+     "value": "29만 9,449원"
+    },
+    {
+     "label": "㎡당 중앙값",
+     "value": "2,733원"
+    },
+    {
+     "label": "㎡당 1위 과천센트럴파크푸르지오써밋",
+     "value": "3,484원"
+    },
+    {
+     "label": "㎡당 13위 과천리오포레데시앙",
+     "value": "1,837원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt) 2026년 9월 부과분",
+   "date": "2026년 9월 부과분"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 35870,
+  "at": "2026-12-24 11:27"
  }
 ]
