@@ -344,3 +344,13 @@
 - 색인 생성 요청됨 12건: 청약 yeongdeungpo-apartment-bunyang-2026-03, 2026/11 ilgwang-s-bunyangga-2026-11, 2026/11 gumi-parkone-desian-cheongyak-2026-11 / 관리비 guri-apartment-management-fee-2026-09, management-fee-details-paju-2026-09, oryu-shindonga-management-fee-2026-09 / 전세 2026/11 seoul-gangseo-yeomchang-dong-jeonse, seoul-yeongdeungpo-gu-dangsan-dong, seoul-jungnang-gu-mukdong-jeonse-2026-11 / 드론 drone-agri-drone-insurance-2026, 2026/11 drone-us-regulation-2026, drone-facility-inspection-2026
 - '알려지지 않은 URL'(11월 발행): 청약 ilgwang·gumi, 전세 dangsan
 - Bing: 로그아웃 지속(7일째), 제출 0건
+
+## 2026-12-24 밤
+- 색인 보고서 12/21 기준으로 갱신(12/18 대비):
+  - 색인: 드론 4·관리비 0·공모주 2·청약 11·전세 14 (변화 없음)
+  - 크롤링됨-미색인: 드론 116(+16, '실패함')·관리비 67(+12)·공모주 28(+4)·청약 68(+16)·전세 64(+17)
+  - 발견됨-미색인: 드론 9·관리비 43·공모주 7·청약 45·전세 24
+  - 리디렉션 오류(시작됨): 드론 33·관리비 41·공모주 35·청약 48·전세 42 (변화 없음)
+- 색인 생성 요청됨 11건: 관리비 gwacheon-apartment-management-fee-2026, long-term-repair-plan-gunpo-2026-09, banghak-sindonga-1-management-fee-2026 / 전세 busan-gijang-gun-jeonse-jeonggwan, gangdong-gu-apartment-jeonse-3months / 드론 drone-proposal-flight-rules-2026, 2026/11 drone-show-business-law-2026 / 청약 remainder-cheongyak-2026-12-28, hillstate-godeok-elist-a31-a34-a35_0540453911, uijeongbu-apartment-bunyangga-2026-03 / 공모주 bnb-korea-ipo-2027-01
+- 12번째 전세 2026/11 seongbuk-gu-jeonse-built-year-ratio에서 할당량 초과 → 다음 날 우선
+- Bing: 로그아웃 지속(8일째), 제출 0건
