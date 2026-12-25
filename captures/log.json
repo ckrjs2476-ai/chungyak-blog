@@ -1,75 +1,5 @@
 [
  {
-  "name": "cy-2026000609-special-1214",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   316
-  ],
-  "bytes": 14962,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
-  "at": "2026-12-14 09:54"
- },
- {
-  "name": "cy-daesin-haemoro-classium-bunyangga-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "대신 해모로 클래시움 분양가는?",
-   "answer": "3.3㎡당 2,270만 원, 부산 민영 17곳 중 11위예요",
-   "compare": {
-    "head": [
-     "12월 11일 부산 공고",
-     "3.3㎡당 평균",
-     "59㎡ 최고가"
-    ],
-    "rows": [
-     [
-      "e편한세상 센텀 리버루체 (해운대구)",
-      "2,506만 원",
-      "6억 5,570만 원"
-     ],
-     [
-      "대신 해모로 클래시움 (서구)",
-      "2,270만 원",
-      "5억 8,200만 원"
-     ],
-     [
-      "양정엘리온 (부산진구)",
-      "2,093만 원",
-      "5억 145만 원"
-     ]
-    ]
-   },
-   "source": "청약홈 입주자모집공고·경쟁률",
-   "date": "2026년 12월 13일"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 31022,
-  "at": "2026-12-14 10:04"
- },
- {
-  "name": "gw-manan-gu-apartment-management-fee-2026-08-chart",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "41171",
-   "code": "A10020899"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 18466,
-  "at": "2026-12-14 11:28"
- },
- {
   "name": "gw-manan-gu-apartment-management-fee-2026-08-card",
   "ok": true,
   "card": {
@@ -5045,5 +4975,75 @@
   "bytes": 27700,
   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148947878",
   "at": "2026-12-25 08:51"
+ },
+ {
+  "name": "cy-2026000652-chart-seoul",
+  "ok": true,
+  "chart": {
+   "type": "cheongyak_region",
+   "region": "서울",
+   "no": "2026000652"
+  },
+  "size": [
+   760,
+   396
+  ],
+  "bytes": 19274,
+  "at": "2026-12-25 10:25"
+ },
+ {
+  "name": "cy-seodaemun-foresthill-joongang-heights-bunyangga-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "서대문포레스트힐 중앙하이츠 분양가는?",
+   "answer": "3.3㎡당 평균 4,220만 원, 84P 최고가는 서대문구 신축 84㎡ 실거래 중앙값보다 4% 높아요",
+   "compare": {
+    "head": [
+     "84㎡ 비교 대상",
+     "금액"
+    ],
+    "rows": [
+     [
+      "이 단지 84P 최고가",
+      "15억 6,200만 원"
+     ],
+     [
+      "서대문구 신축 84㎡ 중앙값",
+      "15억 원"
+     ],
+     [
+      "서대문구 84㎡ 전체 중앙값",
+      "11억 250만 원"
+     ],
+     [
+      "홍은동 84㎡ 중앙값",
+      "7억 4,000만 원"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·국토교통부 실거래가",
+   "date": "2026년 12월 24일 공고·집계"
+  },
+  "size": [
+   760,
+   507
+  ],
+  "bytes": 33676,
+  "at": "2026-12-25 10:25"
+ },
+ {
+  "name": "cy-2026000652-price",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   431
+  ],
+  "bytes": 13036,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+  "at": "2026-12-25 10:25"
  }
 ]
