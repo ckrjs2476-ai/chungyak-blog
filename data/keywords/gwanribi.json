@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 09:11",
+ "updated": "2026-12-25 09:05",
  "stage": 2,
  "band": [
   300,
@@ -8,7 +8,7 @@
  "keywords": [
   {
    "keyword": "아파트장기수선충당금",
-   "volume": 1240,
+   "volume": 1230,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -20,7 +20,7 @@
   },
   {
    "keyword": "아파트관리비고지서",
-   "volume": 320,
+   "volume": 330,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -32,7 +32,7 @@
   },
   {
    "keyword": "장기수선계획",
-   "volume": 370,
+   "volume": 360,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -44,7 +44,7 @@
   },
   {
    "keyword": "관리비고지서",
-   "volume": 690,
+   "volume": 680,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -56,7 +56,7 @@
   },
   {
    "keyword": "장기수선충당금계산",
-   "volume": 230,
+   "volume": 240,
    "comp": "낮음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -67,8 +67,20 @@
    "used": true
   },
   {
+   "keyword": "아파트장기수선계획",
+   "volume": 150,
+   "comp": "중간",
+   "entity": "주제 글(우리 단지 데이터로 예시)",
+   "entity_id": "topic",
+   "base_score": 51.0,
+   "growth": 1.1,
+   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
+   "score": 56.1,
+   "used": true
+  },
+  {
    "keyword": "아파트난방비",
-   "volume": 220,
+   "volume": 230,
    "comp": "높음",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -80,7 +92,7 @@
   },
   {
    "keyword": "장기수선충당금",
-   "volume": 12530,
+   "volume": 12400,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6320,7 +6332,7 @@
   },
   {
    "keyword": "장기수선",
-   "volume": 130,
+   "volume": 140,
    "comp": "중간",
    "entity": "주제 글(우리 단지 데이터로 예시)",
    "entity_id": "topic",
@@ -6367,18 +6379,6 @@
    "used": false
   },
   {
-   "keyword": "아파트장기수선계획",
-   "volume": 140,
-   "comp": "중간",
-   "entity": "주제 글(우리 단지 데이터로 예시)",
-   "entity_id": "topic",
-   "base_score": 17.0,
-   "growth": 1.1,
-   "why": "주제 글: 여러 단지·지역 글을 묶는 허브",
-   "score": 18.7,
-   "used": true
-  },
-  {
    "keyword": "장기수선계획관리시스템",
    "volume": 10,
    "comp": "중간",
@@ -6392,7 +6392,7 @@
   },
   {
    "keyword": "아파트관리비",
-   "volume": 3120,
+   "volume": 3110,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6416,7 +6416,7 @@
   },
   {
    "keyword": "아파트관리사무소",
-   "volume": 1070,
+   "volume": 1050,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -6428,7 +6428,7 @@
   },
   {
    "keyword": "관리사무소",
-   "volume": 2940,
+   "volume": 2950,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7412,7 +7412,7 @@
   },
   {
    "keyword": "관리비확인",
-   "volume": 80,
+   "volume": 70,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -7592,7 +7592,7 @@
   },
   {
    "keyword": "건물관리비",
-   "volume": 60,
+   "volume": 50,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7616,7 +7616,7 @@
   },
   {
    "keyword": "관리비부과대행",
-   "volume": 50,
+   "volume": 40,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -7664,7 +7664,7 @@
   },
   {
    "keyword": "관리비명세서",
-   "volume": 90,
+   "volume": 80,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
