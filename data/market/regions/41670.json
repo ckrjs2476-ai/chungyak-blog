@@ -2,33 +2,33 @@
  "lawd": "41670",
  "name": "경기도 여주시",
  "months": 12,
- "updated": "2026-12-23",
- "trade_count": 721,
+ "updated": "2026-12-26",
+ "trade_count": 728,
  "cancel_count": 49,
- "n84": 272,
- "median84": 28750,
+ "n84": 276,
+ "median84": 29000,
  "p25_84": 20500,
  "p75_84": 44000,
- "median84_pyeong_excl": 1121,
- "new_n84": 81,
+ "median84_pyeong_excl": 1134,
+ "new_n84": 83,
  "new_median84": 46000,
  "new_build_years": 5,
  "umd84": {
   "교동": {
-   "n": 124,
+   "n": 126,
    "median": 43650
+  },
+  "홍문동": {
+   "n": 13,
+   "median": 20000
+  },
+  "현암동": {
+   "n": 65,
+   "median": 29500
   },
   "연양동": {
    "n": 21,
    "median": 19000
-  },
-  "홍문동": {
-   "n": 12,
-   "median": 18100
-  },
-  "현암동": {
-   "n": 64,
-   "median": 29400
   },
   "월송동": {
    "n": 17,
@@ -120,29 +120,29 @@
   },
   {
    "month": "2026-12",
-   "count": 34,
-   "n84": 16,
-   "median84": 35550
+   "count": 41,
+   "n84": 20,
+   "median84": 36550
   }
  ],
  "top_apts": [
   {
    "name": "점봉동 부영사랑으로",
-   "count": 59,
+   "count": 60,
    "median84": null,
    "built": 2000
+  },
+  {
+   "name": "교동 여주역금호어울림베르티스",
+   "count": 43,
+   "median84": 44700,
+   "built": 2022
   },
   {
    "name": "현암동 벽산",
    "count": 43,
    "median84": null,
    "built": 1997
-  },
-  {
-   "name": "교동 여주역금호어울림베르티스",
-   "count": 42,
-   "median84": 44700,
-   "built": 2022
   },
   {
    "name": "가남읍 신해리 현진에버빌-1",
@@ -152,15 +152,21 @@
   },
   {
    "name": "오학동 여주오드카운티",
-   "count": 32,
+   "count": 33,
    "median84": 26000,
    "built": 2014
   },
   {
    "name": "현암동 여주아이파크",
-   "count": 31,
-   "median84": 36800,
+   "count": 32,
+   "median84": 36700,
    "built": 2020
+  },
+  {
+   "name": "홍문동 홍문현대",
+   "count": 27,
+   "median84": 21500,
+   "built": 1996
   },
   {
    "name": "홍문동 동원",
@@ -169,22 +175,16 @@
    "built": 2001
   },
   {
-   "name": "홍문동 홍문현대",
-   "count": 26,
-   "median84": 21750,
-   "built": 1996
-  },
-  {
    "name": "교동 호반리젠시빌",
    "count": 25,
    "median84": 22000,
    "built": 2003
   },
   {
-   "name": "오학동 현진에버빌",
+   "name": "교동 여주역휴먼빌아트라움",
    "count": 23,
-   "median84": null,
-   "built": 1998
+   "median84": 48700,
+   "built": 2023
   }
  ]
 }
