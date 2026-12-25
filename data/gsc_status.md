@@ -361,3 +361,16 @@
 - 홈페이지 상태(검사만): 청약 색인됨 · 전세 색인됨 · 공모주 크롤링됨-미색인 · 드론 크롤링됨-미색인 · 관리비 리디렉션 오류(위에서 재요청)
 - 리디렉션 오류 목록 확인(보고서 12/21 기준, 유효성 검사 12/13 시작): 관리비 41건(홈·p/ranking 포함, 실패 크롤링 10/19~12/9), 청약 48건(p/ranking·p/calculator 포함, 10/28~12/12). 앞서 재요청한 글(seongdong·mapo 등)은 목록에서 빠짐 → 재요청 방식 유효
 - 다음 실행 우선순위: 관리비 p/ranking → 청약 p/calculator → 청약 p/ranking → 공모주 홈 → 드론 홈 → 리디렉션 오류 글(관리비 raemian-weave·gaegeum-jugong-3, 청약 the-sharp-cheonan-lakeone-score·sejong-smartcity-l-sujain-competition) → 나머지 일반 순서
+
+## 2026-12-25 밤
+- 색인 보고서 여전히 12/21 기준(드론 색인 4·크롤링됨-미색인 116 '실패함'·리디렉션 33)
+- 색인 생성 요청됨 11건:
+  - 관리비 3: p/ranking.html(리디렉션 오류), osan-apartment-management-fee-2026-09(새 글), raemian-weave-management-fee-2026-08(리디렉션 오류)
+  - 청약 4: p/calculator.html(리디렉션 오류), p/ranking.html(리디렉션 오류), seodaemun-foresthill-joongang-heights(새 글), the-sharp-cheonan-lakeone-score-2026-12(리디렉션 오류)
+  - 공모주 1: 홈페이지(크롤링됨-미색인)
+  - 드론 2: 홈페이지(크롤링됨-미색인), drone-wildfire-drone-2026(새 글, 알려지지 않은 URL)
+  - 전세 1: busanjin-gu-jeonse-ratio-followup-2026(새 글)
+- 12번째 청약 seocho-lotte-castle-art-palace-score(새 글)에서 할당량 초과 → 다음 날 우선
+- 오늘 하루 합계 13건(오전 2 + 밤 11). 리디렉션 오류 재요청 7건(관리비 홈·ranking·raemian-weave, 청약 calculator·ranking·the-sharp 등)
+- 다음 실행 우선순위: 청약 seocho-lotte-castle-art-palace-score → 리디렉션 오류 글(관리비 gaegeum-jugong-3·changdong-jugong-3, 청약 sejong-smartcity-l-sujain-competition·ilgwang-s-competition, 전세·공모주·드론 목록에서 각 1건) → 새 글(전세 daegu-buk-gu-apartment-jeonse-2026-12, 관리비 apartment-heating-cost-uiwang) → 일반 순서
+- Bing: 로그아웃 지속(9일째), 제출 0건
