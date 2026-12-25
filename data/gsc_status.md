@@ -354,3 +354,10 @@
 - 색인 생성 요청됨 11건: 관리비 gwacheon-apartment-management-fee-2026, long-term-repair-plan-gunpo-2026-09, banghak-sindonga-1-management-fee-2026 / 전세 busan-gijang-gun-jeonse-jeonggwan, gangdong-gu-apartment-jeonse-3months / 드론 drone-proposal-flight-rules-2026, 2026/11 drone-show-business-law-2026 / 청약 remainder-cheongyak-2026-12-28, hillstate-godeok-elist-a31-a34-a35_0540453911, uijeongbu-apartment-bunyangga-2026-03 / 공모주 bnb-korea-ipo-2027-01
 - 12번째 전세 2026/11 seongbuk-gu-jeonse-built-year-ratio에서 할당량 초과 → 다음 날 우선
 - Bing: 로그아웃 지속(8일째), 제출 0건
+
+## 2026-12-25 오전 (사용자 요청: 색인·리디렉션 오류)
+- 색인 생성 요청됨 2건: 전세 2026/11 seongbuk-gu-jeonse-built-year-ratio(발견됨-미색인), 관리비 홈페이지 https://gwanribi-dotbogi.blogspot.com/ (리디렉션 오류, 최근 크롤링 10/19)
+- 3번째 관리비 p/ranking.html(리디렉션 오류)에서 할당량 초과 → 오늘 20:25 실행에서 우선
+- 홈페이지 상태(검사만): 청약 색인됨 · 전세 색인됨 · 공모주 크롤링됨-미색인 · 드론 크롤링됨-미색인 · 관리비 리디렉션 오류(위에서 재요청)
+- 리디렉션 오류 목록 확인(보고서 12/21 기준, 유효성 검사 12/13 시작): 관리비 41건(홈·p/ranking 포함, 실패 크롤링 10/19~12/9), 청약 48건(p/ranking·p/calculator 포함, 10/28~12/12). 앞서 재요청한 글(seongdong·mapo 등)은 목록에서 빠짐 → 재요청 방식 유효
+- 다음 실행 우선순위: 관리비 p/ranking → 청약 p/calculator → 청약 p/ranking → 공모주 홈 → 드론 홈 → 리디렉션 오류 글(관리비 raemian-weave·gaegeum-jugong-3, 청약 the-sharp-cheonan-lakeone-score·sejong-smartcity-l-sujain-competition) → 나머지 일반 순서
