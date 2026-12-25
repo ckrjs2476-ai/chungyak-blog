@@ -1,66 +1,5 @@
 [
  {
-  "name": "gw-manan-gu-apartment-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "만안구 아파트 관리비, 같은 해 지은 두 단지는 왜 갈렸나요?",
-   "answer": "세대당 중앙값 24만 6,826원, 공용관리비는 3단지 805원과 4단지 1,461원이에요",
-   "compare": {
-    "head": [
-     "㎡당",
-     "어반포레 3단지",
-     "어반포레 4단지"
-    ],
-    "rows": [
-     [
-      "세대 수",
-      "1,676세대",
-      "368세대"
-     ],
-     [
-      "인건비",
-      "354원",
-      "732원"
-     ],
-     [
-      "청소비",
-      "215원",
-      "336원"
-     ],
-     [
-      "공용관리비",
-      "805원",
-      "1,461원"
-     ]
-    ]
-   },
-   "source": "K-apt 2026년 8월 부과분",
-   "date": "2026-10-29"
-  },
-  "size": [
-   760,
-   547
-  ],
-  "bytes": 31038,
-  "at": "2026-12-14 11:28"
- },
- {
-  "name": "js-43112-chungbuk-sido-1214",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_sido",
-   "lawd": "43112"
-  },
-  "size": [
-   760,
-   460
-  ],
-  "bytes": 14762,
-  "at": "2026-12-14 12:44"
- },
- {
   "name": "js-chungbuk-jeonse-1214-card",
   "ok": true,
   "card": {
@@ -5045,5 +4984,66 @@
   "bytes": 13036,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
   "at": "2026-12-25 10:25"
+ },
+ {
+  "name": "gw-osan-apartment-management-fee-2026-09-chart",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_sido",
+   "lawd": "41370"
+  },
+  "size": [
+   760,
+   940
+  ],
+  "bytes": 29196,
+  "at": "2026-12-25 11:29"
+ },
+ {
+  "name": "gw-osan-apartment-management-fee-2026-09-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "compare",
+   "title": "오산 아파트 관리비 1위와 64위는 어디서 갈렸나요?",
+   "answer": "세대당 중앙값 25만 586원, ㎡당 1위 3,591원과 64위 1,733원은 전기료 칸이 1,077원과 21원이에요",
+   "compare": {
+    "head": [
+     "㎡당",
+     "원동힐스테이트",
+     "가수주공"
+    ],
+    "rows": [
+     [
+      "공용관리비",
+      "1,314원",
+      "1,003원"
+     ],
+     [
+      "전기료",
+      "1,077원",
+      "21원"
+     ],
+     [
+      "장기수선충당금",
+      "543원",
+      "207원"
+     ],
+     [
+      "합계",
+      "3,591원",
+      "1,733원"
+     ]
+    ]
+   },
+   "source": "공동주택관리정보시스템(K-apt) 2026년 9월 부과분",
+   "date": "2026년 9월 부과분"
+  },
+  "size": [
+   760,
+   507
+  ],
+  "bytes": 33958,
+  "at": "2026-12-25 11:29"
  }
 ]
