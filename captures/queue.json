@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "name": "dr-drone-livestock-disinfection-drone-2026-card",
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "방역드론은 누가 띄우나요?",
+   "answer": "가축위생방역지원본부 드론운용전담팀이 2026년 54대를 운용해요",
+   "points": [
+    {"label": "2026년 운용 대수", "value": "54대 (예찰 27 · 소독 27)"},
+    {"label": "1년 새 늘어난 대수", "value": "37대 → 54대, 17대"},
+    {"label": "운용인력", "value": "40명, 8개 도"},
+    {"label": "사업비", "value": "16억 6,100만 원, 국비 100%"}
+   ],
+   "source": "농림축산식품부 2026년 가축방역 사업 실시요령",
+   "date": "2026년 12월 26일 확인"
+  }
+ },
+ {
+  "name": "dr-mafra-drone-1226",
+  "url": "https://www.mafra.go.kr/bbs/home/792/577395/artclView.do",
+  "sleep": 4,
+  "crop": {"from": "스마트 방역 기술"},
+  "height": 320,
+  "pad": 40
+ }
+]
