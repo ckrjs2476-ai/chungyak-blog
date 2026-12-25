@@ -1,54 +1,5 @@
 [
  {
-  "name": "js-chungbuk-jeonse-1214-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "충청북도 아파트 전세가율은 어디가 높습니까?",
-   "answer": "제천시 101.4%는 전세 56건 값이고, 청주 네 구는 서원구 92.7%부터 흥덕구 54.3%까지 갈립니다",
-   "points": [
-    {
-     "label": "청주시 서원구",
-     "value": "92.7% (18위)"
-    },
-    {
-     "label": "청주시 상당구",
-     "value": "84.6% (41위)"
-    },
-    {
-     "label": "청주시 청원구",
-     "value": "61.2% (135위)"
-    },
-    {
-     "label": "청주시 흥덕구",
-     "value": "54.3% (154위)"
-    }
-   ],
-   "source": "국토교통부 실거래가",
-   "date": "2026-12-13"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 34452,
-  "at": "2026-12-14 12:44"
- },
- {
-  "name": "js-43112-gaesin-calc-1214",
-  "ok": true,
-  "status": null,
-  "title": "blogs/jeonse/pages/calculator.md",
-  "size": [
-   760,
-   381
-  ],
-  "bytes": 15352,
-  "url": "blogs/jeonse/pages/calculator.md",
-  "at": "2026-12-14 12:44"
- },
- {
   "name": "dr-drone-license-self-study-2026-card",
   "ok": true,
   "card": {
@@ -5045,5 +4996,70 @@
   ],
   "bytes": 33958,
   "at": "2026-12-25 11:29"
+ },
+ {
+  "name": "js-26230-gaya-history-1225",
+  "ok": true,
+  "chart": {
+   "type": "history",
+   "blog": "jeonse",
+   "entity": "26230:가야동",
+   "metric": "ratio",
+   "title": "부산진구 가야동 84㎡ 전세가율 기록",
+   "unit": "%"
+  },
+  "size": [
+   760,
+   380
+  ],
+  "bytes": 12144,
+  "at": "2026-12-25 12:43"
+ },
+ {
+  "name": "js-busanjin-gu-ratio-followup-1225-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "부산진구 전세가율은 4주 새 얼마나 바뀌었습니까?",
+   "answer": "72.4%에서 77.1%로 4.7%p 올랐고, 84㎡ 매매 중앙값 4억 2,800만 원은 그대로였습니다",
+   "compare": {
+    "head": [
+     "항목",
+     "11월 13일",
+     "12월 11일"
+    ],
+    "rows": [
+     [
+      "부산진구 전세가율",
+      "72.4%",
+      "77.1%"
+     ],
+     [
+      "84㎡ 매매 중앙값",
+      "4억 2,800만 원",
+      "4억 2,800만 원"
+     ],
+     [
+      "가야동 전세가율",
+      "84.9%",
+      "100.2%"
+     ],
+     [
+      "전포동 전세가율",
+      "63.6%",
+      "61.8%"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가, 전세 온도계 매일 기록",
+   "date": "2026-12-11"
+  },
+  "size": [
+   760,
+   507
+  ],
+  "bytes": 34654,
+  "at": "2026-12-25 12:43"
  }
 ]
