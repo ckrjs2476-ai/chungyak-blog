@@ -37,7 +37,7 @@ value: "청약홈은 단지마다 타입별 경쟁률을 따로 보여 주지만
 
 37A와 37B는 최고 분양가가 거의 같은데 경쟁률이 이렇게 갈렸어요. 청약홈 자료에는 평면·향·동 위치 같은 항목이 없어서 이 차이가 어디서 왔는지는 데이터로 짚을 수 없어요.
 
-12월 23일 당첨자 발표가 나면 타입별 결과가 이 단지 공고 글 끝에 이어 붙어요. 분양가와 특별공급 54세대 구성은 [서초 롯데캐슬 아트팰리스 타입별 분양가를 정리한 글](https://daily-cheongyak.blogspot.com/2026/12/seocho-lotte-castle-art-palace.html)에 있어요.
+당첨자 발표는 12월 23일이었고, 타입별 당첨 결과는 이 단지 공고 글 끝에 이어 붙어요. 분양가와 특별공급 54세대 구성은 [서초 롯데캐슬 아트팰리스 타입별 분양가를 정리한 글](https://daily-cheongyak.blogspot.com/2026/12/seocho-lotte-castle-art-palace.html)에 있어요.
 
 ## 서울 청약 해당지역 접수에서 끝났다는 건 무슨 뜻인가요?
 
@@ -110,6 +110,6 @@ Q. 의왕 분양 단지 가운데 이번 주 1순위를 받은 곳은 어디인�
 A. 12월 15일 1순위를 받은 의왕역 한신더휴 조합원 취소분 1곳이에요. 일반공급 10세대에 1순위 140건이 들어왔어요.
 
 Q. 서초 롯데캐슬 아트팰리스 당첨자 발표와 계약은 언제인가요?  
-A. 12월 23일에 당첨자를 발표하고 2027년 1월 4~6일에 계약해요. 청약홈 공고에 적힌 입주 예정은 2027년 2월이에요.
+A. 당첨자 발표는 12월 23일이었어요. 계약은 2027년 1월 4~6일, 청약홈 공고에 적힌 입주 예정은 2027년 2월이에요.
 
 출처: [청약홈 서초 롯데캐슬 아트팰리스 입주자모집공고](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547) · [청약홈 의왕역 한신더휴(조합원 취소분) 입주자모집공고](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618) · [청약홈 APT 분양정보 목록](https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancListView.do)

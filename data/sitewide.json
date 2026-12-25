@@ -1,30 +1,42 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "blogs": {
   "cheongyak": {
-   "posts": 135,
-   "skeleton_pairs": [],
+   "posts": 137,
+   "skeleton_pairs": [
+    [
+     "2026-12-15-2026000585-score.md",
+     "2026-12-25-2026000547-score.md",
+     0.81,
+     0.0
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
-    "region": 5,
-    "stats": 1,
+    "region": 4,
     "competition": 1,
-    "remainder": 1
+    "remainder": 1,
+    "score": 1,
+    "notice": 1
    },
    "format_concentrated": false,
-   "stale": {},
+   "stale": {
+    "2026-12-23-uijeongbu-2026-03-2026-12-region.md": [
+     "지난 날짜를 앞으로의 일처럼 씀: '12월 23일 받은 청약홈 공고·경쟁률 데이터 기준이에요'"
+    ]
+   },
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 2
   },
   "jeonse": {
-   "posts": 113,
+   "posts": 115,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "topic": 3,
     "region": 4,
-    "ranking": 1
+    "ranking": 1,
+    "topic": 3
    },
    "format_concentrated": false,
    "stale": {},
@@ -48,13 +60,13 @@
    "to_fix": 0
   },
   "gwanribi": {
-   "posts": 121,
+   "posts": 123,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
     "region": 4,
-    "complex": 1,
-    "topic": 3
+    "topic": 3,
+    "complex": 1
    },
    "format_concentrated": false,
    "stale": {},
@@ -63,14 +75,14 @@
    "to_fix": 0
   },
   "drone": {
-   "posts": 105,
+   "posts": 106,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "rule": 3,
     "job": 1,
     "basic": 3,
-    "news": 1
+    "rule": 2,
+    "news": 2
    },
    "format_concentrated": false,
    "stale": {},
