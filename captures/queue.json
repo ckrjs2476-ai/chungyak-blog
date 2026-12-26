@@ -1,1 +1,39 @@
-[]
+[
+ {
+  "name": "gw-cheoin-gu-apartment-management-fee-2026-09-card",
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "처인구 아파트 관리비는 세대당 얼마인가요?",
+   "answer": "세대당 중앙값 23만 5,412원, 1,000세대 이상 단지 공용관리비 중앙값은 896원이에요",
+   "points": [
+    {
+     "label": "세대당 중앙값",
+     "value": "23만 5,412원"
+    },
+    {
+     "label": "㎡당 중앙값",
+     "value": "2,304원"
+    },
+    {
+     "label": "1,000세대 이상 공용",
+     "value": "896원"
+    },
+    {
+     "label": "300~499세대 공용",
+     "value": "1,141원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt)",
+   "date": "2026년 9월 부과분"
+  }
+ },
+ {
+  "name": "gw-cheoin-gu-apartment-management-fee-2026-09-chart",
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "41461",
+   "code": "A44970503"
+  }
+ }
+]
