@@ -1,24 +1,5 @@
 [
  {
-  "name": "dr-law-fire-byl6-1215",
-  "ok": true,
-  "status": 200,
-  "title": "자격증 등 소지자 가점비율(제19조제2항 및 제24조 관련) > 별표·서식 | 법제처 국가법령정보센터",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 24022,
-  "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm=소방공무원임용령시행규칙&bylNo=0006&bylBrNo=00&bylCls=BE&bylEfYd=&bylEfYdYn=Y",
-  "at": "2026-12-15 14:31"
- },
- {
-  "name": "dr-law-fire-byl6-crop-1215",
-  "ok": false,
-  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"실기평가조종자\").first\n",
-  "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm=소방공무원임용령시행규칙&bylNo=0006&bylBrNo=00&bylCls=BE&bylEfYd=&bylEfYdYn=Y"
- },
- {
   "name": "dr-law-admrul-instructor-1215",
   "ok": true,
   "status": 200,
@@ -5112,5 +5093,54 @@
   ],
   "bytes": 34820,
   "at": "2026-12-26 21:18"
+ },
+ {
+  "name": "dr-drone-industry-survey-2024-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론 산업 실태 조사, 2024년 값은?",
+   "answer": "매출 1조 1,077억 원, 업체 6,493곳, 종사자 1만 7,204명이에요",
+   "points": [
+    {
+     "label": "매출 추정치",
+     "value": "1년 새 0.8% 늘어 1조 1,077억 원"
+    },
+    {
+     "label": "사업체",
+     "value": "6,835곳 → 6,493곳, 342곳 줄어"
+    },
+    {
+     "label": "만드는 곳 vs 쓰는 곳",
+     "value": "업체 10.4%가 매출 42.0%"
+    },
+    {
+     "label": "활용 분야 1위",
+     "value": "촬영·방송 2,394곳"
+    }
+   ],
+   "source": "드론정보포털 드론산업 실태조사",
+   "date": "2026년 12월 27일 확인"
+  },
+  "size": [
+   760,
+   521
+  ],
+  "bytes": 39072,
+  "at": "2026-12-27 08:50"
+ },
+ {
+  "name": "dr-droneportal-industry-1227",
+  "ok": true,
+  "status": 200,
+  "title": "드론 산업 < 드론통계 < 드론정보 | 드론정보포털",
+  "size": [
+   760,
+   525
+  ],
+  "bytes": 11784,
+  "url": "https://www.droneportal.or.kr/main/web/contents/M020-05-01",
+  "at": "2026-12-27 08:50"
  }
 ]
