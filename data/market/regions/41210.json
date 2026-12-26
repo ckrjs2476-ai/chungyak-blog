@@ -2,37 +2,37 @@
  "lawd": "41210",
  "name": "경기도 광명시",
  "months": 12,
- "updated": "2026-12-23",
- "trade_count": 409,
+ "updated": "2026-12-26",
+ "trade_count": 422,
  "cancel_count": 5,
- "n84": 115,
- "median84": 100000,
+ "n84": 120,
+ "median84": 99750,
  "p25_84": 83000,
- "p75_84": 144800,
- "median84_pyeong_excl": 3891,
+ "p75_84": 144100,
+ "median84_pyeong_excl": 3881,
  "new_n84": 11,
  "new_median84": 138000,
  "new_build_years": 5,
  "umd84": {
-  "소하동": {
-   "n": 31,
-   "median": 79500
-  },
   "광명동": {
-   "n": 24,
-   "median": 97000
+   "n": 25,
+   "median": 99000
   },
   "일직동": {
-   "n": 20,
-   "median": 151750
+   "n": 21,
+   "median": 153500
+  },
+  "소하동": {
+   "n": 32,
+   "median": 79750
   },
   "철산동": {
-   "n": 33,
-   "median": 110800
+   "n": 34,
+   "median": 109750
   },
   "하안동": {
-   "n": 7,
-   "median": 126000
+   "n": 8,
+   "median": 125500
   }
  },
  "monthly": [
@@ -44,21 +44,21 @@
   },
   {
    "month": "2026-11",
-   "count": 190,
-   "n84": 59,
-   "median84": 113850
+   "count": 193,
+   "n84": 60,
+   "median84": 112325
   },
   {
    "month": "2026-12",
-   "count": 52,
-   "n84": 14,
-   "median84": 99000
+   "count": 62,
+   "n84": 18,
+   "median84": 100250
   }
  ],
  "top_apts": [
   {
    "name": "철산동 도덕파크타운2단지",
-   "count": 19,
+   "count": 20,
    "median84": null,
    "built": 2001
   },
@@ -76,7 +76,7 @@
   },
   {
    "name": "광명동 광명아크포레자이위브",
-   "count": 13,
+   "count": 14,
    "median84": null,
    "built": 2021
   },
@@ -93,16 +93,16 @@
    "built": 1998
   },
   {
+   "name": "광명동 호반써밋그랜드에비뉴",
+   "count": 12,
+   "median84": 135000,
+   "built": 2024
+  },
+  {
    "name": "철산동 철산한신",
    "count": 12,
    "median84": null,
    "built": 1992
-  },
-  {
-   "name": "광명동 호반써밋그랜드에비뉴",
-   "count": 11,
-   "median84": 135000,
-   "built": 2024
   },
   {
    "name": "일직동 유-플래닛태영데시앙",
@@ -111,10 +111,10 @@
    "built": 2019
   },
   {
-   "name": "광명동 중앙하이츠1",
+   "name": "하안동 주공8(고층)",
    "count": 11,
-   "median84": 63500,
-   "built": 1993
+   "median84": null,
+   "built": 1990
   }
  ]
 }
