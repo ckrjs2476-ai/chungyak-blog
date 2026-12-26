@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-mafra-spray-standard-1214",
-  "ok": true,
-  "status": 200,
-  "title": "드론 방제사",
-  "size": [
-   760,
-   221
-  ],
-  "bytes": 9848,
-  "url": "https://www.mafra.go.kr/PLS/2071/subview.do",
-  "at": "2026-12-14 20:25"
- },
- {
-  "name": "dr-mafra-spray-page-1214",
-  "ok": true,
-  "status": 200,
-  "title": "드론 방제사",
-  "size": [
-   760,
-   1139
-  ],
-  "bytes": 38726,
-  "url": "https://www.mafra.go.kr/PLS/2071/subview.do",
-  "at": "2026-12-14 20:25"
- },
- {
   "name": "gw-management-fee-statement-pyeongtaek-2026-08-card",
   "ok": true,
   "card": {
@@ -5048,5 +5022,44 @@
   "bytes": 18810,
   "url": "https://www.mafra.go.kr/bbs/home/792/577395/artclView.do",
   "at": "2026-12-26 09:01"
+ },
+ {
+  "name": "cy-the-h-banpo124-cheongyak-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "steps",
+   "title": "디에이치 반포124 청약 일정은?",
+   "answer": "1월 4일 특별공급 930세대부터 1월 13일 당첨자 발표까지, 3.3㎡당 평균 1억 27만 원",
+   "steps": [
+    "1월 4일 특별공급 930세대",
+    "1월 5일 1순위 해당지역",
+    "1월 6일 1순위 기타지역",
+    "1월 7일 2순위",
+    "1월 13일 당첨자 발표",
+    "1월 30일~2월 13일 계약"
+   ],
+   "source": "청약홈 입주자모집공고",
+   "date": "2026년 12월 24일 공고"
+  },
+  "size": [
+   760,
+   665
+  ],
+  "bytes": 32322,
+  "at": "2026-12-26 10:16"
+ },
+ {
+  "name": "cy-2026000608-special",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   538
+  ],
+  "bytes": 22610,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+  "at": "2026-12-26 10:16"
  }
 ]
