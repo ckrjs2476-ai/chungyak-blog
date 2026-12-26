@@ -374,3 +374,17 @@
 - 오늘 하루 합계 13건(오전 2 + 밤 11). 리디렉션 오류 재요청 7건(관리비 홈·ranking·raemian-weave, 청약 calculator·ranking·the-sharp 등)
 - 다음 실행 우선순위: 청약 seocho-lotte-castle-art-palace-score → 리디렉션 오류 글(관리비 gaegeum-jugong-3·changdong-jugong-3, 청약 sejong-smartcity-l-sujain-competition·ilgwang-s-competition, 전세·공모주·드론 목록에서 각 1건) → 새 글(전세 daegu-buk-gu-apartment-jeonse-2026-12, 관리비 apartment-heating-cost-uiwang) → 일반 순서
 - Bing: 로그아웃 지속(9일째), 제출 0건
+
+## 2026-12-26 밤
+- 색인 보고서 여전히 12/21 기준(5일째 갱신 없음)
+- 리디렉션 오류 목록 추가 확인: 전세 p/ranking(10/28)·seoul-jeonse-ratio-ranking(10/28) 등, 공모주 p/ranking(10/28)·jntg·ipo-week 등, 드론 no-fly-zone-check·spraying·aerial-photo(11/7) 등
+- 색인 생성 요청됨 11건 (리디렉션 오류 7건):
+  - 청약 2: seocho-lotte-castle-art-palace-score(새 글, 알려지지 않은 URL), 2026/10 bucheon-apartment-bunyang-2025-10-2026(리디렉션 오류)
+  - 관리비 2: 2026/10 imun-ipark-xi-management-fee-2026-08(리디렉션 오류), apartment-heating-cost-uiwang-2026-09(새 글)
+  - 전세 3: p/ranking.html(리디렉션 오류), 2026/10 seoul-jeonse-ratio-ranking-2026-10(리디렉션 오류), daegu-buk-gu-apartment-jeonse-2026-12(새 글)
+  - 공모주 2: p/ranking.html(리디렉션 오류), 2026/10 jntg-ipo-2026-11(리디렉션 오류)
+  - 드론 2: 2026/11 drone-no-fly-zone-check-2026(리디렉션 오류), 2026/11 drone-port-no-fly-map-2026(알려지지 않은 URL)
+- 12번째 관리비 gaegeum-jugong-3-management-fee-2026-10(리디렉션 오류)에서 할당량 초과 → 다음 날 우선
+- 지금까지 핵심 페이지 재요청 완료: 관리비 홈·ranking, 청약 calculator·ranking, 전세 ranking, 공모주 홈·ranking, 드론 홈
+- 다음 실행 우선순위: 관리비 gaegeum-jugong-3 → 리디렉션 오류 글(청약 namyangju-apartment-pyeong-price-2025, 전세 ulsan-nam-gu-sinjeong-dong-jeonse-flow, 공모주 ipo-week-2026-10-26, 드론 drone-spraying-business-2026, 관리비 apartment-heating-cost-gwonseon-gu-2026) → 새 글 → 일반 순서
+- Bing: 로그아웃 지속(10일째), 제출 0건
