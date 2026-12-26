@@ -5,71 +5,6 @@
   "card": {
    "blog": "drone",
    "layout": "compare",
-   "title": "드론 자격증 취업, 채용에서 몇 종부터 쳐 주나요?",
-   "answer": "소방 공채 가점과 육군 드론운용및정비병 모두 1·2종부터, 3종 이하는 빠져요",
-   "compare": {
-    "head": [
-     "증명",
-     "소방 공채 가점",
-     "드론운용및정비병 배점"
-    ],
-    "rows": [
-     [
-      "실기평가조종자",
-      "5%",
-      "15점"
-     ],
-     [
-      "지도조종자(교관)",
-      "3%",
-      "13점"
-     ],
-     [
-      "1종 조종자",
-      "1%",
-      "10점"
-     ],
-     [
-      "2종 조종자",
-      "1%",
-      "8점"
-     ]
-    ]
-   },
-   "source": "소방공무원 임용령 시행규칙 별표6, 병무청 모집안내",
-   "date": "2026-12-15"
-  },
-  "size": [
-   760,
-   507
-  ],
-  "bytes": 32788,
-  "at": "2026-12-15 14:25"
- },
- {
-  "name": "dr-mma-drone-soldier-1215",
-  "ok": false,
-  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.mma.go.kr/contents.do?mc=mma0002278\", waiting until \"networkidle\"\n",
-  "url": "https://www.mma.go.kr/contents.do?mc=mma0002278"
- },
- {
-  "name": "dr-mma-drone-soldier-top-1215",
-  "ok": false,
-  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.mma.go.kr/contents.do?mc=mma0002278\", waiting until \"networkidle\"\n",
-  "url": "https://www.mma.go.kr/contents.do?mc=mma0002278"
- },
- {
-  "name": "dr-incheon119-bonus-1215",
-  "ok": false,
-  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.incheon.go.kr/119/NE030306\", waiting until \"networkidle\"\n",
-  "url": "https://www.incheon.go.kr/119/NE030306"
- },
- {
-  "name": "dr-drone-license-job-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "compare",
    "title": "드론 자격증 취업, 소방 공채 가점은 몇 종부터?",
    "answer": "1·2종 조종자 1%, 지도조종자 3%, 실기평가조종자 5%이고 3·4종은 가점 목록에 없어요",
    "compare": {
@@ -5101,5 +5036,81 @@
   "bytes": 7008,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
   "at": "2026-12-26 18:39"
+ },
+ {
+  "name": "js-31110-sido-1226",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_sido",
+   "lawd": "31110"
+  },
+  "size": [
+   760,
+   320
+  ],
+  "bytes": 8642,
+  "at": "2026-12-26 19:49"
+ },
+ {
+  "name": "js-ulsan-jung-gu-1226-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "울산 중구 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 보증금 한가운데 3억 9,900만 원, 매매의 83.0%입니다",
+   "points": [
+    {
+     "label": "84㎡ 전세가율",
+     "value": "83.0%"
+    },
+    {
+     "label": "매매와 보증금 간격",
+     "value": "8,170만 원"
+    },
+    {
+     "label": "177곳 중 순위",
+     "value": "46위"
+    },
+    {
+     "label": "70% 이상 단지(45곳 중)",
+     "value": "33곳"
+    }
+   ],
+   "source": "국토교통부 실거래가",
+   "date": "2026년 12월 12일 계산 기준"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 26152,
+  "at": "2026-12-26 19:49"
+ },
+ {
+  "name": "js-31110-calc-1226-1",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14620,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-26 19:49"
+ },
+ {
+  "name": "js-31110-calc-1226-2",
+  "ok": true,
+  "status": null,
+  "title": "blogs/jeonse/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14692,
+  "url": "blogs/jeonse/pages/calculator.md",
+  "at": "2026-12-26 19:50"
  }
 ]
