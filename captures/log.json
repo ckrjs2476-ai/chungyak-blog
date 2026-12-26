@@ -1,41 +1,5 @@
 [
  {
-  "name": "dr-drone-spraying-altitude-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "points",
-   "title": "드론 방제 고도는 몇 m인가요?",
-   "answer": "멀티콥터 방제는 고도 2~3m, 시속 15km 이하로 날려요",
-   "points": [
-    {
-     "label": "비행고도",
-     "value": "2~3m"
-    },
-    {
-     "label": "비행속도",
-     "value": "시속 15km 이하"
-    },
-    {
-     "label": "살포 시 풍속",
-     "value": "3m 이하"
-    },
-    {
-     "label": "이착륙 안전거리",
-     "value": "20m 이상"
-    }
-   ],
-   "source": "농림축산식품부 PLS 드론 방제사 · 농사로 안전 이용 수칙",
-   "date": "2026년 12월 14일 기준"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 25974,
-  "at": "2026-12-14 20:25"
- },
- {
   "name": "dr-mafra-spray-standard-1214",
   "ok": true,
   "status": 200,
@@ -5071,5 +5035,18 @@
   "bytes": 23218,
   "url": "https://www.mafra.go.kr/bbs/home/792/577395/artclView.do",
   "at": "2026-12-26 08:59"
+ },
+ {
+  "name": "dr-mafra-drone-1226b",
+  "ok": true,
+  "status": 200,
+  "title": "농림축산식품부 > 알림소식 > 보도자료",
+  "size": [
+   760,
+   138
+  ],
+  "bytes": 18810,
+  "url": "https://www.mafra.go.kr/bbs/home/792/577395/artclView.do",
+  "at": "2026-12-26 09:01"
  }
 ]
