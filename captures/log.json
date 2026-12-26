@@ -1,43 +1,5 @@
 [
  {
-  "name": "dr-kotsa-practical-standard-zip-1215",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 > 자료실 > 항공자격 상세",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 15072,
-  "url": "https://lic.kotsa.or.kr/tsportal/board/view.do?menu_idx=58&manage_idx=18&board_idx=102",
-  "at": "2026-12-15 09:08"
- },
- {
-  "name": "dr-drone-practical-exam-course-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "steps",
-   "title": "드론 실기 시험 코스는 어떤 순서로 보나요?",
-   "answer": "구술 5문제 뒤 비행 기동 1종 8개, 2종 5개",
-   "steps": [
-    "구술: 5개 영역에서 1문제씩",
-    "비행 전 점검, 시동·이륙 5분 이내",
-    "이륙 뒤 기준고도 3~5m 정하기",
-    "1종 8개 / 2종 5개 기동, 호버링 5초 이상",
-    "측풍접근 착륙 뒤 비행 후 점검·기록"
-   ],
-   "source": "한국교통안전공단 무인멀티콥터 실기시험 표준서·세부평가기준(2025.10.13 적용)",
-   "date": "2026-12-15"
-  },
-  "size": [
-   760,
-   587
-  ],
-  "bytes": 32568,
-  "at": "2026-12-15 09:11"
- },
- {
   "name": "cy-goyang-hanshin-thehue-firstone-dangcheom-gajeom-2026-12-card",
   "ok": true,
   "card": {
@@ -5063,5 +5025,62 @@
   ],
   "bytes": 30462,
   "at": "2026-12-26 11:32"
+ },
+ {
+  "name": "js-48310-dong-1226",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "48310",
+   "highlight": "양정동"
+  },
+  "size": [
+   760,
+   524
+  ],
+  "bytes": 18082,
+  "at": "2026-12-26 12:43"
+ },
+ {
+  "name": "js-yangjeong-dong-1226-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "거제 양정동 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 가운데 값 1억 6,000만 원, 매매 1억 9,000만 원 대비 84.2%",
+   "compare": {
+    "head": [
+     "구분",
+     "84㎡ 전세가율"
+    ],
+    "rows": [
+     [
+      "양정동",
+      "84.2%"
+     ],
+     [
+      "장평동",
+      "138.7%"
+     ],
+     [
+      "고현동",
+      "73.0%"
+     ],
+     [
+      "거제시 전체",
+      "108.0%"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가, 전세 온도계 계산",
+   "date": "2026-12-13 계산"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 25254,
+  "at": "2026-12-26 12:43"
  }
 ]
