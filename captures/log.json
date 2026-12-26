@@ -1,54 +1,5 @@
 [
  {
-  "name": "js-gangbuk-gu-jeonse-1215-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "강북구 아파트 전세는 얼마입니까?",
-   "answer": "84㎡ 12개월 가운데 금액 5억 원, 매매 7억 6,500만 원과 견준 전세가율은 65.4%입니다",
-   "points": [
-    {
-     "label": "전월세 신고 중 월세 비중",
-     "value": "51.8%"
-    },
-    {
-     "label": "최근 석 달 84㎡ 가운데 금액",
-     "value": "5억 4,300만 원"
-    },
-    {
-     "label": "미아동 84㎡ 가운데 금액",
-     "value": "5억 5,000만 원"
-    },
-    {
-     "label": "단지별 전세가율",
-     "value": "43.8~72.3%"
-    }
-   ],
-   "source": "국토교통부 실거래가",
-   "date": "2026-12-08"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 32596,
-  "at": "2026-12-15 12:43"
- },
- {
-  "name": "js-11305-rt-1215",
-  "ok": true,
-  "status": 200,
-  "title": "국토교통부 실거래가공개시스템 자료제공",
-  "size": [
-   760,
-   387
-  ],
-  "bytes": 7366,
-  "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-  "at": "2026-12-15 12:44"
- },
- {
   "name": "dr-drone-license-job-2026-card",
   "ok": true,
   "card": {
@@ -5095,5 +5046,60 @@
   "bytes": 33632,
   "url": "https://news.seoul.go.kr/traffic/archives/tag/%eb%8f%84%ec%8b%ac%ed%95%ad%ea%b3%b5%ec%8b%9c%eb%8c%80",
   "at": "2026-12-26 14:27"
+ },
+ {
+  "name": "cy-jiwell-elium-yangju-deokgye-silgeorae-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "지웰 엘리움 양주 덕계역 49㎡, 양주 실거래와 견주면?",
+   "answer": "49㎡ 최고가 3억 5,100만 원은 덕계동 84㎡ 중앙값보다 높고 양주 신축 84㎡ 중앙값보다 낮아요",
+   "compare": {
+    "head": [
+     "비교 기준",
+     "금액"
+    ],
+    "rows": [
+     [
+      "지웰 엘리움 49㎡ 최고 분양가",
+      "3억 5,100만 원"
+     ],
+     [
+      "덕계동 84㎡ 거래 중앙값",
+      "2억 6,600만 원"
+     ],
+     [
+      "양주 84㎡ 거래 중앙값",
+      "3억 3,000만 원"
+     ],
+     [
+      "양주 신축 84㎡ 거래 중앙값",
+      "4억 5,000만 원"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·국토교통부 실거래가",
+   "date": "2026년 12월 26일 갱신 기준"
+  },
+  "size": [
+   760,
+   507
+  ],
+  "bytes": 37318,
+  "at": "2026-12-26 18:39"
+ },
+ {
+  "name": "cy-2026000642-price-yangju1226",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   155
+  ],
+  "bytes": 7008,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+  "at": "2026-12-26 18:39"
  }
 ]
