@@ -1,1 +1,98 @@
-[]
+[
+ {
+  "name": "js-ulsan-jung-gu-1226-card",
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "울산 중구 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 보증금 한가운데 3억 9,900만 원, 매매의 83.0%입니다",
+   "points": [
+    {
+     "label": "84㎡ 전세가율",
+     "value": "83.0%"
+    },
+    {
+     "label": "매매와 보증금 간격",
+     "value": "8,170만 원"
+    },
+    {
+     "label": "177곳 중 순위",
+     "value": "46위"
+    },
+    {
+     "label": "70% 이상 단지(45곳 중)",
+     "value": "33곳"
+    }
+   ],
+   "source": "국토교통부 실거래가",
+   "date": "2026년 12월 12일 계산 기준"
+  }
+ },
+ {
+  "name": "js-31110-sido-1226",
+  "chart": {
+   "type": "jeonse_sido",
+   "lawd": "31110"
+  }
+ },
+ {
+  "name": "js-31110-calc-1226-1",
+  "page": "blogs/jeonse/pages/calculator.md",
+  "width": 760,
+  "steps": [
+   {
+    "fill": [
+     "#sale",
+     "32800"
+    ]
+   },
+   {
+    "fill": [
+     "#dep",
+     "27000"
+    ]
+   },
+   {
+    "pick": [
+     "#reg",
+     "울산광역시 중구"
+    ]
+   }
+  ],
+  "crop": {
+   "from": "매매가(만 원)",
+   "to": "전세가율은 이렇게"
+  },
+  "pad": 16
+ },
+ {
+  "name": "js-31110-calc-1226-2",
+  "page": "blogs/jeonse/pages/calculator.md",
+  "width": 760,
+  "steps": [
+   {
+    "fill": [
+     "#sale",
+     "83900"
+    ]
+   },
+   {
+    "fill": [
+     "#dep",
+     "53000"
+    ]
+   },
+   {
+    "pick": [
+     "#reg",
+     "울산광역시 중구"
+    ]
+   }
+  ],
+  "crop": {
+   "from": "매매가(만 원)",
+   "to": "전세가율은 이렇게"
+  },
+  "pad": 16
+ }
+]
