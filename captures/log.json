@@ -1,54 +1,5 @@
 [
  {
-  "name": "gw-management-fee-statement-pyeongtaek-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "평택 관리비 명세서, 칸마다 얼마였나요?",
-   "answer": "8월 ㎡당 합계 중앙값은 2,732원이고 전기료 칸이 1,090원으로 가장 컸어요",
-   "points": [
-    {
-     "label": "공용관리비 중앙값",
-     "value": "㎡당 1,026원"
-    },
-    {
-     "label": "개별사용료 중앙값",
-     "value": "㎡당 1,487원"
-    },
-    {
-     "label": "장기수선충당금 중앙값",
-     "value": "㎡당 202원"
-    },
-    {
-     "label": "세대 평균 합계 중앙값",
-     "value": "27만 5,198원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 8월 부과분",
-   "date": "2026년 10월 31일 갱신"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 33628,
-  "at": "2026-12-14 21:18"
- },
- {
-  "name": "dr-kotsa-practical-standard-1215",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 > 자료실 > 항공자격 상세",
-  "size": [
-   760,
-   868
-  ],
-  "bytes": 34934,
-  "url": "https://lic.kotsa.or.kr/tsportal/board/view.do?menu_idx=58&manage_idx=18&board_idx=102",
-  "at": "2026-12-15 08:51"
- },
- {
   "name": "dr-kotsa-practical-standard-zip-1215",
   "ok": true,
   "status": 200,
@@ -5061,5 +5012,56 @@
   "bytes": 22610,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
   "at": "2026-12-26 10:16"
+ },
+ {
+  "name": "gw-cheoin-gu-apartment-management-fee-2026-09-chart",
+  "ok": true,
+  "chart": {
+   "type": "gwanribi_complex",
+   "lawd": "41461",
+   "code": "A44970503"
+  },
+  "size": [
+   760,
+   420
+  ],
+  "bytes": 16740,
+  "at": "2026-12-26 11:32"
+ },
+ {
+  "name": "gw-cheoin-gu-apartment-management-fee-2026-09-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "처인구 아파트 관리비는 세대당 얼마인가요?",
+   "answer": "세대당 중앙값 23만 5,412원, 1,000세대 이상 단지 공용관리비 중앙값은 896원이에요",
+   "points": [
+    {
+     "label": "세대당 중앙값",
+     "value": "23만 5,412원"
+    },
+    {
+     "label": "㎡당 중앙값",
+     "value": "2,304원"
+    },
+    {
+     "label": "1,000세대 이상 공용",
+     "value": "896원"
+    },
+    {
+     "label": "300~499세대 공용",
+     "value": "1,141원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt)",
+   "date": "2026년 9월 부과분"
+  },
+  "size": [
+   760,
+   480
+  ],
+  "bytes": 30462,
+  "at": "2026-12-26 11:32"
  }
 ]
