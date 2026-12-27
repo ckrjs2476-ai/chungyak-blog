@@ -388,3 +388,16 @@
 - 지금까지 핵심 페이지 재요청 완료: 관리비 홈·ranking, 청약 calculator·ranking, 전세 ranking, 공모주 홈·ranking, 드론 홈
 - 다음 실행 우선순위: 관리비 gaegeum-jugong-3 → 리디렉션 오류 글(청약 namyangju-apartment-pyeong-price-2025, 전세 ulsan-nam-gu-sinjeong-dong-jeonse-flow, 공모주 ipo-week-2026-10-26, 드론 drone-spraying-business-2026, 관리비 apartment-heating-cost-gwonseon-gu-2026) → 새 글 → 일반 순서
 - Bing: 로그아웃 지속(10일째), 제출 0건
+
+## 2026-12-27 밤 (중간 점검)
+- 색인 보고서 여전히 12/21 기준(6일째 갱신 없음)
+- 색인 생성 요청됨 11건 (리디렉션 오류 6건):
+  - 관리비 3: 2026/12 gaegeum-jugong-3-management-fee-2026-10(리디렉션), 2026/10 apartment-heating-cost-gwonseon-gu-2026(리디렉션), apartment-management-fee-comparison(새 글)
+  - 청약 2: 2026/10 namyangju-apartment-pyeong-price-2025(리디렉션), jangan-solencia-apartment-bunyangga(새 글)
+  - 전세 2: 2026/10 ulsan-nam-gu-sinjeong-dong-jeonse-flow(리디렉션), gwangjin-gu-jeonse-ratio-4weeks-2026-12(새 글)
+  - 공모주 1: 2026/10 ipo-week-2026-10-26(리디렉션)
+  - 드론 3: 2026/11 drone-spraying-business-2026(리디렉션), drone-industry-survey-2024-2026(새 글), drone-taxi-seoul-route-2026(새 글, 알려지지 않은 URL)
+- 12번째 청약 sejong-apartment-bunyang-2025-11-2026-12(새 글)에서 할당량 초과 → 다음 날 우선
+- 재요청한 핵심 페이지 추적(검사만): 관리비 홈 → '페이지 가져오기 성공', 상태 '크롤링됨-미색인'(리디렉션 오류 해소, 색인은 거부) / 청약 p/calculator → '색인 생성됨'(리디렉션 오류 해소 + 색인 성공)
+- 다음 실행 우선순위: 청약 sejong-apartment-bunyang-2025-11-2026-12 → 리디렉션 오류 글 5건(관리비 long-term-repair-reserve-calculation, 청약 daejeon-apartment-pyeong-price-2025-10, 전세 seongdong-gu-jeonse-ratio-2026-10, 공모주 sfc-ipo-2026-11, 드론 drone-aerial-photo-permit-2026) → 새 글 → 일반 순서
+- Bing: 로그아웃 지속(11일째), 제출 0건
