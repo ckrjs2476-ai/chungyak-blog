@@ -1,24 +1,24 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "blogs": {
   "cheongyak": {
-   "posts": 139,
+   "posts": 141,
    "skeleton_pairs": [
     [
      "2026-12-15-2026-11-followup-monthly.md",
-     "2026-12-26-2026000608-notice.md",
-     0.81,
+     "2026-12-22-dongjak-2025-10-2026-07-region.md",
+     0.8,
      0.0
     ]
    ],
    "overlap_pairs": [],
    "type_share": {
-    "region": 2,
     "competition": 1,
     "remainder": 1,
     "score": 1,
-    "notice": 2,
-    "market": 1
+    "notice": 3,
+    "market": 1,
+    "region": 1
    },
    "format_concentrated": false,
    "stale": {},
@@ -27,14 +27,14 @@
    "to_fix": 1
   },
   "jeonse": {
-   "posts": 117,
+   "posts": 119,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "topic": 3,
-    "region": 5
+    "region": 6,
+    "topic": 2
    },
-   "format_concentrated": false,
+   "format_concentrated": true,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
@@ -56,12 +56,12 @@
    "to_fix": 0
   },
   "gwanribi": {
-   "posts": 125,
+   "posts": 126,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "region": 4,
-    "topic": 3,
+    "topic": 4,
+    "region": 3,
     "complex": 1
    },
    "format_concentrated": false,
@@ -71,13 +71,13 @@
    "to_fix": 0
   },
   "drone": {
-   "posts": 108,
+   "posts": 109,
    "skeleton_pairs": [],
    "overlap_pairs": [],
    "type_share": {
-    "rule": 2,
-    "news": 2,
+    "news": 3,
     "basic": 3,
+    "rule": 1,
     "job": 1
    },
    "format_concentrated": false,
