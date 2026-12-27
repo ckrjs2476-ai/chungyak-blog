@@ -1,1 +1,5 @@
-[]
+[
+ {"name": "dr-calc-jeju-ctr-1228", "page": "blogs/drone/pages/calculator.md", "width": 760, "steps": [{"fill": ["#w", "0.9"]}, {"pick": ["#use", "개인 취미·여가"]}, {"pick": ["#where", "관제권(공항 주변) 안"]}], "crop": {"from": "최대이륙중량(kg)", "to": "이 기준으로 판단해요"}, "pad": 16},
+ {"name": "dr-calc-jeju-biz-1228", "page": "blogs/drone/pages/calculator.md", "width": 760, "steps": [{"fill": ["#w", "0.9"]}, {"pick": ["#use", "사업(촬영·방제·측량 등 초경량비행장치사용사업)"]}, {"pick": ["#where", "관제권·비행금지구역 밖, 150m 미만"]}], "crop": {"from": "최대이륙중량(kg)", "to": "이 기준으로 판단해요"}, "pad": 16},
+ {"name": "dr-hallasan-ban-1228", "url": "https://www.jeju.go.kr/hallasan/info/safety/plan/plan04.htm", "sleep": 5}
+]
