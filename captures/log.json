@@ -1,18 +1,5 @@
 [
  {
-  "name": "dr-kotsa-faq-1class-convert-1216",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 > 자주하는질문 > 항공자격",
-  "size": [
-   760,
-   55
-  ],
-  "bytes": 2468,
-  "url": "https://lic.kotsa.or.kr/tsportal/board/index.do?menu_idx=18&manage_idx=33&category1=0002&rowCount=50&viewPage=1",
-  "at": "2026-12-16 08:50"
- },
- {
   "name": "dr-kotsa-faq-1class-convert-1216b",
   "ok": true,
   "status": 200,
@@ -5111,5 +5098,41 @@
   ],
   "bytes": 25888,
   "at": "2026-12-27 19:48"
+ },
+ {
+  "name": "gw-long-term-repair-plan-deogyang-gu-2026-09-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "덕양구 장기수선충당금은 어느 단지가 가장 높았나요?",
+   "answer": "1~4위가 모두 행신무원마을이었고 1위 6단지두산은 ㎡당 745원이었어요",
+   "points": [
+    {
+     "label": "6단지두산 ㎡당 단가",
+     "value": "745원"
+    },
+    {
+     "label": "덕양구 101곳 ㎡당 중앙값",
+     "value": "315원"
+    },
+    {
+     "label": "6단지두산 9월 사용액",
+     "value": "6억 6,478만 6,800원"
+    },
+    {
+     "label": "1단지부영 세대당 잔액",
+     "value": "173만 9,100원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt)",
+   "date": "2026년 9월 부과분"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 33916,
+  "at": "2026-12-27 21:18"
  }
 ]
