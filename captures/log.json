@@ -1,54 +1,5 @@
 [
  {
-  "name": "dr-drone-survey-method-2026-byl13",
-  "ok": true,
-  "status": 200,
-  "title": "공공측량성과의 심사 수수료 산정방법(제115조제2항 관련) > 별표·서식 | 법제처 국가법령정보센터",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 28200,
-  "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm=공간정보의구축및관리등에관한법률시행규칙&bylNo=0013&bylBrNo=00&bylCls=BE&bylEfYd=&bylEfYdYn=Y",
-  "at": "2026-12-15 20:26"
- },
- {
-  "name": "gw-common-management-fee-daegu-buk-gu-2026-10-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "대구 북구 공용관리비, 같은 해 지은 선수촌 두 단지는 얼마였나요?",
-   "answer": "북구 중앙값은 ㎡당 941원, 선수촌1단지 711원과 2단지 1,079원이었어요",
-   "points": [
-    {
-     "label": "북구 공용관리비 중앙값",
-     "value": "㎡당 941원"
-    },
-    {
-     "label": "선수촌1단지(자치관리)",
-     "value": "㎡당 711원·117위"
-    },
-    {
-     "label": "선수촌2단지(위탁관리)",
-     "value": "㎡당 1,079원·21위"
-    },
-    {
-     "label": "세대 평균 중앙값",
-     "value": "9만 4,660원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt) 2026년 10월 부과분",
-   "date": "2026년 12월 13일 갱신"
-  },
-  "size": [
-   760,
-   490
-  ],
-  "bytes": 38200,
-  "at": "2026-12-15 21:19"
- },
- {
   "name": "dr-kotsa-faq-1class-convert-1216",
   "ok": true,
   "status": 200,
@@ -5109,5 +5060,56 @@
   ],
   "bytes": 34788,
   "at": "2026-12-27 18:39"
+ },
+ {
+  "name": "js-27110-dong-1227",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "27110",
+   "highlight": "태평로3가"
+  },
+  "size": [
+   760,
+   492
+  ],
+  "bytes": 16306,
+  "at": "2026-12-27 19:48"
+ },
+ {
+  "name": "js-taepyeongno-3ga-1227-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "태평로3가 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 보증금 한가운데 2억 2,800만 원, 대구 중구 동 가운데 가장 낮습니다",
+   "points": [
+    {
+     "label": "84㎡ 전세 신고",
+     "value": "249건"
+    },
+    {
+     "label": "같은 동 84㎡ 매매 신고",
+     "value": "7건"
+    },
+    {
+     "label": "대구 중구 전세가율",
+     "value": "50.2%"
+    },
+    {
+     "label": "177곳 중 순위",
+     "value": "161위"
+    }
+   ],
+   "source": "국토교통부 실거래가",
+   "date": "2026년 12월 11일 계산"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 25888,
+  "at": "2026-12-27 19:48"
  }
 ]
