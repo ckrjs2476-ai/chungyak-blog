@@ -1,77 +1,5 @@
 [
  {
-  "name": "js-haeundae-gu-1216-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "해운대구 아파트 전세는 얼마입니까?",
-   "answer": "84㎡ 가운데 금액은 3억 6,750만 원이고, 보증금 4억 원대 동끼리도 전세가율은 48.3%부터 75.0%까지 갈립니다",
-   "points": [
-    {
-     "label": "해운대구 84㎡ 전세",
-     "value": "3억 6,750만 원 · 61.2%"
-    },
-    {
-     "label": "우동",
-     "value": "4억 원 · 48.3%"
-    },
-    {
-     "label": "중동",
-     "value": "4억 원 · 54.8%"
-    },
-    {
-     "label": "재송동",
-     "value": "4억 5,000만 원 · 75.0%"
-    }
-   ],
-   "source": "국토교통부 실거래가, 전세 온도계 계산",
-   "date": "2026-12-11"
-  },
-  "size": [
-   760,
-   552
-  ],
-  "bytes": 37214,
-  "at": "2026-12-16 19:47"
- },
- {
-  "name": "gw-oryu-shindonga-management-fee-2026-09-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "오류신동아아파트 관리비는 얼마인가요?",
-   "answer": "9월 세대당 24만 6,916원이고, 장기수선충당금 ㎡당 594원은 계양구 81곳 중 2위예요",
-   "points": [
-    {
-     "label": "오류신동아아파트 세대당",
-     "value": "24만 6,916원"
-    },
-    {
-     "label": "계양구 세대당 중앙값",
-     "value": "21만 6,056원"
-    },
-    {
-     "label": "장기수선충당금 ㎡당",
-     "value": "594원 · 81곳 중 2위"
-    },
-    {
-     "label": "공용관리비 ㎡당",
-     "value": "1,511원 · 85곳 중 1위"
-    }
-   ],
-   "source": "K-apt 공개 관리비, 관리비 돋보기 계산",
-   "date": "2026-11-27"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 35134,
-  "at": "2026-12-16 22:11"
- },
- {
   "name": "dr-drone-tethered-drone-law-2026-card",
   "ok": true,
   "card": {
@@ -5240,5 +5168,60 @@
   "bytes": 29672,
   "url": "https://www.mma.go.kr/contents.do?mc=mma0003723",
   "at": "2026-12-28 14:23"
+ },
+ {
+  "name": "cy-daesin-haemoro-classium-competition-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "대신 해모로 클래시움 경쟁률은 몇 대 1이었나요?",
+   "answer": "12월 22일 1순위 평균 0.54대 1, 같은 날 부산 3곳 중 가장 높았어요",
+   "compare": {
+    "head": [
+     "단지",
+     "1순위 평균",
+     "2순위 뒤 남은 세대"
+    ],
+    "rows": [
+     [
+      "대신 해모로 클래시움",
+      "0.54대 1",
+      "75세대"
+     ],
+     [
+      "e편한세상 센텀 리버루체",
+      "0.08대 1",
+      "210세대"
+     ],
+     [
+      "양정엘리온",
+      "0.07대 1",
+      "57세대"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·경쟁률",
+   "date": "2026년 12월 28일 집계"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 29468,
+  "at": "2026-12-28 18:41"
+ },
+ {
+  "name": "cy-2026000609-schedule-1228",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   543
+  ],
+  "bytes": 21680,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+  "at": "2026-12-28 18:41"
  }
 ]
