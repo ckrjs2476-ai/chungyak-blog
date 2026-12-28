@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-kotsa-issue-1416",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격증 발급",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 33046,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=102",
-  "at": "2026-12-16 14:18"
- },
- {
-  "name": "dr-kotsa-eligibility-1416",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 응시자격안내",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 29646,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=99",
-  "at": "2026-12-16 14:18"
- },
- {
   "name": "dr-drone-license-lookup-2026-card",
   "ok": true,
   "card": {
@@ -5207,5 +5181,66 @@
   ],
   "bytes": 35266,
   "at": "2026-12-28 11:26"
+ },
+ {
+  "name": "js-41670-sido-1228",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_sido",
+   "lawd": "41670"
+  },
+  "size": [
+   760,
+   940
+  ],
+  "bytes": 27400,
+  "at": "2026-12-28 12:45"
+ },
+ {
+  "name": "js-sudogwon-jeonse-1228-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "수도권 전세가율은 어디가 높습니까?",
+   "answer": "여주시 104.3%가 1위이고, 평균 72.5%를 넘는 20곳은 모두 경기·인천입니다",
+   "compare": {
+    "head": [
+     "시군구",
+     "전세가율",
+     "177곳 중 순위"
+    ],
+    "rows": [
+     [
+      "경기 여주시",
+      "104.3%",
+      "9위"
+     ],
+     [
+      "인천 계양구",
+      "80.9%",
+      "53위"
+     ],
+     [
+      "서울 도봉구",
+      "67.4%",
+      "107위"
+     ],
+     [
+      "서울 강남구",
+      "31.1%",
+      "177위"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가",
+   "date": "12월 21일 집계"
+  },
+  "size": [
+   760,
+   507
+  ],
+  "bytes": 27848,
+  "at": "2026-12-28 12:45"
  }
 ]
