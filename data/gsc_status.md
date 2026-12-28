@@ -401,3 +401,20 @@
 - 재요청한 핵심 페이지 추적(검사만): 관리비 홈 → '페이지 가져오기 성공', 상태 '크롤링됨-미색인'(리디렉션 오류 해소, 색인은 거부) / 청약 p/calculator → '색인 생성됨'(리디렉션 오류 해소 + 색인 성공)
 - 다음 실행 우선순위: 청약 sejong-apartment-bunyang-2025-11-2026-12 → 리디렉션 오류 글 5건(관리비 long-term-repair-reserve-calculation, 청약 daejeon-apartment-pyeong-price-2025-10, 전세 seongdong-gu-jeonse-ratio-2026-10, 공모주 sfc-ipo-2026-11, 드론 drone-aerial-photo-permit-2026) → 새 글 → 일반 순서
 - Bing: 로그아웃 지속(11일째), 제출 0건
+
+## 2026-12-28 밤
+- 색인 보고서 12/25 기준으로 갱신(12/21 대비):
+  - 색인: 드론 4·관리비 0·공모주 2·청약 13(+2)·전세 14
+  - 크롤링됨-미색인: 드론 128(+12, '실패함')·관리비 91(+24)·공모주 35(+7)·청약 87(+19)·전세 81(+17)
+  - 발견됨-미색인: 드론 8·관리비 41·공모주 7·청약 44·전세 21
+  - 리디렉션 오류(시작됨): 드론 32(-1)·관리비 37(-4)·공모주 33(-2)·청약 44(-4)·전세 40(-2)
+  - 대체 페이지(표준 태그): 드론 10·관리비 1·공모주 5·청약 11·전세 15
+- 색인 생성 요청됨 11건 (리디렉션 오류 6건):
+  - 청약 3: sejong-apartment-bunyang-2025-11-2026-12(새 글), 2026/10 daejeon-apartment-pyeong-price-2025-10(리디렉션), yeongjong-ether-xi-reine-bunyangga-2026(새 글)
+  - 관리비 2: 2026/10 long-term-repair-reserve-calculation(리디렉션), anseong-apartment-management-fee-2026-09(새 글)
+  - 전세 2: 2026/10 seongdong-gu-jeonse-ratio-2026-10(리디렉션), sudogwon-jeonse-ratio-ranking-2026-12(새 글)
+  - 공모주 1: 2026/10 sfc-ipo-2026-11(리디렉션)
+  - 드론 3: 2026/11 drone-aerial-photo-permit-2026(리디렉션), drone-jeju-filming-rules-2026(새 글), drone-nco-tech-sergeant-2026(새 글)
+- 12번째 청약 daesin-haemoro-classium-competition(새 글)에서 할당량 초과 → 다음 날 우선
+- 다음 실행 우선순위: 청약 daesin-haemoro-classium-competition → 리디렉션 오류 글 5건(전세 2026/10 bukgajwa-dong-seoul-dong-gap-jeonse, 공모주 2026/10 ipo-underwriting-fee-2026-10, 드론 2026/11 drone-pilot-salary-work24-2026, 청약 2026/10 trivn-centum-1-2-competition-2026-10, 관리비 2026/10 trimage-management-fee-2026-08) → 새 글 → 일반 순서
+- Bing: 로그아웃 지속(12일째), 제출 0건
