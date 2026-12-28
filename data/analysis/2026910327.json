@@ -47,6 +47,44 @@
  "special_share_pct": 0,
  "price_84_min": 177500,
  "price_84_max": 182700,
+ "competition": {
+  "types": [
+   {
+    "ty": "84.9409A",
+    "supply": 56,
+    "closed_at": "None순위 None",
+    "rate": 2.5,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.9708B",
+    "supply": 33,
+    "closed_at": "None순위 None",
+    "rate": 1.3,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.9894C",
+    "supply": 39,
+    "closed_at": "None순위 None",
+    "rate": 1.49,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 241,
+  "rank1_req": 0,
+  "supply_total": 128,
+  "final_shortfall_total": 0,
+  "closed_types": 3,
+  "rank1_closed_types": 0,
+  "type_count": 3,
+  "rank1_avg_rate": 0.0,
+  "best": {
+   "ty": "84.9409A",
+   "rate": 2.5,
+   "stage": "None순위 None"
+  }
+ },
  "market": {
   "region": "서울특별시 영등포구",
   "lawd": "11560",

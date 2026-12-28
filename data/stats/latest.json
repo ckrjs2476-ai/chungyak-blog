@@ -1,20 +1,6 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "weekly_competition": [
-  {
-   "no": "2026000635",
-   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
-   "region": "경기",
-   "rank1_avg_rate": 8.33,
-   "best": {
-    "ty": "39.157",
-    "rate": 6.0,
-    "stage": "1순위 기타지역"
-   },
-   "final_shortfall_total": 0,
-   "rank1_closed_types": 3,
-   "type_count": 3
-  },
   {
    "no": "2026000610",
    "name": "남한산성입구역 한신더휴 아르크엘",
@@ -126,6 +112,21 @@
  ],
  "weekly_remainder": [
   {
+   "no": "2026910322",
+   "name": "청계 노르웨이숲(15차)",
+   "region": "서울",
+   "households": 10,
+   "rcept_date": "2027-01-04",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+   "types": [
+    {
+     "ty": "39.695",
+     "price": 74826,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
    "no": "2026910325",
    "name": "더샵 트리센트(조합원 자격상실 세대분)",
    "region": "부산",
@@ -176,6 +177,21 @@
     {
      "ty": "84.9894C",
      "price": 177500,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026910329",
+   "name": "구미 파크원 데시앙",
+   "region": "경북",
+   "households": 217,
+   "rcept_date": "2027-01-04",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910329&pblancNo=2026910329",
+   "types": [
+    {
+     "ty": "98.9841A",
+     "price": 59800,
      "pyeong_price": null
     }
    ]
@@ -1155,6 +1171,22 @@
     }
    },
    {
+    "no": "2026000636",
+    "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+    "region": "경기",
+    "households": 52,
+    "pyeong_avg": 2027,
+    "price_84_min": 62700,
+    "special_kinds": {
+     "신혼부부": 7,
+     "생애최초": 4,
+     "신생아": 4,
+     "다자녀": 4,
+     "노부모 부양": 1,
+     "기관추천": 5
+    }
+   },
+   {
     "no": "2026000648",
     "name": "수원당수지구 B-3블록 공공분양주택",
     "region": "경기",
@@ -1414,14 +1446,14 @@
    }
   ],
   "special_totals": {
-   "신혼부부": 1421,
-   "생애최초": 1116,
-   "신생아": 1414,
-   "다자녀": 1109,
-   "노부모 부양": 326,
-   "기관추천": 1224
+   "신혼부부": 1428,
+   "생애최초": 1120,
+   "신생아": 1418,
+   "다자녀": 1113,
+   "노부모 부양": 327,
+   "기관추천": 1229
   },
-  "households_total": 11356
+  "households_total": 11408
  },
  "last_month": {
   "month": "2026-11",
