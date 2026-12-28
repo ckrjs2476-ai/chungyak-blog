@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-kotsa-validcert-1414",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 항공자격 > 유효성확인증명서 > 유효성확인증명서발급신청",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 12122,
-  "url": "https://lic.kotsa.or.kr/airtest/module/valCertAir/validationCertReqAir.do?menu_idx=133",
-  "at": "2026-12-16 14:16"
- },
- {
-  "name": "dr-kotsa-procedure-1414",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 초경량(드론)조종자 > 자격취득 절차안내",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 26870,
-  "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=91",
-  "at": "2026-12-16 14:16"
- },
- {
   "name": "dr-kotsa-validguide-1414",
   "ok": true,
   "status": 200,
@@ -5171,5 +5145,54 @@
   ],
   "bytes": 36074,
   "at": "2026-12-28 08:57"
+ },
+ {
+  "name": "cy-yeongjong-ether-xi-reine-bunyangga-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "영종에테르자이르네 분양가는 얼마이고 인천에서 어디쯤인가요?",
+   "answer": "3.3㎡당 평균 1,801만 원, 인천 민영 9곳 중 8위로 다른 8곳 평균보다 23% 낮아요",
+   "points": [
+    {
+     "label": "84㎡ 최고가",
+     "value": "5억 8,670만~5억 9,370만 원"
+    },
+    {
+     "label": "107A 최고가",
+     "value": "7억 8,078만 원"
+    },
+    {
+     "label": "인천 민영 8곳 평균",
+     "value": "3.3㎡당 2,337만 원"
+    },
+    {
+     "label": "일반공급 가장 많은 타입",
+     "value": "107A 62세대"
+    }
+   ],
+   "source": "청약홈 모집공고",
+   "date": "2026년 12월 28일 집계"
+  },
+  "size": [
+   760,
+   556
+  ],
+  "bytes": 37404,
+  "at": "2026-12-28 09:55"
+ },
+ {
+  "name": "cy-2026000628-schedule",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   543
+  ],
+  "bytes": 22274,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+  "at": "2026-12-28 09:56"
  }
 ]
