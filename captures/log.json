@@ -1,58 +1,5 @@
 [
  {
-  "name": "dr-drone-license-lookup-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "steps",
-   "title": "드론 자격증 조회, 언제 어디서 보나요?",
-   "answer": "공단 항공자격 조회 화면 4곳, 합격 결과는 18:00 공식 발표",
-   "steps": [
-    "응시자격신청결과확인: 심사 3~7일(근무일)",
-    "학과 결과: 끝난 직후, 공식은 18:00 이후",
-    "실기 결과: 시험 당일 18:00 발표",
-    "발급 인터넷 신청: 업무일 7일 이내 + 등기 2일 이상",
-    "방문 발급은 10~20분"
-   ],
-   "source": "한국교통안전공단 TS국가자격시험 항공자격",
-   "date": "2026년 12월 16일 기준"
-  },
-  "size": [
-   760,
-   567
-  ],
-  "bytes": 35122,
-  "at": "2026-12-16 14:22"
- },
- {
-  "name": "dr-kotsa-recvlist-1416",
-  "ok": true,
-  "status": 200,
-  "title": "TS국가자격시험 항공자격 > 항공자격 > 자격증/면허발급 > 접수(발급)내역",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 11590,
-  "url": "https://lic.kotsa.or.kr/airtest/module/licAir/licRecvListAir.do?menu_idx=132",
-  "at": "2026-12-16 14:23"
- },
- {
-  "name": "js-26350-dong-1216",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "26350",
-   "highlight": "재송동"
-  },
-  "size": [
-   760,
-   364
-  ],
-  "bytes": 13148,
-  "at": "2026-12-16 19:47"
- },
- {
   "name": "js-haeundae-gu-1216-card",
   "ok": true,
   "card": {
@@ -5242,5 +5189,56 @@
   ],
   "bytes": 27848,
   "at": "2026-12-28 12:45"
+ },
+ {
+  "name": "dr-drone-nco-tech-sergeant-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "드론부사관은 언제부터 뽑나요?",
+   "answer": "2027년 선발 계획인 기술집약 부사관, 의무복무 3년",
+   "steps": [
+    "2026년 1월 해군 드론운용정비병 신설 알림",
+    "26-3회차부터 모집, 복무 20개월",
+    "2026년 6월 26일 50만 드론전사 정책",
+    "2026년 12월 21일 기술집약 부사관 발표",
+    "2027년 선발 계획, 장려금 1,200만 원 예정"
+   ],
+   "source": "국방부·병무청",
+   "date": "2026년 12월 28일 확인"
+  },
+  "size": [
+   760,
+   567
+  ],
+  "bytes": 33380,
+  "at": "2026-12-28 14:23"
+ },
+ {
+  "name": "dr-mma-navy-drone-1228",
+  "ok": true,
+  "status": 200,
+  "title": "드론운용정비병 - 모집안내 - 전문특기병 - 해군 - 안내 및 지원절차 - 모집안내서비스 - 군지원 안내 - 병무청",
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 16858,
+  "url": "https://www.mma.go.kr/contents.do?mc=mma0003723",
+  "at": "2026-12-28 14:23"
+ },
+ {
+  "name": "dr-mma-navy-drone-top-1228",
+  "ok": true,
+  "status": 200,
+  "title": "드론운용정비병 - 모집안내 - 전문특기병 - 해군 - 안내 및 지원절차 - 모집안내서비스 - 군지원 안내 - 병무청",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 29672,
+  "url": "https://www.mma.go.kr/contents.do?mc=mma0003723",
+  "at": "2026-12-28 14:23"
  }
 ]
