@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 08:43",
+ "updated": "2026-12-29 11:54",
  "stage": 2,
  "band": [
   300,
@@ -8,7 +8,7 @@
  "keywords": [
   {
    "keyword": "피지티수요예측",
-   "volume": 3790,
+   "volume": 3800,
    "comp": "낮음",
    "entity": "피지티",
    "entity_id": "01013612",
@@ -44,7 +44,7 @@
   },
   {
    "keyword": "엔키화이트햇공모가",
-   "volume": 3490,
+   "volume": 3630,
    "comp": "낮음",
    "entity": "엔키화이트햇",
    "entity_id": "01795859",
@@ -68,7 +68,7 @@
   },
   {
    "keyword": "인터엑스공모가",
-   "volume": 2490,
+   "volume": 2600,
    "comp": "낮음",
    "entity": "인터엑스",
    "entity_id": "01860700",
@@ -80,7 +80,7 @@
   },
   {
    "keyword": "엠디에스코리아공모가",
-   "volume": 2890,
+   "volume": 3050,
    "comp": "중간",
    "entity": "엠디에스코리아",
    "entity_id": "00566418",
@@ -92,7 +92,7 @@
   },
   {
    "keyword": "피지티공모가",
-   "volume": 1040,
+   "volume": 1060,
    "comp": "중간",
    "entity": "피지티",
    "entity_id": "01013612",
@@ -116,7 +116,7 @@
   },
   {
    "keyword": "데스틴파워공모가",
-   "volume": 2260,
+   "volume": 2350,
    "comp": "중간",
    "entity": "데스틴파워",
    "entity_id": "01135039",
@@ -128,7 +128,7 @@
   },
   {
    "keyword": "다비오공모가",
-   "volume": 3360,
+   "volume": 3480,
    "comp": "중간",
    "entity": "다비오",
    "entity_id": "01706509",
@@ -152,7 +152,7 @@
   },
   {
    "keyword": "제논공모가",
-   "volume": 1790,
+   "volume": 2050,
    "comp": "중간",
    "entity": "제논",
    "entity_id": "01950720",
@@ -176,7 +176,7 @@
   },
   {
    "keyword": "옵토닉스공모가",
-   "volume": 670,
+   "volume": 680,
    "comp": "낮음",
    "entity": "옵토닉스",
    "entity_id": "01658035",
@@ -188,7 +188,7 @@
   },
   {
    "keyword": "엠비디공모가",
-   "volume": 1210,
+   "volume": 1290,
    "comp": "낮음",
    "entity": "엠비디",
    "entity_id": "01705740",
@@ -200,7 +200,7 @@
   },
   {
    "keyword": "유캐스트수요예측",
-   "volume": 630,
+   "volume": 620,
    "comp": "낮음",
    "entity": "유캐스트",
    "entity_id": "01705573",
@@ -212,7 +212,7 @@
   },
   {
    "keyword": "에이엘로봇공모가",
-   "volume": 3110,
+   "volume": 3120,
    "comp": "낮음",
    "entity": "에이엘로봇",
    "entity_id": "01797635",
@@ -224,7 +224,7 @@
   },
   {
    "keyword": "엠에스바이오공모가",
-   "volume": 310,
+   "volume": 340,
    "comp": "낮음",
    "entity": "엠에스바이오",
    "entity_id": "01749559",
@@ -248,10 +248,22 @@
   },
   {
    "keyword": "영광와이케이엠씨공모가",
-   "volume": 720,
+   "volume": 730,
    "comp": "중간",
    "entity": "영광와이케이엠씨",
    "entity_id": "00960234",
+   "base_score": 85.0,
+   "growth": 0.66,
+   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 청약이 한 달 넘게 지나 검색이 줄어듦",
+   "score": 56.1,
+   "used": false
+  },
+  {
+   "keyword": "엠비디공모주",
+   "volume": 300,
+   "comp": "중간",
+   "entity": "엠비디",
+   "entity_id": "01705740",
    "base_score": 85.0,
    "growth": 0.66,
    "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 청약이 한 달 넘게 지나 검색이 줄어듦",
@@ -272,7 +284,7 @@
   },
   {
    "keyword": "바로팜공모가",
-   "volume": 370,
+   "volume": 390,
    "comp": "중간",
    "entity": "바로팜",
    "entity_id": "01835829",
@@ -296,7 +308,7 @@
   },
   {
    "keyword": "디티에스공모가",
-   "volume": 450,
+   "volume": 460,
    "comp": "중간",
    "entity": "디티에스",
    "entity_id": "00534729",
@@ -320,7 +332,7 @@
   },
   {
    "keyword": "다비오수요예측",
-   "volume": 7950,
+   "volume": 7990,
    "comp": "낮음",
    "entity": "다비오",
    "entity_id": "01706509",
@@ -332,7 +344,7 @@
   },
   {
    "keyword": "인터엑스수요예측",
-   "volume": 6230,
+   "volume": 6250,
    "comp": "낮음",
    "entity": "인터엑스",
    "entity_id": "01860700",
@@ -368,7 +380,7 @@
   },
   {
    "keyword": "엠디에스코리아수요예측",
-   "volume": 5040,
+   "volume": 5050,
    "comp": "중간",
    "entity": "엠디에스코리아",
    "entity_id": "00566418",
@@ -380,7 +392,7 @@
   },
   {
    "keyword": "데스틴파워수요예측",
-   "volume": 6250,
+   "volume": 6270,
    "comp": "중간",
    "entity": "데스틴파워",
    "entity_id": "01135039",
@@ -403,20 +415,8 @@
    "used": false
   },
   {
-   "keyword": "엠비디공모주",
-   "volume": 290,
-   "comp": "중간",
-   "entity": "엠비디",
-   "entity_id": "01705740",
-   "base_score": 51.0,
-   "growth": 0.66,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 청약이 한 달 넘게 지나 검색이 줄어듦",
-   "score": 33.7,
-   "used": false
-  },
-  {
    "keyword": "KTE공모주",
-   "volume": 310,
+   "volume": 300,
    "comp": "낮음",
    "entity": "KTE",
    "entity_id": "00208709",
@@ -428,7 +428,7 @@
   },
   {
    "keyword": "엠디에스코리아공모주",
-   "volume": 4660,
+   "volume": 4690,
    "comp": "낮음",
    "entity": "엠디에스코리아",
    "entity_id": "00566418",
@@ -440,7 +440,7 @@
   },
   {
    "keyword": "피지티공모주",
-   "volume": 4760,
+   "volume": 4800,
    "comp": "낮음",
    "entity": "피지티",
    "entity_id": "01013612",
@@ -452,7 +452,7 @@
   },
   {
    "keyword": "이노보테라퓨틱스공모주",
-   "volume": 990,
+   "volume": 980,
    "comp": "낮음",
    "entity": "이노보테라퓨틱스",
    "entity_id": "01783687",
@@ -464,7 +464,7 @@
   },
   {
    "keyword": "엔키화이트햇수요예측",
-   "volume": 3770,
+   "volume": 3750,
    "comp": "낮음",
    "entity": "엔키화이트햇",
    "entity_id": "01795859",
@@ -476,7 +476,7 @@
   },
   {
    "keyword": "씨아이에스케미칼공모주",
-   "volume": 380,
+   "volume": 390,
    "comp": "중간",
    "entity": "씨아이에스케미칼",
    "entity_id": "01077540",
@@ -500,7 +500,7 @@
   },
   {
    "keyword": "범한메카텍공모주",
-   "volume": 300,
+   "volume": 310,
    "comp": "중간",
    "entity": "범한메카텍",
    "entity_id": "01182790",
@@ -512,7 +512,7 @@
   },
   {
    "keyword": "태석광학공모주",
-   "volume": 320,
+   "volume": 340,
    "comp": "중간",
    "entity": "태석광학",
    "entity_id": "01912128",
@@ -547,20 +547,8 @@
    "used": false
   },
   {
-   "keyword": "에이엔에이치스트럭쳐수요예측",
-   "volume": 110,
-   "comp": "낮음",
-   "entity": "에이엔에이치스트럭쳐",
-   "entity_id": "01366675",
-   "base_score": 20.0,
-   "growth": 1.1,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
-   "score": 22.0,
-   "used": false
-  },
-  {
    "keyword": "제이앤티지수요예측",
-   "volume": 25,
+   "volume": 35,
    "comp": "낮음",
    "entity": "제이앤티지",
    "entity_id": "01403198",
@@ -596,7 +584,7 @@
   },
   {
    "keyword": "12월상장주",
-   "volume": 3950,
+   "volume": 4080,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -608,7 +596,7 @@
   },
   {
    "keyword": "상장폐지주식",
-   "volume": 640,
+   "volume": 660,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -620,7 +608,7 @@
   },
   {
    "keyword": "11월상장주",
-   "volume": 350,
+   "volume": 340,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -667,18 +655,6 @@
    "used": false
   },
   {
-   "keyword": "에이엔에이치스트럭쳐공모가",
-   "volume": 10,
-   "comp": "중간",
-   "entity": "에이엔에이치스트럭쳐",
-   "entity_id": "01366675",
-   "base_score": 17.0,
-   "growth": 1.1,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
-   "score": 18.7,
-   "used": false
-  },
-  {
    "keyword": "제이앤티지공모가",
    "volume": 25,
    "comp": "중간",
@@ -703,8 +679,20 @@
    "used": true
   },
   {
+   "keyword": "제이앤티지공모주",
+   "volume": 170,
+   "comp": "낮음",
+   "entity": "제이앤티지",
+   "entity_id": "01403198",
+   "base_score": 60.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 18.0,
+   "used": true
+  },
+  {
    "keyword": "티앤이코리아공모가",
-   "volume": 390,
+   "volume": 410,
    "comp": "낮음",
    "entity": "티앤이코리아",
    "entity_id": "01543043",
@@ -716,7 +704,7 @@
   },
   {
    "keyword": "인텔리빅스공모가",
-   "volume": 930,
+   "volume": 940,
    "comp": "낮음",
    "entity": "인텔리빅스",
    "entity_id": "01649408",
@@ -728,7 +716,7 @@
   },
   {
    "keyword": "아델공모주",
-   "volume": 610,
+   "volume": 570,
    "comp": "낮음",
    "entity": "아델",
    "entity_id": "01938746",
@@ -740,7 +728,7 @@
   },
   {
    "keyword": "래블업공모가",
-   "volume": 600,
+   "volume": 630,
    "comp": "낮음",
    "entity": "래블업",
    "entity_id": "01956751",
@@ -752,7 +740,7 @@
   },
   {
    "keyword": "공모주일정",
-   "volume": 3120,
+   "volume": 3150,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -764,7 +752,7 @@
   },
   {
    "keyword": "공모주청약",
-   "volume": 4310,
+   "volume": 4360,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -776,7 +764,7 @@
   },
   {
    "keyword": "공모주청약일정",
-   "volume": 600,
+   "volume": 620,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -788,7 +776,7 @@
   },
   {
    "keyword": "신규상장주식",
-   "volume": 460,
+   "volume": 470,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -800,7 +788,7 @@
   },
   {
    "keyword": "오늘상장주식",
-   "volume": 1150,
+   "volume": 1200,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -824,7 +812,7 @@
   },
   {
    "keyword": "오늘공모주",
-   "volume": 720,
+   "volume": 740,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -836,7 +824,7 @@
   },
   {
    "keyword": "신규상장일정",
-   "volume": 800,
+   "volume": 820,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -860,7 +848,7 @@
   },
   {
    "keyword": "신규상장",
-   "volume": 1490,
+   "volume": 1540,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -884,7 +872,7 @@
   },
   {
    "keyword": "IPO스탁",
-   "volume": 560,
+   "volume": 580,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -896,7 +884,7 @@
   },
   {
    "keyword": "1월공모주",
-   "volume": 810,
+   "volume": 970,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -908,7 +896,7 @@
   },
   {
    "keyword": "오늘상장주",
-   "volume": 2010,
+   "volume": 2090,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -920,7 +908,7 @@
   },
   {
    "keyword": "11월공모주",
-   "volume": 700,
+   "volume": 640,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -932,7 +920,7 @@
   },
   {
    "keyword": "11월공모주일정",
-   "volume": 2440,
+   "volume": 2210,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -944,7 +932,7 @@
   },
   {
    "keyword": "비상장주식거래소",
-   "volume": 3790,
+   "volume": 3820,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -968,7 +956,7 @@
   },
   {
    "keyword": "비상장주식",
-   "volume": 2160,
+   "volume": 2210,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -992,7 +980,7 @@
   },
   {
    "keyword": "상장주식",
-   "volume": 340,
+   "volume": 350,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1003,20 +991,8 @@
    "used": false
   },
   {
-   "keyword": "에이엔에이치스트럭쳐공모주",
-   "volume": 170,
-   "comp": "중간",
-   "entity": "에이엔에이치스트럭쳐",
-   "entity_id": "01366675",
-   "base_score": 51.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 15.3,
-   "used": true
-  },
-  {
    "keyword": "유캐스트공모주",
-   "volume": 2600,
+   "volume": 2540,
    "comp": "중간",
    "entity": "유캐스트",
    "entity_id": "01705573",
@@ -1028,7 +1004,7 @@
   },
   {
    "keyword": "넥스아이공모가",
-   "volume": 980,
+   "volume": 1000,
    "comp": "중간",
    "entity": "넥스아이",
    "entity_id": "01863318",
@@ -1111,6 +1087,18 @@
    "used": false
   },
   {
+   "keyword": "에이엔에이치스트럭쳐수요예측",
+   "volume": 100,
+   "comp": "낮음",
+   "entity": "에이엔에이치스트럭쳐",
+   "entity_id": "01366675",
+   "base_score": 20.0,
+   "growth": 0.66,
+   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 청약이 한 달 넘게 지나 검색이 줄어듦",
+   "score": 13.2,
+   "used": false
+  },
+  {
    "keyword": "이에스티수요예측",
    "volume": 10,
    "comp": "낮음",
@@ -1124,7 +1112,7 @@
   },
   {
    "keyword": "크리에이츠공모주",
-   "volume": 10,
+   "volume": 15,
    "comp": "낮음",
    "entity": "크리에이츠",
    "entity_id": "01540903",
@@ -1256,7 +1244,7 @@
   },
   {
    "keyword": "래블업수요예측",
-   "volume": 15,
+   "volume": 10,
    "comp": "낮음",
    "entity": "래블업",
    "entity_id": "01956751",
@@ -1268,7 +1256,7 @@
   },
   {
    "keyword": "주식상장일정",
-   "volume": 260,
+   "volume": 270,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -1280,7 +1268,7 @@
   },
   {
    "keyword": "상장사",
-   "volume": 260,
+   "volume": 270,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -1292,7 +1280,7 @@
   },
   {
    "keyword": "1월상장주",
-   "volume": 210,
+   "volume": 270,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -1352,7 +1340,7 @@
   },
   {
    "keyword": "데스틴파워공모주",
-   "volume": 9180,
+   "volume": 9250,
    "comp": "낮음",
    "entity": "데스틴파워",
    "entity_id": "01135039",
@@ -1459,6 +1447,18 @@
    "used": false
   },
   {
+   "keyword": "에이엔에이치스트럭쳐공모가",
+   "volume": 10,
+   "comp": "중간",
+   "entity": "에이엔에이치스트럭쳐",
+   "entity_id": "01366675",
+   "base_score": 17.0,
+   "growth": 0.66,
+   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 청약이 한 달 넘게 지나 검색이 줄어듦",
+   "score": 11.2,
+   "used": false
+  },
+  {
    "keyword": "에이엘로봇수요예측",
    "volume": 35,
    "comp": "중간",
@@ -1508,7 +1508,7 @@
   },
   {
    "keyword": "공모주상장일정",
-   "volume": 260,
+   "volume": 270,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1532,7 +1532,7 @@
   },
   {
    "keyword": "주식청약",
-   "volume": 230,
+   "volume": 240,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1568,7 +1568,7 @@
   },
   {
    "keyword": "비상장주식거래방법",
-   "volume": 160,
+   "volume": 170,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1604,7 +1604,7 @@
   },
   {
    "keyword": "엔키화이트햇공모주",
-   "volume": 7040,
+   "volume": 6990,
    "comp": "중간",
    "entity": "엔키화이트햇",
    "entity_id": "01795859",
@@ -1616,7 +1616,7 @@
   },
   {
    "keyword": "인터엑스공모주",
-   "volume": 13340,
+   "volume": 13450,
    "comp": "중간",
    "entity": "인터엑스",
    "entity_id": "01860700",
@@ -1628,7 +1628,7 @@
   },
   {
    "keyword": "제논수요예측",
-   "volume": 5230,
+   "volume": 5470,
    "comp": "중간",
    "entity": "제논",
    "entity_id": "01950720",
@@ -1639,8 +1639,20 @@
    "used": true
   },
   {
+   "keyword": "에이엔에이치스트럭쳐공모주",
+   "volume": 150,
+   "comp": "중간",
+   "entity": "에이엔에이치스트럭쳐",
+   "entity_id": "01366675",
+   "base_score": 51.0,
+   "growth": 0.18,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁); 청약이 한 달 넘게 지나 검색이 줄어듦",
+   "score": 9.2,
+   "used": true
+  },
+  {
    "keyword": "에이엘로봇공모주",
-   "volume": 210,
+   "volume": 180,
    "comp": "중간",
    "entity": "에이엘로봇",
    "entity_id": "01797635",
@@ -1652,7 +1664,7 @@
   },
   {
    "keyword": "신규상장주",
-   "volume": 10690,
+   "volume": 11150,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1664,7 +1676,7 @@
   },
   {
    "keyword": "신규상장종목",
-   "volume": 8760,
+   "volume": 9060,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1676,7 +1688,7 @@
   },
   {
    "keyword": "청약일정",
-   "volume": 5270,
+   "volume": 5420,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1688,7 +1700,7 @@
   },
   {
    "keyword": "코스닥신규상장종목",
-   "volume": 8100,
+   "volume": 8500,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1700,7 +1712,7 @@
   },
   {
    "keyword": "12월공모주",
-   "volume": 11010,
+   "volume": 11020,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -1708,18 +1720,6 @@
    "growth": 1.0,
    "why": "",
    "score": 7.0,
-   "used": true
-  },
-  {
-   "keyword": "제이앤티지공모주",
-   "volume": 140,
-   "comp": "낮음",
-   "entity": "제이앤티지",
-   "entity_id": "01403198",
-   "base_score": 20.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 6.0,
    "used": true
   },
   {
@@ -1736,7 +1736,7 @@
   },
   {
    "keyword": "비앤비코리아공모주",
-   "volume": 15,
+   "volume": 25,
    "comp": "중간",
    "entity": "비앤비코리아",
    "entity_id": "01076240",
@@ -2432,7 +2432,7 @@
   },
   {
    "keyword": "이번주공모주",
-   "volume": 70,
+   "volume": 80,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2444,7 +2444,7 @@
   },
   {
    "keyword": "10월공모주",
-   "volume": 40,
+   "volume": 30,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2540,7 +2540,7 @@
   },
   {
    "keyword": "공모주캘린더",
-   "volume": 110,
+   "volume": 120,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2588,7 +2588,7 @@
   },
   {
    "keyword": "11월신규상장",
-   "volume": 30,
+   "volume": 20,
    "comp": "중간",
    "entity": "",
    "entity_id": "",
@@ -2684,7 +2684,7 @@
   },
   {
    "keyword": "영광공모주",
-   "volume": 90,
+   "volume": 80,
    "comp": "낮음",
    "entity": "영광",
    "entity_id": "00579342",
@@ -2696,7 +2696,7 @@
   },
   {
    "keyword": "동원파츠공모주",
-   "volume": 60,
+   "volume": 55,
    "comp": "낮음",
    "entity": "동원파츠",
    "entity_id": "00784184",
@@ -2744,7 +2744,7 @@
   },
   {
    "keyword": "케이엠에프공모주",
-   "volume": 110,
+   "volume": 90,
    "comp": "낮음",
    "entity": "케이엠에프",
    "entity_id": "01880139",
@@ -2948,7 +2948,7 @@
   },
   {
    "keyword": "오늘신규상장주식",
-   "volume": 70,
+   "volume": 80,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3092,7 +3092,7 @@
   },
   {
    "keyword": "오늘신규상장",
-   "volume": 40,
+   "volume": 50,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3116,7 +3116,7 @@
   },
   {
    "keyword": "상장양식다운",
-   "volume": 10,
+   "volume": 15,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3140,7 +3140,7 @@
   },
   {
    "keyword": "1월상장주식",
-   "volume": 15,
+   "volume": 25,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3284,7 +3284,7 @@
   },
   {
    "keyword": "비상장주식시세",
-   "volume": 35,
+   "volume": 45,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3392,7 +3392,7 @@
   },
   {
    "keyword": "제논공모주",
-   "volume": 27140,
+   "volume": 28340,
    "comp": "낮음",
    "entity": "제논",
    "entity_id": "01950720",
@@ -3404,7 +3404,7 @@
   },
   {
    "keyword": "다비오공모주",
-   "volume": 16370,
+   "volume": 16380,
    "comp": "중간",
    "entity": "다비오",
    "entity_id": "01706509",
@@ -3416,7 +3416,7 @@
   },
   {
    "keyword": "공모주",
-   "volume": 35000,
+   "volume": 35400,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
@@ -3428,7 +3428,7 @@
   },
   {
    "keyword": "12월공모주일정",
-   "volume": 38760,
+   "volume": 38810,
    "comp": "높음",
    "entity": "",
    "entity_id": "",
