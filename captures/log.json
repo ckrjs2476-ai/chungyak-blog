@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-drone-thermal-drone-night-2026-calc-1",
-  "ok": true,
-  "status": null,
-  "title": "blogs/drone/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 14682,
-  "url": "blogs/drone/pages/calculator.md",
-  "at": "2026-12-18 09:34"
- },
- {
-  "name": "dr-drone-thermal-drone-night-2026-calc-2",
-  "ok": true,
-  "status": null,
-  "title": "blogs/drone/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 13800,
-  "url": "blogs/drone/pages/calculator.md",
-  "at": "2026-12-18 09:34"
- },
- {
   "name": "cy-yongin-raon-private-parkone-competition-card",
   "ok": true,
   "card": {
@@ -5224,5 +5198,60 @@
   ],
   "bytes": 30246,
   "at": "2026-12-29 21:18"
+ },
+ {
+  "name": "dr-drone-battery-charger-standards-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론 배터리 충전기 기준은 무엇인가요?",
+   "answer": "충전기는 KC 60335-2-29, 셀 KS는 2027년 상반기 목표",
+   "compare": {
+    "head": [
+     "기준",
+     "다루는 대상",
+     "핵심 숫자"
+    ],
+    "rows": [
+     [
+      "KC 60335-2-29",
+      "가정용 충전기",
+      "250V 이하, 옥외용 IPX4"
+     ],
+     [
+      "KC 62133-2",
+      "휴대기기용 리튬이차전지",
+      "2025년 10월 27일 고시"
+     ],
+     [
+      "소형드론 배터리 KS",
+      "소형 드론용 파우치셀",
+      "60일 예고, 2027년 상반기"
+     ]
+    ]
+   },
+   "source": "국가기술표준원, 정책브리핑",
+   "date": "2026-12-30"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 31942,
+  "at": "2026-12-30 08:57"
+ },
+ {
+  "name": "dr-korea-kr-drone-battery-ks-1230",
+  "ok": true,
+  "status": 200,
+  "title": "소형드론 배터리 국가표준 제정 추진 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+  "size": [
+   760,
+   484
+  ],
+  "bytes": 29976,
+  "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789938",
+  "at": "2026-12-30 08:58"
  }
 ]
