@@ -61,6 +61,39 @@
   "노부모 부양": 17,
   "기관추천": 60
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "84.4859A",
+    "supply": 224,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 201
+   },
+   {
+    "ty": "84.9966B",
+    "supply": 223,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 213
+   },
+   {
+    "ty": "84.8261C",
+    "supply": 163,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 159
+   }
+  ],
+  "req_total": 37,
+  "rank1_req": 37,
+  "supply_total": 610,
+  "final_shortfall_total": 573,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 3,
+  "rank1_avg_rate": 0.06
+ },
  "region_price": {
   "scope": "인천",
   "supply_kind": "민영",
@@ -87,5 +120,22 @@
   "peer_count": 7,
   "peer_avg_rate": 0.84,
   "peer_max_rate": 2.23
+ },
+ "region_competition": {
+  "scope": "인천",
+  "peer_count": 8,
+  "peers": [
+   "시티오씨엘 9단지 오션파크뷰",
+   "숭의역 노르웨이숲 더 스카이",
+   "산곡역자이힐스테이트앤하늘채",
+   "청라 아크원 푸르지오",
+   "계양신도시 카이브 유보라(AC3BL)",
+   "계양신도시 카이브 유보라(AC4BL)",
+   "송도 대광로제비앙 모아엘가",
+   "영종에테르자이르네"
+  ],
+  "peer_avg_rate": 0.73,
+  "rank": 8,
+  "of": 9
  }
 }

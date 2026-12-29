@@ -91,6 +91,65 @@
   "노부모 부양": 18,
   "기관추천": 57
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "84.9773A",
+    "supply": 91,
+    "closed_at": "1순위 해당지역",
+    "rate": 19.89,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.9077B",
+    "supply": 118,
+    "closed_at": "1순위 해당지역",
+    "rate": 22.81,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "84.9584C",
+    "supply": 59,
+    "closed_at": "1순위 해당지역",
+    "rate": 54.98,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "93.6377T",
+    "supply": 2,
+    "closed_at": "1순위 해당지역",
+    "rate": 23.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "98.0993T",
+    "supply": 2,
+    "closed_at": "1순위 해당지역",
+    "rate": 61.0,
+    "final_shortfall": 0
+   },
+   {
+    "ty": "98.0804T",
+    "supply": 1,
+    "closed_at": "1순위 해당지역",
+    "rate": 71.0,
+    "final_shortfall": 0
+   }
+  ],
+  "req_total": 8690,
+  "rank1_req": 8690,
+  "supply_total": 273,
+  "final_shortfall_total": 0,
+  "closed_types": 6,
+  "rank1_closed_types": 6,
+  "type_count": 6,
+  "rank1_avg_rate": 31.83,
+  "best": {
+   "ty": "98.0804T",
+   "rate": 71.0,
+   "stage": "1순위 해당지역"
+  }
+ },
  "region_price": {
   "scope": "진주시",
   "supply_kind": "민영",
@@ -133,14 +192,25 @@
   "peer_avg_rate": 28.05,
   "peer_max_rate": 34.95
  },
+ "region_competition": {
+  "scope": "진주시",
+  "peer_count": 2,
+  "peers": [
+   "포레나힐스테이트 진주",
+   "진주 판문지구 레이크써밋 웰가"
+  ],
+  "peer_avg_rate": 28.05,
+  "rank": 2,
+  "of": 3
+ },
  "market": {
   "region": "경상남도 진주시",
   "lawd": "48170",
   "months": 12,
-  "updated": "2026-12-28",
-  "n84": 1603,
+  "updated": "2026-12-30",
+  "n84": 1609,
   "median84": 38000,
-  "p25_84": 25400,
+  "p25_84": 25300,
   "p75_84": 53900,
   "new_n84": 65,
   "new_median84": 67500,
