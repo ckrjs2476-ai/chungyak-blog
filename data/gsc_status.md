@@ -418,3 +418,15 @@
 - 12번째 청약 daesin-haemoro-classium-competition(새 글)에서 할당량 초과 → 다음 날 우선
 - 다음 실행 우선순위: 청약 daesin-haemoro-classium-competition → 리디렉션 오류 글 5건(전세 2026/10 bukgajwa-dong-seoul-dong-gap-jeonse, 공모주 2026/10 ipo-underwriting-fee-2026-10, 드론 2026/11 drone-pilot-salary-work24-2026, 청약 2026/10 trivn-centum-1-2-competition-2026-10, 관리비 2026/10 trimage-management-fee-2026-08) → 새 글 → 일반 순서
 - Bing: 로그아웃 지속(12일째), 제출 0건
+
+## 2026-12-29 밤
+- 색인 보고서 여전히 12/25 기준
+- 색인 생성 요청됨 12건 (리디렉션 오류 5건):
+  - 청약 4: daesin-haemoro-classium-competition(새 글), 2026/10 trivn-centum-1-2-competition-2026-10(리디렉션), cheonan-station-parkdream-licent(새 글), yeonsan-dong-bunyang-2026-10-2026-11(새 글)
+  - 전세 3: 2026/10 bukgajwa-dong-seoul-dong-gap-jeonse(리디렉션), changwon-sinwol-dong-jeonse-ratio-2026(새 글), daegu-jung-gu-taepyeongno-3ga-jeonse(새 글)
+  - 드론 3: 2026/11 drone-pilot-salary-work24-2026(리디렉션), drone-coast-guard-rescue-drone-2026(새 글), drone-banner-advertising-rules-2026(새 글)
+  - 관리비 2: 2026/10 trimage-management-fee-2026-08(리디렉션), management-fee-average-namdong-gu-2026(새 글)
+- 요청 거부 1건: 공모주 2026/10 ipo-underwriting-fee-2026-10 → 실시간 테스트 404. posts/retired로 내린 글(공모주 retired 10건: secondary-sale·underwriting-fee·use-of-proceeds·offering-size·company-age·underwriting-syndicate·issuance-cost·amended-filing·head-office-region·lead-manager). 404는 정상이므로 앞으로 이 10개는 요청 대상에서 제외(published.json 후보 목록에 남아 있음 주의)
+- 13번째 관리비 long-term-repair-plan-deogyang-gu-2026(새 글)에서 할당량 초과 → 다음 날 우선
+- 다음 실행 우선순위: 관리비 long-term-repair-plan-deogyang-gu-2026 → 리디렉션 오류 글 5건(전세 2026/10 hwaseong-manse-gu-jeonse-hagil-ri-2026, 공모주 2026/10 ipo-december-2026-12, 드론 2026/11 drone-survey-law-2026, 청약 2026/10 elif-siheung-prime-bunyangga-2026-10, 관리비 2026/10 hillstate-prugio-suwon-management-fee) → 새 글 → 일반 순서. 공모주 retired 10개 제외
+- Bing: 로그아웃 지속(13일째), 제출 0건
