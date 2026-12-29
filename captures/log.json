@@ -1,67 +1,5 @@
 [
  {
-  "name": "gw-dongducheon-apartment-management-fee-2026-09-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "동두천 아파트 관리비, ㎡당 1위와 24위는 얼마였나요?",
-   "answer": "1위 동두천부영6단지 2,897원과 24위 송내주공1단지 1,702원은 1.7배예요",
-   "compare": {
-    "head": [
-     "순위",
-     "단지",
-     "㎡당 합계"
-    ],
-    "rows": [
-     [
-      "1위",
-      "동두천부영6단지",
-      "2,897원"
-     ],
-     [
-      "2위",
-      "동두천 센트레빌 아파트",
-      "2,884원"
-     ],
-     [
-      "3위",
-      "LH지행역더퍼스트",
-      "2,783원"
-     ],
-     [
-      "24위",
-      "송내주공1단지",
-      "1,702원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt) 2026년 9월 부과분, 동두천 300세대 이상",
-   "date": "2026년 11월 1일 갱신"
-  },
-  "size": [
-   760,
-   527
-  ],
-  "bytes": 33570,
-  "at": "2026-12-17 11:31"
- },
- {
-  "name": "js-26260-dong-1217",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "26260",
-   "highlight": "온천동"
-  },
-  "size": [
-   760,
-   396
-  ],
-  "bytes": 13968,
-  "at": "2026-12-17 12:45"
- },
- {
   "name": "js-dongnae-gu-1217-card",
   "ok": true,
   "card": {
@@ -5255,5 +5193,60 @@
   "bytes": 30022,
   "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/897/4-2-7-10/parsed/content.view.html",
   "at": "2026-12-29 09:02"
+ },
+ {
+  "name": "cy-cheonan-station-parkdream-licent-bunyangga-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "천안역 파크드림 리센트 분양가는 얼마인가요?",
+   "answer": "84㎡ 세 타입 5억 9,000만~6억 원, 서북구 신축 84㎡ 거래 중앙값보다 35% 높아요",
+   "compare": {
+    "head": [
+     "기준",
+     "84㎡ 값",
+     "84C 최고가와 견주면"
+    ],
+    "rows": [
+     [
+      "천안역 파크드림 리센트 84C",
+      "6억 원",
+      "기준"
+     ],
+     [
+      "서북구 준공 5년 이내 중앙값",
+      "4억 4,500만 원",
+      "35% 높음"
+     ],
+     [
+      "서북구 84㎡ 전체 중앙값",
+      "3억 1,000만 원",
+      "94% 높음"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·국토교통부 실거래가",
+   "date": "2026년 12월 28일 기준"
+  },
+  "size": [
+   760,
+   460
+  ],
+  "bytes": 33338,
+  "at": "2026-12-29 09:52"
+ },
+ {
+  "name": "cy-2026000534-price-1229",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   210
+  ],
+  "bytes": 8516,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534",
+  "at": "2026-12-29 09:52"
  }
 ]
