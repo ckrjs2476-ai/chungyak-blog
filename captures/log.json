@@ -1,56 +1,5 @@
 [
  {
-  "name": "js-11410-dong-1217",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "11410",
-   "highlight": "홍은동"
-  },
-  "size": [
-   760,
-   492
-  ],
-  "bytes": 17400,
-  "at": "2026-12-17 19:50"
- },
- {
-  "name": "js-seodaemun-gu-1217-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "서대문구 아파트 전세는 얼마입니까?",
-   "answer": "84㎡ 중앙값 7억 원이고, 동별로 홍은동 5억 500만 원부터 북아현동 8억 7,500만 원까지 갈립니다",
-   "points": [
-    {
-     "label": "서대문구 84㎡ 전세",
-     "value": "7억 원"
-    },
-    {
-     "label": "홍은동",
-     "value": "5억 500만 원"
-    },
-    {
-     "label": "북아현동",
-     "value": "8억 7,500만 원"
-    },
-    {
-     "label": "구 전세가율",
-     "value": "63.6%"
-    }
-   ],
-   "source": "국토교통부 실거래가, 전세 온도계 계산",
-   "date": "2026-12-08"
-  },
-  "size": [
-   760,
-   480
-  ],
-  "bytes": 30924,
-  "at": "2026-12-17 19:50"
- },
- {
   "name": "gw-long-term-repair-reserve-item-wonmi-gu-2026-09-card",
   "ok": true,
   "card": {
@@ -5217,5 +5166,61 @@
   "bytes": 17648,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910295&pblancNo=2026910295",
   "at": "2026-12-29 18:39"
+ },
+ {
+  "name": "js-48310-sido-1229",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_sido",
+   "lawd": "48310"
+  },
+  "size": [
+   760,
+   524
+  ],
+  "bytes": 16634,
+  "at": "2026-12-29 19:49"
+ },
+ {
+  "name": "js-geoje-yangjeong-dong-1229-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "거제 양정동 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 보증금 한가운데 1억 6,000만 원, 동 전세가율 84.2%",
+   "compare": {
+    "head": [
+     "거제 비교",
+     "84㎡ 전세 한가운데",
+     "전세가율"
+    ],
+    "rows": [
+     [
+      "양정동",
+      "1억 6,000만 원",
+      "84.2%"
+     ],
+     [
+      "덕포동",
+      "1억 2,500만 원",
+      "94.0%"
+     ],
+     [
+      "거제시 전체",
+      "1억 8,900만 원",
+      "108.0%"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가, 전세 온도계 계산",
+   "date": "2026-12-13"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 27748,
+  "at": "2026-12-29 19:50"
  }
 ]
