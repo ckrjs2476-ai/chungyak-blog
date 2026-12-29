@@ -65,3 +65,16 @@
 - 소프트킬: 전파 교란, GPS 재밍, 해킹으로 통신·항법 무력화 / 하드킬: 요격 드론·물리적 타격으로 격추
 - 이동형 시스템 거리별: 약 3km 레이더 탐지·카메라·열영상 추적 후 재밍 / 2~3km 그물형 킬러드론 포획 / 1km 이내 고출력 레이저 요격
 - 방위사업청 대드론 하드킬 근접방호체계 2025년 9월 신속시범사업 선정, 2028년 군 배치 목표
+
+## 2026-12-29 보강 확인
+확인일: 2026-12-29 (이번 실행에서 WebSearch → WebFetch로 다시 열어 확인)
+- 한국원자력연구원 보도자료 'K-안티드론 기술 APEC 2025 실전 데뷔'(작성 2025-11-05, 최종수정 2026-11-25) https://kaeri.re.kr/kntc/board/view?pageNum=3&rowCnt=10&menuId=MENU00326&schType=0&schYear=&schText=&categoryId=&continent=&country=&boardStyle=Image&linkId=12732
+  - 그대로: 회담장·숙소·동선·주요 항만 "24시간 감시 및 유사시 대응", "30여개 기관이 참여해 5년간 연구", 2021년부터 우주항공청·경찰청 다부처 사업, 원자력연구원(9.18)·양양국제공항(10.21) 실증시연 — 바뀐 것 없음
+- 새만금 안티드론 임시 실증 MOU 보도자료 3건(정책브리핑)
+  - 과학기술정보통신부 게시 2025-12-17(첨부 '251218 조간') https://www.korea.kr/briefing/pressReleaseView.do?newsId=156735524&call_from=rsslink
+  - 새만금개발청 게시 2025-12-17 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156735551&call_from=rsslink
+  - 방위사업청 게시 2025-12-19, 첨부 이름 "[방사청-과기정통부-새만금청 공동]" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156735962&call_from=rsslink
+  - 협약 기관: 과학기술정보통신부·새만금개발청·방위사업청 3곳(공동 보도자료)
+  - 장소 면적·기간·장비는 세 건 모두 첨부파일에만 있어 확인하지 못함
+  - 숫자: 3곳, 2025-12-17, 2025-12-19
+- 열지 못함(권한 대기): 정책브리핑 148949560(우주청·경찰청 시연), 156310288(2018 국토부 9.3km) → 그 문장·숫자는 손대지 않음
