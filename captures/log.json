@@ -1,132 +1,5 @@
 [
  {
-  "name": "cy-2026000648-schedule",
-  "ok": false,
-  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"특별공급 공급대상\").first\n",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
- },
- {
-  "name": "gw-hanam-apartment-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "하남 아파트 관리비는 어느 칸이 갈랐나요?",
-   "answer": "세대당 중앙값 28만 5,284원, ㎡당 가장 큰 칸은 전기료 1,056원이에요",
-   "points": [
-    {
-     "label": "㎡당 합계 중앙값",
-     "value": "2,634원"
-    },
-    {
-     "label": "전기료 ㎡당 중앙값",
-     "value": "1,056원"
-    },
-    {
-     "label": "지역난방 66곳 합계",
-     "value": "㎡당 2,836원"
-    },
-    {
-     "label": "개별난방 31곳 합계",
-     "value": "㎡당 2,364원"
-    }
-   ],
-   "source": "공동주택관리정보시스템(K-apt), 관리비 돋보기 계산",
-   "date": "2026-08 부과분"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 31286,
-  "at": "2026-12-19 11:26"
- },
- {
-  "name": "dr-drone-night-flight-cost-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "steps",
-   "title": "드론 야간비행 비용은 언제 얼마를 내나요?",
-   "answer": "검사 수수료 40,000원에 현장검사여비·부가세가 따로 붙어요",
-   "steps": [
-    "드론원스톱에서 신청서 접수(지방항공청)",
-    "기술원이 수수료 40,000원과 여비 통보",
-    "신청자 납부 뒤 서류·현장검사(2인·당일 기준 여비)",
-    "검사 결과 송부는 원칙 25근무일 안",
-    "지방항공청 승인서 발급, 법정 기한 30일"
-   ],
-   "source": "항공안전기술원 특별비행승인 수수료·절차 안내",
-   "date": "2026-12-19"
-  },
-  "size": [
-   760,
-   567
-  ],
-  "bytes": 37128,
-  "at": "2026-12-19 14:26"
- },
- {
-  "name": "dr-kiast-night-fee-1219",
-  "ok": true,
-  "status": 200,
-  "title": "특별비행승인 소요기간 및 수수료 < 무인비행장치 특별비행승인 < 특별비행승인 < 미래항공 < 항공안전기술원",
-  "size": [
-   760,
-   290
-  ],
-  "bytes": 5776,
-  "url": "https://www.kiast.or.kr/kr/sub06_06_01_05.do",
-  "at": "2026-12-19 14:26"
- },
- {
-  "name": "cy-gyeongnam-bunyang-jinju-panmun-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "경남 분양 판문동 두 단지, 값은 얼마나 달라요?",
-   "answer": "3.3㎡당 엘리프 진주 1,643만 원, 레이크써밋 웰가 1,637만 원이에요",
-   "compare": {
-    "head": [
-     "구분",
-     "엘리프 진주",
-     "레이크써밋 웰가"
-    ],
-    "rows": [
-     [
-      "공고일",
-      "12월 18일",
-      "9월 18일"
-     ],
-     [
-      "84㎡ 최고가",
-      "5억 3,600만~5억 5,800만 원",
-      "5억 5,300만~5억 5,600만 원"
-     ],
-     [
-      "1순위",
-      "12월 29일 접수",
-      "평균 34.95대 1"
-     ],
-     [
-      "특별공급",
-      "315세대",
-      "346세대"
-     ]
-    ]
-   },
-   "source": "청약홈 입주자모집공고·경쟁률",
-   "date": "2026-12-19"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 32754,
-  "at": "2026-12-19 18:39"
- },
- {
   "name": "cy-2026000641-price-jinju1219",
   "ok": true,
   "status": 200,
@@ -5103,5 +4976,97 @@
   "bytes": 11622,
   "url": "https://www.law.go.kr/법령/항공안전법/제161조",
   "at": "2026-12-30 14:26"
+ },
+ {
+  "name": "dr-drone-no-fly-zone-penalty-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론 비행금지구역 과태료는 얼마인가요?",
+   "answer": "승인 대상지역은 과태료 1차 150만 원, 비행금지구역은 벌금형",
+   "compare": {
+    "head": [
+     "상황",
+     "처벌 종류",
+     "금액"
+    ],
+    "rows": [
+     [
+      "관제권·원전 주변 등 승인 없이",
+      "과태료",
+      "1차 150만 → 3차 300만 원"
+     ],
+     [
+      "비행금지구역 승인 없이",
+      "벌금·징역",
+      "1천만 원·1년 이하"
+     ],
+     [
+      "관제권에서 이착륙 지연",
+      "벌금",
+      "500만 원 이하"
+     ],
+     [
+      "야간 등 준수사항 위반",
+      "과태료",
+      "1차 150만 → 3차 300만 원"
+     ]
+    ]
+   },
+   "source": "항공안전법 제161조·제166조, 시행령 별표 5",
+   "date": "2026년 12월 30일 기준"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 36692,
+  "at": "2026-12-30 14:28"
+ },
+ {
+  "name": "dr-law-rule-221-1230",
+  "ok": true,
+  "status": 200,
+  "title": "항공안전법 시행규칙 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 49196,
+  "url": "https://www.law.go.kr/법령/항공안전법시행규칙/제221조",
+  "at": "2026-12-30 14:28"
+ },
+ {
+  "name": "dr-law-rule-310-1230",
+  "ok": true,
+  "status": 200,
+  "title": "항공안전법 시행규칙 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 60616,
+  "url": "https://www.law.go.kr/법령/항공안전법시행규칙/제310조",
+  "at": "2026-12-30 14:28"
+ },
+ {
+  "name": "dr-onestop-fine-notice-1230",
+  "ok": false,
+  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"비행 금지구역 에서 관할 기관의\").first\n",
+  "url": "https://drone.onestop.go.kr/"
+ },
+ {
+  "name": "dr-law-aviation-161-2-1230",
+  "ok": true,
+  "status": 200,
+  "title": "항공안전법 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   141
+  ],
+  "bytes": 15728,
+  "url": "https://www.law.go.kr/법령/항공안전법/제161조",
+  "at": "2026-12-30 14:29"
  }
 ]
