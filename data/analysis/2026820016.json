@@ -1,0 +1,86 @@
+{
+ "no": "2026820016",
+ "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+ "kind": "apt",
+ "region": "경기",
+ "notice_date": "2026-12-30",
+ "rank1_date": "2027-01-11",
+ "city": "안산시",
+ "supply_kind": "국민",
+ "winner_date": "2027-01-29",
+ "price_cap": true,
+ "rental": false,
+ "speculative_zone": false,
+ "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+ "households": 357,
+ "types": [
+  {
+   "ty": "55A",
+   "size": 55,
+   "price": 45914,
+   "area_m2": 82.6704,
+   "general": 0,
+   "special": 215,
+   "pyeong_price": 1836,
+   "special_share_pct": 100
+  },
+  {
+   "ty": "55B",
+   "size": 55,
+   "price": 45906,
+   "area_m2": 82.4193,
+   "general": 0,
+   "special": 65,
+   "pyeong_price": 1841,
+   "special_share_pct": 100
+  }
+ ],
+ "general_total": 0,
+ "special_total": 280,
+ "special_share_pct": 100,
+ "pyeong_min": 1836,
+ "pyeong_max": 1841,
+ "pyeong_avg": 1837,
+ "region_price": {
+  "scope": "안산시",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 2,
+  "peers": [
+   "안산신길2지구 B-1블록 공공분양주택(본청약)",
+   "안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)"
+  ],
+  "peer_avg_pyeong": 1832,
+  "diff": 5,
+  "diff_pct": 0,
+  "rank": 2,
+  "of": 3
+ },
+ "region_price_wide": {
+  "scope": "경기",
+  "supply_kind": "국민",
+  "days": 180,
+  "peer_count": 28,
+  "peers": [
+   "의정부우정 A2블록 공공분양주택(본청약)",
+   "양주회천지구 A-26블록 공공분양주택",
+   "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
+   "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
+   "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
+   "광교 자연앤 센트레빌(A17BL) 지분적립형 분양주택",
+   "광교 자연앤 센트레빌(A17BL) 공공분양주택",
+   "시흥거모지구 S-1블록 공공분양(본청약)"
+  ],
+  "peer_avg_pyeong": 1972,
+  "diff": -135,
+  "diff_pct": -7,
+  "rank": 13,
+  "of": 29
+ },
+ "area_competition": {
+  "scope": "경기",
+  "peer_count": 9,
+  "peer_avg_rate": 54.74,
+  "peer_max_rate": 184.3
+ }
+}

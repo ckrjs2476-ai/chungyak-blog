@@ -81,6 +81,53 @@
   "노부모 부양": 16,
   "기관추천": 43
  },
+ "competition": {
+  "types": [
+   {
+    "ty": "84.98A",
+    "supply": 324,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 239
+   },
+   {
+    "ty": "84.81B",
+    "supply": 40,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 36
+   },
+   {
+    "ty": "84.97C",
+    "supply": 41,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 33
+   },
+   {
+    "ty": "96.9A",
+    "supply": 82,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 59
+   },
+   {
+    "ty": "96.87B",
+    "supply": 84,
+    "closed_at": null,
+    "rate": null,
+    "final_shortfall": 80
+   }
+  ],
+  "req_total": 124,
+  "rank1_req": 124,
+  "supply_total": 571,
+  "final_shortfall_total": 447,
+  "closed_types": 0,
+  "rank1_closed_types": 0,
+  "type_count": 5,
+  "rank1_avg_rate": 0.22
+ },
  "region_price": {
   "scope": "청주시",
   "supply_kind": "민영",
@@ -118,5 +165,17 @@
   "peer_count": 3,
   "peer_avg_rate": 95.08,
   "peer_max_rate": 194.59
+ },
+ "region_competition": {
+  "scope": "청주시",
+  "peer_count": 3,
+  "peers": [
+   "신분평 에피트 더웨이시티",
+   "청주 가경 아이파크 7단지",
+   "청주 가경 아이파크 8단지"
+  ],
+  "peer_avg_rate": 95.08,
+  "rank": 4,
+  "of": 4
  }
 }

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "weekly_competition": [
   {
    "no": "2026000641",
@@ -16,22 +16,22 @@
    "type_count": 6
   },
   {
+   "no": "2026000569",
+   "name": "에르노 클래식 청주",
+   "region": "충북",
+   "rank1_avg_rate": 0.22,
+   "best": null,
+   "final_shortfall_total": 447,
+   "rank1_closed_types": 0,
+   "type_count": 5
+  },
+  {
    "no": "2026000623",
    "name": "대전도안 라온프라이빗",
    "region": "대전",
    "rank1_avg_rate": 0.21,
    "best": null,
-   "final_shortfall_total": 208,
-   "rank1_closed_types": 0,
-   "type_count": 3
-  },
-  {
-   "no": "2026000646",
-   "name": "힐스테이트 고덕엘리스트 A35BL",
-   "region": "경기",
-   "rank1_avg_rate": 0.2,
-   "best": null,
-   "final_shortfall_total": 484,
+   "final_shortfall_total": 185,
    "rank1_closed_types": 0,
    "type_count": 3
   },
@@ -41,19 +41,9 @@
    "region": "부산",
    "rank1_avg_rate": 0.11,
    "best": null,
-   "final_shortfall_total": 197,
+   "final_shortfall_total": 190,
    "rank1_closed_types": 0,
    "type_count": 2
-  },
-  {
-   "no": "2026000645",
-   "name": "힐스테이트 고덕엘리스트 A34BL",
-   "region": "경기",
-   "rank1_avg_rate": 0.1,
-   "best": null,
-   "final_shortfall_total": 565,
-   "rank1_closed_types": 0,
-   "type_count": 3
   },
   {
    "no": "2026000642",
@@ -61,7 +51,7 @@
    "region": "경기",
    "rank1_avg_rate": 0.07,
    "best": null,
-   "final_shortfall_total": 214,
+   "final_shortfall_total": 204,
    "rank1_closed_types": 0,
    "type_count": 1
   },
@@ -71,17 +61,7 @@
    "region": "인천",
    "rank1_avg_rate": 0.06,
    "best": null,
-   "final_shortfall_total": 573,
-   "rank1_closed_types": 0,
-   "type_count": 3
-  },
-  {
-   "no": "2026000640",
-   "name": "힐스테이트 고덕엘리스트 A31BL",
-   "region": "경기",
-   "rank1_avg_rate": 0.05,
-   "best": null,
-   "final_shortfall_total": 623,
+   "final_shortfall_total": 560,
    "rank1_closed_types": 0,
    "type_count": 3
   },
@@ -91,7 +71,7 @@
    "region": "인천",
    "rank1_avg_rate": 0.02,
    "best": null,
-   "final_shortfall_total": 429,
+   "final_shortfall_total": 425,
    "rank1_closed_types": 0,
    "type_count": 5
   }
@@ -193,6 +173,31 @@
     {
      "ty": "59.9445A",
      "price": 56320,
+     "pyeong_price": null
+    }
+   ]
+  },
+  {
+   "no": "2026910333",
+   "name": "더샵 천안라크원",
+   "region": "충남",
+   "households": 458,
+   "rcept_date": "2027-01-04",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910333&pblancNo=2026910333",
+   "types": [
+    {
+     "ty": "84.98A",
+     "price": 67870,
+     "pyeong_price": null
+    },
+    {
+     "ty": "84.98B",
+     "price": 66180,
+     "pyeong_price": null
+    },
+    {
+     "ty": "118.74",
+     "price": 93560,
      "pyeong_price": null
     }
    ]
@@ -894,8 +899,8 @@
     "min_pyeong": 1548
    },
    "경기": {
-    "count": 10,
-    "avg_pyeong": 2025,
+    "count": 14,
+    "avg_pyeong": 2082,
     "max_pyeong": 4105,
     "min_pyeong": 1699
    },
@@ -1062,6 +1067,54 @@
     }
    },
    {
+    "no": "2026000656",
+    "name": "고양창릉지구 S-2블록 공공분양주택",
+    "region": "경기",
+    "households": 773,
+    "pyeong_avg": 2374,
+    "price_84_min": 84571,
+    "special_kinds": {
+     "신혼부부": 75,
+     "생애최초": 114,
+     "신생아": 153,
+     "다자녀": 75,
+     "노부모 부양": 21,
+     "기관추천": 110
+    }
+   },
+   {
+    "no": "2026000655",
+    "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+    "region": "경기",
+    "households": 284,
+    "pyeong_avg": 2353,
+    "price_84_min": 84208,
+    "special_kinds": {
+     "신혼부부": 42,
+     "생애최초": 19,
+     "신생아": 56,
+     "다자녀": 27,
+     "노부모 부양": 8,
+     "청년": 42
+    }
+   },
+   {
+    "no": "2026000647",
+    "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+    "region": "경기",
+    "households": 734,
+    "pyeong_avg": 2331,
+    "price_84_min": 79500,
+    "special_kinds": {
+     "신혼부부": 55,
+     "생애최초": 62,
+     "신생아": 36,
+     "다자녀": 73,
+     "노부모 부양": 22,
+     "기관추천": 36
+    }
+   },
+   {
     "no": "2026000609",
     "name": "대신 해모로 클래시움",
     "region": "부산",
@@ -1219,6 +1272,15 @@
      "노부모 부양": 20,
      "기관추천": 99
     }
+   },
+   {
+    "no": "2026820016",
+    "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+    "region": "경기",
+    "households": 357,
+    "pyeong_avg": 1837,
+    "price_84_min": null,
+    "special_kinds": {}
    },
    {
     "no": "2026000617",
@@ -1432,14 +1494,15 @@
    }
   ],
   "special_totals": {
-   "신혼부부": 1428,
-   "생애최초": 1120,
-   "신생아": 1418,
-   "다자녀": 1113,
-   "노부모 부양": 327,
-   "기관추천": 1229
+   "신혼부부": 1600,
+   "생애최초": 1315,
+   "신생아": 1663,
+   "다자녀": 1288,
+   "노부모 부양": 378,
+   "기관추천": 1375,
+   "청년": 42
   },
-  "households_total": 11408
+  "households_total": 13556
  },
  "last_month": {
   "month": "2026-11",
@@ -2529,6 +2592,20 @@
    "max": {
     "score": 61,
     "ty": "84.9999A"
+   }
+  },
+  {
+   "no": "2026000635",
+   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+   "region": "경기",
+   "min": {
+    "score": 0,
+    "ty": "39.157",
+    "reside": "해당지역"
+   },
+   "max": {
+    "score": 51,
+    "ty": "59.005B"
    }
   }
  ]
