@@ -1,42 +1,5 @@
 [
  {
-  "name": "cy-yongin-raon-private-parkone-competition-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "steps",
-   "title": "용인반도체클러스터 라온프라이빗 파크원 경쟁률은?",
-   "answer": "1순위 평균 0.14대 1, 2순위까지 받고도 350세대가 남았어요",
-   "steps": [
-    "공고 때 일반공급 20세대",
-    "특공 잔여분이 넘어와 1순위 공급 456세대",
-    "1순위 신청 62건, 평균 0.14대 1",
-    "2순위까지 신청 106건, 350세대 남음"
-   ],
-   "source": "청약홈 모집공고·경쟁률",
-   "date": "2026년 12월 18일 수집"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 31008,
-  "at": "2026-12-18 09:52"
- },
- {
-  "name": "cy-2026000595-supply-1218",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   488
-  ],
-  "bytes": 19252,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
-  "at": "2026-12-18 09:52"
- },
- {
   "name": "gw-sangnok-gu-apartment-management-fee-2026-09-card",
   "ok": true,
   "card": {
@@ -5253,5 +5216,54 @@
   "bytes": 29976,
   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789938",
   "at": "2026-12-30 08:58"
+ },
+ {
+  "name": "cy-elif-jinju-competition-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "엘리프 진주 경쟁률은 몇 대 1이었나요?",
+   "answer": "12월 29일 1순위 평균 31.83대 1, 6개 타입 모두 해당지역에서 마감",
+   "points": [
+    {
+     "label": "84C (59세대)",
+     "value": "3,244건 · 54.98대 1"
+    },
+    {
+     "label": "84B (118세대)",
+     "value": "2,692건 · 22.81대 1"
+    },
+    {
+     "label": "84A (91세대)",
+     "value": "1,810건 · 19.89대 1"
+    },
+    {
+     "label": "같은 주 1순위 9곳 중 1대 1 넘은 곳",
+     "value": "엘리프 진주 1곳"
+    }
+   ],
+   "source": "청약홈 입주자모집공고·경쟁률",
+   "date": "2026년 12월 30일 집계"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 32262,
+  "at": "2026-12-30 09:53"
+ },
+ {
+  "name": "cy-2026000641-schedule-1230",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   555
+  ],
+  "bytes": 22246,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
+  "at": "2026-12-30 09:54"
  }
 ]
