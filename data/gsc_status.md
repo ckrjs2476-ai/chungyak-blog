@@ -430,3 +430,12 @@
 - 13번째 관리비 long-term-repair-plan-deogyang-gu-2026(새 글)에서 할당량 초과 → 다음 날 우선
 - 다음 실행 우선순위: 관리비 long-term-repair-plan-deogyang-gu-2026 → 리디렉션 오류 글 5건(전세 2026/10 hwaseong-manse-gu-jeonse-hagil-ri-2026, 공모주 2026/10 ipo-december-2026-12, 드론 2026/11 drone-survey-law-2026, 청약 2026/10 elif-siheung-prime-bunyangga-2026-10, 관리비 2026/10 hillstate-prugio-suwon-management-fee) → 새 글 → 일반 순서. 공모주 retired 10개 제외
 - Bing: 로그아웃 지속(13일째), 제출 0건
+
+## 2026-12-30 밤
+- 색인 보고서 여전히 12/25 기준
+- 색인 생성 요청됨 5건 (리디렉션 오류 2건):
+  - 관리비 3: long-term-repair-plan-deogyang-gu-2026(새 글), 2026/10 hillstate-prugio-suwon-management-fee(리디렉션), management-fee-bill-dalseong-gun-2026-10(새 글)
+  - 전세 2: 2026/10 hwaseong-manse-gu-jeonse-hagil-ri-2026(리디렉션), gunsan-guam-dong-jeonse-2026-12(새 글)
+- 6번째 공모주 2026/10 ipo-december-2026-12(리디렉션)에서 '오류 발생: 색인 생성 요청을 제출하는 중에 문제가 발생했습니다' → 규칙대로 그날 중단(12/20과 같은 일시 오류로 보임)
+- 다음 실행 우선순위: 공모주 2026/10 ipo-december-2026-12 → 드론 2026/11 drone-survey-law-2026 → 청약 2026/10 elif-siheung-prime-bunyangga-2026-10 → 새 글(드론 drone-no-fly-zone-penalty-2026·drone-battery-charger-standards-2026, 청약 elif-jinju-competition-2026-12·geomdan-seohae-grandble-lavie, 관리비 songdo-sharp-first-world-management-fee, 전세 ulsan-jung-gu-jeonse-gap-2026-12) → 일반 순서. 공모주 retired 10개 제외
+- Bing: 로그아웃 지속(14일째), 제출 0건
