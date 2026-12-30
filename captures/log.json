@@ -1,32 +1,5 @@
 [
  {
-  "name": "cy-2026000641-price-jinju1219",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   293
-  ],
-  "bytes": 10080,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
-  "at": "2026-12-19 18:39"
- },
- {
-  "name": "js-28200-sido-1219",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_sido",
-   "lawd": "28200"
-  },
-  "size": [
-   760,
-   428
-  ],
-  "bytes": 12896,
-  "at": "2026-12-19 19:47"
- },
- {
   "name": "js-namdong-gu-1219-card",
   "ok": true,
   "card": {
@@ -5068,5 +5041,60 @@
   "bytes": 15728,
   "url": "https://www.law.go.kr/법령/항공안전법/제161조",
   "at": "2026-12-30 14:29"
+ },
+ {
+  "name": "cy-geomdan-seohae-grandble-lavie-competition-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "검단 서해그랑블 라비에 경쟁률은 몇 대 1이었나요?",
+   "answer": "12월 29일 1순위 평균 0.06대 1, 경쟁률 표 610세대에 37건",
+   "compare": {
+    "head": [
+     "인천 민영 (1순위일)",
+     "3.3㎡당",
+     "1순위 평균"
+    ],
+    "rows": [
+     [
+      "청라 아크원 푸르지오 (11월 3일)",
+      "2,515만 원",
+      "2.23대 1"
+     ],
+     [
+      "검단 서해그랑블 라비에 (12월 29일)",
+      "1,756만 원",
+      "0.06대 1"
+     ],
+     [
+      "영종에테르자이르네 (12월 29일)",
+      "1,801만 원",
+      "0.02대 1"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고·경쟁률",
+   "date": "2026년 12월 30일 집계"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 33772,
+  "at": "2026-12-30 18:40"
+ },
+ {
+  "name": "cy-2026000616-schedule-1230",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   473
+  ],
+  "bytes": 18994,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
+  "at": "2026-12-30 18:40"
  }
 ]
