@@ -1,8 +1,8 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "blogs": {
   "cheongyak": {
-   "posts": 145,
+   "posts": 147,
    "skeleton_pairs": [
     [
      "2026-11-15-incheon-junggu-2025-09-2026-03-region.md",
@@ -19,10 +19,10 @@
    ],
    "overlap_pairs": [],
    "type_share": {
-    "notice": 4,
-    "market": 1,
+    "notice": 3,
     "region": 2,
-    "stats": 1
+    "stats": 1,
+    "competition": 2
    },
    "format_concentrated": false,
    "stale": {},
@@ -31,19 +31,38 @@
    "to_fix": 2
   },
   "jeonse": {
-   "posts": 121,
-   "skeleton_pairs": [],
+   "posts": 123,
+   "skeleton_pairs": [
+    [
+     "2026-12-08-11170-region.md",
+     "2026-12-30-52130-region.md",
+     0.81,
+     0.0
+    ],
+    [
+     "2026-12-15-30170-region.md",
+     "2026-12-30-47130-region.md",
+     0.81,
+     0.0
+    ],
+    [
+     "2026-12-29-48123-topic.md",
+     "2026-12-30-52130-region.md",
+     0.8,
+     0.01
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
-    "topic": 3,
-    "region": 4,
+    "region": 5,
+    "topic": 2,
     "ranking": 1
    },
    "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 3
   },
   "gongmoju": {
    "posts": 48,
@@ -61,35 +80,61 @@
    "to_fix": 0
   },
   "gwanribi": {
-   "posts": 129,
-   "skeleton_pairs": [],
+   "posts": 131,
+   "skeleton_pairs": [
+    [
+     "2026-11-27-A13071302-complex.md",
+     "2026-12-30-27710-topic.md",
+     0.81,
+     0.01
+    ],
+    [
+     "2026-12-15-41150-region.md",
+     "2026-12-30-41630-topic.md",
+     0.81,
+     0.0
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
-    "region": 3,
-    "complex": 2,
-    "topic": 3
+    "region": 2,
+    "topic": 5,
+    "complex": 1
    },
    "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 2
   },
   "drone": {
-   "posts": 113,
-   "skeleton_pairs": [],
+   "posts": 115,
+   "skeleton_pairs": [
+    [
+     "2026-11-28-drone-racing-fpv-goggle-rules-2026.md",
+     "2026-12-02-drone-delivery-business-steps-2026.md",
+     0.8,
+     0.0
+    ],
+    [
+     "2026-12-29-drone-coast-guard-rescue-drone-2026.md",
+     "2026-12-30-drone-no-fly-zone-penalty-2026.md",
+     0.8,
+     0.0
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
-    "news": 3,
-    "job": 2,
-    "basic": 1,
-    "rule": 2
+    "basic": 2,
+    "news": 2,
+    "rule": 3,
+    "job": 1
    },
    "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 2
   }
  }
 }
