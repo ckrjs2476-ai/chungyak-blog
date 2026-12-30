@@ -1,205 +1,5 @@
 [
  {
-  "name": "dr-drone-us-bvlos-part108-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "compare",
-   "title": "미국 Part 108과 한국 특별비행승인, 무엇이 다른가요?",
-   "answer": "미국은 아직 제안 규칙, 한국은 지방항공청장이 30일 안에 처리해요",
-   "compare": {
-    "head": [
-     "구분",
-     "미국 Part 108 제안",
-     "한국 특별비행승인"
-    ],
-    "rows": [
-     [
-      "상태",
-      "제안 규칙(최종 미확인)",
-      "2017년 신설, 시행 중"
-     ],
-     [
-      "승인 주체",
-      "FAA가 운영자에게 허가·인증",
-      "지방항공청장 승인"
-     ],
-     [
-      "사람 기준",
-      "회사 운항 책임자",
-      "조종자 능력·경력 증명"
-     ],
-     [
-      "기간",
-      "의견 60일, 재개 14일",
-      "처리 30일(특별 사유 90일)"
-     ]
-    ]
-   },
-   "source": "미국 연방관보, 항공안전법 시행규칙 제312조의2",
-   "date": "2026년 12월 18일 확인"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 40964,
-  "at": "2026-12-18 14:30"
- },
- {
-  "name": "cy-hillstate-godeok-elist-bunyangga-2026-12-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "힐스테이트 고덕엘리스트 분양가는 블록마다 얼마인가요?",
-   "answer": "3.3㎡당 평균 1,699만~1,842만 원, 1순위는 12월 23일이에요",
-   "points": [
-    {
-     "label": "A31BL 84㎡",
-     "value": "3.3㎡당 1,699만 원"
-    },
-    {
-     "label": "A34BL 58㎡",
-     "value": "3.3㎡당 1,842만 원"
-    },
-    {
-     "label": "A35BL 84㎡",
-     "value": "3.3㎡당 1,738만 원"
-    },
-    {
-     "label": "9월 A12BL 1순위",
-     "value": "0.13대 1"
-    }
-   ],
-   "source": "청약홈 입주자모집공고·경쟁률",
-   "date": "2026년 12월 17일 공고"
-  },
-  "size": [
-   760,
-   490
-  ],
-  "bytes": 32576,
-  "at": "2026-12-18 18:38"
- },
- {
-  "name": "cy-2026000646-special",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   261
-  ],
-  "bytes": 13308,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
-  "at": "2026-12-18 18:38"
- },
- {
-  "name": "js-26500-dong-1218",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "26500",
-   "highlight": "남천동"
-  },
-  "size": [
-   760,
-   320
-  ],
-  "bytes": 11310,
-  "at": "2026-12-18 19:48"
- },
- {
-  "name": "js-namcheon-dong-1218-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "compare",
-   "title": "남천동 아파트 전세는 얼마입니까?",
-   "answer": "84㎡ 중앙값 4억 2,000만 원으로 광안동·민락동과 같고, 전세가율은 44.9%입니다",
-   "compare": {
-    "head": [
-     "수영구 동",
-     "84㎡ 전세",
-     "전세가율"
-    ],
-    "rows": [
-     [
-      "남천동",
-      "4억 2,000만 원",
-      "44.9%"
-     ],
-     [
-      "민락동",
-      "4억 2,000만 원",
-      "48.6%"
-     ],
-     [
-      "광안동",
-      "4억 2,000만 원",
-      "71.6%"
-     ]
-    ]
-   },
-   "source": "국토교통부 실거래가, 전세 온도계 계산",
-   "date": "2026-12-11"
-  },
-  "size": [
-   760,
-   460
-  ],
-  "bytes": 28586,
-  "at": "2026-12-18 19:48"
- },
- {
-  "name": "gw-management-fee-billing-bupyeong-gu-2026-09-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "부평구 관리비 총액 하위 단지는 왜 낮게 나왔나요?",
-   "answer": "총액 92~101위 단지는 전기료 칸이 ㎡당 13~80원이었어요",
-   "compare": {
-    "head": [
-     "단지",
-     "총액 ㎡당(순위)",
-     "전기료 ㎡당"
-    ],
-    "rows": [
-     [
-      "청천대진",
-      "1,110원(101위)",
-      "13원"
-     ],
-     [
-      "부개대동아파트",
-      "1,255원(98위)",
-      "23원"
-     ],
-     [
-      "서해그랑블",
-      "3,991원(1위)",
-      "1,157원"
-     ],
-     [
-      "부평구 중앙값",
-      "2,298원",
-      "567원"
-     ]
-    ]
-   },
-   "source": "공동주택관리정보시스템(K-apt), 관리비 돋보기 계산",
-   "date": "2026-09 부과분"
-  },
-  "size": [
-   760,
-   476
-  ],
-  "bytes": 31980,
-  "at": "2026-12-18 21:17"
- },
- {
   "name": "cy-suwon-dangsu-b3-bunyangga-2026-12-card",
   "ok": true,
   "card": {
@@ -5250,5 +5050,83 @@
   ],
   "bytes": 36134,
   "at": "2026-12-30 12:43"
+ },
+ {
+  "name": "dr-law-aviation-161-1230",
+  "ok": true,
+  "status": 200,
+  "title": "항공안전법 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 58036,
+  "url": "https://www.law.go.kr/법령/항공안전법/제161조",
+  "at": "2026-12-30 14:22"
+ },
+ {
+  "name": "dr-law-aviation-166-1230",
+  "ok": true,
+  "status": 200,
+  "title": "항공안전법 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 61116,
+  "url": "https://www.law.go.kr/법령/항공안전법/제166조",
+  "at": "2026-12-30 14:22"
+ },
+ {
+  "name": "dr-law-aviation-127-1230",
+  "ok": true,
+  "status": 200,
+  "title": "항공안전법 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 58518,
+  "url": "https://www.law.go.kr/법령/항공안전법/제127조",
+  "at": "2026-12-30 14:22"
+ },
+ {
+  "name": "dr-law-enf-bylaw5-1230",
+  "ok": true,
+  "status": 200,
+  "title": "과태료의 부과기준(제30조 관련) > 별표·서식 | 법제처 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 27152,
+  "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm=%ED%95%AD%EA%B3%B5%EC%95%88%EC%A0%84%EB%B2%95+%EC%8B%9C%ED%96%89%EB%A0%B9&bylNo=0005&bylBrNo=00&bylCls=BE&bylEfYd=&bylEfYdYn=Y",
+  "at": "2026-12-30 14:23"
+ },
+ {
+  "name": "dr-law-enf-1230",
+  "ok": true,
+  "status": 200,
+  "title": "항공안전법 시행령 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 59174,
+  "url": "https://www.law.go.kr/법령/항공안전법시행령/제30조",
+  "at": "2026-12-30 14:23"
+ },
+ {
+  "name": "dr-onestop-home-1230",
+  "ok": true,
+  "status": 200,
+  "title": "드론원스톱 민원서비스",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 29370,
+  "url": "https://drone.onestop.go.kr/",
+  "at": "2026-12-30 14:23"
  }
 ]

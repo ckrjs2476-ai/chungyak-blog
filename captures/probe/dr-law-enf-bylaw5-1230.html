@@ -1,0 +1,486 @@
+<!DOCTYPE html><html lang="ko" class=""><head>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8">  
+  <script type="text/javascript">
+        /* 화면 디스플레이 설정 코드 전역변수 선언
+        * - 브라우저 JS는 서버 세션을 직접 읽을 수 없으므로 JSP에서 세션값을 렌더링해서 winodw 전역변수로 내려준다.
+        * - 이 코드는 common.js 보다 먼저 선언되어야 한다.
+        * */
+        window.APP_THEME_INFO = {
+            // 로그인 여부
+            isLogin : false,
+            // 사용자 화면 디스플레이 설정 코드 (300001:라이트모드, 300002:다크모드, 300003:시스템모드)
+            scrnStngCd : ''
+        };
+        var kakaoKey = '7d9effab87b9126df39695ca304bba41';
+    </script>        
+  <script type="text/javascript" src="/LSW/assets/js/jquery-3.7.1.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery-ui.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/swiper.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/common.js?Time=1798608173651"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/CookieUtil.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/jquery-custom.js?Time=1798608173651"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery/jquery-ui_2017.js"></script>  
+  <script type="text/javascript">
+    //링크 체크
+    var webRoot = '/LSW';
+    var isAsGubun = "IS";
+    var layerDiv = ".layerPop > .inner .cont .bodySideContent";
+
+    function isOutUrl(url){
+        if(!url) return false;
+        url = url.trim();
+        if(url.indexOf('/LSW') === 0) return false;
+        if(url.indexOf('blob')>-1) return false;
+        if(url.charAt(0) === '/') return false;
+        if(/^https?:\/\//i.test(url)) return false;
+        if(url.indexOf('www.') === 0) return false;
+        if(/^(javascript|#)/i.test(url)) return false;
+        return true;
+    }
+
+    function resolveUrl(url){
+        return isOutUrl(url) ? webRoot + '/' + url : url;
+    }
+
+    function checkP(url){
+        if(!url) return false;
+        return /Info|Proc/i.test(url);
+    }
+    
+    (function (){
+        let originalOpen = window.open;
+
+        //window.open
+        window.open = function(url,name,specs){
+            let resolved = resolveUrl(url);
+
+            if(checkP(resolved) && !specs){
+                specs ='width=1000px,height=800px';
+            }else if(checkP(resolved)){
+            }
+            if(url.includes('listShowYn=Y')){
+                resolved = resolved.replace('listShowYn=Y','listShowYn=N')
+            }
+            return originalOpen.call(window,resolved , name, specs);
+        };
+
+        let originalSubmit = HTMLFormElement.prototype.submit;
+
+        HTMLFormElement.prototype.submit = function(){
+
+            let action = this.getAttribute('action');
+            if(action && isOutUrl(action)){
+                this.setAttribute('action',resolveUrl(action))
+            }
+            return originalSubmit.call(this);
+        }
+
+        let originalXhrOpen = XMLHttpRequest.prototype.open;
+        XMLHttpRequest.prototype.open = function(method,url){
+            arguments[1] = resolveUrl(url);
+            return originalXhrOpen.apply(this,arguments);
+        }
+
+    })();
+
+    //ajax
+    $.ajaxPrefilter(function (options){
+        options.url = resolveUrl(options.url);
+    });
+
+    //a태그 herf
+    $(document).on('click','a[href]',function(e){
+        let href = $(this).attr('href');
+
+/*
+        //view가 infoP호출이면 가로챔
+        if(checkP(href)){
+            e.preventDefault();
+            window.open(setListShowYn(resolveUrl(href)),'_blank','width=1000px,height=800px');
+        }
+*/
+
+        if(isOutUrl(href)){
+            e.preventDefault();
+            let newHref = resolveUrl(href);
+            let target = $(this).attr('target');
+
+            if(target === '_blank'){
+                window.open(newHref,'_blank','width=1000px,height=800px');
+            }else{
+                window.location.href = newHref;
+            }
+        }
+    })
+
+    $(document).on('submit','form',function(e){
+       let $form = $(this);
+       let action  = $form.attr('action');
+
+       if(checkP(action) && $form.attr('target') ==='_blank'){
+           e.preventDefault();
+           let popupName = 'popup_'+Date.now();
+           window.open('',popupName,'width=1000px,height=800px');
+           $form.attr('action',resolveUrl(action));
+           $form.attr('target',popupName);
+
+           let $listShowYn = $('<input>', {type : 'hidden', name:'listShowYn',value:'N'});
+           $form.append($listShowYn);
+           $form[0].submit();
+           $listShowYn.remove();
+           return;
+       }
+
+       if(isOutUrl(action)){
+           $form.attr('action',resolveUrl(action));
+       }
+    })
+
+</script>
+  <link rel="shortcut icon" type="text/css" href="/LSW/assets/images/ico_favorites.ico">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/common.css?Time=1798608173651">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/swiper.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/jquery-ui.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/jquery.mCustomScrollbar.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/layout.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/contents.css?Time=1798608173651">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/dark.css">
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/byl.css">
+  <style type="text/css">
+        form { display:contents }
+    </style>
+  <title>
+    
+      과태료의 부과기준(제30조 관련)
+      
+    
+    &gt; 별표·서식 | 법제처 국가법령정보센터
+  </title>
+ <style type="text/css">.fancybox-margin{margin-right:0px;}</style></head>  
+ <body> 
+  <!-- loading --> 
+  <div class="loading" role="status" aria-label="로딩 중" style="display: none;"> 
+   <span aria-hidden="true"></span> 
+   <span aria-hidden="true"></span> 
+   <span aria-hidden="true"></span> 
+  </div> 
+  <!-- // loading --> 
+  <!-- 2026-09-23 --> 
+  <!-- skipNav --> 
+  <dl id="skipNav"> 
+   <dt>
+    바로가기 메뉴
+   </dt> 
+   <dd>
+    <a href="javascript:void(0)" onclick="fn_skipToViewCont()">본문 바로가기</a>
+   </dd> 
+   <dd>
+    <a href="javascript:void(0)" onclick="fn_skipToViewAside()">목록 바로가기</a>
+   </dd> 
+  </dl> 
+  <!-- //skipNav -->    
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"> 
+  <meta http-equiv="X-UA-Compatible" content="ie=edge"> 
+  <meta name="format-detection" content="telephone=no, address=no, email=no">   
+  <script src="/LSW/assets/js/common.js?Time=1798608173651"></script> 
+  <script src="/LSW/assets/js/common/common-ex.js"></script> 
+  <script src="/LSW/assets/js/byl/byl.js?Time=1798608173651"></script> 
+  <script src="/LSW/assets/js/common/infoHistory.js"></script> 
+  <script type="text/javascript">
+    $(document).ready(function (){
+      if(false){
+        searchList('','');
+      }
+      callLsBylInfoR();
+    });
+
+    function callLsBylInfoR(){
+      setDetailSelectBylCookie('ls',$("#bylSeq").val());
+      $.ajax({
+        url: "lsBylInfoR.do",
+        type:'POST',
+        data: {
+          'bylSeq': $("#bylSeq").val(),
+          'lsiSeq': $("#lsiSeq").val(),
+          'vSct': $("#vSct").val(),
+          'efYd': $("#efYd").val()
+        },
+        timeout : 150000,
+        error : function(request,status,error){
+          alert("다시 시도해주세요.");
+        },
+        success: function(responseData){
+          $("#lsBylInfoDiv").html(responseData);
+          fHstLsBylList();
+          // $("#bylContents").css("height", $(window).innerHeight()-250);
+        }
+      });
+    }
+
+    //목록검색
+    function searchList(pg,query2,cb,clearQuery){
+      $("#frm_pg").val(pg);
+      $("#frm_query2").val(query2);
+
+      //검색 버튼으로 호출한 경우에만 query초기화
+      if (clearQuery === true){
+        $("#frm_query").val(query2);
+        $("#frm_query2").val("");
+      }
+
+      // layoutLoadMask();
+      hNavigating = false;
+        $.ajax({
+          url:'lsBylSc.do',
+          type:'POST',
+          data: $.param($("#infoFrm").serializeArray().filter(function(ele){ return ele.value !== ''})) ,
+          success : function(responseData) {
+            $("#lsBylSearchResult").html(responseData);
+            //일치하는 검색결과가 없을때
+            setTimeout(function (){
+              if(!hNavigating && cb) cb();
+            },0)
+            // requestAnimationFrame(function(){
+            //   requestAnimationFrame(function(){
+            //     layoutUnMask();
+            //   })
+            // })
+          }
+        })
+    }
+
+
+    function openGovLink(){
+      let govLnk = $("#govLnk").attr("href");
+      if(govLnk){
+        window.open(govLnk, "_blank", 'noopener');
+      }
+    }
+
+    // 별표 저장
+  </script> 
+  <style>
+    @media (min-width: 769px) and (max-width: 1280px){
+      #viewWrap .viewHeader {display: none;}
+      #viewContainer {padding-top: 0;}
+    }
+  </style>   
+  <form id="infoFrm" name="infoFrm" action="lsBylInfoPLinkR.do" method="get" onsubmit="removeEmptyParams(this);"> 
+   <input type="hidden" id="frm_query" name="query" value=""> 
+   <input type="hidden" id="frm_query2" name="query2" value=""> 
+   <input type="hidden" id="frm_pg" name="pg" value=""> 
+   <input type="hidden" id="frm_subMenuId" name="subMenuId" value=""> 
+   <input type="hidden" id="frm_tabMenuIdx" name="tabMenuIdx" value=""> 
+   <input type="hidden" id="bylSeq" name="bylSeq" value="18610623"> 
+   <input type="hidden" id="lsiSeq" name="lsiSeq" value="291977"> 
+   <input type="hidden" name="popYn" value="Y"> 
+   <input type="hidden" id="frm_listShowYn" name="listShowYn" value="N"> 
+   <!--상세검색용--> 
+   <input class="setDefault" type="hidden" id="frm_outmax" name="outmax" value="15"> 
+   <input class="setDefault" type="hidden" id="frm_selSort" name="selSort" value=""> 
+   <input class="setDefault" type="hidden" id="frm_bylCls" name="bylCls" value="BE"> 
+   <input class="setDefault" type="hidden" id="frm_cptOfi" name="cptOfi" value=""> 
+  </form> 
+  <!-- viewWrap --> 
+  <div id="viewWrap" class="contOff"> 
+   <!-- viewContainer --> 
+   <div id="viewContainer"> 
+    <!-- viewHeader --> 
+    <div class="viewHeader"> 
+     <button type="button" class="btnBack">이전 페이지</button> 
+    </div> 
+    <!--/ viewHeader --> 
+    <!-- 2026-06-23 뷰어 레이아웃 변경 --> 
+    <!-- viewTop --> 
+    <div class="viewTop"> 
+     <!--/ tabWrap --> 
+     <!-- right --> 
+     <!--/ right --> 
+    </div> 
+    <!-- viewTop --> 
+    <!-- // 2026-06-23 뷰어 레이아웃 변경 --> 
+    <!-- viewContents --> 
+    <div class="viewContents"> 
+     <!-- cont --> 
+     <div class="cont"> 
+      <button type="button" class="btnBotPop case" data-id="select">선택</button> 
+      <!-- topArea --> 
+      <div class="topArea mPop rightSolo" pop-title="선택하세요" data-id="select"> 
+       <!-- inner --> 
+       <div class="inner"> 
+        <!-- btnArea --> 
+        <div class="btnArea"> 
+         <a href="javascript:void(0)" onclick="f_lsBylDiffHwpP();" class="btn btnSm btnWhite" style="min-width: 120px;" title="별표·서식 연혁비교 새 창 열림">별표·서식 연혁비교</a> 
+         <a type="button" class="btn btnSm btnWhite" onclick="interestLaw();return false;" title="즐겨찾기"><img alt="" src="/LSW/assets/images/viewer/ico0107.svg"><span class="blind">즐겨찾기</span></a> 
+         <a type="button" class="btn btnSm btnWhite" id="bylSaveBtn" onclick="fn_layer('layer_saveType',this,'200')" data-save-type="layer_saveType" title="저장"><img alt="" src="/LSW/assets/images/viewer/ico0104.svg"><span class="blind">저장</span></a> 
+         <a type="button" class="btn btnSm btnWhite" onclick="printlsByl();return false;" title="프린트"><img alt="" src="/LSW/assets/images/viewer/ico0105.svg"><span class="blind">프린트</span></a> 
+        </div> 
+        <!--/ btnArea --> 
+       </div> 
+       <!--/ inner --> 
+      </div> 
+      <!--/ topArea --> 
+      <!-- formatCont --> 
+      <div class="formatCont"> 
+       <!-- 별표서식 데이터 영역 --> 
+       <div id="lsBylInfoDiv">
+
+ 
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/js/jquery/jquery.fancybox-2.1.5.css">
+ 
+ 
+  <input type="hidden" name="bylNm" id="bylNm" value="항공안전법 시행령"> 
+  <input type="hidden" id="bylLsId" name="bylLs" value="012843"> 
+  <input type="hidden" id="bylSeq" name="bylSeq" value="18610623"> 
+  <input type="hidden" id="lsiSeq" name="lsiSeq" value="291977">  
+  <script type="text/javascript" src="/LSW/assets/js/jquery/jquery.fancybox-2.1.5.pack.js"></script> 
+  <!-- 2018.11.29. 2018 국가법령 - 추가 --> 
+  <script type="text/javaScript" language="javascript">
+    var bylSearchObj = new BylSearchObj();
+</script> 
+  <!-- 컨텐츠 영역 --> 
+  <div class="wrap_type"> 
+   <div class="area_tit"> 
+    <p class="ast_tit">항공안전법 시행령<br><span class="c1">[시행 2026. 11. 20.] [대통령령 제36850호, 2026. 11. 20., 일부개정]</span></p> 
+   </div> 
+   <div class="ast_cont"> 
+    <div class="cn"> 
+     <span class="tmi"></span> 
+     <span class="tle"></span> 
+     <span class="tri"></span> 
+     <span class="bmi"></span> 
+     <span class="ble"></span> 
+     <span class="bri"></span> 
+    </div> 
+    <!-- 목록 선택 영역 --> 
+    <ul class="ast_sel_list"> 
+     <li id="prboxList"> <label for="bylList">별표목록</label> <select id="bylList" style="width:70%">
+       <!-- 팝업 사이즈에 맞게 %, px로 사이즈 지정 --> <option value="18610613,0001,00,110201,20261120">[별표 1] 항공기등을 제작하려는 자 등에 대한 위반행위의 종류별 과징금의 금액(제5조 관련)</option> <option value="18610615,0001,02,110201,20261120">[별표 1의2] 전문교육기관 지정을 받은 자에 대한 위반행위의 종류별 과징금의 금액(제8조의3제1항 관련)</option> <option value="18610617,0002,00,110201,20261120">[별표 2] 항공교통업무증명을 받은 자에 대한 위반행위의 종류별 과징금의 금액(제19조제1항 관련)</option> <option value="18610619,0003,00,110201,20261120">[별표 3] 항공운송사업자 등에 대한 위반행위의 종류별 과징금의 금액(제21조제1항 관련)</option> <option value="18610621,0004,00,110201,20261120">[별표 4] 정비조직인증을 받은 자에 대한 위반행위의 종류별 과징금의 금액(제22조제1항 관련)</option> <option value="18610623,0005,00,110201,20261120" selected="selected">[별표 5] 과태료의 부과기준(제30조 관련)</option> </select> <a href="javascript:;" class="btn type" onclick="fHstLsBylList();return false;">선택</a> </li> 
+     <li id="bylListR">
+
+ 
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+ 
+ 
+  <label for="HstLsByl">별표연혁</label> 
+  <select id="HstLsByl" style="width:70%"> <option value="18610623" selected="selected">[별표 5] [시행 2026. 11. 20.] [대통령령 제36850호, 2026. 11. 20., 일부개정]</option> <option value="18589241">[별표 5] [시행 2026. 11. 13.] [대통령령 제36819호, 2026. 11. 10., 일부개정]</option> <option value="18228685">[별표 5] [시행 2026. 7. 9.] [대통령령 제36476호, 2026. 6. 30., 일부개정]</option> <option value="18228685">[별표 5] [시행 2026. 7. 1.] [대통령령 제36476호, 2026. 6. 30., 일부개정]</option> <option value="18228607">[별표 5] [시행 2026. 6. 30.] [대통령령 제36476호, 2026. 6. 30., 일부개정]</option> <option value="17758309">[별표 5] [시행 2025. 11. 28.] [대통령령 제35869호, 2025. 11. 25., 일부개정]</option> <option value="17670929">[별표 5] [시행 2025. 10. 1.] [대통령령 제35811호, 2025. 10. 1., 타법개정]</option> <option value="17225615">[별표 5] [시행 2025. 5. 20.] [대통령령 제35529호, 2025. 5. 20., 일부개정]</option> <option value="16933813">[별표 5] [시행 2025. 2. 21.] [대통령령 제35246호, 2025. 2. 7., 타법개정]</option> <option value="16640693">[별표 5] [시행 2025. 1. 19.] [대통령령 제34896호, 2024. 9. 19., 일부개정]</option> <option value="16640681">[별표 5] [시행 2025. 1. 17.] [대통령령 제34896호, 2024. 9. 19., 일부개정]</option> <option value="16640693">[별표 5] [시행 2025. 1. 17.] [대통령령 제34694호, 2024. 7. 9., 일부개정]</option> <option value="16640681">[별표 5] [시행 2024. 9. 20.] [대통령령 제34896호, 2024. 9. 19., 일부개정]</option> <option value="16531167">[별표 5] [시행 2024. 7. 31.] [대통령령 제34731호, 2024. 7. 23., 타법개정]</option> <option value="16491823">[별표 5] [시행 2024. 7. 17.] [대통령령 제34694호, 2024. 7. 9., 일부개정]</option> <option value="16301513">[별표 5] [시행 2024. 5. 27.] [대통령령 제34369호, 2024. 3. 29., 타법개정]</option> <option value="15996827">[별표 5] [시행 2023. 12. 12.] [대통령령 제33913호, 2023. 12. 12., 타법개정]</option> <option value="15863747">[별표 5] [시행 2023. 10. 19.] [대통령령 제33793호, 2023. 10. 10., 일부개정]</option> <option value="15633503">[별표 5] [시행 2023. 7. 11.] [대통령령 제33622호, 2023. 7. 11., 타법개정]</option> <option value="15432043">[별표 5] [시행 2023. 4. 25.] [대통령령 제33434호, 2023. 4. 25., 타법개정]</option> <option value="15115783">[별표 5] [시행 2023. 1. 19.] [대통령령 제33103호, 2022. 12. 20., 일부개정]</option> <option value="14576107">[별표 5] [시행 2022. 12. 8.] [대통령령 제32677호, 2022. 6. 7., 일부개정]</option> <option value="14586195">[별표 5] [시행 2022. 11. 27.] [대통령령 제32123호, 2021. 11. 16., 일부개정]</option> <option value="14576095">[별표 5] [시행 2022. 11. 27.] [대통령령 제30715호, 2020. 5. 26., 일부개정]</option> <option value="14153501">[별표 5] [시행 2022. 6. 7.] [대통령령 제32677호, 2022. 6. 7., 일부개정]</option> <option value="14153501">[별표 5] [시행 2021. 11. 19.] [대통령령 제32123호, 2021. 11. 16., 일부개정]</option> <option value="13108223">[별표 5] [시행 2021. 6. 9.] [대통령령 제31755호, 2021. 6. 8., 일부개정]</option> <option value="12637657">[별표 5] [시행 2021. 4. 1.] [대통령령 제31576호, 2021. 3. 30., 타법개정]</option> <option value="11645549">[별표 5] [시행 2021. 1. 1.] [대통령령 제30715호, 2020. 5. 26., 일부개정]</option> <option value="11645549">[별표 5] [시행 2020. 12. 10.] [대통령령 제31211호, 2020. 12. 1., 타법개정]</option> <option value="11642789">[별표 5] [시행 2020. 12. 10.] [대통령령 제31259호, 2020. 12. 10., 일부개정]</option> <option value="11643221">[별표 5] [시행 2020. 12. 10.] [대통령령 제31243호, 2020. 12. 8., 타법개정]</option> <option value="10340003">[별표 5] [시행 2020. 11. 3.] [대통령령 제31141호, 2020. 11. 3., 일부개정]</option> <option value="10422569">[별표 5] [시행 2020. 9. 10.] [대통령령 제31012호, 2020. 9. 10., 타법개정]</option> <option value="9511315">[별표 5] [시행 2020. 5. 27.] [대통령령 제30715호, 2020. 5. 26., 일부개정]</option> <option value="9007775">[별표 5] [시행 2020. 2. 28.] [대통령령 제30489호, 2020. 2. 25., 일부개정]</option> <option value="8286570">[별표 5] [시행 2019. 11. 28.] [대통령령 제30062호, 2019. 8. 27., 일부개정]</option> <option value="8286570">[별표 5] [시행 2019. 10. 8.] [대통령령 제30106호, 2019. 10. 8., 타법개정]</option> <option value="8158893">[별표 5] [시행 2019. 8. 27.] [대통령령 제30062호, 2019. 8. 27., 일부개정]</option> <option value="7928071">[별표 5] [시행 2019. 3. 30.] [대통령령 제27971호, 2017. 3. 29., 제정]</option> <option value="7928071">[별표 5] [시행 2019. 2. 8.] [대통령령 제29518호, 2019. 2. 8., 타법개정]</option> <option value="7919449">[별표 5] [시행 2019. 1. 17.] [대통령령 제29489호, 2019. 1. 15., 타법개정]</option> <option value="7548609">[별표 5] [시행 2018. 6. 27.] [대통령령 제28986호, 2018. 6. 19., 일부개정]</option> <option value="10135045">[별표 5] [시행 2018. 4. 25.] [대통령령 제28830호, 2018. 4. 24., 일부개정]</option> <option value="7162334">[별표 5] [시행 2017. 11. 10.] [대통령령 제28419호, 2017. 11. 7., 일부개정]</option> <option value="6982211">[별표 5] [시행 2017. 7. 18.] [대통령령 제28193호, 2017. 7. 17., 일부개정]</option> <option value="6921798">[별표 5] [시행 2017. 5. 30.] [대통령령 제28077호, 2017. 5. 29., 타법개정]</option> <option value="6880591">[별표 5] [시행 2017. 3. 30.] [대통령령 제27971호, 2017. 3. 29., 제정]</option> </select> 
+  <a href="javascript:void(0);" class="btn type" onclick="bylLsView(); return false;">선택</a> 
+ 
+</li> 
+    </ul> 
+   </div> 
+   <div class="ast_cont02"> 
+    <div class="cn"> 
+     <span class="tmi"></span> 
+     <span class="tle"></span> 
+     <span class="tri"></span> 
+     <span class="ble"></span> 
+     <span class="bri"></span> 
+    </div> 
+    <!-- Content 영역 --> 
+    <div class="form_cont" id="bylContents">
+
+ 
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+  <script type="text/javascript">
+    $(document).ready(function () {
+        // 한글,pdf 둘 다 없으면 저장 버튼 비활성화
+        if (!$("#hanFlSeq").val() && !$("#pdfFlSeq").val()) {
+            $("#bylSaveBtn").prop("disabled", true);
+        }
+
+        // 라디오 버튼 옵션 활성화
+        if ($("#hanFlSeq").val()) {
+            $("#saveBylHWPDiv").show();
+        }
+
+        if ($("#pdfFlSeq").val()) {
+            $("#saveBylPDFDiv").show();
+        }
+
+        if ($("#brtFlSeq").val()) {
+            $("#bylBrtSaveBtn").show();
+        }
+
+        if (document.body.className !== "dark") {
+            var bylViewer = document.querySelector('iframe[id^="fancybox-frame"]');
+            if(bylViewer){
+                bylViewer.src = bylViewer.src.replace('viewer/skin/','viewer/skin_light/')
+            }
+        }
+    })
+</script> 
+ 
+ 
+  <div class="fancybox-inner" id="pdf171582395" style="overflow: auto; width: auto; height: 100%;"> 
+   <iframe title="viewerPdf" id="fancybox-frame171582395" name="fancybox-frame1711343642316" class="fancybox-iframe" frameborder="0" vspace="0" hspace="0" width="100%" height="100%" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen="" scrolling="auto" src="https://www.law.go.kr/LSW/viewer/skin_light/doc.html?imageConverting=true&amp;convLocale=ko_KR&amp;key=171582395&amp;contextPath=/viewer/BYL/LS/2026/11/0128432026112036850/SKIN/171582395"></iframe> 
+  </div> 
+  <p id="bylContentsPrint" style="padding-top:17px;line-height:0;margin-left:0;display:none;"> <img src="/LSW/flDownload.do?flSeq=171582397" alt="법령별표 본문이미지"><br><br> <img src="/LSW/flDownload.do?flSeq=171582399" alt="법령별표 본문이미지"><br><br> <img src="/LSW/flDownload.do?flSeq=171582401" alt="법령별표 본문이미지"><br><br> <img src="/LSW/flDownload.do?flSeq=171582403" alt="법령별표 본문이미지"><br><br> <img src="/LSW/flDownload.do?flSeq=171582405" alt="법령별표 본문이미지"><br><br> <img src="/LSW/flDownload.do?flSeq=171582407" alt="법령별표 본문이미지"><br><br> <img src="/LSW/flDownload.do?flSeq=171582409" alt="법령별표 본문이미지"><br><br> <img src="/LSW/flDownload.do?flSeq=171582411" alt="법령별표 본문이미지"><br><br> </p> 
+  <input type="hidden" id="hanFlSeq" name="hanFlSeq" value="171582393"> 
+  <input type="hidden" id="odtFlSeq" name="odtFlSeq" value=""> 
+  <input type="hidden" id="pdfFlSeq" name="pdfFlSeq" value="171582395"> 
+  <input type="hidden" id="brtFlSeq" name="brtFlSeq" value=""> 
+  <input type="hidden" id="govLnkUrl" name="govLnkUrl" value=""> 
+ 
+</div> 
+   </div> 
+  </div> 
+  <!-- 별표파일 TEXT 다운로드 ACTION --> 
+ 
+</div> 
+       <!-- // 별표서식 데이터 영역 --> 
+      </div> 
+      <!-- // formatCont --> 
+     <div class="pageTop"><button type="button" class="btnTop">상단으로 이동</button></div></div> 
+     <!--/ cont --> 
+    </div> 
+    <!--/ viewContents --> 
+   </div> 
+   <!--/ viewContainer --> 
+  </div> 
+  <!--/ viewWrap --> 
+  <!-- 저장(파일종류 선택) 팝업 --> 
+  <div id="layer_saveType" class="layerPop layerType"> 
+   <div class="inner"> 
+    <!-- cont --> 
+    <div class="cont"> 
+     <!-- checkboxWrap --> 
+     <div class="checkboxWrap caseCol"> 
+      <div class="checkbox" id="saveBylHWPDiv" style=""> 
+       <input type="radio" name="saveByl" id="saveBylHWP" value="1" checked=""> 
+       <label for="saveBylHWP">HWP</label> 
+      </div> 
+      <div class="checkbox" id="saveBylPDFDiv" style=""> 
+       <input type="radio" name="saveByl" id="saveBylPDF" value="3"> 
+       <label for="saveBylPDF">PDF</label> 
+      </div> 
+     </div> 
+     <!-- // checkboxWrap --> 
+    </div> 
+    <!-- // cont --> 
+    <div class="btnBottom right"> 
+     <button class="btn btnWhite btnSm" type="button" onclick="fn_layer_close(this)">취소</button> 
+     <button class="btn btnInBlue btnSm" type="button" onclick="bylSave();">저장</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!-- // 저장(파일종류 선택) 팝업 -->   
+  <script type="text/javascript" src="/LSW/assets/js/common/hrefRemove.js"></script>  
+ 
+<a href="javascript:;" onclick="" title="법령용어 새 창 열림" class="glossaryDrag">법령용어</a></body></html>
