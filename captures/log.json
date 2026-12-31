@@ -1,18 +1,5 @@
 [
  {
-  "name": "dr-work24-film-search-1220",
-  "ok": true,
-  "status": 200,
-  "title": "채용정보 상세검색 | 일자리 찾기 | 채용정보",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 25998,
-  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EC%B4%AC%EC%98%81",
-  "at": "2026-12-20 08:45"
- },
- {
   "name": "dr-work24-survey-search-1220",
   "ok": true,
   "status": 200,
@@ -5145,6 +5132,12 @@
   ],
   "bytes": 33688,
   "at": "2026-12-31 09:55"
+ },
+ {
+  "name": "cy-2026000656-special-1231",
+  "ok": false,
+  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"특별공급 공급대상\").first\n",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656"
  },
  {
   "name": "cy-2026000656-special-1231",
