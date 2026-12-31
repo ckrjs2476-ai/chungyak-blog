@@ -1,31 +1,5 @@
 [
  {
-  "name": "sejong-l-sujain-dangcheom-gajeom-2026-12-calc-1",
-  "ok": true,
-  "status": null,
-  "title": "pages/calculator.md",
-  "size": [
-   760,
-   431
-  ],
-  "bytes": 19170,
-  "url": "pages/calculator.md",
-  "at": "2026-12-20 18:39"
- },
- {
-  "name": "sejong-l-sujain-dangcheom-gajeom-2026-12-calc-2",
-  "ok": true,
-  "status": null,
-  "title": "pages/calculator.md",
-  "size": [
-   760,
-   431
-  ],
-  "bytes": 18978,
-  "url": "pages/calculator.md",
-  "at": "2026-12-20 18:39"
- },
- {
   "name": "js-26470-sido-1220",
   "ok": true,
   "chart": {
@@ -5031,5 +5005,65 @@
   "bytes": 12022,
   "url": "https://droneportal.or.kr/main/web/contents/M050-02-04",
   "at": "2026-12-31 14:30"
+ },
+ {
+  "name": "cy-remainder-cheongyak-2027-01-04-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "1월 4일 무순위 청약, 천안라크원은 어떤 타입이 나왔나요?",
+   "answer": "12월 1순위에서 마감된 세 타입만 나왔고, 2,622건 몰린 84A가 181세대로 가장 많아요",
+   "compare": {
+    "head": [
+     "천안라크원 타입",
+     "12월 1순위 해당지역",
+     "1월 무순위"
+    ],
+    "rows": [
+     [
+      "84A (가점 최저 46점)",
+      "106세대에 2,622건",
+      "181세대"
+     ],
+     [
+      "84B (가점 최저 32점)",
+      "167세대에 386건",
+      "149세대"
+     ],
+     [
+      "118㎡",
+      "191세대에 1,254건",
+      "128세대"
+     ],
+     [
+      "102㎡",
+      "407세대에 70건",
+      "없음"
+     ]
+    ]
+   },
+   "source": "청약홈 본청약 경쟁률·무순위 공고",
+   "date": "2026년 12월 31일 집계"
+  },
+  "size": [
+   760,
+   547
+  ],
+  "bytes": 38102,
+  "at": "2026-12-31 18:40"
+ },
+ {
+  "name": "cy-2026910333-remndr",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 17444,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910333&pblancNo=2026910333",
+  "at": "2026-12-31 18:40"
  }
 ]
