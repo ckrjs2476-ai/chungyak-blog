@@ -1,18 +1,5 @@
 [
  {
-  "name": "dr-work24-drone-title-search-1220",
-  "ok": true,
-  "status": 200,
-  "title": "채용정보 상세검색 | 일자리 찾기 | 채용정보",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 25902,
-  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0",
-  "at": "2026-12-20 08:49"
- },
- {
   "name": "dr-drone-job-posting-work24-2026-card",
   "ok": true,
   "card": {
@@ -5144,5 +5131,41 @@
   "bytes": 17342,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
   "at": "2026-12-31 10:05"
+ },
+ {
+  "name": "gw-ilsanseo-gu-apartment-management-fee-2026-09-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "일산서구 아파트 관리비는 세대당 얼마인가요?",
+   "answer": "세대 평균 중앙값 25만 6,702원, 개별난방 8곳은 ㎡당 2,117원이에요",
+   "points": [
+    {
+     "label": "세대 평균 중앙값(91곳)",
+     "value": "25만 6,702원"
+    },
+    {
+     "label": "㎡당 중앙값",
+     "value": "2,474원"
+    },
+    {
+     "label": "지역난방 83곳 ㎡당",
+     "value": "2,482원"
+    },
+    {
+     "label": "개별난방 8곳 ㎡당",
+     "value": "2,117원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt)",
+   "date": "2026년 9월 부과분"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 29738,
+  "at": "2026-12-31 11:29"
  }
 ]
