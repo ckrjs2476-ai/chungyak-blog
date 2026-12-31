@@ -1,91 +1,5 @@
 [
  {
-  "name": "js-11590-calc-1220-1",
-  "ok": true,
-  "status": null,
-  "title": "blogs/jeonse/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 14930,
-  "url": "blogs/jeonse/pages/calculator.md",
-  "at": "2026-12-20 12:44"
- },
- {
-  "name": "js-11590-calc-1220-2",
-  "ok": true,
-  "status": null,
-  "title": "blogs/jeonse/pages/calculator.md",
-  "size": [
-   760,
-   354
-  ],
-  "bytes": 15050,
-  "url": "blogs/jeonse/pages/calculator.md",
-  "at": "2026-12-20 12:44"
- },
- {
-  "name": "dr-drone-taxi-how-it-flies-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "compare",
-   "title": "드론 택시는 어떤 원리로 날까요?",
-   "answer": "전기모터 분산추진으로 수직 이착륙하고, 지상 300~600m 회랑을 따라 날아요",
-   "compare": {
-    "head": [
-     "항목",
-     "초기 2025~",
-     "성숙기 2035~"
-    ],
-    "rows": [
-     [
-      "조종",
-      "기장 탑승 조종",
-      "자율비행"
-     ],
-     [
-      "하늘길",
-      "고정형 회랑",
-      "동적 회랑망"
-     ],
-     [
-      "교통관리",
-      "자동화 도입",
-      "완전자동화 주도"
-     ],
-     [
-      "항법",
-      "정밀위성항법",
-      "복합상대항법"
-     ]
-    ]
-   },
-   "source": "국토교통부 K-UAM 운용개념서 1.0, 항공정보포털",
-   "date": "2026-12-20"
-  },
-  "size": [
-   760,
-   507
-  ],
-  "bytes": 31986,
-  "at": "2026-12-20 14:25"
- },
- {
-  "name": "dr-airportal-kuam-1220",
-  "ok": true,
-  "status": 200,
-  "title": "항공정보포털시스템",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 26012,
-  "url": "https://airportal.go.kr/airplane/uamKo.do",
-  "at": "2026-12-20 14:25"
- },
- {
   "name": "cy-sejong-l-sujain-dangcheom-gajeom-2026-12-card",
   "ok": true,
   "card": {
@@ -5080,5 +4994,76 @@
   "ok": false,
   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://droneportal.or.kr/main/web/contents/M050-02-04\", waiting until \"networkidle\"\n",
   "url": "https://droneportal.or.kr/main/web/contents/M050-02-04"
+ },
+ {
+  "name": "dr-drone-park-practice-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "points",
+   "title": "드론연습장으로 쓰는 드론공원은 어디인가요?",
+   "answer": "국토부 지정 드론공원은 2026년 8월 4일 기준 대전·광주 북구·당진 3곳이에요",
+   "points": [
+    {
+     "label": "대전 드론공원",
+     "value": "고도 150m · 공역 약 274만㎡"
+    },
+    {
+     "label": "광주 북구 드론공원",
+     "value": "고도 150m · 공역 1만 375㎡"
+    },
+    {
+     "label": "당진 드론공원",
+     "value": "고도 100m · 공역 약 22만㎡"
+    }
+   ],
+   "source": "국토교통부공고 제2026-1033호(드론정보포털)",
+   "date": "2026년 12월 31일 확인"
+  },
+  "size": [
+   760,
+   442
+  ],
+  "bytes": 36018,
+  "at": "2026-12-31 14:28"
+ },
+ {
+  "name": "dr-law-dronelaw-11-2-1231b",
+  "ok": true,
+  "status": 200,
+  "title": "드론 활용의 촉진 및 기반조성에 관한 법률 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 54516,
+  "url": "https://www.law.go.kr/법령/드론활용의촉진및기반조성에관한법률/제11조의2",
+  "at": "2026-12-31 14:28"
+ },
+ {
+  "name": "dr-law-droneenf-12-2-1231b",
+  "ok": true,
+  "status": 200,
+  "title": "드론 활용의 촉진 및 기반조성에 관한 법률 시행령 > 법령 > 본문 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 48634,
+  "url": "https://www.law.go.kr/법령/드론활용의촉진및기반조성에관한법률시행령/제12조의2",
+  "at": "2026-12-31 14:28"
+ },
+ {
+  "name": "dr-droneportal-park-1231b",
+  "ok": true,
+  "status": 200,
+  "title": "드론공원 < 드론공역 < 드론인프라 | 드론정보포털",
+  "size": [
+   760,
+   99
+  ],
+  "bytes": 3648,
+  "url": "https://droneportal.or.kr/main/web/contents/M050-02-04",
+  "at": "2026-12-31 14:28"
  }
 ]
