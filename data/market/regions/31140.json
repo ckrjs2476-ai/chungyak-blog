@@ -2,62 +2,56 @@
  "lawd": "31140",
  "name": "울산광역시 남구",
  "months": 12,
- "updated": "2026-12-31",
- "trade_count": 3809,
- "cancel_count": 221,
- "n84": 1601,
- "median84": 48500,
- "p25_84": 34500,
- "p75_84": 70700,
- "median84_pyeong_excl": 1891,
- "new_n84": 152,
- "new_median84": 74375,
+ "updated": "2027-01-01",
+ "trade_count": 3316,
+ "cancel_count": 189,
+ "n84": 1388,
+ "median84": 48100,
+ "p25_84": 34000,
+ "p75_84": 70400,
+ "median84_pyeong_excl": 1882,
+ "new_n84": 125,
+ "new_median84": 74500,
  "new_build_years": 5,
  "umd84": {
   "신정동": {
-   "n": 472,
-   "median": 56100
+   "n": 400,
+   "median": 55250
   },
   "야음동": {
-   "n": 451,
-   "median": 70000
+   "n": 393,
+   "median": 68000
   },
   "달동": {
-   "n": 126,
-   "median": 37800
+   "n": 111,
+   "median": 37600
   },
   "삼산동": {
-   "n": 158,
-   "median": 41750
+   "n": 142,
+   "median": 40500
   },
   "무거동": {
-   "n": 160,
-   "median": 35800
+   "n": 136,
+   "median": 34500
   },
   "선암동": {
-   "n": 41,
-   "median": 21800
+   "n": 38,
+   "median": 21650
   },
   "옥동": {
-   "n": 141,
-   "median": 42000
+   "n": 126,
+   "median": 43500
   },
   "두왕동": {
-   "n": 48,
-   "median": 49350
+   "n": 39,
+   "median": 49500
   },
   "매암동": {
-   "n": 4,
-   "median": 19450
+   "n": 3,
+   "median": 19400
   }
  },
  "monthly": [
-  {
-   "month": "2026-01",
-   "count": 493,
-   "n84": 213,
-   "median84": 50250
-  },
   {
    "month": "2026-02",
    "count": 357,
@@ -128,63 +122,63 @@
  "top_apts": [
   {
    "name": "야음동 번영로하늘채센트럴파크",
-   "count": 89,
+   "count": 80,
    "median84": 76400,
    "built": 2022
   },
   {
-   "name": "야음동 신정현대홈타운1",
-   "count": 86,
-   "median84": 42000,
-   "built": 1999
-  },
-  {
    "name": "야음동 신정현대홈타운2",
-   "count": 86,
+   "count": 79,
    "median84": 45000,
    "built": 1999
   },
   {
+   "name": "야음동 신정현대홈타운1",
+   "count": 78,
+   "median84": 42000,
+   "built": 1999
+  },
+  {
    "name": "신정동 울산신정푸르지오",
-   "count": 85,
-   "median84": 69000,
+   "count": 74,
+   "median84": 69500,
    "built": 2012
   },
   {
-   "name": "야음동 대현더샵",
-   "count": 79,
-   "median84": 84900,
-   "built": 2018
-  },
-  {
    "name": "삼산동 세양청구마을",
-   "count": 78,
+   "count": 73,
    "median84": 36500,
    "built": 1997
   },
   {
-   "name": "야음동 울산번영로두산위브",
-   "count": 66,
-   "median84": 72400,
-   "built": 2017
+   "name": "야음동 대현더샵",
+   "count": 63,
+   "median84": 85000,
+   "built": 2018
   },
   {
    "name": "무거동 굴화주공1",
-   "count": 64,
+   "count": 56,
    "median84": null,
    "built": 1997
   },
   {
-   "name": "무거동 옥현으뜸마을주공3",
-   "count": 60,
-   "median84": 49400,
-   "built": 2001
+   "name": "야음동 울산번영로두산위브",
+   "count": 52,
+   "median84": 72000,
+   "built": 2017
   },
   {
    "name": "야음동 롯데캐슬골드1단지",
-   "count": 56,
+   "count": 52,
    "median84": 55700,
    "built": 2008
+  },
+  {
+   "name": "무거동 옥현으뜸마을주공3",
+   "count": 51,
+   "median84": 49650,
+   "built": 2001
   }
  ]
 }

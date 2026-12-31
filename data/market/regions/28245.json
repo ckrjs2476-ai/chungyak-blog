@@ -2,66 +2,60 @@
  "lawd": "28245",
  "name": "인천광역시 계양구",
  "months": 12,
- "updated": "2026-12-31",
- "trade_count": 2638,
- "cancel_count": 108,
- "n84": 573,
+ "updated": "2027-01-01",
+ "trade_count": 2392,
+ "cancel_count": 94,
+ "n84": 510,
  "median84": 35500,
  "p25_84": 30000,
- "p75_84": 41650,
- "median84_pyeong_excl": 1382,
- "new_n84": 59,
- "new_median84": 64000,
+ "p75_84": 42000,
+ "median84_pyeong_excl": 1383,
+ "new_n84": 29,
+ "new_median84": 82500,
  "new_build_years": 5,
  "umd84": {
   "계산동": {
-   "n": 47,
+   "n": 39,
    "median": 34500
   },
   "작전동": {
-   "n": 155,
+   "n": 136,
    "median": 33000
   },
   "효성동": {
-   "n": 138,
+   "n": 122,
    "median": 29500
   },
   "용종동": {
-   "n": 72,
+   "n": 69,
    "median": 38500
   },
   "귤현동": {
-   "n": 39,
+   "n": 35,
    "median": 46300
   },
   "박촌동": {
-   "n": 38,
-   "median": 41375
+   "n": 35,
+   "median": 41500
   },
   "동양동": {
-   "n": 21,
-   "median": 39400
+   "n": 19,
+   "median": 41000
   },
   "오류동": {
-   "n": 22,
+   "n": 20,
    "median": 29500
   },
   "이화동": {
-   "n": 17,
+   "n": 13,
    "median": 37200
   },
   "서운동": {
-   "n": 20,
-   "median": 58500
+   "n": 18,
+   "median": 58450
   }
  },
  "monthly": [
-  {
-   "month": "2026-01",
-   "count": 246,
-   "n84": 63,
-   "median84": 35000
-  },
   {
    "month": "2026-02",
    "count": 191,
@@ -132,63 +126,63 @@
  "top_apts": [
   {
    "name": "작전동 힐스테이트자이계양",
-   "count": 123,
+   "count": 107,
    "median84": 83000,
    "built": 2024
   },
   {
    "name": "병방동 학마을한진",
-   "count": 101,
+   "count": 87,
    "median84": null,
    "built": 1998
   },
   {
    "name": "효성동 e편한세상 계양 더프리미어",
-   "count": 98,
+   "count": 83,
    "median84": 62800,
    "built": 2021
   },
   {
    "name": "작전동 도두리마을대동",
-   "count": 74,
+   "count": 68,
    "median84": null,
    "built": 1997
   },
   {
    "name": "병방동 학마을서해",
-   "count": 72,
+   "count": 64,
    "median84": null,
    "built": 1997
   },
   {
    "name": "서운동 계양효성해링턴플레이스",
-   "count": 60,
-   "median84": 59800,
+   "count": 57,
+   "median84": 58500,
    "built": 2021
   },
   {
    "name": "작전동 까치마을태화",
-   "count": 54,
+   "count": 50,
    "median84": null,
    "built": 1997
   },
   {
-   "name": "오류동 신동아",
-   "count": 54,
-   "median84": 29500,
-   "built": 1997
-  },
-  {
    "name": "작전동 까치마을한진",
-   "count": 54,
+   "count": 50,
    "median84": null,
    "built": 1997
   },
   {
    "name": "계산동 주공",
-   "count": 53,
+   "count": 49,
    "median84": null,
    "built": 1990
+  },
+  {
+   "name": "오류동 신동아",
+   "count": 47,
+   "median84": 29500,
+   "built": 1997
   }
  ]
 }
