@@ -1,0 +1,95 @@
+{
+ "corp_code": "01557028",
+ "corp_name": "디알엑스",
+ "rcept_no": "20261231000549",
+ "rcept_dt": "20261231",
+ "report_nm": "증권신고서(지분증권)",
+ "corp_cls": "E",
+ "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000549",
+ "subscription": "2027년 01월 25일",
+ "payment_date": "2027년 01월 25일",
+ "notice_date": "-",
+ "allot_date": "-",
+ "stock_kind": "보통주",
+ "shares": null,
+ "face_value": 100,
+ "price": null,
+ "total": 20900208000,
+ "method": "일반공모",
+ "underwriters": [
+  {
+   "name": "-",
+   "shares": null,
+   "amount": null,
+   "fee": null,
+   "how": "-"
+  }
+ ],
+ "fund_uses": [
+  {
+   "use": "e스포츠 생태계 확장",
+   "amount": 3995628000,
+   "share_pct": 19.1,
+   "amount_eok": 40.0
+  },
+  {
+   "use": "콘텐츠 IP 사업 확장 및 게임 퍼블리싱 사업 개발",
+   "amount": 9732940000,
+   "share_pct": 46.6,
+   "amount_eok": 97.3
+  },
+  {
+   "use": "운영자금",
+   "amount": 4302984000,
+   "share_pct": 20.6,
+   "amount_eok": 43.0
+  },
+  {
+   "use": "발행제비용",
+   "amount": 2868656000,
+   "share_pct": 13.7,
+   "amount_eok": 28.7
+  }
+ ],
+ "fund_total": 20900208000,
+ "sellers": [],
+ "sell_shares": null,
+ "company": {
+  "corp_name": "디알엑스 주식회사",
+  "ceo_nm": "박정무, 양선일",
+  "induty_code": "91199",
+  "est_dt": "20190709",
+  "hm_url": "drx.gg",
+  "adres": "서울특별시 마포구 독막로7길 59 (서교동, DRX빌딩)"
+ },
+ "raw_groups": [
+  "일반사항",
+  "증권의종류",
+  "인수인정보",
+  "자금의사용목적",
+  "매출인에관한사항",
+  "일반청약자환매청구권"
+ ],
+ "is_spac": false,
+ "price_confirmed": false,
+ "correction_requested": false,
+ "lead_underwriter": null,
+ "underwriting_fee_pct": null,
+ "total_eok": 209.0,
+ "fund_matches_total": true,
+ "fund_uses_unreliable": false,
+ "company_age_years": 7,
+ "total_rank": 7,
+ "total_rank_of": 9,
+ "total_vs_median_pct": -20.8,
+ "top_fund_use": {
+  "use": "콘텐츠 IP 사업 확장 및 게임 퍼블리싱 사업 개발",
+  "amount": 9732940000,
+  "share_pct": 46.6,
+  "amount_eok": 97.3
+ },
+ "compare_median_total": 26400000000,
+ "compare_count": 9,
+ "median_fee_pct": 2.29,
+ "compare_median_total_eok": 264.0
+}
