@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-work24-survey-search-1220",
-  "ok": true,
-  "status": 200,
-  "title": "채용정보 상세검색 | 일자리 찾기 | 채용정보",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 26010,
-  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EC%B8%A1%EB%9F%89",
-  "at": "2026-12-20 08:46"
- },
- {
-  "name": "dr-work24-repair-search-1220",
-  "ok": true,
-  "status": 200,
-  "title": "채용정보 상세검색 | 일자리 찾기 | 채용정보",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 26004,
-  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EC%A0%95%EB%B9%84",
-  "at": "2026-12-20 08:46"
- },
- {
   "name": "dr-work24-drone-title-search-1220",
   "ok": true,
   "status": 200,
@@ -5144,5 +5118,31 @@
   "ok": false,
   "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"특별공급 공급대상\").first\n",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656"
+ },
+ {
+  "name": "cy-2026000656-price-1231",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   265
+  ],
+  "bytes": 9786,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
+  "at": "2026-12-31 10:05"
+ },
+ {
+  "name": "cy-2026000656-schedule-1231",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   387
+  ],
+  "bytes": 17342,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
+  "at": "2026-12-31 10:05"
  }
 ]
