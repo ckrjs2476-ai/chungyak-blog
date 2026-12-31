@@ -1,31 +1,5 @@
 [
  {
-  "name": "dr-work24-pilot-search-1220",
-  "ok": true,
-  "status": 200,
-  "title": "채용정보 상세검색 | 일자리 찾기 | 채용정보",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 25990,
-  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EC%A1%B0%EC%A2%85",
-  "at": "2026-12-20 08:45"
- },
- {
-  "name": "dr-work24-spray-search-1220",
-  "ok": true,
-  "status": 200,
-  "title": "채용정보 상세검색 | 일자리 찾기 | 채용정보",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 25998,
-  "url": "https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?srcKeyword=%EB%93%9C%EB%A1%A0%20%EB%B0%A9%EC%A0%9C",
-  "at": "2026-12-20 08:45"
- },
- {
   "name": "dr-work24-film-search-1220",
   "ok": true,
   "status": 200,
@@ -5124,5 +5098,58 @@
   ],
   "bytes": 37062,
   "at": "2026-12-30 21:19"
+ },
+ {
+  "name": "cy-goyang-changneung-s2-gonggong-bunyangga-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "compare",
+   "title": "고양창릉 S-2 공공분양 분양가는 지분적립형과 얼마나 다른가요?",
+   "answer": "3.3㎡당 2,374만 원과 2,353만 원, 경기 공공분양 29곳 중 6위와 7위",
+   "compare": {
+    "head": [
+     "S-2블록",
+     "공공분양",
+     "지분적립형"
+    ],
+    "rows": [
+     [
+      "3.3㎡당 평균",
+      "2,374만 원",
+      "2,353만 원"
+     ],
+     [
+      "특공 / 전체",
+      "580 / 773세대",
+      "194 / 284세대"
+     ],
+     [
+      "특공 비중",
+      "75%",
+      "68%"
+     ],
+     [
+      "1순위",
+      "1월 25일",
+      "1월 25~26일"
+     ]
+    ]
+   },
+   "source": "청약홈 입주자모집공고",
+   "date": "2026년 12월 30일 공고"
+  },
+  "size": [
+   760,
+   517
+  ],
+  "bytes": 33688,
+  "at": "2026-12-31 09:55"
+ },
+ {
+  "name": "cy-2026000656-special-1231",
+  "ok": false,
+  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"특별공급 공급대상\").first\n",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656"
  }
 ]
