@@ -1,137 +1,5 @@
 [
  {
-  "name": "cy-2025000420-price-changwon1220",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   293
-  ],
-  "bytes": 9968,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2025000420&pblancNo=2025000420",
-  "at": "2026-12-20 09:52"
- },
- {
-  "name": "gw-dongan-gu-apartment-management-fee-2026-08-chart",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "41173",
-   "code": "A43108005"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 16522,
-  "at": "2026-12-20 11:27"
- },
- {
-  "name": "gw-dongan-gu-apartment-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "동안구 아파트 관리비는 얼마인가요?",
-   "answer": "세대당 중앙값 28만 4,444원, ㎡당 중앙값 2,816원이에요",
-   "compare": {
-    "head": [
-     "구분",
-     "1위 목련3단지우성",
-     "80위 인덕원센트럴푸르지오"
-    ],
-    "rows": [
-     [
-      "㎡당 합계",
-      "3,778원",
-      "2,003원"
-     ],
-     [
-      "㎡당 공용관리비",
-      "1,922원",
-      "720원"
-     ],
-     [
-      "세대 평균",
-      "20만 670원",
-      "20만 8,144원"
-     ]
-    ]
-   },
-   "source": "K-apt 2026년 8월 부과분, 관리비 돋보기 계산",
-   "date": "2026-12-20"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 28482,
-  "at": "2026-12-20 11:27"
- },
- {
-  "name": "js-11590-dong-1220",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "11590",
-   "highlight": "사당동"
-  },
-  "size": [
-   760,
-   396
-  ],
-  "bytes": 14034,
-  "at": "2026-12-20 12:44"
- },
- {
-  "name": "js-sadang-dong-1220-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "compare",
-   "title": "사당동 아파트 전세는 얼마입니까?",
-   "answer": "84㎡ 중앙값 7억 4,000만 원, 동 전세가율 46.8%이고 단지별로는 35.1%부터 69.4%까지 갈립니다",
-   "compare": {
-    "head": [
-     "사당동 단지(준공)",
-     "84㎡ 전세",
-     "전세가율"
-    ],
-    "rows": [
-     [
-      "대림(169-8)(1990)",
-      "6억 원",
-      "35.1%"
-     ],
-     [
-      "사당우성3(1993)",
-      "6억 5,000만 원",
-      "35.4%"
-     ],
-     [
-      "대성유니드(2009)",
-      "6억 5,750만 원",
-      "64.9%"
-     ],
-     [
-      "삼성(1999)",
-      "6억 3,500만 원",
-      "69.4%"
-     ]
-    ]
-   },
-   "source": "국토교통부 실거래가, 전세 온도계 계산",
-   "date": "2026-12-08"
-  },
-  "size": [
-   760,
-   507
-  ],
-  "bytes": 35974,
-  "at": "2026-12-20 12:44"
- },
- {
   "name": "js-11590-calc-1220-1",
   "ok": true,
   "status": null,
@@ -5146,5 +5014,71 @@
   ],
   "bytes": 33384,
   "at": "2026-12-31 12:44"
+ },
+ {
+  "name": "dr-drone-park-practice-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "compare",
+   "title": "드론연습장으로 쓰는 드론공원은 어디인가요?",
+   "answer": "국토부 지정 드론공원은 2026년 8월 4일 기준 대전·광주 북구·당진 3곳",
+   "compare": {
+    "head": [
+     "드론공원",
+     "공역 면적",
+     "비행가능고도"
+    ],
+    "rows": [
+     [
+      "대전(대덕구 문평동)",
+      "약 274만㎡",
+      "150m"
+     ],
+     [
+      "광주 북구(시민의 숲)",
+      "1만 375㎡",
+      "150m"
+     ],
+     [
+      "당진(석문면 장고항리)",
+      "약 22만㎡",
+      "100m"
+     ]
+    ]
+   },
+   "source": "국토교통부공고 제2026-1033호(드론정보포털)",
+   "date": "2026년 12월 31일 확인"
+  },
+  "size": [
+   760,
+   429
+  ],
+  "bytes": 31472,
+  "at": "2026-12-31 14:23"
+ },
+ {
+  "name": "dr-law-dronelaw-11-2-1231",
+  "ok": false,
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%93%9C%EB%A1%A0%ED%99%9C%EC%9A%A9%EC%9D%98%EC%B4%89%EC%A7%84%EB%B0%8F%EA%B8%B0%EB%B0%98%EC%A1%B0%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%A0%9C11%EC%A1%B0%EC%9D%982\", waitin",
+  "url": "https://www.law.go.kr/법령/드론활용의촉진및기반조성에관한법률/제11조의2"
+ },
+ {
+  "name": "dr-law-droneenf-12-2-1231",
+  "ok": false,
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%93%9C%EB%A1%A0%ED%99%9C%EC%9A%A9%EC%9D%98%EC%B4%89%EC%A7%84%EB%B0%8F%EA%B8%B0%EB%B0%98%EC%A1%B0%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C12%",
+  "url": "https://www.law.go.kr/법령/드론활용의촉진및기반조성에관한법률시행령/제12조의2"
+ },
+ {
+  "name": "dr-law-dronerule-4-2-1231",
+  "ok": false,
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%93%9C%EB%A1%A0%ED%99%9C%EC%9A%A9%EC%9D%98%EC%B4%89%EC%A7%84%EB%B0%8F%EA%B8%B0%EB%B0%98%EC%A1%B0%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC",
+  "url": "https://www.law.go.kr/법령/드론활용의촉진및기반조성에관한법률시행규칙/제4조의2"
+ },
+ {
+  "name": "dr-droneportal-park-1231",
+  "ok": false,
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://droneportal.or.kr/main/web/contents/M050-02-04\", waiting until \"networkidle\"\n",
+  "url": "https://droneportal.or.kr/main/web/contents/M050-02-04"
  }
 ]
