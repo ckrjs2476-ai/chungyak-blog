@@ -453,4 +453,4 @@
   - 관리비 2: songdo-sharp-first-world-management-fee·ilsanseo-gu-apartment-management-fee(새 글)
 - 12번째 전세 ulsan-jung-gu-jeonse-gap-2026-12(새 글, 크롤링됨-미색인)에서 할당량 초과 → 다음 날 우선
 - 다음 실행 우선순위(요청 안 된 글 — 이 줄에 slug가 적혀 있어도 미요청): 전세 ulsan-jung-gu-jeonse-gap-2026-12 → 전세 icheon-changjeon-dong-jeonse-2026-12 → 전세 gyeongju-yonggang-dong-jeonse-2026-12 → 관리비 common-management-fee-yangju-2026-09 → 리디렉션 오류 글 5건(각 블로그 상세 목록에서 오래된 순, 기록된 글·공모주 retired 제외) → 새 글 → 일반 순서
-- Bing: 로그아웃 지속(15일째), 제출 0건
+- Bing: 로그인 확인(사용자가 로그인함) → 5개 사이트 110건 제출 성공(드론 26·청약 32·관리비 26·전세 24·공모주 2, 드론 총정리 3페이지 포함, 공모주 retired 제외). 미제출 0건
