@@ -90,3 +90,17 @@
 - "‘드론 특별승인제’는 안전기준 충족 시 그간 금지됐던 야간 시간대, 육안거리 밖 비행을 사례별로 검토·허용하는 제도"
 - 숫자: 2017년 11월 9일, 11월 10일
 - 계산: 2017년 11월 야간 특별승인제 → 2022년 4월 2일 광안리 상설 공연, 4년 5개월 뒤
+
+## 2026-12-31 보강 확인
+- 확인일: 2026-12-31 (이번 실행에서 WebSearch → WebFetch로 다시 열어 확인)
+- 부산광역시 '「Gwangalli M Drone×Laser Show」 Dec 31 (Thu) New Year's Countdown Special Show' (2026-12-23 게시)
+  - URL: https://www.busan.go.kr/eng/bsnews01/1768784
+  - "December 31, 2026 (Thu) at 23:50", "One-time performance", "3,000 drones", 레이저 함께
+  - 교통 통제: "Between the intersection in front of the Gwangalli SUP Zone and Millak Raw Fish Town", "December 31, 2026 (Thu) 23:00 – January 1, 2027 (Fri) 01:00" → 2시간
+  - 생중계: 유튜브 '수영구 TV'. 날씨·통신 사정으로 전날·당일 취소·지연 가능, 무료 관람
+- 부산광역시 행사 달력 'Gwangalli M Drone Light Show' (2027년 판)
+  - URL: https://www.busan.go.kr/eng/bsevents/1766582
+  - 기간 "2027-01-01 (Fri) ~ 2027-02-27 (Sat)", "Every Saturday, at 19:00, 21:00", 약 12분, 드론 1,000대, 무료, 문의 (051)610-4882
+  - 1월 주제·레이저 날짜를 적은 달별 공지는 12/31 기준 검색에서 찾지 못함
+- 부산광역시 12월 일정 공지(https://www.busan.go.kr/eng/bsnews01/1766064, 12/3): 12월 5·12·19·26일 19시·21시, 31일 23시 50분 1회 — 바뀐 것 없음
+- 계산: 2027년 1월 토요일 2·9·16·23·30일(5번), 2월 토요일 6·13·20·27일(4번) → 9번 × 2회 = 18회 / 2월 27일까지
