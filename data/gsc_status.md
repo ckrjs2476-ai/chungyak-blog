@@ -439,3 +439,18 @@
 - 6번째 공모주 2026/10 ipo-december-2026-12(리디렉션)에서 '오류 발생: 색인 생성 요청을 제출하는 중에 문제가 발생했습니다' → 규칙대로 그날 중단(12/20과 같은 일시 오류로 보임)
 - 다음 실행 우선순위: 공모주 2026/10 ipo-december-2026-12 → 드론 2026/11 drone-survey-law-2026 → 청약 2026/10 elif-siheung-prime-bunyangga-2026-10 → 새 글(드론 drone-no-fly-zone-penalty-2026·drone-battery-charger-standards-2026, 청약 elif-jinju-competition-2026-12·geomdan-seohae-grandble-lavie, 관리비 songdo-sharp-first-world-management-fee, 전세 ulsan-jung-gu-jeonse-gap-2026-12) → 일반 순서. 공모주 retired 10개 제외
 - Bing: 로그아웃 지속(14일째), 제출 0건
+
+## 2026-12-31 밤
+- 색인 보고서 12/28 기준으로 갱신(12/25 대비):
+  - 색인: 드론 4·관리비 0·공모주 2·청약 13·전세 15(+1)
+  - 크롤링됨-미색인: 드론 146(+18, '실패함')·관리비 105(+14)·공모주 39(+4)·청약 106(+19)·전세 94(+13)
+  - 발견됨-미색인: 드론 9·관리비 43·공모주 7·청약 46·전세 23
+  - 리디렉션 오류(시작됨): 드론 29(-3)·관리비 33(-4)·공모주 31(-2)·청약 41(-3)·전세 37(-3) → 합계 171(12/25 186, 12/21 199)
+- 색인 생성 요청됨 11건 (리디렉션 오류 3건):
+  - 공모주 1: 2026/10 ipo-december-2026-12(리디렉션, 어제 오류 → 오늘 성공)
+  - 드론 4: 2026/11 drone-survey-law-2026(리디렉션), drone-no-fly-zone-penalty-2026·drone-battery-charger-standards-2026·drone-park-practice-2026(새 글)
+  - 청약 4: 2026/10 elif-siheung-prime-bunyangga-2026-10(리디렉션), elif-jinju-competition-2026-12·geomdan-seohae-grandble-lavie·goyang-changneung-s2-gonggong-bunyangga(새 글)
+  - 관리비 2: songdo-sharp-first-world-management-fee·ilsanseo-gu-apartment-management-fee(새 글)
+- 12번째 전세 ulsan-jung-gu-jeonse-gap-2026-12(새 글, 크롤링됨-미색인)에서 할당량 초과 → 다음 날 우선
+- 다음 실행 우선순위(요청 안 된 글 — 이 줄에 slug가 적혀 있어도 미요청): 전세 ulsan-jung-gu-jeonse-gap-2026-12 → 전세 icheon-changjeon-dong-jeonse-2026-12 → 전세 gyeongju-yonggang-dong-jeonse-2026-12 → 관리비 common-management-fee-yangju-2026-09 → 리디렉션 오류 글 5건(각 블로그 상세 목록에서 오래된 순, 기록된 글·공모주 retired 제외) → 새 글 → 일반 순서
+- Bing: 로그아웃 지속(15일째), 제출 0건
