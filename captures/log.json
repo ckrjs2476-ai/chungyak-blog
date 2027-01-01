@@ -1,56 +1,5 @@
 [
  {
-  "name": "gw-deogyang-gu-apartment-management-fee-2026-09-chart",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "41281",
-   "code": "A10023591"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 15952,
-  "at": "2026-12-21 21:19"
- },
- {
-  "name": "gw-deogyang-gu-apartment-management-fee-2026-09-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "덕양구 아파트 관리비는 한 달에 얼마인가요?",
-   "answer": "세대당 중앙값 24만 2,632원, ㎡당 2,416원은 101개 시군구 중 41위예요",
-   "points": [
-    {
-     "label": "세대당 중앙값",
-     "value": "24만 2,632원"
-    },
-    {
-     "label": "㎡당 합계 중앙값",
-     "value": "2,416원"
-    },
-    {
-     "label": "1위 지축나인포레",
-     "value": "4,369원"
-    },
-    {
-     "label": "1위 단지 전기료",
-     "value": "1,701원"
-    }
-   ],
-   "source": "K-apt 2026년 9월 부과분, 관리비 돋보기 계산",
-   "date": "2026-12-21"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 29380,
-  "at": "2026-12-21 21:19"
- },
- {
   "name": "gm-innovo-therapeutics-rank-2026-11-card",
   "ok": true,
   "card": {
@@ -5083,5 +5032,31 @@
   "bytes": 33968,
   "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258132&chrClsCd=010201",
   "at": "2027-01-02 08:53"
+ },
+ {
+  "name": "dr-rtk-uav-survey-rule-probe",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치 측량 작업규정 > 행정규칙 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 40218,
+  "url": "https://www.law.go.kr/행정규칙/무인비행장치측량작업규정",
+  "at": "2027-01-02 08:55"
+ },
+ {
+  "name": "dr-rtk-admrul-search-probe",
+  "ok": true,
+  "status": 200,
+  "title": "행정규칙 > 현행행정규칙 > 규칙명 | 국가법령정보센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 16486,
+  "url": "https://www.law.go.kr/LSW/admRulSc.do?menuId=5&subMenuId=41&tabMenuId=183&query=%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98",
+  "at": "2027-01-02 08:55"
  }
 ]
