@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "weekly_competition": [
   {
    "no": "2026000641",
@@ -129,26 +129,6 @@
      "ty": "118.74",
      "price": 93560,
      "pyeong_price": null
-    }
-   ]
-  },
-  {
-   "no": "2026930054",
-   "name": "동작 보라매역 프리센트",
-   "region": "서울",
-   "households": 2,
-   "rcept_date": "2026-12-29",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
-   "types": [
-    {
-     "ty": "42.76C",
-     "price": 66100,
-     "pyeong_price": 3128
-    },
-    {
-     "ty": "43.211D",
-     "price": 68700,
-     "pyeong_price": 3217
     }
    ]
   }
@@ -1886,6 +1866,20 @@
    "max": {
     "score": 35,
     "ty": "59.9906A"
+   }
+  },
+  {
+   "no": "2026000610",
+   "name": "남한산성입구역 한신더휴 아르크엘",
+   "region": "경기",
+   "min": {
+    "score": 0,
+    "ty": "104.99",
+    "reside": "해당지역"
+   },
+   "max": {
+    "score": 69,
+    "ty": "75.99B"
    }
   },
   {
