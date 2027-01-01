@@ -1,60 +1,5 @@
 [
  {
-  "name": "cy-2026000097-price",
-  "ok": true,
-  "status": 200,
-  "title": "청약홈",
-  "size": [
-   760,
-   238
-  ],
-  "bytes": 8996,
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000097&pblancNo=2026000097",
-  "at": "2026-12-21 09:52"
- },
- {
-  "name": "gw-dobong-hanshin-management-fee-2026-08-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "compare",
-   "title": "도봉한신 관리비는 한 달에 얼마인가요?",
-   "answer": "세대당 25만 1,721원, ㎡당 합계는 도봉구 49곳 중 23위예요",
-   "compare": {
-    "head": [
-     "구분(㎡당)",
-     "도봉한신",
-     "도봉구 중앙값"
-    ],
-    "rows": [
-     [
-      "공용관리비",
-      "955원",
-      "1,111원"
-     ],
-     [
-      "장기수선충당금",
-      "390원",
-      "300원"
-     ],
-     [
-      "합계",
-      "2,458원",
-      "2,435원"
-     ]
-    ]
-   },
-   "source": "K-apt 2026년 8월 부과분, 관리비 돋보기 계산",
-   "date": "2026-12-21"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 26262,
-  "at": "2026-12-21 11:27"
- },
- {
   "name": "js-52130-dong-1221",
   "ok": true,
   "chart": {
@@ -5100,5 +5045,43 @@
   ],
   "bytes": 29036,
   "at": "2027-01-01 12:45"
+ },
+ {
+  "name": "dr-drone-registration-expansion-notice-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "드론 기체신고 기준, 어떻게 바뀌어 왔나요?",
+   "answer": "지금은 사업용 전부와 비사업용 2kg 초과, 2026년 9월 대상 확대안 예고",
+   "steps": [
+    "1999년 항공법: 장치 신고제 시작",
+    "2020년 2월 18일: 2kg 초과 신고 의무 발표",
+    "2021년: 비사업용 2kg 초과까지 확대",
+    "2026년 9월 15일: 신고 대상 확대 입법예고",
+    "2026년 10월 26일: 의견 마감, 625건"
+   ],
+   "source": "국민참여입법센터 국토교통부공고 제2026-1172호, 정책브리핑",
+   "date": "2027-01-01 확인"
+  },
+  "size": [
+   760,
+   567
+  ],
+  "bytes": 38508,
+  "at": "2027-01-01 14:25"
+ },
+ {
+  "name": "dr-lawmaking-notice-88598-0101",
+  "ok": true,
+  "status": 200,
+  "title": "국민참여입법센터",
+  "size": [
+   760,
+   622
+  ],
+  "bytes": 6656,
+  "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88598",
+  "at": "2027-01-01 14:25"
  }
 ]
