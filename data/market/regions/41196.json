@@ -2,46 +2,40 @@
  "lawd": "41196",
  "name": "경기도 부천시 오정구",
  "months": 12,
- "updated": "2026-12-28",
- "trade_count": 593,
- "cancel_count": 18,
- "n84": 107,
- "median84": 62000,
+ "updated": "2027-01-01",
+ "trade_count": 552,
+ "cancel_count": 17,
+ "n84": 104,
+ "median84": 60500,
  "p25_84": 49000,
- "p75_84": 74500,
- "median84_pyeong_excl": 2412,
- "new_n84": 7,
- "new_median84": 50000,
+ "p75_84": 74000,
+ "median84_pyeong_excl": 2364,
+ "new_n84": 5,
+ "new_median84": 59900,
  "new_build_years": 5,
  "umd84": {
+  "고강동": {
+   "n": 8,
+   "median": 45500
+  },
+  "여월동": {
+   "n": 42,
+   "median": 75500
+  },
   "오정동": {
    "n": 39,
    "median": 57500
   },
   "원종동": {
-   "n": 15,
-   "median": 49500
-  },
-  "여월동": {
-   "n": 43,
-   "median": 76000
+   "n": 11,
+   "median": 49000
   },
   "삼정동": {
    "n": 3,
    "median": 44300
-  },
-  "고강동": {
-   "n": 6,
-   "median": 45500
   }
  },
  "monthly": [
-  {
-   "month": "2026-01",
-   "count": 52,
-   "n84": 6,
-   "median84": 64250
-  },
   {
    "month": "2026-02",
    "count": 43,
@@ -104,53 +98,41 @@
   },
   {
    "month": "2026-12",
-   "count": 21,
-   "n84": 7,
-   "median84": 63500
+   "count": 32,
+   "n84": 10,
+   "median84": 61250
   }
  ],
  "top_apts": [
   {
    "name": "여월동 여월휴먼시아3단지",
    "count": 28,
-   "median84": 74250,
+   "median84": 74000,
    "built": 2007
   },
   {
    "name": "오정동 오정휴먼시아1단지",
-   "count": 27,
+   "count": 26,
    "median84": 57100,
    "built": 2006
   },
   {
    "name": "오정동 오정휴먼시아3단지",
-   "count": 24,
+   "count": 20,
    "median84": null,
    "built": 2006
   },
   {
    "name": "오정동 효행복마을",
-   "count": 19,
+   "count": 18,
    "median84": null,
    "built": 2013
   },
   {
    "name": "오정동 오정휴먼시아2단지",
-   "count": 16,
+   "count": 15,
    "median84": 60000,
    "built": 2006
-  },
-  {
-   "name": "원종동 원종동금호어울림",
-   "count": 15,
-   "median84": 64250,
-   "built": 2011
-  },
-  {
-   "name": "여월동 여월휴먼시아(4단지)",
-   "count": 14,
-   "median84": 80200,
-   "built": 2010
   },
   {
    "name": "원종동 원종승윤노블리안",
@@ -159,16 +141,28 @@
    "built": 2022
   },
   {
-   "name": "원종동 원종주공",
-   "count": 14,
-   "median84": null,
-   "built": 1988
+   "name": "오정동 창보",
+   "count": 13,
+   "median84": 39500,
+   "built": 1999
   },
   {
-   "name": "원종동 원종파르크",
-   "count": 14,
+   "name": "여월동 여월휴먼시아(4단지)",
+   "count": 13,
+   "median84": 80000,
+   "built": 2010
+  },
+  {
+   "name": "원종동 원종동금호어울림",
+   "count": 12,
+   "median84": 64250,
+   "built": 2011
+  },
+  {
+   "name": "원종동 원종주공",
+   "count": 12,
    "median84": null,
-   "built": 2022
+   "built": 1988
   }
  ]
 }

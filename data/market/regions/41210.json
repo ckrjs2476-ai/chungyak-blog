@@ -2,37 +2,37 @@
  "lawd": "41210",
  "name": "경기도 광명시",
  "months": 12,
- "updated": "2026-12-28",
- "trade_count": 422,
+ "updated": "2027-01-01",
+ "trade_count": 449,
  "cancel_count": 5,
- "n84": 120,
- "median84": 99750,
- "p25_84": 83000,
- "p75_84": 144100,
- "median84_pyeong_excl": 3881,
+ "n84": 129,
+ "median84": 100000,
+ "p25_84": 83250,
+ "p75_84": 143400,
+ "median84_pyeong_excl": 3891,
  "new_n84": 11,
- "new_median84": 138000,
+ "new_median84": 137000,
  "new_build_years": 5,
  "umd84": {
   "광명동": {
-   "n": 25,
-   "median": 99000
+   "n": 30,
+   "median": 99500
   },
   "일직동": {
-   "n": 21,
-   "median": 153500
+   "n": 23,
+   "median": 155000
+  },
+  "하안동": {
+   "n": 9,
+   "median": 126000
   },
   "소하동": {
    "n": 32,
    "median": 79750
   },
   "철산동": {
-   "n": 34,
-   "median": 109750
-  },
-  "하안동": {
-   "n": 8,
-   "median": 125500
+   "n": 35,
+   "median": 108700
   }
  },
  "monthly": [
@@ -50,71 +50,71 @@
   },
   {
    "month": "2026-12",
-   "count": 62,
-   "n84": 18,
-   "median84": 100250
+   "count": 89,
+   "n84": 27,
+   "median84": 104000
   }
  ],
  "top_apts": [
   {
    "name": "철산동 도덕파크타운2단지",
-   "count": 20,
+   "count": 21,
    "median84": null,
    "built": 2001
   },
   {
-   "name": "광명동 광명푸르지오센트베르",
-   "count": 16,
-   "median84": 134000,
-   "built": 2022
-  },
-  {
    "name": "하안동 주공1",
-   "count": 16,
+   "count": 20,
    "median84": null,
    "built": 1989
   },
   {
+   "name": "광명동 광명푸르지오센트베르",
+   "count": 18,
+   "median84": 134250,
+   "built": 2022
+  },
+  {
    "name": "광명동 광명아크포레자이위브",
-   "count": 14,
-   "median84": null,
+   "count": 16,
+   "median84": 120000,
    "built": 2021
   },
   {
+   "name": "철산동 광복현대",
+   "count": 15,
+   "median84": 83100,
+   "built": 1998
+  },
+  {
    "name": "광명동 광명한진타운",
-   "count": 13,
+   "count": 14,
    "median84": 99500,
    "built": 1997
   },
   {
-   "name": "철산동 광복현대",
+   "name": "일직동 유-플래닛태영데시앙",
    "count": 13,
-   "median84": 82700,
-   "built": 1998
+   "median84": 159500,
+   "built": 2019
   },
   {
    "name": "광명동 호반써밋그랜드에비뉴",
-   "count": 12,
+   "count": 13,
    "median84": 135000,
    "built": 2024
+  },
+  {
+   "name": "하안동 주공8(고층)",
+   "count": 12,
+   "median84": null,
+   "built": 1990
   },
   {
    "name": "철산동 철산한신",
    "count": 12,
    "median84": null,
    "built": 1992
-  },
-  {
-   "name": "일직동 유-플래닛태영데시앙",
-   "count": 11,
-   "median84": 160000,
-   "built": 2019
-  },
-  {
-   "name": "하안동 주공8(고층)",
-   "count": 11,
-   "median84": null,
-   "built": 1990
   }
  ]
 }

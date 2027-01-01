@@ -2,46 +2,40 @@
  "lawd": "41310",
  "name": "경기도 구리시",
  "months": 12,
- "updated": "2026-12-28",
- "trade_count": 3006,
- "cancel_count": 149,
- "n84": 1156,
- "median84": 74650,
+ "updated": "2027-01-01",
+ "trade_count": 2435,
+ "cancel_count": 112,
+ "n84": 958,
+ "median84": 75000,
  "p25_84": 67000,
- "p75_84": 84000,
- "median84_pyeong_excl": 2909,
- "new_n84": 41,
- "new_median84": 120000,
+ "p75_84": 84500,
+ "median84_pyeong_excl": 2918,
+ "new_n84": 19,
+ "new_median84": 87000,
  "new_build_years": 5,
  "umd84": {
   "인창동": {
-   "n": 560,
-   "median": 70000
-  },
-  "토평동": {
-   "n": 80,
-   "median": 90000
+   "n": 458,
+   "median": 70200
   },
   "교문동": {
-   "n": 135,
-   "median": 84800
+   "n": 103,
+   "median": 85500
+  },
+  "토평동": {
+   "n": 61,
+   "median": 97500
   },
   "갈매동": {
-   "n": 252,
-   "median": 76800
+   "n": 227,
+   "median": 77300
   },
   "수택동": {
-   "n": 129,
-   "median": 75000
+   "n": 109,
+   "median": 77500
   }
  },
  "monthly": [
-  {
-   "month": "2026-01",
-   "count": 592,
-   "n84": 204,
-   "median84": 73250
-  },
   {
    "month": "2026-02",
    "count": 375,
@@ -104,71 +98,71 @@
   },
   {
    "month": "2026-12",
-   "count": 43,
-   "n84": 10,
-   "median84": 71625
+   "count": 64,
+   "n84": 16,
+   "median84": 72875
   }
  ],
  "top_apts": [
   {
    "name": "인창동 주공1",
-   "count": 106,
-   "median84": null,
-   "built": 1996
-  },
-  {
-   "name": "인창동 주공6",
-   "count": 96,
+   "count": 87,
    "median84": null,
    "built": 1996
   },
   {
    "name": "인창동 주공2",
-   "count": 93,
-   "median84": 78350,
+   "count": 75,
+   "median84": 79750,
    "built": 1997
   },
   {
+   "name": "인창동 주공6",
+   "count": 73,
+   "median84": null,
+   "built": 1996
+  },
+  {
+   "name": "수택동 대림한숲",
+   "count": 72,
+   "median84": 96900,
+   "built": 1995
+  },
+  {
    "name": "갈매동 엘에이치이스트힐",
-   "count": 87,
+   "count": 67,
    "median84": null,
    "built": 2016
   },
   {
-   "name": "수택동 대림한숲",
-   "count": 86,
-   "median84": 96000,
-   "built": 1995
-  },
-  {
-   "name": "인창동 아름마을삼성",
-   "count": 79,
-   "median84": 68500,
-   "built": 2000
-  },
-  {
-   "name": "수택동 엘지원앙",
-   "count": 79,
-   "median84": 94500,
-   "built": 1995
-  },
-  {
-   "name": "갈매동 한라비발디",
-   "count": 78,
-   "median84": 75000,
-   "built": 2016
-  },
-  {
    "name": "갈매동 갈매역아이파크",
-   "count": 74,
-   "median84": 85550,
+   "count": 67,
+   "median84": 85900,
    "built": 2018
   },
   {
-   "name": "인창동 원일아름",
-   "count": 68,
-   "median84": 63000,
-   "built": 1998
+   "name": "갈매동 한라비발디",
+   "count": 65,
+   "median84": 76000,
+   "built": 2016
+  },
+  {
+   "name": "인창동 주공4-1",
+   "count": 61,
+   "median84": null,
+   "built": 1996
+  },
+  {
+   "name": "수택동 엘지원앙",
+   "count": 61,
+   "median84": 97000,
+   "built": 1995
+  },
+  {
+   "name": "갈매동 구리갈매스타힐스",
+   "count": 57,
+   "median84": 74000,
+   "built": 2017
   }
  ]
 }
