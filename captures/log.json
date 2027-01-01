@@ -1,60 +1,5 @@
 [
  {
-  "name": "dr-mkoreakr-localization-0312-1221",
-  "ok": true,
-  "status": 200,
-  "title": "섬 배송·재난 대응까지 드론 활용 확대 … 드론 기술 국산화 본격 추진 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
-  "size": [
-   480,
-   900
-  ],
-  "bytes": 26678,
-  "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156748328",
-  "at": "2026-12-21 14:35"
- },
- {
-  "name": "cy-seoul-apartment-competition-2026-12-3w-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "compare",
-   "title": "서초 롯데캐슬 아트팰리스 청약 경쟁률은 몇 대 1이었나요?",
-   "answer": "1순위 평균 24.53대 1, 12월 15일 서울 해당지역에서 6개 타입이 모두 찼어요",
-   "compare": {
-    "head": [
-     "타입",
-     "1순위 신청",
-     "경쟁률"
-    ],
-    "rows": [
-     [
-      "46㎡ (9세대)",
-      "577건",
-      "64.11대 1"
-     ],
-     [
-      "39B (18세대)",
-      "716건",
-      "39.78대 1"
-     ],
-     [
-      "37C (14세대)",
-      "84건",
-      "6대 1"
-     ]
-    ]
-   },
-   "source": "청약홈 청약 경쟁률",
-   "date": "2026년 12월 21일 집계"
-  },
-  "size": [
-   760,
-   500
-  ],
-  "bytes": 29242,
-  "at": "2026-12-21 18:39"
- },
- {
   "name": "cy-2026000547-schedule-1221",
   "ok": true,
   "status": 200,
@@ -5073,5 +5018,67 @@
   "bytes": 19144,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
   "at": "2027-01-01 18:42"
+ },
+ {
+  "name": "js-26200-dong-0101",
+  "ok": true,
+  "chart": {
+   "type": "jeonse_dong",
+   "lawd": "26200",
+   "highlight": "동삼동"
+  },
+  "size": [
+   760,
+   320
+  ],
+  "bytes": 11276,
+  "at": "2027-01-01 19:49"
+ },
+ {
+  "name": "js-busan-yeongdo-gu-0101-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "compare",
+   "title": "영도구 아파트 전세 시세는 얼마입니까?",
+   "answer": "84㎡ 전세 중앙값 2억 8,300만 원, 구 전세가율 101.1%로 177곳 중 12위",
+   "compare": {
+    "head": [
+     "구분",
+     "84㎡ 전세 중앙값",
+     "전세가율"
+    ],
+    "rows": [
+     [
+      "동삼동 전체",
+      "2억 9,000만 원",
+      "120.1%"
+     ],
+     [
+      "부산오션시티푸르지오 (동삼동)",
+      "2억 8,400만 원",
+      "71.9%"
+     ],
+     [
+      "봉래동4가 전체",
+      "3억 7,000만 원",
+      "77.2%"
+     ],
+     [
+      "청학동 전체",
+      "1억 8,000만 원",
+      "105.9%"
+     ]
+    ]
+   },
+   "source": "국토교통부 실거래가",
+   "date": "12월 11일 계산 기준"
+  },
+  "size": [
+   760,
+   476
+  ],
+  "bytes": 32996,
+  "at": "2027-01-01 19:49"
  }
 ]
