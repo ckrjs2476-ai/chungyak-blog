@@ -267,7 +267,7 @@ def run() -> dict:
     lines = [f"# 블로그 전체 점검 ({today})", "",
              "애드센스는 블로그 전체를 본다. 글 한 편씩 보는 검수가 놓치는 사이트 단위 문제를 모았다. "
              "'고칠 것'이 있으면 매일 점검(10:37)이 고친다. 기준: src/sitewide.py 머리말.", ""]
-    names = {k: v[0] for k, v in BLOGS.items()} | {"drone": "드론 정보노트"}
+    names = {k: v[0] for k, v in BLOGS.items()} | {"drone": "드론시작"}
     for key, name in names.items():
         ps = posts(key)
         r: dict = {"posts": len(ps)}

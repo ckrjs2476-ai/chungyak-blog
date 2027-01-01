@@ -8,7 +8,7 @@ ICONS={
  'drone':'<rect x="24" y="26" width="16" height="12" rx="3" fill="#fff"/><path d="M24 29l-10-9M40 29l10-9M24 35l-10 9M40 35l10 9" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="12" cy="18" rx="9" ry="3" fill="none" stroke="#fff" stroke-width="2.5"/><ellipse cx="52" cy="18" rx="9" ry="3" fill="none" stroke="#fff" stroke-width="2.5"/><ellipse cx="12" cy="46" rx="9" ry="3" fill="none" stroke="#fff" stroke-width="2.5"/><ellipse cx="52" cy="46" rx="9" ry="3" fill="none" stroke="#fff" stroke-width="2.5"/>',
 }
 COL={'cheongyak':('#0f2a4a','#1d4ed8'),'jeonse':('#5a1d0c','#d9480f'),'gongmoju':('#1e1b4b','#4338ca'),'gwanribi':('#053b2f','#047857'),'drone':('#083344','#0e7490')}
-NAMES={'cheongyak':'청약노트','jeonse':'전세 온도계','gongmoju':'공모주 뜯어보기','gwanribi':'관리비 돋보기','drone':'드론 정보노트'}
+NAMES={'cheongyak':'청약노트','jeonse':'전세 온도계','gongmoju':'공모주 뜯어보기','gwanribi':'관리비 돋보기','drone':'드론시작'}
 def svg(k,size): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="{size}" height="{size}">{ICONS[k]}</svg>'
 def banner(k):
     a,b=COL[k]
