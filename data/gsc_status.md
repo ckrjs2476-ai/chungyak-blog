@@ -454,3 +454,16 @@
 - 12번째 전세 ulsan-jung-gu-jeonse-gap-2026-12(새 글, 크롤링됨-미색인)에서 할당량 초과 → 다음 날 우선
 - 다음 실행 우선순위(요청 안 된 글 — 이 줄에 slug가 적혀 있어도 미요청): 전세 ulsan-jung-gu-jeonse-gap-2026-12 → 전세 icheon-changjeon-dong-jeonse-2026-12 → 전세 gyeongju-yonggang-dong-jeonse-2026-12 → 관리비 common-management-fee-yangju-2026-09 → 리디렉션 오류 글 5건(각 블로그 상세 목록에서 오래된 순, 기록된 글·공모주 retired 제외) → 새 글 → 일반 순서
 - Bing: 로그인 확인(사용자가 로그인함) → 5개 사이트 110건 제출 성공(드론 26·청약 32·관리비 26·전세 24·공모주 2, 드론 총정리 3페이지 포함, 공모주 retired 제외). 미제출 0건
+
+## 2027-01-01 밤
+- 색인 보고서 여전히 12/28 기준
+- 색인 생성 요청됨 11건 (모두 새 글·미요청 글):
+  - 전세 5: ulsan-jung-gu-jeonse-gap-2026-12(크롤링됨-미색인), icheon-changjeon-dong-jeonse-2026-12, gyeongju-yonggang-dong-jeonse-2026-12, 2027/01 seoul-jung-gu-sindang-dong-jeonse-2027, iksan-dongsan-dong-jeonse-2026-12
+  - 관리비 3: common-management-fee-yangju-2026-09, 2027/01 pocheon-apartment-management-fee-2026-09, long-term-repair-plan-gwangju-gyeonggi
+  - 청약 2: 2027/01 dongtan-cheongyak-muunwi-2025-09-2026-12, 2027/01 guri-galmae-s1-woomi-lynn-bunyangga
+  - 드론 1: drone-registration-expansion-notice-2026
+- 12번째 관리비 2026/10 management-fee-average-bundang-gu-2026(리디렉션)에서 할당량 초과 → 다음 날 우선
+- 참고: published.json 기준 한 번도 요청하지 않은 예전 글이 남아 있음(청약 약 48·관리비 약 40·전세 약 24·드론 약 7, 대부분 10~11월 글). 새 글·리디렉션 오류 다음 순서로 오래된 것부터 요청
+- 다음 실행 우선순위: 관리비 2026/10 management-fee-average-bundang-gu-2026 → 리디렉션 오류 글 4건(청약 2026/10 hanwha-forena-jijeyeok-bunyangga-2026-10, 청약 2026/10 gyeongnam-apartment-pyeong-price-2026, 드론 2026/11 drone-law-three-acts-2026, 관리비 2026/10 hannam-hill-management-fee-2026-08) → 새 글 → 미요청 예전 글(오래된 순)
+- Bing: 9건 제출(드론 3·청약 2·관리비 2·전세 2), 미제출 0건
+- 드론 블로그 이름 '드론시작'으로 변경(사용자 요청), 소개 페이지·글쓴이 줄(8년 운영) 갱신
