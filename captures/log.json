@@ -1,41 +1,5 @@
 [
  {
-  "name": "gm-byda-ipo-2027-02-card",
-  "ok": true,
-  "card": {
-   "blog": "gongmoju",
-   "layout": "points",
-   "title": "바이다 공모주 청약은 언제인가요?",
-   "answer": "2027년 2월 2~3일 청약, 12월 21일 신고서 기준 공모가는 7,000원이에요",
-   "points": [
-    {
-     "label": "청약일",
-     "value": "2월 2~3일"
-    },
-    {
-     "label": "신고서 기준 공모가",
-     "value": "7,000원"
-    },
-    {
-     "label": "공모 규모",
-     "value": "154억 원"
-    },
-    {
-     "label": "인수수수료율",
-     "value": "5.15%"
-    }
-   ],
-   "source": "DART 바이다 증권신고서",
-   "date": "2026-12-21"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 26286,
-  "at": "2026-12-22 07:54"
- },
- {
   "name": "ipo-01625480-dart",
   "ok": true,
   "status": 200,
@@ -5056,5 +5020,18 @@
   "ok": false,
   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EB%AC%B4%EC%9D%B8%EB%B9%84%ED%96%89%EC%9E%A5%EC%B9%98%EC%B8%A1%EB%9F%89%EC%9E%91%EC%97%85%EA%B7%9C%EC%A0%95\", waiting until \"networkidle\"\n",
   "url": "https://www.law.go.kr/행정규칙/무인비행장치측량작업규정"
+ },
+ {
+  "name": "dr-law-uav-survey-rule-9-11-0102",
+  "ok": true,
+  "status": 200,
+  "title": "무인비행장치 측량 작업규정 > 행정규칙 | 국가법령정보센터",
+  "size": [
+   760,
+   55
+  ],
+  "bytes": 3546,
+  "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000196428",
+  "at": "2027-01-02 09:01"
  }
 ]
