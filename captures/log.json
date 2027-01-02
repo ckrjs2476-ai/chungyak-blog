@@ -1,20 +1,5 @@
 [
  {
-  "name": "gw-danwon-gu-apartment-management-fee-2026-09-chart",
-  "ok": true,
-  "chart": {
-   "type": "gwanribi_complex",
-   "lawd": "41273",
-   "code": "A10022898"
-  },
-  "size": [
-   760,
-   420
-  ],
-  "bytes": 16730,
-  "at": "2026-12-22 12:05"
- },
- {
   "name": "gw-danwon-gu-apartment-management-fee-2026-09-card",
   "ok": true,
   "card": {
@@ -5033,5 +5018,41 @@
   "bytes": 15368,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
   "at": "2027-01-02 09:53"
+ },
+ {
+  "name": "gw-yeoju-apartment-management-fee-2026-09-card",
+  "ok": true,
+  "card": {
+   "blog": "gwanribi",
+   "layout": "points",
+   "title": "여주 아파트 관리비는 세대당 얼마인가요?",
+   "answer": "여주 28곳 9월 세대 평균 가운데 값은 21만 6,255원이에요",
+   "points": [
+    {
+     "label": "㎡당 합계 중앙값",
+     "value": "2,292원"
+    },
+    {
+     "label": "㎡당 1위 한성",
+     "value": "2,639원"
+    },
+    {
+     "label": "㎡당 27위 영진리버빌아파트",
+     "value": "1,847원"
+    },
+    {
+     "label": "여주역 새 단지 장기수선충당금",
+     "value": "㎡당 68~158원"
+    }
+   ],
+   "source": "공동주택관리정보시스템(K-apt)",
+   "date": "2026년 9월 부과분"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 29514,
+  "at": "2027-01-02 11:29"
  }
 ]
