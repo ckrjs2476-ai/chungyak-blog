@@ -1,20 +1,5 @@
 [
  {
-  "name": "js-26410-dong-1222",
-  "ok": true,
-  "chart": {
-   "type": "jeonse_dong",
-   "lawd": "26410",
-   "highlight": "장전동"
-  },
-  "size": [
-   760,
-   320
-  ],
-  "bytes": 10454,
-  "at": "2026-12-22 19:51"
- },
- {
   "name": "js-geumjeong-gu-1222-card",
   "ok": true,
   "card": {
@@ -5016,5 +5001,18 @@
   "ok": false,
   "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"특별공급 공급대상\").first\n",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656"
+ },
+ {
+  "name": "cy-2026000608-special-0102",
+  "ok": true,
+  "status": 200,
+  "title": "청약홈",
+  "size": [
+   760,
+   538
+  ],
+  "bytes": 22610,
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+  "at": "2027-01-02 18:42"
  }
 ]
