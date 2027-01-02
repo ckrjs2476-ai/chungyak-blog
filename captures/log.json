@@ -1,77 +1,5 @@
 [
  {
-  "name": "js-geumjeong-gu-1222-card",
-  "ok": true,
-  "card": {
-   "blog": "jeonse",
-   "layout": "points",
-   "title": "금정구 아파트 전세는 얼마입니까?",
-   "answer": "84㎡ 중앙값 3억 5,000만 원, 매매가의 77.0%로 177곳 중 64위입니다",
-   "points": [
-    {
-     "label": "84㎡ 전세 중앙값",
-     "value": "3억 5,000만 원"
-    },
-    {
-     "label": "전세가율(177곳 중 64위)",
-     "value": "77.0%"
-    },
-    {
-     "label": "단지 30곳 중 80% 이상",
-     "value": "8곳"
-    },
-    {
-     "label": "래미안장전 단지 비율",
-     "value": "53.6%"
-    }
-   ],
-   "source": "국토교통부 실거래가, 전세 온도계 계산",
-   "date": "2026-12-11 계산"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 28920,
-  "at": "2026-12-22 19:51"
- },
- {
-  "name": "gw-management-fee-details-paju-2026-09-card",
-  "ok": true,
-  "card": {
-   "blog": "gwanribi",
-   "layout": "points",
-   "title": "파주 관리비 내역에서 인건비는 얼마인가요?",
-   "answer": "공용관리비 순위는 인건비 칸에서 갈렸고, ㎡당 중앙값은 395원이었어요",
-   "points": [
-    {
-     "label": "세대 평균 중앙값",
-     "value": "24만 5,804원"
-    },
-    {
-     "label": "인건비 ㎡당 중앙값",
-     "value": "395원"
-    },
-    {
-     "label": "1위 노을빛마을16단지 인건비",
-     "value": "1,014원"
-    },
-    {
-     "label": "124위 그린시티동문 인건비",
-     "value": "224원"
-    }
-   ],
-   "source": "K-apt 2026년 9월 부과분, 관리비 돋보기 계산",
-   "date": "2026-12-22"
-  },
-  "size": [
-   760,
-   449
-  ],
-  "bytes": 30472,
-  "at": "2026-12-22 21:18"
- },
- {
   "name": "dr-drone-agri-drone-insurance-2026-card",
   "ok": true,
   "card": {
@@ -5014,5 +4942,59 @@
   "bytes": 22610,
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
   "at": "2027-01-02 18:42"
+ },
+ {
+  "name": "js-51150-ratio-0102",
+  "ok": true,
+  "chart": {
+   "type": "history",
+   "blog": "jeonse",
+   "entity": "51150",
+   "metric": "ratio84",
+   "title": "강릉시 84㎡ 전세가율 기록",
+   "unit": "%"
+  },
+  "size": [
+   760,
+   380
+  ],
+  "bytes": 12676,
+  "at": "2027-01-02 19:50"
+ },
+ {
+  "name": "js-gangneung-hongje-dong-0102-card",
+  "ok": true,
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "강릉 홍제동 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 전세 중앙값 3억 5,500만 원, 매매 3억 7,500만 원의 94.7%입니다",
+   "points": [
+    {
+     "label": "홍제동 84㎡ 전세 중앙값",
+     "value": "3억 5,500만 원"
+    },
+    {
+     "label": "강릉시 84㎡ 전세 중앙값",
+     "value": "2억 6,000만 원"
+    },
+    {
+     "label": "강릉시 전세가율(11월 19일 → 12월 20일)",
+     "value": "89.9% → 91.2%"
+    },
+    {
+     "label": "12월 21일 순위표",
+     "value": "177곳 중 23위"
+    }
+   ],
+   "source": "국토교통부 아파트 전월세·매매 실거래가",
+   "date": "2026년 12월 18일까지 신고 기준"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 36754,
+  "at": "2027-01-02 19:50"
  }
 ]
