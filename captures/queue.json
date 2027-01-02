@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "name": "js-gangneung-hongje-dong-0102-card",
+  "card": {
+   "blog": "jeonse",
+   "layout": "points",
+   "title": "강릉 홍제동 아파트 전세는 얼마입니까?",
+   "answer": "84㎡ 전세 중앙값 3억 5,500만 원, 매매 3억 7,500만 원의 94.7%입니다",
+   "points": [
+    {"label": "홍제동 84㎡ 전세 중앙값", "value": "3억 5,500만 원"},
+    {"label": "강릉시 84㎡ 전세 중앙값", "value": "2억 6,000만 원"},
+    {"label": "강릉시 전세가율(11월 19일 → 12월 20일)", "value": "89.9% → 91.2%"},
+    {"label": "12월 21일 순위표", "value": "177곳 중 23위"}
+   ],
+   "source": "국토교통부 아파트 전월세·매매 실거래가",
+   "date": "2026년 12월 18일까지 신고 기준"
+  }
+ },
+ {
+  "name": "js-51150-ratio-0102",
+  "chart": {"type": "history", "blog": "jeonse", "entity": "51150", "metric": "ratio84", "title": "강릉시 84㎡ 전세가율 기록", "unit": "%"}
+ }
+]
