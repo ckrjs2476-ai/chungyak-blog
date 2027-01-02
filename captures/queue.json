@@ -1,1 +1,49 @@
-[]
+[
+ {
+  "name": "dr-drone-seoul-drone-flying-spots-2026-card",
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "서울드론, 어디서 날려요?",
+   "answer": "승인 없이 되는 곳은 광나루 드론장, 25kg 이하 취미용만",
+   "steps": [
+    "광나루 드론장: 25kg 이하 취미용, 인터넷 예약",
+    "나머지 한강공원 10곳: 비행승인 먼저",
+    "카메라 달린 드론: 항공촬영 허가 따로",
+    "제한구역 무승인 비행: 500만원 이하 벌금"
+   ],
+   "source": "서울시 한강공원 FAQ·생활법령정보",
+   "date": "2027년 1월 2일 확인"
+  }
+ },
+ {
+  "name": "drone-seoul-drone-flying-spots-2026-calc-1",
+  "page": "blogs/drone/pages/calculator.md",
+  "width": 760,
+  "steps": [
+   {
+    "fill": [
+     "#w",
+     "2"
+    ]
+   },
+   {
+    "pick": [
+     "#use",
+     "취미"
+    ]
+   },
+   {
+    "pick": [
+     "#where",
+     "비행금지구역 안"
+    ]
+   }
+  ],
+  "crop": {
+   "from": "최대이륙중량(kg)",
+   "to": "이 기준으로 판단해요"
+  },
+  "pad": 16
+ }
+]
