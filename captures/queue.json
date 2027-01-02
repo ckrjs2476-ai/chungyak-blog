@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "name": "dr-seoul-hangang-drone-faq-0102",
+  "url": "https://hangang.seoul.go.kr/www/bbsPost/7/530/detail.do?mid=590",
+  "sleep": 4,
+  "crop": {
+   "from": "한강공원에서 드론을"
+  },
+  "height": 760
+ },
+ {
+  "name": "dr-seoul-gwangnaru-droneyard-0102",
+  "url": "https://hangang.seoul.go.kr/www/contents/760.do?mid=512",
+  "sleep": 4
+ },
+ {
+  "name": "drone-seoul-drone-flying-spots-2026-calc-1",
+  "page": "blogs/drone/pages/calculator.md",
+  "width": 760,
+  "steps": [
+   {
+    "fill": [
+     "#w",
+     "2"
+    ]
+   },
+   {
+    "pick": [
+     "#use",
+     "취미"
+    ]
+   },
+   {
+    "pick": [
+     "#where",
+     "비행금지"
+    ]
+   }
+  ],
+  "crop": {
+   "from": "최대이륙중량(kg)",
+   "to": "이 기준으로 판단해요"
+  },
+  "pad": 16
+ }
+]
