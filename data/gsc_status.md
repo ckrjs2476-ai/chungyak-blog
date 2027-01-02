@@ -467,3 +467,15 @@
 - 다음 실행 우선순위: 관리비 2026/10 management-fee-average-bundang-gu-2026 → 리디렉션 오류 글 4건(청약 2026/10 hanwha-forena-jijeyeok-bunyangga-2026-10, 청약 2026/10 gyeongnam-apartment-pyeong-price-2026, 드론 2026/11 drone-law-three-acts-2026, 관리비 2026/10 hannam-hill-management-fee-2026-08) → 새 글 → 미요청 예전 글(오래된 순)
 - Bing: 9건 제출(드론 3·청약 2·관리비 2·전세 2), 미제출 0건
 - 드론 블로그 이름 '드론시작'으로 변경(사용자 요청), 소개 페이지·글쓴이 줄(8년 운영) 갱신
+
+## 2027-01-02 밤
+- 색인 보고서 여전히 12/28 기준
+- 색인 생성 요청됨 12건 (리디렉션 오류 5건):
+  - 관리비 4: 2026/10 management-fee-average-bundang-gu-2026(리디렉션), 2026/10 hannam-hill-management-fee-2026-08(리디렉션), 2027/01 management-fee-breakdown-gyeyang-gu, 2027/01 yeoju-apartment-management-fee-2026-09
+  - 청약 4: 2026/10 hanwha-forena-jijeyeok-bunyangga-2026-10(리디렉션), 2026/10 gyeongnam-apartment-pyeong-price-2026(리디렉션), 2027/01 yeongjong-ether-xi-reine-competition, 2027/01 december-apartment-supply-result-2026-12
+  - 드론 2: 2026/11 drone-law-three-acts-2026(리디렉션), 2027/01 drone-rtk-drone-survey-rules-2026
+  - 전세 2: 2027/01 busan-yeongdo-gu-jeonse-dongsam-dong, 2027/01 chungju-yeonsu-dong-jeonse-2027-01
+- 13번째 관리비 2026/10 management-fee-items-mapo-gu-2026-08(10/19 발행인데 'Google에 아직 알려지지 않은 URL')에서 할당량 초과 → 다음 날 우선
+- 발견: 10월 발행 글이 2달 넘게 '알려지지 않은 URL' — 사이트맵·내부 링크로 발견되지 않는 글이 있음(조사 필요, 사용자 보고)
+- 다음 실행 우선순위(미요청): 관리비 2026/10 management-fee-items-mapo-gu-2026-08 → 한 번도 요청 안 한 예전 글 오래된 순(관리비 2026/10 helio-city-management-fee-2026-08, 전세 2026/10 giheung-gu-jeonse-apt-ratio-2026-10, 전세 2026/10 low-jeonse-ratio-regions-complex-gap, 청약 2026/10 sungui-station-norway-forest-sky-score, 청약 2026/10 samcheon-haneulchae-raviel-score-2026-10, 드론 2026/11 drone-traffic-control-utm-2026, 드론 2026/11 drone-safety-certification-2026) → 새 글 → 나머지 예전 글
+- Bing: 7건 제출, 미제출 0건
