@@ -1,49 +1,5 @@
 [
  {
-  "name": "dr-drone-security-certification-2026-card",
-  "ok": true,
-  "card": {
-   "blog": "drone",
-   "layout": "compare",
-   "title": "드론보안 인증은 얼마나 걸릴까?",
-   "answer": "IoT 보안인증 '교통(드론)' 분야, 등급 3개에 6~12주 이상",
-   "compare": {
-    "head": [
-     "등급",
-     "인증 소요기간"
-    ],
-    "rows": [
-     [
-      "Lite",
-      "6주 이상"
-     ],
-     [
-      "Basic",
-      "8주 이상"
-     ],
-     [
-      "Standard",
-      "12주 이상"
-     ]
-    ]
-   },
-   "source": "한국인터넷진흥원",
-   "date": "2026년 12월 22일 확인"
-  },
-  "size": [
-   760,
-   429
-  ],
-  "bytes": 20714,
-  "at": "2026-12-22 14:25"
- },
- {
-  "name": "dr-kisa-iot-cert-period-1222",
-  "ok": false,
-  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"인증 소요기간\").first\n",
-  "url": "https://www.kisa.or.kr/1050608"
- },
- {
   "name": "dr-kisa-iot-cert-period-1222",
   "ok": true,
   "status": 200,
@@ -5030,5 +4986,42 @@
   "bytes": 14650,
   "url": "blogs/drone/pages/calculator.md",
   "at": "2027-01-02 14:26"
+ },
+ {
+  "name": "dr-drone-seoul-drone-flying-spots-2026-card",
+  "ok": true,
+  "card": {
+   "blog": "drone",
+   "layout": "steps",
+   "title": "서울드론, 어디서 날려요?",
+   "answer": "승인 없이 되는 곳은 광나루 드론장, 25kg 이하 취미용만",
+   "steps": [
+    "광나루 드론장: 25kg 이하 취미용, 인터넷 예약",
+    "나머지 한강공원 10곳: 비행승인 먼저",
+    "카메라 달린 드론: 항공촬영 허가 따로",
+    "제한구역 무승인 비행: 500만원 이하 벌금"
+   ],
+   "source": "서울시 한강공원 FAQ·생활법령정보",
+   "date": "2027년 1월 2일 확인"
+  },
+  "size": [
+   760,
+   500
+  ],
+  "bytes": 30370,
+  "at": "2027-01-02 14:30"
+ },
+ {
+  "name": "drone-seoul-drone-flying-spots-2026-calc-1",
+  "ok": true,
+  "status": null,
+  "title": "blogs/drone/pages/calculator.md",
+  "size": [
+   760,
+   354
+  ],
+  "bytes": 14190,
+  "url": "blogs/drone/pages/calculator.md",
+  "at": "2027-01-02 14:30"
  }
 ]
