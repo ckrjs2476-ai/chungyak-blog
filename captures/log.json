@@ -1,54 +1,5 @@
 [
  {
-  "name": "dr-kisa-iot-cert-period-1222",
-  "ok": true,
-  "status": 200,
-  "title": "KISA 한국인터넷진흥원>사업소개>디지털위협예방본부>정보보호 인증 관리>정보통신망연결기기 보안인증(IoT)",
-  "size": [
-   760,
-   622
-  ],
-  "bytes": 20906,
-  "url": "https://www.kisa.or.kr/1050608",
-  "at": "2026-12-22 14:28"
- },
- {
-  "name": "cy-gimhae-apartment-pyeong-price-2025-10-2026-06-card",
-  "ok": true,
-  "card": {
-   "blog": "cheongyak",
-   "layout": "points",
-   "title": "김해 분양 아파트, 더 싼 단지에 신청이 더 많았나요?",
-   "answer": "신문동 두 단지 중 3.3㎡당 더 낮은 웰라움 라시엘은 1순위 3건이었어요",
-   "points": [
-    {
-     "label": "웰라움 라시엘 3.3㎡당",
-     "value": "1,502만 원 · 1순위 3건"
-    },
-    {
-     "label": "센트럴 아이파크 3.3㎡당",
-     "value": "1,652만 원 · 1순위 1,458건"
-    },
-    {
-     "label": "아이파크 8월 무순위",
-     "value": "865세대"
-    },
-    {
-     "label": "김해 신축 84㎡ 중앙값",
-     "value": "4억 1,200만 원"
-    }
-   ],
-   "source": "청약홈 입주자모집공고·경쟁률, 국토교통부 실거래가",
-   "date": "2026년 12월 22일 확인"
-  },
-  "size": [
-   760,
-   485
-  ],
-  "bytes": 36424,
-  "at": "2026-12-22 18:37"
- },
- {
   "name": "js-26410-dong-1222",
   "ok": true,
   "chart": {
@@ -5023,5 +4974,47 @@
   "bytes": 14190,
   "url": "blogs/drone/pages/calculator.md",
   "at": "2027-01-02 14:30"
+ },
+ {
+  "name": "cy-december-apartment-supply-result-2026-12-card",
+  "ok": true,
+  "card": {
+   "blog": "cheongyak",
+   "layout": "points",
+   "title": "12월 분양 아파트, 특공은 누구 몫이 컸나요?",
+   "answer": "공공분양은 신생아, 민영은 신혼부부 몫이 더 컸어요",
+   "points": [
+    {
+     "label": "12월 공고",
+     "value": "36곳 13,556세대"
+    },
+    {
+     "label": "신생아 특공 합계",
+     "value": "1,663세대"
+    },
+    {
+     "label": "신혼부부 특공 합계",
+     "value": "1,600세대"
+    },
+    {
+     "label": "공공분양 특공 비중",
+     "value": "68~100%"
+    }
+   ],
+   "source": "청약홈 모집공고 데이터",
+   "date": "2027년 1월 2일 집계"
+  },
+  "size": [
+   760,
+   449
+  ],
+  "bytes": 27294,
+  "at": "2027-01-02 18:40"
+ },
+ {
+  "name": "cy-2026000656-special-0102",
+  "ok": false,
+  "error": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"특별공급 공급대상\").first\n",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656"
  }
 ]
