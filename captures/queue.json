@@ -1,1 +1,3 @@
-[]
+[
+ {"name": "dr-law-uav-survey-rule-9-11-0102", "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000196428", "sleep": 8, "steps": [{"js": "(() => { const xs=[...document.querySelectorAll('*')].filter(e => e.children.length===0 && e.textContent.includes('제9조(지상기준점의 배치)')); const t = xs[xs.length-1]; if (t) t.scrollIntoView({block:'start'}); })()", "wait": 2}]}
+]
