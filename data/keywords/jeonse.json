@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 10:10",
+ "updated": "2027-01-02 17:01",
  "stage": 2,
  "band": [
   300,
@@ -5815,18 +5815,6 @@
    "used": false
   },
   {
-   "keyword": "연수동아파트전세",
-   "volume": 90,
-   "comp": "높음",
-   "entity": "연수동",
-   "entity_id": "43130:연수동",
-   "base_score": 14.0,
-   "growth": 1.0,
-   "why": "",
-   "score": 14.0,
-   "used": false
-  },
-  {
    "keyword": "구월동아파트전세",
    "volume": 140,
    "comp": "높음",
@@ -6400,6 +6388,18 @@
    "growth": 1.0,
    "why": "",
    "score": 5.0,
+   "used": true
+  },
+  {
+   "keyword": "연수동아파트전세",
+   "volume": 90,
+   "comp": "높음",
+   "entity": "연수동",
+   "entity_id": "43130:연수동",
+   "base_score": 14.0,
+   "growth": 0.3,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
+   "score": 4.2,
    "used": true
   },
   {

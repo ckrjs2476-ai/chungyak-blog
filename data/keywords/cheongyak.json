@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 10:10",
+ "updated": "2027-01-02 17:01",
  "stage": 2,
  "band": [
   300,
@@ -847,18 +847,6 @@
    "used": false
   },
   {
-   "keyword": "영종에테르자이르네청약",
-   "volume": 10,
-   "comp": "높음",
-   "entity": "영종에테르자이르네",
-   "entity_id": "2026000628",
-   "base_score": 14.0,
-   "growth": 1.1,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크)",
-   "score": 15.4,
-   "used": false
-  },
-  {
    "keyword": "대전도안라온프라이빗청약",
    "volume": 20,
    "comp": "높음",
@@ -878,7 +866,7 @@
    "entity_id": "2026000628",
    "base_score": 20.0,
    "growth": 0.55,
-   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 지금 쓸 글(competition)이 답하는 질문과 다름",
+   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 지금 글감 목록(jobs)에 없는 단지",
    "score": 11.0,
    "used": false
   },
@@ -1219,6 +1207,18 @@
    "used": false
   },
   {
+   "keyword": "영종에테르자이르네청약",
+   "volume": 10,
+   "comp": "높음",
+   "entity": "영종에테르자이르네",
+   "entity_id": "2026000628",
+   "base_score": 14.0,
+   "growth": 0.55,
+   "why": "이미 쓴 대상의 다른 질문(주제 묶음·내부 링크); 지금 글감 목록(jobs)에 없는 단지",
+   "score": 7.7,
+   "used": false
+  },
+  {
    "keyword": "지웰엘리움양주덕계역분양가",
    "volume": 10,
    "comp": "높음",
@@ -1301,18 +1301,6 @@
    "why": "",
    "score": 7.0,
    "used": false
-  },
-  {
-   "keyword": "영종에테르자이르네경쟁률",
-   "volume": 10,
-   "comp": "낮음",
-   "entity": "영종에테르자이르네",
-   "entity_id": "2026000628",
-   "base_score": 20.0,
-   "growth": 0.3,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁)",
-   "score": 6.0,
-   "used": true
   },
   {
    "keyword": "상도푸르지오클라베뉴무순위",
@@ -3991,6 +3979,18 @@
    "used": false
   },
   {
+   "keyword": "영종에테르자이르네경쟁률",
+   "volume": 10,
+   "comp": "낮음",
+   "entity": "영종에테르자이르네",
+   "entity_id": "2026000628",
+   "base_score": 20.0,
+   "growth": 0.15,
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁); 지금 글감 목록(jobs)에 없는 단지",
+   "score": 3.0,
+   "used": true
+  },
+  {
    "keyword": "영종에테르자이르네분양가",
    "volume": 90,
    "comp": "중간",
@@ -3998,7 +3998,7 @@
    "entity_id": "2026000628",
    "base_score": 17.0,
    "growth": 0.15,
-   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁); 지금 쓸 글(competition)이 답하는 질문과 다름",
+   "why": "같은 대상·같은 의도 글이 이미 있음(서로 경쟁); 지금 글감 목록(jobs)에 없는 단지",
    "score": 2.5,
    "used": true
   },

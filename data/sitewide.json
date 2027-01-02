@@ -1,8 +1,8 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "blogs": {
   "cheongyak": {
-   "posts": 151,
+   "posts": 152,
    "skeleton_pairs": [
     [
      "2026-11-15-incheon-junggu-2025-09-2026-03-region.md",
@@ -19,19 +19,23 @@
    ],
    "overlap_pairs": [],
    "type_share": {
-    "notice": 3,
     "region": 2,
-    "competition": 2,
+    "competition": 3,
+    "notice": 2,
     "remainder": 1
    },
    "format_concentrated": false,
-   "stale": {},
+   "stale": {
+    "2026-12-27-2026000613-notice.md": [
+     "지난 날짜를 앞으로의 일처럼 씀: '12월 31일 특별공급, 2027년 1월 4일 1순위 해당지역 순서로 접'"
+    ]
+   },
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 2
+   "to_fix": 3
   },
   "jeonse": {
-   "posts": 127,
+   "posts": 128,
    "skeleton_pairs": [
     [
      "2026-12-08-11170-region.md",
@@ -48,11 +52,10 @@
    ],
    "overlap_pairs": [],
    "type_share": {
-    "ranking": 1,
     "topic": 2,
-    "region": 5
+    "region": 6
    },
-   "format_concentrated": false,
+   "format_concentrated": true,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
@@ -74,22 +77,29 @@
    "to_fix": 0
   },
   "gwanribi": {
-   "posts": 135,
-   "skeleton_pairs": [],
+   "posts": 136,
+   "skeleton_pairs": [
+    [
+     "2026-11-11-A44695804-complex.md",
+     "2027-01-02-41670-region.md",
+     0.81,
+     0.0
+    ]
+   ],
    "overlap_pairs": [],
    "type_share": {
-    "region": 3,
     "complex": 1,
-    "topic": 4
+    "topic": 4,
+    "region": 3
    },
    "format_concentrated": false,
    "stale": {},
    "conflicts": [],
    "anomalies": {},
-   "to_fix": 0
+   "to_fix": 1
   },
   "drone": {
-   "posts": 117,
+   "posts": 118,
    "skeleton_pairs": [
     [
      "2026-11-10-drone-pilot-salary-work24-2026.md",
@@ -106,10 +116,10 @@
    ],
    "overlap_pairs": [],
    "type_share": {
-    "rule": 3,
     "job": 1,
+    "rule": 2,
     "news": 2,
-    "basic": 2
+    "basic": 3
    },
    "format_concentrated": false,
    "stale": {},

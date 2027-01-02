@@ -1,4 +1,4 @@
-# 애드센스 기준 점검: gongmoju (2026-12-27 15:45 KST)
+# 애드센스 기준 점검: gongmoju (2027-01-02 16:59 KST)
 
 - 공개 글: 48편
 - 2편 이상에 반복된 문장 비율: 0% (목표 5% 미만)
@@ -24,17 +24,18 @@
 
 | 점수 | 글 | 글자 | 틀 문장 | 본문 내부 링크 | 검수 오류 |
 | --- | --- | --- | --- | --- | --- |
-| 85 | [다비오 공모주 123억 원, 수수료율 4.63% 네](https://gongmoju-breakdown.blogspot.com/2026/10/dabeeo-ipo-2026-11.html) `2026-10-27-01706509-ipo.md` | 2702 | 0 | 2 | 키워드 '다비오 공모주'는 월 16,370회로 지금 단계 구간(~5,000)보다 훨씬 큽니다. 더 구체적인 키워드로 바꿔 주세요. |
-| 85 | [제논 공모주 시설자금 155.9억 원, 비중 70.](https://gongmoju-breakdown.blogspot.com/2026/10/genon-ipo-2026-11.html) `2026-10-23-01950720-ipo.md` | 2802 | 0 | 2 | 키워드 '제논 공모주'는 월 26,830회로 지금 단계 구간(~5,000)보다 훨씬 큽니다. 더 구체적인 키워드로 바꿔 주세요. |
+| 85 | [다비오 공모주 123억 원, 수수료율 4.63% 네](https://gongmoju-breakdown.blogspot.com/2026/10/dabeeo-ipo-2026-11.html) `2026-10-27-01706509-ipo.md` | 2702 | 0 | 2 | 키워드 '다비오 공모주'는 월 16,130회로 지금 단계 구간(~5,000)보다 훨씬 큽니다. 더 구체적인 키워드로 바꿔 주세요. |
+| 85 | [에스에프씨 공모가 31,600원, 11월 9~20일](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-09.html) `2026-11-09-wk1109-weekly.md` | 3052 | 0 | 3 | 다른 글 3편 이상에 이미 나온 표현을 7개 썼습니다(5개까지). 이 대상만의 말로 바꿔 주세요: 공모 총액 N억 원은 N월 / 전체 순서는 최근 공모주 규모 / 총액 N억 원은  |
+| 85 | [제논 공모주 시설자금 155.9억 원, 비중 70.](https://gongmoju-breakdown.blogspot.com/2026/10/genon-ipo-2026-11.html) `2026-10-23-01950720-ipo.md` | 2802 | 0 | 2 | 키워드 '제논 공모주'는 월 30,710회로 지금 단계 구간(~5,000)보다 훨씬 큽니다. 더 구체적인 키워드로 바꿔 주세요. |
 | 90 | [넥스아이 공모가 10,500원, 11월 2~6일 공](https://gongmoju-breakdown.blogspot.com/2026/10/ipo-week-2026-10-26.html) `2026-10-26-wk1026-weekly.md` | 3123 | 1 | 3 | - |
 | 90 | [동원파츠 공모가 23,000원, 11월 2~13일 ](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-02.html) `2026-11-02-wk1102-weekly.md` | 3265 | 1 | 2 | - |
-| 90 | [바이다 공모주 청약은 언제? 2월 2~3일, 공모가](https://gongmoju-breakdown.blogspot.com/2026/12/byda-ipo-2027-02.html) `2026-12-22-01625480-ipo.md` | 3117 | 1 | 2 | - |
+| 90 | [바이다 공모주 청약은 언제? 2월 2~3일, 공모가](https://gongmoju-breakdown.blogspot.com/2026/12/byda-ipo-2027-02.html) `2026-12-22-01625480-ipo.md` | 3180 | 1 | 2 | - |
 | 90 | [범한메카텍 공모주 청약 1,983.6억 원, 최근 ](https://gongmoju-breakdown.blogspot.com/2026/11/bumhan-mecatec-ipo-2026-12.html) `2026-11-25-01182790-ipo.md` | 3443 | 1 | 3 | - |
 | 90 | [씨앤엠 공모주 시설자금 71.5%, 수수료율 3.0](https://gongmoju-breakdown.blogspot.com/2026/10/cnm-ipo-2026-11.html) `2026-10-28-00618173-ipo.md` | 2481 | 1 | 2 | - |
-| 90 | [아델 공모가 18,000원, 12월 2일까지 공모주](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-23.html) `2026-11-23-wk1123-weekly.md` | 3043 | 1 | 3 | - |
+| 90 | [아델 공모가는 확정 전 18,000원: 12월 2일](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-23.html) `2026-11-23-wk1123-weekly.md` | 2774 | 1 | 3 | - |
 | 90 | [엔키화이트햇 공모주 221억 원, 신영증권 단독 인](https://gongmoju-breakdown.blogspot.com/2026/11/enki-whitehat-ipo-2026-12.html) `2026-11-01-01795859-ipo.md` | 3004 | 1 | 2 | - |
 | 90 | [엠비디 공모주 192억 원, 다섯 갈래 자금 중 타](https://gongmoju-breakdown.blogspot.com/2026/10/mbd-ipo-2026-11.html) `2026-10-29-01705740-ipo.md` | 2500 | 1 | 3 | - |
-| 90 | [제논 수요예측: 공모가 9,700원 확정, 12월 ](https://gongmoju-breakdown.blogspot.com/2026/12/ipo-week-2026-12-07.html) `2026-12-07-wk1207-weekly.md` | 4135 | 1 | 3 | - |
+| 90 | [제논 수요예측 뒤 공모주 공모가는? 9,700원 확](https://gongmoju-breakdown.blogspot.com/2026/12/ipo-week-2026-12-07.html) `2026-12-07-wk1207-weekly.md` | 3981 | 1 | 3 | - |
 | 100 | [12월 공모주 10월 31일 기준 7곳, 27곳 중](https://gongmoju-breakdown.blogspot.com/2026/10/ipo-december-2026-12.html) `2026-10-30-december-topic.md` | 3922 | 0 | 4 | - |
 | 100 | [KTE 공모주 535억 원, NH투자증권 단독 인수](https://gongmoju-breakdown.blogspot.com/2026/11/kte-ipo-2026-12.html) `2026-11-04-00208709-ipo.md` | 3372 | 0 | 1 | - |
 | 100 | [Simwon America 공모주 669.6억 원,](https://gongmoju-breakdown.blogspot.com/2026/10/simwon-america-ipo-2026-11.html) `2026-10-24-02038432-ipo.md` | 2874 | 0 | 1 | - |
@@ -45,13 +46,12 @@
 | 100 | [래블업 공모가 19,000원 확정: 공모주 청약 1](https://gongmoju-breakdown.blogspot.com/2026/10/lablup-ipo-2026-10.html) `2026-10-18-01956751-ipo.md` | 2411 | 0 | 1 | - |
 | 100 | [마더스제약 공모주, 수수료율 2.06%로 23곳 중](https://gongmoju-breakdown.blogspot.com/2026/11/mothers-pharm-ipo-2026-12.html) `2026-11-11-01136597-ipo.md` | 2974 | 0 | 2 | - |
 | 100 | [바로팜 공모주는 자금 46.6%를 다른 회사 지분 ](https://gongmoju-breakdown.blogspot.com/2026/10/baropharm-ipo-2026-11.html) `2026-10-21-01835829-ipo.md` | 2250 | 0 | 3 | - |
-| 100 | [비앤비코리아 공모주 청약 1월 21~22일: 공모가](https://gongmoju-breakdown.blogspot.com/2026/12/bnb-korea-ipo-2027-01.html) `2026-12-24-01076240-ipo.md` | 3413 | 0 | 2 | - |
+| 100 | [비앤비코리아 공모주 청약은 어디서? 미래에셋증권 단](https://gongmoju-breakdown.blogspot.com/2026/12/bnb-korea-ipo-2027-01.html) `2026-12-24-01076240-ipo.md` | 3480 | 0 | 2 | - |
 | 100 | [스팩 공모주 5곳, 공모가 2,000원에 규모 10](https://gongmoju-breakdown.blogspot.com/2026/11/spac-ipo-2026-11.html) `2026-11-12-spac-topic.md` | 3050 | 0 | 2 | - |
 | 100 | [씨아이에스케미칼 공모주: 1월 21일 청약·5,00](https://gongmoju-breakdown.blogspot.com/2026/11/cis-chemical-ipo-2026-12.html) `2026-11-03-01077540-ipo.md` | 3385 | 0 | 1 | - |
 | 100 | [아델 공모주 운영자금 95.5%, 27곳 중 1순위](https://gongmoju-breakdown.blogspot.com/2026/10/adel-ipo-2026-11.html) `2026-10-31-01938746-ipo.md` | 2336 | 0 | 2 | - |
 | 100 | [아델 청약일은 11월 23~24일이었고 같은 2주에](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-16.html) `2026-11-16-wk1116-weekly.md` | 2725 | 0 | 4 | - |
-| 100 | [에스에프씨 공모가 31,600원, 11월 9~20일](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-09.html) `2026-11-09-wk1109-weekly.md` | 3052 | 0 | 3 | - |
-| 100 | [에스에프씨 공모주 1,580억 원, 27곳 중 규모](https://gongmoju-breakdown.blogspot.com/2026/10/sfc-ipo-2026-11.html) `2026-10-30-00299109-ipo.md` | 2835 | 0 | 1 | - |
+| 100 | [에스에프씨 공모주 청약 뒤에도 남는 숫자는? 500](https://gongmoju-breakdown.blogspot.com/2026/10/sfc-ipo-2026-11.html) `2026-10-30-00299109-ipo.md` | 2764 | 0 | 1 | - |
 | 100 | [에이엔에이치스트럭쳐 공모주 청약일은? 11월 27~](https://gongmoju-breakdown.blogspot.com/2026/11/anh-structure-ipo-2026-11.html) `2026-11-06-01366675-ipo.md` | 2121 | 0 | 1 | - |
 | 100 | [에이엘로봇 공모주: 업력 3년 차 회사가 모은 37](https://gongmoju-breakdown.blogspot.com/2026/10/al-robot-ipo-2026-11.html) `2026-10-25-01797635-ipo.md` | 2348 | 0 | 2 | - |
 | 100 | [엔키화이트햇 수요예측 뒤 공모가 13,000원, 1](https://gongmoju-breakdown.blogspot.com/2026/11/ipo-week-2026-11-30.html) `2026-11-30-wk1130-weekly.md` | 3814 | 0 | 2 | - |
